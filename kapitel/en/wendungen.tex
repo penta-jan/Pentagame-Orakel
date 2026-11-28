@@ -1,0 +1,92 @@
+\addchap{The Twelve Turns}\markboth{The Twelve Turns}{\mbox{}}\label{kap:muster}\verzkap{The Twelve Turns}
+
+\begin{einleitung}
+A movement leads in one of the four directions from one element to another. If two movements follow each other, a double step arises: from the first element via a second to a third. The two directions of such a double step form a turn. Beginning and end are connected too, but what makes a turn is its two steps.
+
+For the first direction there are four possibilities, for the second only three, since it must not cancel the first: +1 is never followed by −1, nor +2 by −2, or one would be back at the start. This gives twelve turns.
+
+A turn is not tied to any element. Only when it begins at a particular element does it become one of the 60 triples of the next chapter; below each turn, therefore, stand the five triples in which it occurs. Because it belongs to no element, a turn does not speak in images. It describes a way of moving, like the directions, and like them is named after an activity: advancing, drawing back, holding firm.
+
+\textbf{Three families.} By their two steps the turns form three families of four. In the \emph{same step}, the same step follows twice (I, IV, IX, XII). In the \emph{counter-step}, a step is followed by one with the other sign (III, V, VIII, X). In the \emph{changing step}, the sign stays but the size changes (II, VI, VII, XI).
+\end{einleitung}
+
+\begin{einleitung}
+The twelve turns are ordered by their first and then by their second step, each in the sequence +1, −1, +2, −2. In each row one field stays empty, because the second step must not cancel the first. The same step stands on the diagonal; below the name it says whether the turn forms a Yin or a Yang triangle (more on this below).
+\end{einleitung}
+
+\begin{center}\phantomsection\label{fig:wendungstafel}
+\colorlet{wtgleich}{black!16}\colorlet{wtgegen}{black!7}\colorlet{wtwechsel}{white}
+\tikzset{wtlinie/.style={draw=black!60, line width=0.4pt}}
+\newcommand{\wtz}{2.2cm}
+\begin{tikzpicture}[x=\wtz, y=\wtz]
+  \path[use as bounding box] (-0.57,0.62) rectangle (4.57,-4.35);% symmetric, so that the square is centred
+  \foreach \s/\z [count=\k from 0] in {+1/生,−1/泄,+2/克,−2/侮} {
+    \node[font=\cjk] at (\k+0.5, 0.22) {\z};
+    \node[font=\cjk] at (-0.22, -\k-0.5) {\z};
+    \node[font=\small\bfseries] at (\k+0.5, -4.2) {\s};
+    \node[font=\small\bfseries] at (4.22, -\k-0.5) {\s};
+  }
+  \node[font=\footnotesize, anchor=south] at (2, 0.38) {second step};
+  \node[font=\footnotesize, rotate=90, anchor=south] at (-0.45, -2) {first step};
+
+  \draw[wtlinie, fill=wtgleich] (0,0) rectangle ++(1,-1);
+  \draw[wtlinie, fill=white] (1,0) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtwechsel] (2,0) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgegen] (3,0) rectangle ++(1,-1);
+  \draw[wtlinie, fill=white] (0,-1) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgleich] (1,-1) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgegen] (2,-1) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtwechsel] (3,-1) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtwechsel] (0,-2) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgegen] (1,-2) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgleich] (2,-2) rectangle ++(1,-1);
+  \draw[wtlinie, fill=white] (3,-2) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgegen] (0,-3) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtwechsel] (1,-3) rectangle ++(1,-1);
+  \draw[wtlinie, fill=white] (2,-3) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgleich] (3,-3) rectangle ++(1,-1);
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (0.5,-0.5) {\hyperlink{muster:I}{\textbf{I}\\\csname mustername I\endcsname}\\Yin};
+  \node[font=\footnotesize, text=black!50] at (1.5,-0.5) {–};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (2.5,-0.5) {\hyperlink{muster:II}{\textbf{II}\\\csname mustername II\endcsname}\\Yang};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (3.5,-0.5) {\hyperlink{muster:III}{\textbf{III}\\\csname mustername III\endcsname}\\Yin};
+  \node[font=\footnotesize, text=black!50] at (0.5,-1.5) {–};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (1.5,-1.5) {\hyperlink{muster:IV}{\textbf{IV}\\\csname mustername IV\endcsname}\\Yin};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (2.5,-1.5) {\hyperlink{muster:V}{\textbf{V}\\\csname mustername V\endcsname}\\Yin};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (3.5,-1.5) {\hyperlink{muster:VI}{\textbf{VI}\\\csname mustername VI\endcsname}\\Yang};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (0.5,-2.5) {\hyperlink{muster:VII}{\textbf{VII}\\\csname mustername VII\endcsname}\\Yang};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (1.5,-2.5) {\hyperlink{muster:VIII}{\textbf{VIII}\\\csname mustername VIII\endcsname}\\Yin};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (2.5,-2.5) {\hyperlink{muster:IX}{\textbf{IX}\\\csname mustername IX\endcsname}\\Yang};
+  \node[font=\footnotesize, text=black!50] at (3.5,-2.5) {–};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (0.5,-3.5) {\hyperlink{muster:X}{\textbf{X}\\\csname mustername X\endcsname}\\Yin};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (1.5,-3.5) {\hyperlink{muster:XI}{\textbf{XI}\\\csname mustername XI\endcsname}\\Yang};
+  \node[font=\footnotesize, text=black!50] at (2.5,-3.5) {–};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (3.5,-3.5) {\hyperlink{muster:XII}{\textbf{XII}\\\csname mustername XII\endcsname}\\Yang};
+\end{tikzpicture}\par\smallskip
+{\footnotesize
+\tikz[baseline=-0.6ex]\draw[wtlinie, fill=wtgleich] (0,-0.15) rectangle (0.3,0.15); Same step\quad
+\tikz[baseline=-0.6ex]\draw[wtlinie, fill=wtgegen] (0,-0.15) rectangle (0.3,0.15); Counter-step\quad
+\tikz[baseline=-0.6ex]\draw[wtlinie, fill=wtwechsel] (0,-0.15) rectangle (0.3,0.15); Changing step\par}
+\end{center}
+
+\begin{einleitung}
+
+The diagram above each turn shows its two directions as arrows in Pentagame, as with the directions black from outside and red from inside; the corner at the top can be any element.
+
+\textbf{Triangles.} The three elements of a turn form a triangle. If they lie next to one another in the cycle of change, the triangle is obtuse: two sides connect neighbouring elements (±1), one side elements one apart (±2). It is shaped by bringing forth, a piece of the circle. If one element is left out between them, the triangle is acute, with two sides ±2 and one side ±1. It is shaped by restraining, a piece of the star. In the diagram above each turn, its triangle is shaded pale yellow and outlined in blue.
+
+\end{einleitung}
+
+\begin{center}
+\begin{tabular}{c@{\hspace{3em}}c}
+\dreieckbild{(p1)--(p2)--(p3)--cycle} & \dreieckbild{(p1)--(p2)--(p4)--cycle} \\[0.5ex]
+{\small\begin{tabular}[t]{@{}c@{}}obtuse\\\elname{Holz}, \elname{Feuer}, \elname{Erde}\end{tabular}} & {\small\begin{tabular}[t]{@{}c@{}}acute\\\elname{Holz}, \elname{Feuer}, \elname{Metall}\end{tabular}}
+\end{tabular}
+\end{center}
+
+\begin{einleitung}
+The two kinds of triangle invite a comparison with Yin and Yang. The obtuse triangle, shaped by nourishing and receiving, by mother and child, is a Yin triangle; the acute one, shaped by limit, form and tension, a Yang triangle. Tradition assigns Yin and Yang to the elements, not to the two cycles; this assignment is an interpretation of this book. Six turns are Yin, six Yang; which triangle a turn forms is stated on its page. The figures in the triples follow the triangle, since in tradition Yin counts as female and Yang as male: in a Yin triangle a woman acts, in a Yang triangle a man. If two people appear, the other is of the opposite sex.
+\end{einleitung}
+
+
+
+\input{build/\sprache/wendungen}

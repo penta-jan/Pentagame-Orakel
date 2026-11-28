@@ -1,0 +1,20 @@
+# Interface texts used inside the book's macros – English draft. #1, #2 are placeholders.
+texte:
+  ImLicht: 'In the light:'
+  ImSchatten: 'In the shadow:'
+  DasBild: 'The image:'
+  DerSinn: 'The meaning:'
+  Richtung: 'Direction:'
+  Wendung: 'Turn:'
+  AlleSechsTripel: 'All six triples:'
+  AlleFuenfTripel: 'All five triples:'
+  AlleFuenfPaare: 'All five pairs:'
+  DieVierPaare: 'The four pairs:'
+  Schritte: '#1, then #2.'
+  Dreieck: 'A #1 triangle.'
+  Ecke: Corner
+  Ring: Ring
+  Kreuzung: Junction
+dreiecke:
+  Yin: Yin
+  Yang: Yang

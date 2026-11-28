@@ -1,0 +1,70 @@
+\addchap{The Elements in Pentagame}\markboth{The Elements in Pentagame}{\mbox{}}\label{kap:brett}
+
+\begin{einleitung}
+Pentagame is a geometric figure on which a game is played. On the outside lies a circle, the ring, with five corners. Through the corners run the five lines of a star, the pentagram; where they cross, five junctions lie on the inside. They form a small pentagon.
+
+Between these points there are two kinds of segments. Short segments lead along the ring from corner to corner or along the pentagon from junction to junction. Long segments connect a corner with a junction; because on them one changes between outside and inside, they are also called crossing segments.
+\end{einleitung}
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\brettbild\par
+\smallskip
+{\small\itshape Outside, the corners on the ring; inside, the junctions on the pentagon.\par}
+\end{minipage}\end{center}
+
+\begin{einleitung}
+The corners bear the five colours in the order of the cycle of change: clockwise Wood (green), Fire (red), Earth (yellow), Metal (white) and Water (blue). The colours of today's board were deliberately chosen after Wu Xing; only Water is blue instead of black, as in tradition. The junctions bear the same colours, each opposite its corner. So the cycle of change appears twice, large on the outside and small on the inside, and both run in the same direction.
+
+The figure is pervaded by the golden ratio. The junctions divide each line of the star into three pieces, and the outer piece is about 1.618 times as long as the inner one: the ratio of the golden section. The outer piece is a crossing segment, the inner one a side of the pentagon.
+
+Pentagame can also be seen in three dimensions: as a view from above onto a pentagonal antiprism, two pentagons one above the other, twisted against each other and connected by triangles. The nearer pentagon appears large as the ring, the farther one small as the pentagon, and the crossing segments are the edges between them.
+\end{einleitung}
+
+\newpage
+\begin{center}\begin{minipage}{\linewidth}\centering
+% Antiprism (formerly work/antiprisma.tex, now embedded here)
+\begin{tikzpicture}[scale=0.6]
+\draw[black!50, dashed, line width=0.8pt, shorten <=0.617cm, shorten >=0.617cm] (-2.431,-0.421) -- (-1.980,0.623);
+\draw[black!50, dashed, line width=0.8pt, shorten <=0.617cm, shorten >=0.617cm] (-2.726,4.807) -- (-1.980,0.623);
+\draw[black!50, dashed, line width=0.8pt, shorten <=0.617cm, shorten >=0.617cm] (-0.478,5.565) -- (-1.980,0.623);
+\draw[black!50, dashed, line width=0.8pt, shorten <=0.617cm, shorten >=0.617cm] (-0.478,5.565) -- (1.207,0.806);
+\draw[black!50, dashed, line width=0.8pt, shorten <=0.617cm, shorten >=0.617cm] (2.431,5.103) -- (1.207,0.806);
+\draw[black!50, dashed, line width=0.8pt, shorten <=0.617cm, shorten >=0.617cm] (1.207,0.806) -- (2.726,-0.125);
+\draw[black!50, dashed, line width=0.8pt, shorten <=0.617cm, shorten >=0.617cm] (-1.980,0.623) -- (1.207,0.806);
+\fill[black!8, fill opacity=0.8] (0.478,-0.883) -- (-2.431,-0.421) -- (-1.980,0.623) -- (1.207,0.806) -- (2.726,-0.125) -- cycle;
+\draw[black!60, line width=1.1pt] (0.478,-0.883) -- (-2.431,-0.421) -- (-1.980,0.623) -- (1.207,0.806) -- (2.726,-0.125) -- cycle;
+\shade[ball color=my_white!88!black] (1.207,0.806) circle (1.118);\draw[black!35, line width=0.3pt] (1.207,0.806) circle (1.118);\node[text=black, scale=1.9, inner sep=0pt] at (1.207,0.806) {\cjk 金};
+\shade[ball color=my_yellow] (-1.980,0.623) circle (1.118);\node[text=black, scale=1.9, inner sep=0pt] at (-1.980,0.623) {\cjk 土};
+\shade[ball color=my_blue] (2.726,-0.125) circle (1.118);\node[text=white, scale=1.9, inner sep=0pt] at (2.726,-0.125) {\cjk 水};
+\shade[ball color=my_red] (-2.431,-0.421) circle (1.118);\node[text=white, scale=1.9, inner sep=0pt] at (-2.431,-0.421) {\cjk 火};
+\shade[ball color=my_green] (0.478,-0.883) circle (1.118);\node[text=white, scale=1.9, inner sep=0pt] at (0.478,-0.883) {\cjk 木};
+\draw[black!80, line width=1.3pt, shorten <=0.617cm, shorten >=0.617cm] (1.980,4.060) -- (0.478,-0.883);
+\draw[black!80, line width=1.3pt, shorten <=0.617cm, shorten >=0.617cm] (1.980,4.060) -- (2.726,-0.125);
+\draw[black!80, line width=1.3pt, shorten <=0.617cm, shorten >=0.617cm] (2.431,5.103) -- (2.726,-0.125);
+\draw[black!80, line width=1.3pt, shorten <=0.617cm, shorten >=0.617cm] (-2.726,4.807) -- (-2.431,-0.421);
+\draw[black!80, line width=1.3pt, shorten <=0.617cm, shorten >=0.617cm] (-1.207,3.877) -- (0.478,-0.883);
+\draw[black!80, line width=1.3pt, shorten <=0.617cm, shorten >=0.617cm] (-1.207,3.877) -- (-2.431,-0.421);
+\fill[black!6, fill opacity=0.55] (-0.478,5.565) -- (2.431,5.103) -- (1.980,4.060) -- (-1.207,3.877) -- (-2.726,4.807) -- cycle;
+\draw[black!70, line width=1.1pt] (-0.478,5.565) -- (2.431,5.103) -- (1.980,4.060) -- (-1.207,3.877) -- (-2.726,4.807) -- cycle;
+\shade[ball color=my_green] (-0.478,5.565) circle (1.118);\node[text=white, scale=1.9, inner sep=0pt] at (-0.478,5.565) {\cjk 木};
+\shade[ball color=my_red] (2.431,5.103) circle (1.118);\node[text=white, scale=1.9, inner sep=0pt] at (2.431,5.103) {\cjk 火};
+\shade[ball color=my_blue] (-2.726,4.807) circle (1.118);\node[text=white, scale=1.9, inner sep=0pt] at (-2.726,4.807) {\cjk 水};
+\shade[ball color=my_yellow] (1.980,4.060) circle (1.118);\node[text=black, scale=1.9, inner sep=0pt] at (1.980,4.060) {\cjk 土};
+\shade[ball color=my_white!88!black] (-1.207,3.877) circle (1.118);\draw[black!35, line width=0.3pt] (-1.207,3.877) circle (1.118);\node[text=black, scale=1.9, inner sep=0pt] at (-1.207,3.877) {\cjk 金};
+\node[font=\footnotesize\itshape, anchor=west, align=left, overlay] at (4.444,4.682) {top:\\ring with corners};
+\node[font=\footnotesize\itshape, anchor=west, align=left, overlay] at (4.444,0.000) {bottom:\\pentagon with\\junctions};
+\draw[-{Stealth[scale=1.1]}, black!60, line width=0.8pt] (0,8.583) -- (0,6.983) node[pos=0, above, font=\footnotesize\itshape] {view from above};
+\end{tikzpicture}\par
+\smallskip
+{\small\itshape The pentagonal antiprism. Seen from above, the nearer pentagon appears large as the ring, the farther one small as the pentagon.\par}
+\end{minipage}\end{center}
+
+\begin{einleitung}
+The two pentagons of the antiprism are twisted against each other by 36 degrees. A pentagon turned by this angle looks like one standing on its head. That is why in Pentagame each junction lies opposite its corner, and yet both circles run in the same direction.
+
+The rings at top and bottom connect the elements that nourish one another; the edges between them connect those that restrain one another (more on this in the chapter \hyperref[kap:beziehungen]{“The Four Directions”}). So the fivefold circle of Wu Xing is lifted into a further dimension.
+
+This book follows Pentagame: it takes the traditional scheme, doubles it, and so moves from the five elements and four directions to the richer manifestations of the pairs, turns and triples.
+\end{einleitung}
+
+\newpage

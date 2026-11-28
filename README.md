@@ -9,7 +9,7 @@ Das Buch besteht aus drei Teilen: Gerüst, Daten und Fließtext.
 
 | Pfad | Inhalt |
 |---|---|
-| `main.tex` | deutsche Fassung: wählt die Sprache und bindet `buch.tex` ein |
+| `main.tex`, `main-en.tex` | deutsche und englische Fassung: wählen die Sprache und binden `buch.tex` ein |
 | `buch.tex` | Gerüst: Reihenfolge der Kapitel, für alle Sprachen gleich |
 | `tex/praeambel.tex`, `pentpack.sty` | Makros, Layout, Schaubilder (sprachneutral) |
 | `tex/sprache-de.tex` | Silbentrennung und Babel-Einstellung der Sprache |
@@ -63,7 +63,10 @@ Druckfassung des Buchs, zweiseitig: `xelatex "\def\druck{1}\input{main}"`.
 
 ## Übersetzen
 
-So entsteht eine neue Sprache, hier Englisch:
+Die englische Fassung ist angelegt: `daten/en/`, `kapitel/en/`, `tex/sprache-en.tex`, `main-en.tex` (`make en`).
+Sie ist ein Entwurf und braucht die Durchsicht eines Muttersprachlers. Schreibweise britisch.
+
+So entsteht eine weitere Sprache:
 
 1. `daten/de` nach `daten/en` kopieren und die Texte übersetzen. Die Schlüssel bleiben stehen, ebenso `elemente`, `wendung`, `zeichen` und `pinyin`.
 2. `kapitel/de` nach `kapitel/en` kopieren und den Fließtext übersetzen.

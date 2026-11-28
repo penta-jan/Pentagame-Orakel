@@ -1,6 +1,7 @@
 # Pentagame-Orakel: alles aus den Daten erzeugen.
 #   make            Buch, Karten, Schachtel, Klang-App (Deutsch)
 #   make buch       nur main.pdf
+#   make en         englische Fassung main-en.pdf
 #   make klang      Klang-App neu (braucht main.pdf)
 #   make pruefen    vergleicht die Sprachfassungen der Daten (fehlende Übersetzungen)
 # Voraussetzungen: xelatex (TeX Live), Python 3 mit pyyaml und pypdf (pip install pyyaml pypdf)
@@ -10,13 +11,22 @@ XELATEX = xelatex -interaction=nonstopmode -halt-on-error
 TEXIN   = TEXINPUTS=..:
 DATEN   = $(wildcard daten/de/*.yaml)
 EINTRAEGE = build/de/oberflaeche.tex
+DATEN_EN = $(wildcard daten/en/*.yaml)
+EINTRAEGE_EN = build/en/oberflaeche.tex
 
-.PHONY: all buch karten schachtel klang pruefen clean
+.PHONY: all buch en karten schachtel klang pruefen clean
 
-all: buch karten schachtel klang
+all: buch en karten schachtel klang
 
 $(EINTRAEGE): $(DATEN) tools/buch.py
 	python3 tools/buch.py de
+
+$(EINTRAEGE_EN): $(DATEN_EN) tools/buch.py
+	python3 tools/buch.py en
+
+en: main-en.pdf
+main-en.pdf: main-en.tex buch.tex tex/praeambel.tex tex/sprache-en.tex $(wildcard kapitel/en/*.tex) pentpack.sty $(EINTRAEGE_EN)
+	$(XELATEX) main-en.tex >/dev/null && $(XELATEX) main-en.tex >/dev/null
 
 buch: main.pdf
 main.pdf: main.tex buch.tex tex/praeambel.tex $(wildcard kapitel/de/*.tex) pentpack.sty $(EINTRAEGE)

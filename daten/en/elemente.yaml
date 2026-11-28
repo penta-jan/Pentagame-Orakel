@@ -1,0 +1,111 @@
+# The five elements – English draft. Keys (Holz …) are internal names; name is the displayed name.
+Holz:
+  name: Wood
+  zeichen: 木
+  pinyin: mù
+  spruch: “Wood bends and straightens again.”
+  tabelle:
+    Season: Spring
+    Direction: East
+    Colour: Green
+    Virtue: Benevolence ({\cjk 仁} rén)
+    Emotion: Anger ({\cjk 怒} nù)
+    Organ, taste: Liver, sour
+    Planet: Jupiter
+  text: |
+    In the oldest text to name the five elements, the chapter “Great Plan” ({\cjk 洪範} Hóngfàn) of the \textit{Shujing}, it says: “Wood is called crooked and straight” ({\cjk 木曰曲直} mù yuē qū zhí). Wood yields and straightens again; it grows crooked and yet towards the light. The character {\cjk 木} shows a tree with branches and roots.
+
+    In the cycle of bringing forth, Wood is the child of Water and the mother of Fire. It restrains Earth, as roots penetrate the soil, and is restrained by Metal, as the blade fells the tree. To it belong the east, where the sun rises, and the morning.
+
+    The scholars of the Han period called Wood the young Yang ({\cjk 少陽} shàoyáng; \textit{Hanshu}, Treatise on the Five Elements): warmth is increasing but not yet fully unfolded. Medicine assigns to it the liver, sinews and eyes, the sour taste and anger; the same chapter says: “The east brings forth wind, wind brings forth wood” ({\cjk 東方生風，風生木}; \textit{Suwen} 5). Confucian ethics gives it benevolence, which lets others grow.
+  urteil: Wood is the setting out. What sprouts pushes towards the light.
+  licht: 'Wood is the force of beginning: the plan, the will, growth. In spring the seedling breaks through the earth, supple and yet persistent. Whoever stands under the sign of Wood has visions and the courage to pursue them, and the benevolence, the love of people, that lets others grow too.'
+  schatten: Where growth finds no room, it turns into impatience and anger. A shoot that cannot reach the light grows crooked; one that shoots up too fast snaps in the first wind.
+Feuer:
+  name: Fire
+  zeichen: 火
+  pinyin: huǒ
+  spruch: “Fire blazes and rises upwards.”
+  tabelle:
+    Season: Summer
+    Direction: South
+    Colour: Red
+    Virtue: Propriety ({\cjk 禮} lǐ)
+    Emotion: Joy ({\cjk 喜} xǐ), in excess exuberance
+    Organ, taste: Heart, bitter
+    Planet: Mars
+  text: |
+    The chapter “Great Plan” of the \textit{Shujing} says: “Fire is called blazing and rising” ({\cjk 火曰炎上} huǒ yuē yán shàng). Fire strives upwards and outwards; it warms, shines and consumes. The character {\cjk 火} shows leaping flames.
+
+    In the cycle of bringing forth, Fire is the child of Wood and the mother of Earth. It restrains Metal, as heat makes it supple, and is restrained by Water, which puts it out. To it belong the south and midday.
+
+    In the same order that calls Wood the young Yang, Fire is the great Yang ({\cjk 太陽} tàiyáng): warmth has reached its peak. Medicine assigns to it the heart, blood and tongue, the bitter taste and joy (\textit{Suwen} 5); Confucian ethics gives it propriety, which keeps the flame in shape.
+  urteil: Fire is fullness. What has grown shows itself.
+  licht: Fire is expression, enthusiasm and encounter. In summer everything is in full bloom. Whoever stands under the sign of Fire warms others, inspires them and brings people together. Propriety gives the flame its form, so that it shines without burning.
+  schatten: Fire can exhaust itself or turn into exuberance. A fire that blazes too high soon burns down; one that never flares up warms no one.
+Erde:
+  name: Earth
+  zeichen: 土
+  pinyin: tǔ
+  spruch: “Earth takes in the seed and gives the harvest.”
+  tabelle:
+    Season: Late summer, transitions
+    Direction: Centre
+    Colour: Yellow
+    Virtue: Trust ({\cjk 信} xìn)
+    Emotion: Reflection ({\cjk 思} sī), in excess brooding
+    Organ, taste: Spleen, sweet
+    Planet: Saturn
+  text: |
+    The chapter “Great Plan” says of Earth: “Sowing and reaping” ({\cjk 土爰稼穡} tǔ yuán jià sè). Earth takes in, carries and gives back; it is the ground on which all growth happens. The character {\cjk 土} shows a clod of earth above the ground.
+
+    In the cycle of bringing forth, Earth is the child of Fire and the mother of Metal. It restrains Water, as the embankment holds it, and is restrained by Wood, whose seedling breaks through it. To it belongs the centre.
+
+    Earth is neither Yin nor Yang but their balance. That is why it has no season of its own: to it belong late summer and the last days of every season, in which one passes into the next. Medicine assigns to it the spleen, flesh and mouth, the sweet taste and reflection (\textit{Suwen} 5); Confucian ethics gives it trust.
+  urteil: Earth is the centre. It carries everything and links the seasons.
+  licht: Earth is gathering, care and support. It has no season of its own but belongs to every transition, and it stands in the centre of the four directions. Whoever stands under the sign of Earth gives others ground beneath their feet and is reliable.
+  schatten: Whoever always carries may fall into brooding and grow heavy. Soil that is never loosened compacts until no root can enter; soil without hold is washed away by the rain.
+Metall:
+  name: Metal
+  zeichen: 金
+  pinyin: jīn
+  spruch: “Metal yields and changes.”
+  tabelle:
+    Season: Autumn
+    Direction: West
+    Colour: White
+    Virtue: Righteousness ({\cjk 義} yì)
+    Emotion: Grief, sorrow ({\cjk 憂} yōu)
+    Organ, taste: Lungs, pungent
+    Planet: Venus
+  text: |
+    The chapter “Great Plan” says: “Metal is called yielding and changing” ({\cjk 金曰從革} jīn yuē cóng gé). Metal submits to the mould it is poured into and can be melted down again; once set, it is hard and clear. The character {\cjk 金} originally stands for bronze and for metal in general.
+
+    In the cycle of bringing forth, Metal is the child of Earth and the mother of Water. It restrains Wood, as the blade cuts it, and is restrained by Fire, which melts it. To it belong the west, where the sun sets, and the evening.
+
+    In the order of Yin and Yang, Metal is the young Yin ({\cjk 少陰} shàoyīn): coolness returns, the days grow shorter. Medicine assigns to it the lungs, skin and nose, the pungent taste and sorrow (\textit{Suwen} 5); Confucian ethics gives it righteousness.
+  urteil: Metal is the harvest. What is ripe is separated and kept.
+  licht: 'Metal is clarity, measure and farewell. In autumn there is harvesting and separating: the grain from the chaff, the important from the superfluous. Whoever stands under the sign of Metal judges fairly and creates order.'
+  schatten: Clarity can turn into severity, and every farewell brings grief. Whoever separates too sharply throws out grain with the chaff; whoever never separates grinds the chaff into the flour.
+Wasser:
+  name: Water
+  zeichen: 水
+  pinyin: shuǐ
+  spruch: “Water moistens and flows downwards.”
+  tabelle:
+    Season: Winter
+    Direction: North
+    Colour: Black, here blue
+    Virtue: Wisdom ({\cjk 智} zhì)
+    Emotion: Fear ({\cjk 恐} kǒng)
+    Organ, taste: Kidneys, salty
+    Planet: Mercury
+  text: |
+    The chapter “Great Plan” says: “Water is called moistening and flowing downwards” ({\cjk 水曰潤下} shuǐ yuē rùn xià). Water always seeks the lowest place, takes on every shape and in time hollows out even stone. The character {\cjk 水} shows a flowing stream.
+
+    In the cycle of bringing forth, Water is the child of Metal and the mother of Wood. It restrains Fire, which it puts out, and is restrained by Earth, which dams it. To it belong the north and the night.
+
+    In the order of Yin and Yang, Water is the great Yin ({\cjk 太陰} tàiyīn): the deepest rest, from which a new cycle begins. Medicine assigns to it the kidneys, bones and ears, the salty taste and fear (\textit{Suwen} 5); Confucian ethics gives it wisdom.
+  urteil: Water is the origin. In stillness the strength gathers for the next cycle.
+  licht: Water is rest, depth and endurance. In winter everything withdraws, and under the ice gathers what will flow in spring. Whoever stands under the sign of Water is wise and patient and always finds a way.
+  schatten: Fear can dwell in the depths, and withdrawal can make one lonely. Water that stands too long goes foul; water that never comes to rest never clears.

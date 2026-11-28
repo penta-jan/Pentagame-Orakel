@@ -1,0 +1,66 @@
+# The four directions – English draft. Keys = steps in the cycle: 1 = +1, 4 = −1, 2 = +2, 3 = −2.
+# verb appears in small type above the arrows between two elements.
+1:
+  name: Nourishing
+  verb: nourishes
+  zeichen: 生
+  pinyin: shēng
+  weg:
+  - 'In the cycle of change: one step forwards, the Sheng cycle.'
+  - 'In Pentagame: clockwise, outside on the ring or inside on the pentagon.'
+  text: |
+    The character {\cjk 生} shows a sprout pushing up out of the earth; it means to grow, to bring forth, to live. The order of bringing forth follows the course of the seasons: Wood nourishes Fire, Fire Earth, Earth Metal, Metal Water, and Water Wood. Dong Zhongshu, the most influential scholar of the Han period, calls this relationship that of father and son (\textit{Chunqiu fanlu}, “The Meaning of the Five Elements”).
+
+    Medicine speaks of mother and child ({\cjk 母子} mǔ zǐ): the nourishing element is the mother, the nourished one the child. From this follows one of its best-known principles: “In depletion, strengthen the mother” ({\cjk 虛者補其母} xū zhě bǔ qí mǔ; \textit{Nanjing} 69). What is weak is not strengthened directly, but through what nourishes it.
+  urteil: The mother nourishes the child. What is nourished grows.
+  licht: 'Nourishing is the simplest and most beautiful movement: what you have, you pass on, and something grows from it. As the mother nourishes the child, as wood feeds the fire, as rain feeds the tree. Whoever nourishes loses nothing. They become part of something larger than themselves.'
+  schatten: 'Nourishing can become exhausting: whoever gives and gives soon has nothing left. Or it becomes spoiling, which takes the other''s own growing away from them. Sometimes giving also hides the wish to be needed. Whoever nourishes and never drinks dries up.'
+4:
+  name: Receiving
+  verb: receives
+  zeichen: 泄
+  pinyin: xiè
+  weg:
+  - 'In the cycle of change: one step back, the Xie cycle.'
+  - 'In Pentagame: anticlockwise, outside on the ring or inside on the pentagon.'
+  text: |
+    {\cjk 泄} xiè means to let off, to let drain away. The direction reverses bringing forth: the child turns to the mother and draws on her. Tradition sees two things in this.
+
+    In balance it is the gentlest way to reduce an excess. Medicine says: “In fullness, drain through the child” ({\cjk 實者瀉其子} shí zhě xiè qí zǐ; \textit{Nanjing} 69). What has too much gives to what follows it, and so finds its measure.
+
+    But if the child is itself weakened, it takes more from the mother than she can give. Then it is said that the child steals the mother's strength ({\cjk 子盜母氣} zǐ dào mǔ qì). Receiving therefore needs measure: it nourishes only as long as the source is not exhausted.
+  urteil: The child takes from the mother. Whoever receives is nourished.
+  licht: 'Receiving means letting yourself be nourished: by your own origins, by people, places, memories, by stillness. At the same time the child takes something of the mother''s abundance from her and so helps her find her measure.'
+  schatten: 'The child drains the mother: whoever only ever takes exhausts the source. Whoever cannot receive anything at all dies of thirst beside it.'
+2:
+  name: Restraining
+  verb: restrains
+  zeichen: 克
+  pinyin: kè
+  weg:
+  - 'In the cycle of change: two steps forwards, the Ke cycle.'
+  - 'In Pentagame: anticlockwise from the ring inwards or from inside to the ring.'
+  text: |
+    {\cjk 克} kè means to subdue, to overcome; older texts also say {\cjk 勝} shèng, to conquer. The sequence – Wood restrains Earth, Earth Water, Water Fire, Fire Metal, Metal Wood – forms the pentagram inside the circle. What is meant is not destruction but control: each element keeps the next but one in check and so protects it from its own excess.
+
+    Only bringing forth and restraining together keep the whole alive. Zhang Jiebin, a physician of the Ming period, writes in essence: without bringing forth there would be no growth, without restraining excess would turn to harm (\textit{Leijing tuyi}, “Wuxing tonglun”).
+
+    If restraining itself becomes immoderate, tradition speaks of {\cjk 乘} chéng, overwhelming: an element in excess crushes what it was only meant to order (\textit{Suwen} 67).
+  urteil: Limits give form. What is restrained finds its order.
+  licht: Restraining means giving form. Water needs a bank, fire a hearth, growth a cut. Whoever restrains protects what is alive from destroying itself. Good limits are an expression of care.
+  schatten: Restraining turns into domination, in the tradition {\cjk 乘} chéng, overwhelming. Whoever only controls smothers what they meant to protect. Whoever sets no limits at all leaves the other alone.
+3:
+  name: Confronting
+  verb: confronts
+  zeichen: 侮
+  pinyin: wǔ
+  weg:
+  - 'In the cycle of change: two steps back, the Wu cycle.'
+  - 'In Pentagame: clockwise from the ring inwards or from inside to the ring.'
+  text: |
+    {\cjk 侮} wǔ means to insult, to disregard. The direction reverses restraining: the restrained element turns against what restrains it. Chapter 67 of the \textit{Suwen} describes both together: if an element is in excess, it dominates what it restrains and insults what restrains it ({\cjk 氣有餘則制己所勝而侮所不勝}). A classic example: if Fire becomes overpowering, it dries up the Water that would otherwise put it out.
+
+    Tradition sees in this direction above all a disturbance of order. This book also reads it as courage: facing what limits you, and being tested by it. Whether that becomes rebellion or proving oneself depends on measure.
+  urteil: Whoever goes towards what restrains them is tested.
+  licht: Confronting means not evading your own test. Whoever confronts goes towards what limits them and looks it in the eye. Often what restrains us loses its power as soon as we look at it.
+  schatten: 'Confronting turns into rebellion at any price, as tradition describes it: the restrained mocks its restrainer and challenges every limit, even the protective one. But whoever never confronts lets themselves be restrained all their life.'

@@ -38,6 +38,11 @@ def klammern_ok(s):
 
 
 def vergleiche(vorlage, andere, pfad, fehler):
+    if isinstance(vorlage, dict) and pfad.endswith('.tabelle'):
+        # Tabellenzeilen: Beschriftungen werden übersetzt, nur die Zahl der Zeilen zählt
+        if not isinstance(andere, dict) or len(andere) != len(vorlage):
+            fehler.append('%s: %d Zeilen erwartet' % (pfad, len(vorlage)))
+        return
     if isinstance(vorlage, dict):
         if not isinstance(andere, dict):
             fehler.append('%s: sollte eine Zuordnung sein' % pfad); return
@@ -47,7 +52,7 @@ def vergleiche(vorlage, andere, pfad, fehler):
             else:
                 vergleiche(vorlage[k], andere[k], '%s.%s' % (pfad, k), fehler)
         for k in andere:
-            if k not in vorlage and not pfad.endswith('.tabelle'):
+            if k not in vorlage:
                 fehler.append('%s.%s: nicht in der deutschen Fassung' % (pfad, k))
     elif isinstance(vorlage, list):
         if not isinstance(andere, list) or len(andere) != len(vorlage):

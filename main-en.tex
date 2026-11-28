@@ -1,0 +1,12 @@
+% Pentagame-Orakel: Das Buch der 60 Wandlungen – English edition
+% Erst die Einträge aus den YAML-Daten erzeugen:  make  (oder python3 tools/buch.py en)
+% Mit XeLaTeX kompilieren:  xelatex main-en.tex
+% Druckfassung zweiseitig: xelatex "\def\druck{1}\input{main-en}"
+% In beiden Fassungen sind ungerade Seiten rechte Seiten.
+\ifdefined\druck
+  \documentclass[12pt,paper=a5,DIV=13,headings=small,twoside=true,open=any]{scrbook}
+\else
+  \documentclass[12pt,paper=a5,DIV=13,headings=small,twoside=false]{scrbook}
+\fi
+\newcommand{\sprache}{en}
+\input{buch}

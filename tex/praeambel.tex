@@ -494,7 +494,7 @@
       \pgfmathsetmacro{\w}{90-72*(\i-1)}
       \node[circle, draw, fill=\e!40, minimum size=1.4cm, align=center, inner sep=1pt] (w\i) at (\w:\myradius)
         {{\Large\cjk\zeichen}\\[-1pt]{\scriptsize\py}};
-      \node at (\w:\RN cm) {\scriptsize\e};
+      \node at (\w:\RN cm) {\scriptsize\elname{\e}};
       \ifx\art\artgegen
         \draw[<-, wkpfeil] ({\w-\d}:\myradius) arc[start angle={\w-\d}, end angle={\w-72+\d}, radius=\myradius];
         \ifnum\i=1 \node[fill=white, inner sep=1pt, anchor=south west] at ({\w-36}:\R cm+0.3cm) {{\wkzeichenfont\cjk 泄}\,{\wkumschriftfont xiè}};\fi

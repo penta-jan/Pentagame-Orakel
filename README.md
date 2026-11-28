@@ -15,7 +15,7 @@ Das Buch besteht aus drei Teilen: Gerüst, Daten und Fließtext.
 | `tex/sprache-de.tex` | Silbentrennung und Babel-Einstellung der Sprache |
 | `daten/de/*.yaml` | **die Einträge**: Elemente, Richtungen, Paare, Wendungen, Tripel und die Texte der Oberfläche |
 | `kapitel/de/*.tex` | **der Fließtext**: Einführung, Kapitel-Einleitungen, Nachwort, Quellen |
-| `build/de/*.tex` | aus den YAML-Daten erzeugt (`tools/buch.py`), nicht von Hand ändern, nicht im Repository |
+| `build/de/*.tex` | aus den YAML-Daten erzeugt (`tools/buch.py`), nicht von Hand ändern; liegt im Repository, damit Overleaf kompiliert |
 | `anhang.tex` | Anhang „Starke und schwache Siege“ (zurzeit nicht eingebunden) |
 | `maximen_261126.txt` | Arbeitsliste der Sprüche |
 | `cards.tex` / `cards.pdf` | 60 Tripel-Karten, 39 × 60 mm, 3 Bögen A4 quer mit Schnittmarken (erzeugt) |
@@ -49,6 +49,11 @@ Nummern, Reihenfolge, die Tripel-Listen bei Paaren und Wendungen, Yin- oder Yang
 Voraussetzungen: XeLaTeX (TeX Live) mit Noto Serif CJK TC; Python 3 mit `pyyaml` und `pypdf`.
 
 Ohne `make`: erst `python3 tools/buch.py de`, dann `xelatex main.tex` (zweimal).
+
+**Overleaf:** `main.tex` kompiliert dort wie bisher, denn die erzeugten Dateien in `build/` liegen im Repository.
+Nach jedem Push, der `daten/` ändert, erzeugt die GitHub-Action „Einträge erzeugen“ sie neu und legt sie ab.
+Danach in Overleaf einmal von GitHub holen. Zusätzlich versucht `latexmkrc`, sie direkt beim Kompilieren zu erzeugen;
+klappt das auf Overleaf, wirken Änderungen an den YAML-Dateien sofort.
 
 **Nach einer Änderung an Sprüchen, Titeln oder Seiten** `make` ausführen.
 Karten und Klang-App übernehmen die Änderungen dann von selbst.

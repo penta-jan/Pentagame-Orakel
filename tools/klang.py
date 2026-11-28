@@ -1,4 +1,4 @@
-"""Baut die Klang-App: klang/index.html aus klang/vorlage.html + Texten aus main.tex,
+"""Baut die Klang-App: klang/index.html aus klang/vorlage.html + Texten aus daten/de/*.yaml,
 Seitenzahlen aus main.pdf; kopiert main.pdf nach klang/pentagame-orakel.pdf.
 
 Vorher das Buch bauen (xelatex main.tex, zweimal). Benötigt: pip install pypdf
@@ -6,49 +6,30 @@ Nach jeder neuen Fassung in klang/sw.js die VERSION hochzählen, damit installie
 """
 import json, os, re, shutil
 import pypdf
-from praeambel import WURZEL, zeilen
+from praeambel import WURZEL, daten
 
-L = zeilen()
+SPRACHE = 'de'
 
 
 def clean(s):
+    """LaTeX-Auszeichnung der kurzen Texte in Klartext für die App."""
     s = s.replace('~', ' ').replace('---', '—').replace('--', '–').replace('\\,', ' ')
     assert '\\' not in s and '{' not in s, s
     return s.strip()
 
 
-def args(line, n):
-    out = []; i = line.index('{')
-    while len(out) < n:
-        d = 0; j = i
-        while True:
-            if line[j] == '{': d += 1
-            elif line[j] == '}':
-                d -= 1
-                if d == 0: break
-            j += 1
-        out.append(line[i + 1:j]); i = j + 1
-        if len(out) < n: i = line.index('{', i)
-    return out
-
-
 pdf = os.path.join(WURZEL, 'main.pdf')
 r = pypdf.PdfReader(pdf)
 pg = {k: r.get_destination_page_number(v) + 1 for k, v in r.named_destinations.items()}
-tr = []; pa = {}; bild = sinn = None
-for i, l in enumerate(L):
-    if l.startswith('\\tripelbild{'): bild = clean(args(l, 1)[0])
-    if l.startswith('\\tripelvorgang{') or l.startswith('\\paarvorgang{'): sinn = clean(args(l, 1)[0])
-    if l.startswith('\\spruch{'):
-        n, a, b, c, w, t, u = args(l, 7); wr, wn = w.split(' ', 1)
-        tr.append(dict(n=int(n), el=[a, b, c], wr=wr, wn=wn, titel=clean(t), urteil=clean(u), bild=bild, sinn=sinn,
-                       licht=clean(args(L[i + 1], 1)[0]), schatten=clean(args(L[i + 2], 1)[0]), seite=pg['spruch:' + n]))
-        bild = sinn = None
-    if l.startswith('\\paar{'):
-        a, b, t, u = args(l, 4)
-        pa[a + '-' + b] = dict(titel=clean(t), urteil=clean(u), sinn=sinn, licht=clean(args(L[i + 1], 1)[0]),
-                               schatten=clean(args(L[i + 2], 1)[0]), seite=pg['paar:' + a + '-' + b])
-        sinn = None
+T = daten('tripel', SPRACHE); P = daten('paare', SPRACHE); W = daten('wendungen', SPRACHE)
+tr = []
+for n in sorted(T, key=int):
+    t = T[n]
+    tr.append(dict(n=int(n), el=list(t['elemente']), wr=t['wendung'], wn=W[t['wendung']]['name'],
+                   titel=clean(t['titel']), urteil=clean(t['urteil']), bild=clean(t['bild']), sinn=clean(t['sinn']),
+                   licht=clean(t['licht']), schatten=clean(t['schatten']), seite=pg['spruch:%d' % int(n)]))
+pa = {k: dict(titel=clean(p['titel']), urteil=clean(p['urteil']), sinn=clean(p['sinn']), licht=clean(p['licht']),
+              schatten=clean(p['schatten']), seite=pg['paar:' + k]) for k, p in P.items()}
 el = {e: pg['element:' + e] for e in ['Holz', 'Feuer', 'Erde', 'Metall', 'Wasser']}
 assert len(tr) == 60 and len(pa) == 20
 daten = json.dumps(dict(tripel=tr, paare=pa, elemente=el), ensure_ascii=False)

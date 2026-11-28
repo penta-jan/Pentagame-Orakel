@@ -1,0 +1,112 @@
+# Die fünf Elemente. Schlüssel (Holz …) sind interne Namen; name ist der angezeigte Name.
+# spruch: der Satz aus dem Shujing; tabelle: Zeilen der kleinen Übersicht; text: Erläuterung (LaTeX).
+Holz:
+  name: Holz
+  zeichen: 木
+  pinyin: mù
+  spruch: „Holz biegt sich und richtet sich wieder auf.“
+  tabelle:
+    Jahreszeit: Frühling
+    Himmelsrichtung: Osten
+    Farbe: Grün
+    Tugend: Güte ({\cjk 仁} rén)
+    Gemütsbewegung: Zorn ({\cjk 怒} nù)
+    Organ, Geschmack: Leber, sauer
+    Planet: Jupiter
+  text: |
+    Im ältesten Text, der die fünf Elemente nennt, dem Kapitel „Großer Plan“ ({\cjk 洪範} Hóngfàn) des \textit{Shujing}, heißt es: „Holz heißt: gebogen und gerade“ ({\cjk 木曰曲直} mù yuē qū zhí). Holz gibt nach und richtet sich wieder auf; es wächst krumm und doch dem Licht entgegen. Das Schriftzeichen {\cjk 木} zeigt einen Baum mit Ästen und Wurzeln.
+
+    Im Kreis des Hervorbringens ist das Holz das Kind des Wassers und die Mutter des Feuers. Es bändigt die Erde, wie Wurzeln den Boden durchdringen, und wird vom Metall gebändigt, wie die Klinge den Baum fällt. Ihm gehören der Osten, wo die Sonne aufgeht, und der Morgen.
+
+    Die Gelehrten der Han-Zeit nannten das Holz das junge Yang ({\cjk 少陽} shàoyáng; \textit{Hanshu}, Abhandlung über die fünf Elemente): Die Wärme nimmt zu, ist aber noch nicht voll entfaltet. Die Medizin ordnet ihm Leber, Sehnen und Augen zu, den sauren Geschmack und den Zorn; im selben Kapitel heißt es: „Der Osten bringt den Wind hervor, der Wind bringt das Holz hervor“ ({\cjk 東方生風，風生木}; \textit{Suwen} 5). Die konfuzianische Ethik gibt ihm die Güte, die andere wachsen lässt.
+  urteil: Das Holz ist der Aufbruch. Was keimt, drängt ans Licht.
+  licht: 'Holz ist die Kraft des Anfangs: der Plan, der Wille, das Wachsen. Im Frühling bricht der Keim durch die Erde, biegsam und doch beharrlich. Wer im Zeichen des Holzes steht, hat Visionen und den Mut, sie anzugehen, und die Güte, die Liebe zu den Menschen, die auch andere wachsen lässt.'
+  schatten: Wo das Wachsen keinen Raum findet, wird es zu Ungeduld und Zorn. Ein Trieb, der nicht ans Licht kann, wächst krumm; einer, der zu schnell in die Höhe schießt, knickt im ersten Wind.
+Feuer:
+  name: Feuer
+  zeichen: 火
+  pinyin: huǒ
+  spruch: „Feuer lodert und steigt empor.“
+  tabelle:
+    Jahreszeit: Sommer
+    Himmelsrichtung: Süden
+    Farbe: Rot
+    Tugend: Anstand ({\cjk 禮} lǐ)
+    Gemütsbewegung: Freude ({\cjk 喜} xǐ), im Übermaß Übermut
+    Organ, Geschmack: Herz, bitter
+    Planet: Mars
+  text: |
+    Das Kapitel „Großer Plan“ des \textit{Shujing} sagt: „Feuer heißt: flammend und aufsteigend“ ({\cjk 火曰炎上} huǒ yuē yán shàng). Feuer strebt nach oben und nach außen; es wärmt, leuchtet und verzehrt. Das Schriftzeichen {\cjk 火} zeigt züngelnde Flammen.
+
+    Im Kreis des Hervorbringens ist das Feuer das Kind des Holzes und die Mutter der Erde. Es bändigt das Metall, wie die Hitze es geschmeidig macht, und wird vom Wasser gebändigt, das es löscht. Ihm gehören der Süden und der Mittag.
+
+    In derselben Ordnung, die das Holz das junge Yang nennt, ist das Feuer das große Yang ({\cjk 太陽} tàiyáng): Die Wärme hat ihren Höhepunkt erreicht. Die Medizin ordnet ihm Herz, Blut und Zunge zu, den bitteren Geschmack und die Freude (\textit{Suwen} 5); die konfuzianische Ethik den Anstand, der die Flamme in Form hält.
+  urteil: Das Feuer ist die Fülle. Was gewachsen ist, zeigt sich.
+  licht: Feuer ist Ausdruck, Begeisterung und Begegnung. Im Sommer steht alles in voller Blüte. Wer im Zeichen des Feuers steht, wärmt andere, steckt sie an und bringt Menschen zusammen. Der Anstand gibt der Flamme ihre Form, damit sie leuchtet, ohne zu verbrennen.
+  schatten: Feuer kann sich verausgaben oder in Übermut umschlagen. Ein Feuer, das zu hoch lodert, ist schnell heruntergebrannt; eines, das nie auflodert, wärmt niemanden.
+Erde:
+  name: Erde
+  zeichen: 土
+  pinyin: tǔ
+  spruch: „Erde nimmt die Saat auf und gibt die Ernte.“
+  tabelle:
+    Jahreszeit: Spätsommer, Übergänge
+    Himmelsrichtung: Mitte
+    Farbe: Gelb
+    Tugend: Vertrauen ({\cjk 信} xìn)
+    Gemütsbewegung: Nachdenken ({\cjk 思} sī), im Übermaß Grübeln
+    Organ, Geschmack: Milz, süß
+    Planet: Saturn
+  text: |
+    Das Kapitel „Großer Plan“ sagt von der Erde: „Säen und Ernten“ ({\cjk 土爰稼穡} tǔ yuán jià sè). Erde nimmt auf, trägt und gibt zurück; sie ist der Boden, auf dem alles Wachsen geschieht. Das Schriftzeichen {\cjk 土} zeigt einen Erdklumpen über dem Boden.
+
+    Im Kreis des Hervorbringens ist die Erde das Kind des Feuers und die Mutter des Metalls. Sie bändigt das Wasser, wie der Wall es hält, und wird vom Holz gebändigt, dessen Keim sie durchbricht. Ihr gehört die Mitte.
+
+    Die Erde ist weder Yin noch Yang, sondern ihr Ausgleich. Darum hat sie keine eigene Jahreszeit: Ihr gehören der Spätsommer und die letzten Tage jeder Jahreszeit, in denen eine in die andere übergeht. Die Medizin ordnet ihr Milz, Fleisch und Mund zu, den süßen Geschmack und das Nachdenken (\textit{Suwen} 5); die konfuzianische Ethik das Vertrauen.
+  urteil: Die Erde ist die Mitte. Sie trägt alles und verbindet die Zeiten.
+  licht: Erde ist Sammlung, Fürsorge und Halt. Sie hat keine eigene Jahreszeit, sondern gehört zu jedem Übergang, und sie steht in der Mitte der vier Himmelsrichtungen. Wer im Zeichen der Erde steht, gibt anderen Boden unter den Füßen und ist verlässlich.
+  schatten: Wer immer trägt, kann ins Grübeln geraten und schwer werden. Boden, der nie gelockert wird, verdichtet sich, bis keine Wurzel mehr eindringt; Boden ohne Halt trägt der Regen fort.
+Metall:
+  name: Metall
+  zeichen: 金
+  pinyin: jīn
+  spruch: „Metall folgt und wandelt sich.“
+  tabelle:
+    Jahreszeit: Herbst
+    Himmelsrichtung: Westen
+    Farbe: Weiß
+    Tugend: Gerechtigkeit ({\cjk 義} yì)
+    Gemütsbewegung: Trauer, Kummer ({\cjk 憂} yōu)
+    Organ, Geschmack: Lunge, scharf
+    Planet: Venus
+  text: |
+    Das Kapitel „Großer Plan“ sagt: „Metall heißt: folgend und sich wandelnd“ ({\cjk 金曰從革} jīn yuē cóng gé). Metall fügt sich der Form, in die es gegossen wird, und lässt sich umschmelzen; einmal erstarrt, ist es hart und klar. Das Schriftzeichen {\cjk 金} steht ursprünglich für Bronze und für Metall überhaupt.
+
+    Im Kreis des Hervorbringens ist das Metall das Kind der Erde und die Mutter des Wassers. Es bändigt das Holz, wie die Klinge es schneidet, und wird vom Feuer gebändigt, das es schmilzt. Ihm gehören der Westen, wo die Sonne untergeht, und der Abend.
+
+    In der Ordnung von Yin und Yang ist das Metall das junge Yin ({\cjk 少陰} shàoyīn): Die Kühle kehrt zurück, die Tage werden kürzer. Die Medizin ordnet ihm Lunge, Haut und Nase zu, den scharfen Geschmack und den Kummer (\textit{Suwen} 5); die konfuzianische Ethik die Gerechtigkeit.
+  urteil: Das Metall ist die Ernte. Was reif ist, wird geschieden und bewahrt.
+  licht: 'Metall ist Klarheit, Maß und Abschied. Im Herbst wird geerntet und getrennt: das Korn von der Spreu, das Wichtige vom Überflüssigen. Wer im Zeichen des Metalls steht, urteilt gerecht und schafft Ordnung.'
+  schatten: Klarheit kann zur Strenge werden, und jeder Abschied bringt Trauer. Wer zu scharf trennt, wirft mit der Spreu auch Korn fort; wer nie trennt, mahlt die Spreu mit ins Mehl.
+Wasser:
+  name: Wasser
+  zeichen: 水
+  pinyin: shuǐ
+  spruch: „Wasser befeuchtet und fließt abwärts.“
+  tabelle:
+    Jahreszeit: Winter
+    Himmelsrichtung: Norden
+    Farbe: Schwarz, hier Blau
+    Tugend: Weisheit ({\cjk 智} zhì)
+    Gemütsbewegung: Furcht ({\cjk 恐} kǒng)
+    Organ, Geschmack: Niere, salzig
+    Planet: Merkur
+  text: |
+    Das Kapitel „Großer Plan“ sagt: „Wasser heißt: befeuchtend und abwärts fließend“ ({\cjk 水曰潤下} shuǐ yuē rùn xià). Wasser sucht immer den tiefsten Ort, nimmt jede Form an und höhlt mit der Zeit selbst den Stein. Das Schriftzeichen {\cjk 水} zeigt einen fließenden Strom.
+
+    Im Kreis des Hervorbringens ist das Wasser das Kind des Metalls und die Mutter des Holzes. Es bändigt das Feuer, das es löscht, und wird von der Erde gebändigt, die es eindämmt. Ihm gehören der Norden und die Nacht.
+
+    In der Ordnung von Yin und Yang ist das Wasser das große Yin ({\cjk 太陰} tàiyīn): die tiefste Ruhe, aus der ein neuer Kreis beginnt. Die Medizin ordnet ihm Niere, Knochen und Ohren zu, den salzigen Geschmack und die Furcht (\textit{Suwen} 5); die konfuzianische Ethik die Weisheit.
+  urteil: Das Wasser ist der Ursprung. In der Stille sammelt sich die Kraft für den nächsten Kreis.
+  licht: Wasser ist Ruhe, Tiefe und Ausdauer. Im Winter zieht sich alles zurück, und unter dem Eis sammelt sich, was im Frühling fließen wird. Wer im Zeichen des Wassers steht, ist weise und geduldig und findet immer einen Weg.
+  schatten: In der Tiefe kann Furcht wohnen, und Rückzug kann einsam machen. Wasser, das zu lange steht, wird faulig; Wasser, das nie zur Ruhe kommt, klärt sich nie.

@@ -4,3 +4,4 @@
 *.toc
 *.ver
 __pycache__/
+build/

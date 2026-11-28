@@ -1,0 +1,121 @@
+# Die 20 Paare, Schlüssel „erstes-zweites Element“.
+Holz-Feuer:
+  titel: Das Brennen
+  sinn: Das Vorhaben entzündet die Freude.
+  urteil: Holz brennt und wird zu Licht und Wärme.
+  licht: 'Lass deinen Plan zünden. Was du vorbereitet hast, kann jetzt andere begeistern; zeig es und teile es. Dass der Plan dabei aufgebraucht wird, ist kein Verlust: Dafür war er da.'
+  schatten: Wer seine Vorhaben zu schnell verschleudert, hat bald nichts mehr, woran er sich freuen kann. Wer sie nie aus der Hand gibt, begeistert niemanden.
+Holz-Wasser:
+  titel: Die Wurzel
+  sinn: Das Wachstum schöpft aus der Herkunft.
+  urteil: Die Wurzel zieht Wasser aus der Tiefe.
+  licht: 'Trink, bevor du weiterwächst. Wende dich dem zu, was dich nährt: der Stille, dem Wissen, deiner Herkunft. Das ist kein Stillstand; in dieser Zeit sammelt sich die Kraft, die später nach oben drängt.'
+  schatten: Wer nur nach außen wächst, hat in der ersten Dürre nichts, woraus er schöpfen kann. Wer sich nur in die Tiefe zurückzieht, kommt nie ans Licht.
+Holz-Erde:
+  titel: Der Keim
+  sinn: Der Aufbruch durchbricht die Gewohnheit.
+  urteil: Der Keim bricht aus der Erde.
+  licht: 'Brich auf, was festgefahren ist. Gewohnheiten, Abläufe, eingefahrene Beziehungen: Etwas in dir will wachsen und braucht Raum. Dein Wille ist zart und doch stärker als die Kruste. Wo du durchbrichst, kommt auch für andere wieder Bewegung hinein.'
+  schatten: Wer zu weit unten ansetzt, verbraucht seine Kraft, bevor er ans Licht kommt. Wer vor jedem Widerstand zurückweicht, kommt nie heraus.
+Holz-Metall:
+  titel: Der Wurzelstock
+  sinn: Das Gewachsene widersteht dem fremden Maß.
+  urteil: Zähe Wurzelstöcke machen die Sense stumpf.
+  licht: 'Gib nicht jedem Anspruch nach. Man will dich kleiner, bequemer, gefälliger: mit Regeln, Kritik, Erwartungen. Halte dagegen, nicht mit Gewalt, sondern mit deiner eigenen Spannung, mit dem, was in dir gewachsen ist.'
+  schatten: Wer jeden Anspruch abweist, wird am Ende mit Gewalt gebrochen. Wer jedem nachgibt, wird nach fremdem Maß zurechtgestutzt.
+Feuer-Erde:
+  titel: Die Asche
+  sinn: Die Begeisterung wird zur Grundlage.
+  urteil: Das Feuer erlischt, und seine Asche düngt den Boden.
+  licht: 'Lass die Begeisterung zur Ruhe kommen. Die Flammen sind kleiner geworden, aber nichts ist verloren: Was du mit Leidenschaft begonnen hast, wird jetzt fruchtbar. Auf diesem Boden können andere säen.'
+  schatten: Wer nur noch von vergangener Begeisterung lebt, sät nichts Neues. Wer sich immer nur begeistert, hinterlässt nichts, worauf andere bauen können.
+Feuer-Holz:
+  titel: Die Flamme
+  sinn: Die Begeisterung lebt von neuen Vorhaben.
+  urteil: Die Flamme greift nach dem Holz.
+  licht: 'Nimm, was dich nährt. Deine Leidenschaft braucht Stoff: Pläne, Ideen, Menschen und Vorhaben, die dich einmal entzündet haben. Greif zu, ohne dich zu schämen.'
+  schatten: Wer alles verschlingt, was ihm begegnet, steht bald im Leeren. Wer nicht zugreift, verkümmert, obwohl ihm genug angeboten wird.
+Feuer-Metall:
+  titel: Die Hitze
+  sinn: Die Wärme löst das Starre.
+  urteil: Hitze macht Metall geschmeidig.
+  licht: 'Bring in Bewegung, was erstarrt ist. Eine Regel, eine verhärtete Haltung, eine festgefahrene Lage: Mit kalter Gewalt richtest du nichts aus. Bleib beharrlich dran, bis es nachgibt, und gib ihm dann Form.'
+  schatten: Wer zu hitzig drängt, verdirbt, was er formen wollte. Wer zu kühl bleibt, zerbricht es beim ersten Versuch.
+Feuer-Wasser:
+  titel: Der Schauer
+  sinn: Die Begeisterung trotzt der Ernüchterung.
+  urteil: Das Feuer zischt im Regen und brennt dennoch weiter.
+  licht: 'Erlaube der Ernüchterung nicht, deine Leidenschaft zu löschen. Zweifel, nüchterne Einwände, ein kaltes Wort: Weich ihnen nicht aus. Was danach noch brennt, ist echt.'
+  schatten: Wer gegen jeden Einwand aufbraust, verbraucht sich im Streit. Wer beim ersten Zweifel aufgibt, war nie wirklich begeistert.
+Erde-Metall:
+  titel: Das Gold
+  sinn: Lange Geduld bringt Wertvolles hervor.
+  urteil: Im Gestein wächst das Gold heran.
+  licht: 'Vertrau der langen Geduld. Du hast gepflegt, gehütet, durchgetragen, oft ohne zu sehen, wozu. Jetzt zeigt sich, was darin herangereift ist: etwas Klares und Wertvolles. Lass es ans Licht.'
+  schatten: Wer das Gereifte zu schnell verbraucht, steht bald mit leeren Händen da. Wer es nie herausgibt, behält seinen Schatz für sich.
+Erde-Feuer:
+  titel: Das Gefäß
+  sinn: Die Verlässlichkeit gewinnt in der Wärme Gestalt.
+  urteil: Im Feuer wird weicher Ton fest.
+  licht: 'Lass dich von der Glut verwandeln. Du bist verlässlich, tragfähig, geduldig. Jetzt darfst du dich erwärmen lassen: von Freude, von Nähe, von einer Begeisterung, die nicht deine eigene sein muss. Erst sie gibt deiner Verlässlichkeit Gestalt.'
+  schatten: Wer sich zu schnell mitreißen lässt, hält nicht stand. Wer sich nie berühren lässt, bleibt formlos.
+Erde-Wasser:
+  titel: Der Wall
+  sinn: Der Halt fasst das Fließende.
+  urteil: Der Wall hält das Wasser.
+  licht: 'Gib dem Fließenden Halt. Um dich herum ist viel in Bewegung: Gefühle, Ideen, Menschen, die nicht wissen, wohin. Bei dir finden sie eine Grenze, an der sie sich sammeln können. Das ist keine Enge, sondern Schutz.'
+  schatten: Wer seine Grenzen nie überprüft, wird von dem überrascht, was sie unterspült. Wer keine zieht, wird von allem überflutet.
+Erde-Holz:
+  titel: Der feste Grund
+  sinn: Die Beständigkeit trotzt dem Neuen.
+  urteil: Fester Boden hält die Wurzel.
+  licht: 'Lass dich nicht umgraben. Etwas Neues drängt zu dir herein: ein Plan, ein Mensch, eine Veränderung. Gib nicht einfach nach. Gerade indem du festhältst, gibst du dem Neuen den Halt, den es zum Stehen braucht.'
+  schatten: Wer zu fest ist, lässt nichts Neues ein. Wer überall nachgibt, kann nichts halten, wenn der Sturm kommt.
+Metall-Wasser:
+  titel: Der Vorrat
+  sinn: Das gerecht Geteilte schenkt Ruhe.
+  urteil: Nach der Ernte füllt sich der Speicher für den Winter.
+  licht: 'Teile die Ernte klug. Ein Teil wird verbraucht, ein Teil für das Frühjahr bewahrt, und ein Teil gehört nicht dir: als Dank und Gabe an die, ohne die nichts gewachsen wäre. Dann kannst du ruhig in den Winter gehen.'
+  schatten: Wer nichts abgibt, dem wird der Vorrat zur Last. Wer zu viel verteilt, steht am Ende des Winters vor leeren Kisten.
+Metall-Erde:
+  titel: Der Berg
+  sinn: Die Klarheit kehrt zu ihrem Grund zurück.
+  urteil: Das Erz kommt aus dem Berg.
+  licht: 'Kehr zurück zu dem, was dich hervorgebracht hat. Hinter deiner Klarheit und Strenge liegt ein Grund, der dich getragen hat: Menschen, die für dich gesorgt haben, ein Ort, eine lange Geduld. Nimm an, was er dir gibt; deine Härte bekommt dadurch Wärme.'
+  schatten: Wer nie von seiner Herkunft loskommt, wird nie er selbst. Wer sie vergisst, weiß nicht mehr, woraus er gemacht ist.
+Metall-Holz:
+  titel: Die Klinge
+  sinn: Die klare Entscheidung beschneidet das Wuchernde.
+  urteil: Die Klinge schneidet das Holz.
+  licht: 'Entscheide klar. Etwas ist zu groß geworden, zu wild, zu verzweigt. Sieh es und handle: ein Nein, ein Ende, ein Abschied. Das ist nicht kalt. Wo etwas Altes fällt, kann Neues wachsen.'
+  schatten: Wer alles beendet, steht am Ende allein. Wer nie etwas beendet, dem wächst das Leben zu.
+Metall-Feuer:
+  titel: Die Tür
+  sinn: Die Haltung widersteht der Leidenschaft.
+  urteil: Die eiserne Tür hält der Glut stand.
+  licht: 'Bleib dir treu, wenn es heiß wird. Leidenschaft, Druck, Gefühle, die dich verformen könnten: Setz dich ihnen aus, ohne dich zu verlieren. Du darfst die Hitze spüren und behältst doch deine Form.'
+  schatten: Wer jeder Hitze standhalten will, wird spröde. Wer jeder nachgibt, verliert seine Form.
+Wasser-Holz:
+  titel: Der Regen
+  sinn: Die Stille lässt Neues wachsen.
+  urteil: Der Regen tränkt die Wurzeln.
+  licht: 'Gib weiter, was du gesammelt hast. Du hast lange still gelegen, nachgedacht, gelernt. Jetzt fängt durch dich etwas an zu wachsen: ein Plan, ein Mensch, ein Vorhaben. Du musst nicht daran ziehen; es wächst, wenn es genug zu trinken hat.'
+  schatten: Wer zu viel gibt, erstickt, was er fördern will. Wer zu wenig gibt, lässt es verdorren.
+Wasser-Metall:
+  titel: Die Quelle
+  sinn: Die Besinnung schöpft aus klaren Grundsätzen.
+  urteil: Die Quelle entspringt dem Fels.
+  licht: 'Kehr zu dem zurück, was du klar weißt. In der Unruhe suchst du etwas Festes, und du findest es in dir: Grundsätze, Gewissheiten, ein klares Ja und ein klares Nein. Daraus kann dein Handeln frisch hervorgehen.'
+  schatten: Wer zu lange an seinen Grundsätzen festhält, wird hart. Wer keine hat, verliert sich.
+Wasser-Feuer:
+  titel: Das Löschen
+  sinn: Die Gelassenheit kühlt die Erregung.
+  urteil: Wasser löscht die Glut.
+  licht: 'Bring Ruhe in die Aufregung. Um dich herum brennt es: Streit, Aufregung, Leidenschaften, die außer Kontrolle geraten. Bleib ruhig; deine Ruhe breitet sich aus, und was eben noch loderte, kommt zur Besinnung.'
+  schatten: Wer jede Leidenschaft löscht, sitzt bald im Kalten. Wer zu zaghaft beschwichtigt, bewirkt nichts.
+Wasser-Erde:
+  titel: Die Rinne
+  sinn: Die Ausdauer arbeitet sich an der Grenze ab.
+  urteil: Wasser gräbt sich eine Rinne.
+  licht: Stell dich deinen Grenzen. Manche kannst du nicht einfach überspülen. Arbeite dich an ihnen ab, geduldig und beharrlich, Jahr um Jahr. Mit der Zeit formst du selbst das Ufer, das dich führt.
+  schatten: Wer sich zu tief in einen Kampf eingräbt, findet nicht mehr heraus. Wer jedem Widerstand ausweicht, verliert jede Richtung.

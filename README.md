@@ -1,35 +1,71 @@
 # Pentagame-Orakel – Das Buch der 60 Wandlungen
 
 Ein Orakelbuch zu Wu Xing und dem Pentagame-Brett, dazu Karten, eine Schachtel und die Klang-App.
-Die Quelle ist **`main.tex`**. Alles andere wird daraus erzeugt.
+Die Texte stehen in **`daten/`** (Einträge, YAML) und **`kapitel/`** (Fließtext). Buch, Karten und App werden daraus erzeugt.
 
 ## Aufbau
 
+Das Buch besteht aus drei Teilen: Gerüst, Daten und Fließtext.
+
 | Pfad | Inhalt |
 |---|---|
-| `main.tex`, `pentpack.sty` | das Buch, mit dem Paket für die Brett-Schaubilder |
+| `main.tex` | deutsche Fassung: wählt die Sprache und bindet `buch.tex` ein |
+| `buch.tex` | Gerüst: Reihenfolge der Kapitel, für alle Sprachen gleich |
+| `tex/praeambel.tex`, `pentpack.sty` | Makros, Layout, Schaubilder (sprachneutral) |
+| `tex/sprache-de.tex` | Silbentrennung und Babel-Einstellung der Sprache |
+| `daten/de/*.yaml` | **die Einträge**: Elemente, Richtungen, Paare, Wendungen, Tripel und die Texte der Oberfläche |
+| `kapitel/de/*.tex` | **der Fließtext**: Einführung, Kapitel-Einleitungen, Nachwort, Quellen |
+| `build/de/*.tex` | aus den YAML-Daten erzeugt (`tools/buch.py`), nicht von Hand ändern, nicht im Repository |
 | `anhang.tex` | Anhang „Starke und schwache Siege“ (zurzeit nicht eingebunden) |
 | `maximen_261126.txt` | Arbeitsliste der Sprüche |
 | `cards.tex` / `cards.pdf` | 60 Tripel-Karten, 39 × 60 mm, 3 Bögen A4 quer mit Schnittmarken (erzeugt) |
 | `schachtel/` | Faltschachtel für die Karten, einseitig und zweiseitig (erzeugt) |
 | `klang/` | Klang-App: Spruch hören, Synth, Beat, Drone; installierbar als PWA |
 | `erkennung/` | Prototyp: Karte per Foto erkennen (Python, OpenCV) |
-| `tools/` | Erzeugerskripte für Karten, Schachtel und Klang-App |
+| `tools/` | Erzeuger: `buch.py` (Einträge), `karten.py`, `schachtel.py`, `klang.py`, `pruefe.py` |
 | `work/` | Hilfsdateien (Antiprisma) |
+
+### Die Daten
+
+Jede YAML-Datei beschreibt eine Art von Eintrag. Die Schlüssel sind interne Namen und bleiben in jeder Sprache gleich:
+Holz … Wasser, Richtungen 1–4, Wendungen I–XII, Tripel 1–60, Paare „Holz-Feuer“.
+
+- `tripel.yaml`: `elemente` und `wendung` bestimmen das Schaubild; `titel`, `bild`, `sinn`, `urteil`, `licht`, `schatten` sind Text.
+- `paare.yaml`, `wendungen.yaml`: Name bzw. Titel, Sinn, Urteil, Licht, Schatten.
+- `elemente.yaml`, `richtungen.yaml`: dazu Zeichen, Pinyin, Tabelle und Erläuterung.
+- `oberflaeche.yaml`: Beschriftungen in den Makros („Im Licht:“, „Alle sechs Tripel:“ …). `#1`, `#2` sind Platzhalter.
+
+Texte dürfen LaTeX enthalten (`\textit{…}`, `{\cjk 木}`, `~`).
+Was sich aus der Struktur ergibt, berechnet `tools/buch.py` und steht nicht in den Daten:
+Nummern, Reihenfolge, die Tripel-Listen bei Paaren und Wendungen, Yin- oder Yang-Dreieck.
 
 ## Bauen
 
-    make          # Buch, Karten, Schachtel, Klang-App
+    make          # Einträge erzeugen, dann Buch, Karten, Schachtel, Klang-App
     make buch     # nur main.pdf
-    make klang    # Klang-App aus main.tex + main.pdf neu erzeugen
+    make klang    # Klang-App neu (braucht main.pdf)
+    make pruefen  # Sprachfassungen vergleichen
 
-Voraussetzungen: XeLaTeX (TeX Live) mit Noto Serif CJK TC; Python 3 mit `pypdf`.
+Voraussetzungen: XeLaTeX (TeX Live) mit Noto Serif CJK TC; Python 3 mit `pyyaml` und `pypdf`.
+
+Ohne `make`: erst `python3 tools/buch.py de`, dann `xelatex main.tex` (zweimal).
 
 **Nach einer Änderung an Sprüchen, Titeln oder Seiten** `make` ausführen.
 Karten und Klang-App übernehmen die Änderungen dann von selbst.
 Für die installierte App in `klang/sw.js` die `VERSION` hochzählen (`klang-v2` …), damit Handys die neue Fassung laden.
 
 Druckfassung des Buchs, zweiseitig: `xelatex "\def\druck{1}\input{main}"`.
+
+## Übersetzen
+
+So entsteht eine neue Sprache, hier Englisch:
+
+1. `daten/de` nach `daten/en` kopieren und die Texte übersetzen. Die Schlüssel bleiben stehen, ebenso `elemente`, `wendung`, `zeichen` und `pinyin`.
+2. `kapitel/de` nach `kapitel/en` kopieren und den Fließtext übersetzen.
+3. `tex/sprache-en.tex` mit `\usepackage[english]{babel}` anlegen.
+4. `main-en.tex` wie `main.tex` anlegen, mit `\newcommand{\sprache}{en}`.
+5. `python3 tools/pruefe.py en` meldet fehlende Einträge, leere Felder, kaputte Klammern und vergessene Platzhalter.
+6. `python3 tools/buch.py en && xelatex main-en.tex`.
 
 ## Klang-App
 

@@ -1,7 +1,8 @@
 import cv2,numpy as np,math,sys,re,os
 EL=['Holz','Wasser','Metall','Erde','Feuer']
-tex=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','main.tex')).read()
-T=[(int(n),(a,b,c),w,name) for n,a,b,c,w,name in re.findall(r'\\spruch\{(\d+)\}\{(\w+)\}\{(\w+)\}\{(\w+)\}\{(\w+)[^}]*\}\{([^}]*)\}',tex)]
+sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','tools'))
+from praeambel import tripel as _tripel
+T=[(int(n),(a,b,c),w.split(' ')[0],name) for n,a,b,c,w,name in _tripel()]
 Z=np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)),'templates.npz'));TB={n:Z[f'b{n}'] for n,*_ in T};TR={n:Z[f'r{n}'] for n,*_ in T}
 CX,CY,R=193.3,272.3,146.9;RJ=R*0.381966;NR=15;ROW=[(133,475),(193,475),(253,475)];RR=26
 POS={}

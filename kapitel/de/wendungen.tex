@@ -1,0 +1,92 @@
+\addchap{Die zwölf Wendungen}\markboth{Die zwölf Wendungen}{\mbox{}}\label{kap:muster}\verzkap{Die zwölf Wendungen}
+
+\begin{einleitung}
+Eine Bewegung führt in einer der vier Richtungen von einem Element zu einem anderen. Folgen zwei Bewegungen aufeinander, entsteht ein Doppelschritt: vom ersten Element über ein zweites zu einem dritten. Die beiden Richtungen eines solchen Doppelschritts bilden eine Wendung. Anfang und Ende sind dabei zwar auch miteinander verbunden, doch was eine Wendung ausmacht, sind ihre beiden Schritte.
+
+Für die erste Richtung gibt es vier Möglichkeiten, für die zweite nur drei, denn sie darf die erste nicht aufheben: Auf +1 folgt nie −1, auf +2 nie −2, sonst stünde man wieder am Anfang. So ergeben sich zwölf Wendungen.
+
+Eine Wendung ist an kein Element gebunden. Erst wenn sie bei einem bestimmten Element beginnt, wird aus ihr eines der 60 Tripel des folgenden Kapitels; unter jeder Wendung stehen deshalb die fünf Tripel, in denen sie vorkommt. Weil sie keinem Element gehört, spricht eine Wendung nicht in Bildern. Sie beschreibt eine Art, sich zu bewegen, wie die Richtungen, und ist deshalb wie diese nach einer Tätigkeit benannt: Fortschreiten, Ausholen, Standhalten.
+
+\textbf{Drei Familien.} Nach ihren beiden Schritten bilden die Wendungen drei Familien zu je vier. Im \emph{Gleichschritt} folgt zweimal derselbe Schritt (I, IV, IX, XII). Im \emph{Gegenschritt} folgt auf einen Schritt einer mit anderem Vorzeichen (III, V, VIII, X). Im \emph{Wechselschritt} bleibt das Vorzeichen, aber die Größe wechselt (II, VI, VII, XI).
+\end{einleitung}
+
+\begin{einleitung}
+Die zwölf Wendungen sind nach ihrem ersten und dann nach ihrem zweiten Schritt geordnet, jeweils in der Folge +1, −1, +2, −2. In jeder Zeile bleibt ein Feld leer, weil der zweite Schritt den ersten nicht aufheben darf. Auf der Diagonale steht der Gleichschritt; unter dem Namen steht, ob die Wendung ein Yin- oder ein Yang-Dreieck bildet (dazu unten mehr).
+\end{einleitung}
+
+\begin{center}\phantomsection\label{fig:wendungstafel}
+\colorlet{wtgleich}{black!16}\colorlet{wtgegen}{black!7}\colorlet{wtwechsel}{white}
+\tikzset{wtlinie/.style={draw=black!60, line width=0.4pt}}
+\newcommand{\wtz}{2.2cm}
+\begin{tikzpicture}[x=\wtz, y=\wtz]
+  \path[use as bounding box] (-0.57,0.62) rectangle (4.57,-4.35);% symmetrisch, damit das Quadrat mittig steht
+  \foreach \s/\z [count=\k from 0] in {+1/生,−1/泄,+2/克,−2/侮} {
+    \node[font=\cjk] at (\k+0.5, 0.22) {\z};
+    \node[font=\cjk] at (-0.22, -\k-0.5) {\z};
+    \node[font=\small\bfseries] at (\k+0.5, -4.2) {\s};
+    \node[font=\small\bfseries] at (4.22, -\k-0.5) {\s};
+  }
+  \node[font=\footnotesize, anchor=south] at (2, 0.38) {zweiter Schritt};
+  \node[font=\footnotesize, rotate=90, anchor=south] at (-0.45, -2) {erster Schritt};
+
+  \draw[wtlinie, fill=wtgleich] (0,0) rectangle ++(1,-1);
+  \draw[wtlinie, fill=white] (1,0) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtwechsel] (2,0) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgegen] (3,0) rectangle ++(1,-1);
+  \draw[wtlinie, fill=white] (0,-1) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgleich] (1,-1) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgegen] (2,-1) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtwechsel] (3,-1) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtwechsel] (0,-2) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgegen] (1,-2) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgleich] (2,-2) rectangle ++(1,-1);
+  \draw[wtlinie, fill=white] (3,-2) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgegen] (0,-3) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtwechsel] (1,-3) rectangle ++(1,-1);
+  \draw[wtlinie, fill=white] (2,-3) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgleich] (3,-3) rectangle ++(1,-1);
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (0.5,-0.5) {\hyperlink{muster:I}{\textbf{I}\\\csname mustername I\endcsname}\\Yin};
+  \node[font=\footnotesize, text=black!50] at (1.5,-0.5) {–};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (2.5,-0.5) {\hyperlink{muster:II}{\textbf{II}\\\csname mustername II\endcsname}\\Yang};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (3.5,-0.5) {\hyperlink{muster:III}{\textbf{III}\\\csname mustername III\endcsname}\\Yin};
+  \node[font=\footnotesize, text=black!50] at (0.5,-1.5) {–};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (1.5,-1.5) {\hyperlink{muster:IV}{\textbf{IV}\\\csname mustername IV\endcsname}\\Yin};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (2.5,-1.5) {\hyperlink{muster:V}{\textbf{V}\\\csname mustername V\endcsname}\\Yin};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (3.5,-1.5) {\hyperlink{muster:VI}{\textbf{VI}\\\csname mustername VI\endcsname}\\Yang};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (0.5,-2.5) {\hyperlink{muster:VII}{\textbf{VII}\\\csname mustername VII\endcsname}\\Yang};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (1.5,-2.5) {\hyperlink{muster:VIII}{\textbf{VIII}\\\csname mustername VIII\endcsname}\\Yin};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (2.5,-2.5) {\hyperlink{muster:IX}{\textbf{IX}\\\csname mustername IX\endcsname}\\Yang};
+  \node[font=\footnotesize, text=black!50] at (3.5,-2.5) {–};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (0.5,-3.5) {\hyperlink{muster:X}{\textbf{X}\\\csname mustername X\endcsname}\\Yin};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (1.5,-3.5) {\hyperlink{muster:XI}{\textbf{XI}\\\csname mustername XI\endcsname}\\Yang};
+  \node[font=\footnotesize, text=black!50] at (2.5,-3.5) {–};
+  \node[align=center, font=\footnotesize, text width=2.1cm] at (3.5,-3.5) {\hyperlink{muster:XII}{\textbf{XII}\\\csname mustername XII\endcsname}\\Yang};
+\end{tikzpicture}\par\smallskip
+{\footnotesize
+\tikz[baseline=-0.6ex]\draw[wtlinie, fill=wtgleich] (0,-0.15) rectangle (0.3,0.15); Gleichschritt\quad
+\tikz[baseline=-0.6ex]\draw[wtlinie, fill=wtgegen] (0,-0.15) rectangle (0.3,0.15); Gegenschritt\quad
+\tikz[baseline=-0.6ex]\draw[wtlinie, fill=wtwechsel] (0,-0.15) rectangle (0.3,0.15); Wechselschritt\par}
+\end{center}
+
+\begin{einleitung}
+
+Das Schaubild über jeder Wendung zeigt ihre zwei Richtungen als Pfeile im Pentagame, wie bei den Richtungen schwarz von außen und rot von innen; die Ecke oben kann jedes Element sein.
+
+\textbf{Dreiecke.} Die drei Elemente einer Wendung bilden ein Dreieck. Liegen sie im Wandlungskreis nebeneinander, ist das Dreieck stumpf: Zwei Seiten verbinden benachbarte Elemente (±1), eine Seite übernächste (±2). Es ist vom Hervorbringen geprägt, ein Stück vom Kreis. Ist zwischen ihnen ein Element ausgelassen, ist das Dreieck spitz, mit zwei Seiten ±2 und einer Seite ±1. Es ist vom Bändigen geprägt, ein Stück vom Stern. Im Schaubild über jeder Wendung ist ihr Dreieck hellgelb hinterlegt und blau umrandet.
+
+\end{einleitung}
+
+\begin{center}
+\begin{tabular}{c@{\hspace{3em}}c}
+\dreieckbild{(p1)--(p2)--(p3)--cycle} & \dreieckbild{(p1)--(p2)--(p4)--cycle} \\[0.5ex]
+{\small\begin{tabular}[t]{@{}c@{}}stumpf\\Holz, Feuer, Erde\end{tabular}} & {\small\begin{tabular}[t]{@{}c@{}}spitz\\Holz, Feuer, Metall\end{tabular}}
+\end{tabular}
+\end{center}
+
+\begin{einleitung}
+Die beiden Arten von Dreiecken legen einen Vergleich mit Yin und Yang nahe. Das stumpfe Dreieck, geprägt von Nähren und Annehmen, von Mutter und Kind, ist ein Yin-Dreieck; das spitze, geprägt von Grenze, Form und Spannung, ein Yang-Dreieck. Die Tradition ordnet Yin und Yang den Elementen zu, nicht den beiden Zyklen; diese Zuordnung ist eine Deutung dieses Buches. Sechs Wendungen sind Yin, sechs Yang; welches Dreieck eine Wendung bildet, steht auf ihrer Seite. Nach dem Dreieck richten sich die Gestalten der Tripel, denn Yin gilt in der Überlieferung als das Weibliche, Yang als das Männliche: Bei einem Yin-Dreieck handelt eine Frau, bei einem Yang-Dreieck ein Mann. Treten zwei Menschen auf, ist das Gegenüber vom anderen Geschlecht.
+\end{einleitung}
+
+
+
+\input{build/\sprache/wendungen}

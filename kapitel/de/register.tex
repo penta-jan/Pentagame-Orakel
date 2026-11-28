@@ -1,0 +1,89 @@
+\addchap{Übersicht der Wendungen}\markboth{Übersicht der Wendungen}{\mbox{}}\label{kap:register}
+
+\begin{einleitung}
+Das Schaubild zeigt alle zwölf Wendungen im Pentagame, geordnet wie in der \hyperref[fig:wendungstafel]{Einleitung zu den Wendungen}: die Richtung des ersten Schritts links, die des zweiten oben. Ein Klick auf eine Wendung führt zu ihr.
+\end{einleitung}
+
+\begin{center}
+{\newsavebox{\wrbox}%
+\sbox{\wrbox}{\resizebox{1.95cm}{!}{\musterbrett{1}{1}}}\expandafter\newsavebox\csname wrI\endcsname\expandafter\sbox\csname wrI\endcsname{\usebox{\wrbox}}%
+\sbox{\wrbox}{\resizebox{1.95cm}{!}{\musterbrett{1}{2}}}\expandafter\newsavebox\csname wrII\endcsname\expandafter\sbox\csname wrII\endcsname{\usebox{\wrbox}}%
+\sbox{\wrbox}{\resizebox{1.95cm}{!}{\musterbrett{1}{3}}}\expandafter\newsavebox\csname wrIII\endcsname\expandafter\sbox\csname wrIII\endcsname{\usebox{\wrbox}}%
+\sbox{\wrbox}{\resizebox{1.95cm}{!}{\musterbrett{4}{4}}}\expandafter\newsavebox\csname wrIV\endcsname\expandafter\sbox\csname wrIV\endcsname{\usebox{\wrbox}}%
+\sbox{\wrbox}{\resizebox{1.95cm}{!}{\musterbrett{4}{2}}}\expandafter\newsavebox\csname wrV\endcsname\expandafter\sbox\csname wrV\endcsname{\usebox{\wrbox}}%
+\sbox{\wrbox}{\resizebox{1.95cm}{!}{\musterbrett{4}{3}}}\expandafter\newsavebox\csname wrVI\endcsname\expandafter\sbox\csname wrVI\endcsname{\usebox{\wrbox}}%
+\sbox{\wrbox}{\resizebox{1.95cm}{!}{\musterbrett{2}{1}}}\expandafter\newsavebox\csname wrVII\endcsname\expandafter\sbox\csname wrVII\endcsname{\usebox{\wrbox}}%
+\sbox{\wrbox}{\resizebox{1.95cm}{!}{\musterbrett{2}{4}}}\expandafter\newsavebox\csname wrVIII\endcsname\expandafter\sbox\csname wrVIII\endcsname{\usebox{\wrbox}}%
+\sbox{\wrbox}{\resizebox{1.95cm}{!}{\musterbrett{2}{2}}}\expandafter\newsavebox\csname wrIX\endcsname\expandafter\sbox\csname wrIX\endcsname{\usebox{\wrbox}}%
+\sbox{\wrbox}{\resizebox{1.95cm}{!}{\musterbrett{3}{1}}}\expandafter\newsavebox\csname wrX\endcsname\expandafter\sbox\csname wrX\endcsname{\usebox{\wrbox}}%
+\sbox{\wrbox}{\resizebox{1.95cm}{!}{\musterbrett{3}{4}}}\expandafter\newsavebox\csname wrXI\endcsname\expandafter\sbox\csname wrXI\endcsname{\usebox{\wrbox}}%
+\sbox{\wrbox}{\resizebox{1.95cm}{!}{\musterbrett{3}{3}}}\expandafter\newsavebox\csname wrXII\endcsname\expandafter\sbox\csname wrXII\endcsname{\usebox{\wrbox}}%
+\colorlet{wtgleich}{black!16}\colorlet{wtgegen}{black!7}\colorlet{wtwechsel}{white}%
+\tikzset{wtlinie/.style={draw=black!60, line width=0.4pt}}%
+\begin{tikzpicture}[x=2.2cm, y=2.2cm]
+  \path[use as bounding box] (-0.57,0.62) rectangle (4.57,-4.35);
+  \foreach \s/\z [count=\k from 0] in {+1/生,−1/泄,+2/克,−2/侮} {
+    \node[font=\cjk] at (\k+0.5, 0.22) {\z};
+    \node[font=\cjk] at (-0.22, -\k-0.5) {\z};
+    \node[font=\small\bfseries] at (\k+0.5, -4.2) {\s};
+    \node[font=\small\bfseries] at (4.22, -\k-0.5) {\s};
+  }
+  \node[font=\footnotesize, anchor=south] at (2, 0.38) {zweiter Schritt};
+  \node[font=\footnotesize, rotate=90, anchor=south] at (-0.45, -2) {erster Schritt};
+  \draw[wtlinie, fill=wtgleich] (0,0) rectangle ++(1,-1);
+  \draw[wtlinie, fill=white] (1,0) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtwechsel] (2,0) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgegen] (3,0) rectangle ++(1,-1);
+  \draw[wtlinie, fill=white] (0,-1) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgleich] (1,-1) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgegen] (2,-1) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtwechsel] (3,-1) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtwechsel] (0,-2) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgegen] (1,-2) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgleich] (2,-2) rectangle ++(1,-1);
+  \draw[wtlinie, fill=white] (3,-2) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgegen] (0,-3) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtwechsel] (1,-3) rectangle ++(1,-1);
+  \draw[wtlinie, fill=white] (2,-3) rectangle ++(1,-1);
+  \draw[wtlinie, fill=wtgleich] (3,-3) rectangle ++(1,-1);
+  \node at (0.50,-0.50) {\expandafter\usebox\csname wrI\endcsname};
+  \node[font=\scriptsize\bfseries, fill=white, fill opacity=0.85, text opacity=1, inner sep=1pt, rounded corners=1pt] at (0.50,-0.50) {\hyperlink{muster:I}{I}};
+  \node[font=\footnotesize, text=black!50] at (1.5,-0.5) {–};
+  \node at (2.50,-0.50) {\expandafter\usebox\csname wrII\endcsname};
+  \node[font=\scriptsize\bfseries, fill=white, fill opacity=0.85, text opacity=1, inner sep=1pt, rounded corners=1pt] at (2.50,-0.50) {\hyperlink{muster:II}{II}};
+  \node at (3.50,-0.50) {\expandafter\usebox\csname wrIII\endcsname};
+  \node[font=\scriptsize\bfseries, fill=white, fill opacity=0.85, text opacity=1, inner sep=1pt, rounded corners=1pt] at (3.50,-0.50) {\hyperlink{muster:III}{III}};
+  \node[font=\footnotesize, text=black!50] at (0.5,-1.5) {–};
+  \node at (1.50,-1.50) {\expandafter\usebox\csname wrIV\endcsname};
+  \node[font=\scriptsize\bfseries, fill=white, fill opacity=0.85, text opacity=1, inner sep=1pt, rounded corners=1pt] at (1.50,-1.50) {\hyperlink{muster:IV}{IV}};
+  \node at (2.50,-1.50) {\expandafter\usebox\csname wrV\endcsname};
+  \node[font=\scriptsize\bfseries, fill=white, fill opacity=0.85, text opacity=1, inner sep=1pt, rounded corners=1pt] at (2.50,-1.50) {\hyperlink{muster:V}{V}};
+  \node at (3.50,-1.50) {\expandafter\usebox\csname wrVI\endcsname};
+  \node[font=\scriptsize\bfseries, fill=white, fill opacity=0.85, text opacity=1, inner sep=1pt, rounded corners=1pt] at (3.50,-1.50) {\hyperlink{muster:VI}{VI}};
+  \node at (0.50,-2.50) {\expandafter\usebox\csname wrVII\endcsname};
+  \node[font=\scriptsize\bfseries, fill=white, fill opacity=0.85, text opacity=1, inner sep=1pt, rounded corners=1pt] at (0.50,-2.50) {\hyperlink{muster:VII}{VII}};
+  \node at (1.50,-2.50) {\expandafter\usebox\csname wrVIII\endcsname};
+  \node[font=\scriptsize\bfseries, fill=white, fill opacity=0.85, text opacity=1, inner sep=1pt, rounded corners=1pt] at (1.50,-2.50) {\hyperlink{muster:VIII}{VIII}};
+  \node at (2.50,-2.50) {\expandafter\usebox\csname wrIX\endcsname};
+  \node[font=\scriptsize\bfseries, fill=white, fill opacity=0.85, text opacity=1, inner sep=1pt, rounded corners=1pt] at (2.50,-2.50) {\hyperlink{muster:IX}{IX}};
+  \node[font=\footnotesize, text=black!50] at (3.5,-2.5) {–};
+  \node at (0.50,-3.50) {\expandafter\usebox\csname wrX\endcsname};
+  \node[font=\scriptsize\bfseries, fill=white, fill opacity=0.85, text opacity=1, inner sep=1pt, rounded corners=1pt] at (0.50,-3.50) {\hyperlink{muster:X}{X}};
+  \node at (1.50,-3.50) {\expandafter\usebox\csname wrXI\endcsname};
+  \node[font=\scriptsize\bfseries, fill=white, fill opacity=0.85, text opacity=1, inner sep=1pt, rounded corners=1pt] at (1.50,-3.50) {\hyperlink{muster:XI}{XI}};
+  \node[font=\footnotesize, text=black!50] at (2.5,-3.5) {–};
+  \node at (3.50,-3.50) {\expandafter\usebox\csname wrXII\endcsname};
+  \node[font=\scriptsize\bfseries, fill=white, fill opacity=0.85, text opacity=1, inner sep=1pt, rounded corners=1pt] at (3.50,-3.50) {\hyperlink{muster:XII}{XII}};
+\end{tikzpicture}}\par\smallskip
+{\footnotesize
+\tikz[baseline=-0.6ex]\draw[draw=black!60, line width=0.4pt, fill=black!16] (0,-0.15) rectangle (0.3,0.15); Gleichschritt\quad
+\tikz[baseline=-0.6ex]\draw[draw=black!60, line width=0.4pt, fill=black!7] (0,-0.15) rectangle (0.3,0.15); Gegenschritt\quad
+\tikz[baseline=-0.6ex]\draw[draw=black!60, line width=0.4pt, fill=white] (0,-0.15) rectangle (0.3,0.15); Wechselschritt\par}
+\end{center}
+
+
+
+
+
+\newpage
+

@@ -1,0 +1,22 @@
+# Texte der Oberfläche, die in den Makros des Buchs stehen.
+# #1, #2 sind Platzhalter, die das Buch einsetzt.
+# Namen von Elementen, Richtungen und Wendungen stehen in deren eigenen Dateien.
+texte:
+  ImLicht: 'Im Licht:'
+  ImSchatten: 'Im Schatten:'
+  DasBild: 'Das Bild:'
+  DerSinn: 'Der Sinn:'
+  Richtung: 'Richtung:'
+  Wendung: 'Wendung:'
+  AlleSechsTripel: 'Alle sechs Tripel:'
+  AlleFuenfTripel: 'Alle fünf Tripel:'
+  AlleFuenfPaare: 'Alle fünf Paare:'
+  DieVierPaare: 'Die vier Paare:'
+  Schritte: '#1, dann #2.'
+  Dreieck: 'Ein #1-Dreieck.'
+  Ecke: Ecke
+  Ring: Ring
+  Kreuzung: Kreuzung
+dreiecke:
+  Yin: Yin
+  Yang: Yang

@@ -1,0 +1,140 @@
+
+\addchap{Einführung}\markboth{Einführung}{\mbox{}}\label{kap:einfuehrung}
+
+\addsec{Über dieses Buch}\markright{Über dieses Buch}
+
+Pentagame ist ein Brettspiel, das auf einem Fünfstern gespielt wird, einem Pentagramm, dessen Spitzen ein Kreis verbindet. Darin ist es einzigartig: Alle fünf Seiten des Bretts sind gleichberechtigt, keine Ecke und keine Farbe steht über einer anderen. Pentagame ist zuerst und vor allem ein Spiel. Seine fünf Farben und seine Linien folgen aber genau dem Schema einer alten chinesischen Lehre, und so lässt sich das Brett auch als Schaubild dieser Lehre lesen. Davon handelt dieses Buch.
+
+Die fünf Farben stehen für die fünf Wandlungsphasen des Wu Xing: \element*{Holz}, \element*{Feuer}, \element*{Erde}, \element*{Metall} und \element*{Wasser}. Dieses Buch liest sie als Elemente eines Orakels. Eine Farbe, zwei oder drei in einer bestimmten Reihenfolge ergeben eine Antwort, und das Buch baut ihre Bedeutung Schritt für Schritt aus den fünf Elementen auf.
+
+\subsection*{Herkunft}
+
+Das bekannteste Orakel Chinas ist das \textit{Yijing} ({\cjk 易經}), bei uns als \textit{I Ging} oder \textit{Buch der Wandlungen} bekannt. Seine ältesten Teile sind fast dreitausend Jahre alt. Es besteht aus 64 Zeichen von je sechs ganzen oder geteilten Linien; zu jedem Zeichen gehören ein Urteil und ein Bild. In Europa wurde es vor allem durch die deutsche Übersetzung von Richard Wilhelm (1924) bekannt. Mit den fünf Elementen hat das I Ging ursprünglich nichts zu tun. Dieses Buch übernimmt von ihm die beiden Teile Urteil und Bild, stellt aber das Bild voran.
+
+Das unmittelbare Vorbild ist das \href{https://en.wikipedia.org/wiki/Lingqijing}{Lingqijing} ({\cjk 靈棋經}, „Klassiker der göttlichen Spielsteine“), ein chinesisches Orakel, das wohl in der frühen Wei-Jin-Zeit entstanden ist. Dort ergeben drei Positionen (Himmel, Mensch, Erde) mit je fünf Zuständen 125 Sprüche. Beim Pentagame-Orakel kommt keine Farbe doppelt vor, deshalb sind es 60 Tripel.
+
+Die Sprüche sind keine Übersetzung eines alten Textes, sondern eine moderne Deutung entlang der Wu-Xing-Zyklen. Überliefert sind die fünf Elemente und ihre Reihenfolge, die beiden Zyklen des Hervorbringens ({\cjk 生} shēng) und des Bändigens ({\cjk 克} kè) mit ihren Gegenrichtungen xiè und wǔ sowie die Zuordnungen von Jahreszeit, Himmelsrichtung, Tugend und Gemütsbewegung, Organ, Geschmack und Planet. Nähren und Bändigen sind auch im Deutschen gebräuchliche Namen; Annehmen und Sich stellen sind für dieses Buch gewählt. Die Zählung +1, −1, +2, −2 stammt aus der Notation des \textit{Pentagame Compendium}. Neu sind die zwölf Wendungen mit ihren Namen, die Übertragung auf das Pentagame und alle Sprüche.
+
+
+\subsection*{Vom Element zum Tripel}
+
+\begin{description}[leftmargin=0pt, itemsep=0.5ex]
+  \item[Die fünf Elemente.] Im Wu Xing folgen sie in fester Reihenfolge aufeinander, und jedes geht aus dem vorigen hervor. Zu jedem gehört ein Thema mit einem hellen und einem dunklen Aspekt.
+  \item[Die vier Richtungen.] Jede Bewegung von einem Element zu einem anderen geht in eine von vier Richtungen: \emph{Nähren} (+1), \emph{Annehmen} (−1), \emph{Bändigen} (+2) oder \emph{Sich stellen} (−2). Welche es ist, hängt nur davon ab, ob man in der Reihenfolge der Elemente einen oder zwei Schritte vor- oder zurückgeht.
+  \item[Die 20 Paare.] Ein Element und eine Richtung ergeben ein Paar: zwei Elemente in fester Reihenfolge und die Bewegung zwischen ihnen, zum Beispiel \element*{Holz}\verbpfeil{Holz}{Feuer}\element*{Feuer}. Zu jedem der fünf Elemente gibt es vier Paare: $5 \times 4 = 20$.
+  \item[Die zwölf Wendungen.] Zwei Richtungen hintereinander ergeben eine Wendung. Für die erste Richtung gibt es vier Möglichkeiten, für die zweite drei, denn sie darf die erste nicht aufheben: Auf +1 folgt nie −1, auf +2 nie −2. Das ergibt $4 \times 3 = 12$.
+  \item[Die 60 Tripel.] Ein Element und eine Wendung ergeben ein Tripel, eine Folge aus drei verschiedenen Elementen, etwa \element*{Holz}\verbpfeil{Holz}{Feuer}\element*{Feuer}\verbpfeil{Feuer}{Erde}\element*{Erde}. Das sind $5 \times 12 = 60$, genau die Folgen, mit denen man beim Pentagame gewinnt. Jedes Tripel besteht aus zwei Paaren, hier \textit{Holz nährt Feuer} und \textit{Feuer nährt Erde}.
+\end{description}
+
+\begin{center}
+\small\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lrl@{}}
+\toprule
+\textbf{Stufe} & \textbf{Anzahl} & \textbf{entsteht aus} \\
+\midrule
+\hyperref[kap:elemente]{Elemente}    & 5  & dem Wu Xing \\
+\hyperref[kap:beziehungen]{Richtungen}  & 4  & 1 oder 2 vor oder zurück \\
+\hyperref[kap:paare]{Paare}          & 20 & Element $\times$ Richtung \\
+\hyperref[kap:muster]{Wendungen}     & 12 & Richtung $\times$ Richtung \\
+\hyperref[kap:tripel]{Tripel}        & 60 & Element $\times$ Wendung \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\addsec{Sprüche und Bilder}\markright{Sprüche und Bilder}
+
+Zu jeder Erscheinung gibt es einen Spruch: zu jedem Element, jeder Richtung, jedem Paar, jeder Wendung und jedem Tripel. Ein Spruch besteht aus einem knappen Urteil, fett gesetzt, und einer Deutung darunter. Die Deutung zeigt immer beide Seiten: das Licht und den Schatten. Vor dem Urteil stehen bei den Tripeln ein Bild und sein Sinn; bei den Paaren folgt der Sinn dem Urteil.
+
+Die Bilder der Sprüche bauen aufeinander auf. Jedes Paar hat ein eigenes Geschehen aus Natur und Handwerk, wie es tatsächlich vorkommt: Holz brennt, der Wall hält das Wasser, die Klinge schneidet das Holz. Die Ordnung stammt aus China, die Bilder aber aus dem vorindustriellen Europa: Meiler und Hammerwerk, Fass und Einbaum, Burgtor und Badstube. Jede Wendung ist eine Art der Bewegung aus zwei Schritten, etwa das Ausholen oder das Standhalten. Ein Tripel fügt die Geschehen seiner beiden Paare zu einer Szene zusammen oder zeigt sie im Lauf des Jahres; das ist sein Bild, und sein Urteil fasst ihren Sinn in einen Satz. Wer die Paare kennt, erkennt sie in den Tripeln wieder.
+
+\addsec{Befragung}\markright{Befragung}\label{kap:schluessel}
+
+Lege fünf Figuren in einen Beutel, je eine jeder Farbe, also ein komplettes Figurenset. Stelle deine Frage und ziehe, ohne hinzusehen, eine, zwei oder drei Figuren nacheinander. Die Reihenfolge zählt. Jede weitere Figur fügt eine Stufe hinzu: Eine Farbe nennt das Thema, zwei zeigen eine Bewegung, drei einen ganzen Vorgang. Nach jeder Stufe folgt ihr Schlüssel; die Nummer darin führt zum Spruch.
+
+\subsection*{Eine Figur: ein Element}\label{sec:elementschluessel}
+
+Die gezogene Farbe ist ein \hyperref[kap:elemente]{Element}. Es nennt das Thema deiner Frage, mit seinem Licht und seinem Schatten. Elemente kommen auf jeder Stufe vor, denn jedes Paar und jedes Tripel ist aus ihnen gebaut.
+
+\begin{center}\setlength{\tabcolsep}{8pt}
+\begin{tabular}{ccccc}
+\hyperlink{element:Holz}{\kreis[1.1em]{Holz}} & \hyperlink{element:Feuer}{\kreis[1.1em]{Feuer}} & \hyperlink{element:Erde}{\kreis[1.1em]{Erde}} & \hyperlink{element:Metall}{\kreis[1.1em]{Metall}} & \hyperlink{element:Wasser}{\kreis[1.1em]{Wasser}} \\[2pt]
+\small\hyperlink{element:Holz}{Holz} & \small\hyperlink{element:Feuer}{Feuer} & \small\hyperlink{element:Erde}{Erde} & \small\hyperlink{element:Metall}{Metall} & \small\hyperlink{element:Wasser}{Wasser} \\
+\end{tabular}
+\end{center}
+
+\subsection*{Zwei Figuren: ein Paar}\label{sec:paarschluessel}
+
+Zwei Farben in ihrer Reihenfolge sind ein \hyperref[kap:paare]{Paar}: Die erste ist der Ursprung, die zweite das Ziel. Zwischen beiden liegt eine der vier \hyperref[kap:beziehungen]{Richtungen}, und das Paar zeigt, was zwischen ihnen geschieht. Suche die erste Farbe in der linken Spalte und die zweite in der Kopfzeile. Jedes Paar ist gleich wahrscheinlich (1 von 20).
+
+\begin{center}\renewcommand{\arraystretch}{1.6}\setlength{\tabcolsep}{5pt}
+\begin{tabular}{r|ccccc}
+{\footnotesize 1.\ \textbackslash\ 2.} & \kopfel{Holz} & \kopfel{Feuer} & \kopfel{Erde} & \kopfel{Metall} & \kopfel{Wasser} \kopfende \hline
+\zeilel{Holz} & -- & \hyperlink{paar:Holz-Feuer}{\textcolor{ueberschriftfarbe}{\textbf{1}}} & \hyperlink{paar:Holz-Erde}{\textcolor{ueberschriftfarbe}{\textbf{3}}} & \hyperlink{paar:Holz-Metall}{\textcolor{ueberschriftfarbe}{\textbf{4}}} & \hyperlink{paar:Holz-Wasser}{\textcolor{ueberschriftfarbe}{\textbf{2}}} \\
+\zeilel{Feuer} & \hyperlink{paar:Feuer-Holz}{\textcolor{ueberschriftfarbe}{\textbf{6}}} & -- & \hyperlink{paar:Feuer-Erde}{\textcolor{ueberschriftfarbe}{\textbf{5}}} & \hyperlink{paar:Feuer-Metall}{\textcolor{ueberschriftfarbe}{\textbf{7}}} & \hyperlink{paar:Feuer-Wasser}{\textcolor{ueberschriftfarbe}{\textbf{8}}} \\
+\zeilel{Erde} & \hyperlink{paar:Erde-Holz}{\textcolor{ueberschriftfarbe}{\textbf{12}}} & \hyperlink{paar:Erde-Feuer}{\textcolor{ueberschriftfarbe}{\textbf{10}}} & -- & \hyperlink{paar:Erde-Metall}{\textcolor{ueberschriftfarbe}{\textbf{9}}} & \hyperlink{paar:Erde-Wasser}{\textcolor{ueberschriftfarbe}{\textbf{11}}} \\
+\zeilel{Metall} & \hyperlink{paar:Metall-Holz}{\textcolor{ueberschriftfarbe}{\textbf{15}}} & \hyperlink{paar:Metall-Feuer}{\textcolor{ueberschriftfarbe}{\textbf{16}}} & \hyperlink{paar:Metall-Erde}{\textcolor{ueberschriftfarbe}{\textbf{14}}} & -- & \hyperlink{paar:Metall-Wasser}{\textcolor{ueberschriftfarbe}{\textbf{13}}} \\
+\zeilel{Wasser} & \hyperlink{paar:Wasser-Holz}{\textcolor{ueberschriftfarbe}{\textbf{17}}} & \hyperlink{paar:Wasser-Feuer}{\textcolor{ueberschriftfarbe}{\textbf{19}}} & \hyperlink{paar:Wasser-Erde}{\textcolor{ueberschriftfarbe}{\textbf{20}}} & \hyperlink{paar:Wasser-Metall}{\textcolor{ueberschriftfarbe}{\textbf{18}}} & -- \\
+\end{tabular}
+\end{center}
+
+
+
+\subsection*{Drei Figuren: ein Tripel}\label{sec:tripelschluessel}
+
+Drei Farben sind ein \hyperref[kap:tripel]{Tripel}: ein Vorgang in zwei Schritten, vom Ausgang über die Wandlung zum Ergebnis, wie Wurzel, Weg und Frucht. Suche die ersten beiden Farben in der linken Spalte und die dritte in der Kopfzeile. Jedes Tripel ist gleich wahrscheinlich (1 von 60).
+
+\newpage
+\begin{center}\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{6pt}
+\begin{tabular}{r|ccccc}
+{\footnotesize 1.\,2.\ \textbackslash\ 3.} & \kopfel{Holz} & \kopfel{Feuer} & \kopfel{Erde} & \kopfel{Metall} & \kopfel{Wasser} \kopfende \hline
+\zeilepaar{Holz}{Feuer} &  &  & \hyperlink{spruch:1}{\textbf{1}} & \hyperlink{spruch:2}{\textbf{2}} & \hyperlink{spruch:3}{\textbf{3}} \\
+\zeilepaar{Holz}{Erde} &  & \hyperlink{spruch:8}{\textbf{8}} &  & \hyperlink{spruch:7}{\textbf{7}} & \hyperlink{spruch:9}{\textbf{9}} \\
+\zeilepaar{Holz}{Metall} &  & \hyperlink{spruch:12}{\textbf{12}} & \hyperlink{spruch:11}{\textbf{11}} &  & \hyperlink{spruch:10}{\textbf{10}} \\
+\zeilepaar{Holz}{Wasser} &  & \hyperlink{spruch:5}{\textbf{5}} & \hyperlink{spruch:6}{\textbf{6}} & \hyperlink{spruch:4}{\textbf{4}} &  \\
+\hline
+\zeilepaar{Feuer}{Holz} &  &  & \hyperlink{spruch:17}{\textbf{17}} & \hyperlink{spruch:18}{\textbf{18}} & \hyperlink{spruch:16}{\textbf{16}} \\
+\zeilepaar{Feuer}{Erde} & \hyperlink{spruch:15}{\textbf{15}} &  &  & \hyperlink{spruch:13}{\textbf{13}} & \hyperlink{spruch:14}{\textbf{14}} \\
+\zeilepaar{Feuer}{Metall} & \hyperlink{spruch:21}{\textbf{21}} &  & \hyperlink{spruch:20}{\textbf{20}} &  & \hyperlink{spruch:19}{\textbf{19}} \\
+\zeilepaar{Feuer}{Wasser} & \hyperlink{spruch:22}{\textbf{22}} &  & \hyperlink{spruch:24}{\textbf{24}} & \hyperlink{spruch:23}{\textbf{23}} &  \\
+\hline
+\zeilepaar{Erde}{Holz} &  & \hyperlink{spruch:34}{\textbf{34}} &  & \hyperlink{spruch:36}{\textbf{36}} & \hyperlink{spruch:35}{\textbf{35}} \\
+\zeilepaar{Erde}{Feuer} & \hyperlink{spruch:28}{\textbf{28}} &  &  & \hyperlink{spruch:29}{\textbf{29}} & \hyperlink{spruch:30}{\textbf{30}} \\
+\zeilepaar{Erde}{Metall} & \hyperlink{spruch:26}{\textbf{26}} & \hyperlink{spruch:27}{\textbf{27}} &  &  & \hyperlink{spruch:25}{\textbf{25}} \\
+\zeilepaar{Erde}{Wasser} & \hyperlink{spruch:31}{\textbf{31}} & \hyperlink{spruch:33}{\textbf{33}} &  & \hyperlink{spruch:32}{\textbf{32}} &  \\
+\hline
+\zeilepaar{Metall}{Holz} &  & \hyperlink{spruch:43}{\textbf{43}} & \hyperlink{spruch:45}{\textbf{45}} &  & \hyperlink{spruch:44}{\textbf{44}} \\
+\zeilepaar{Metall}{Feuer} & \hyperlink{spruch:47}{\textbf{47}} &  & \hyperlink{spruch:46}{\textbf{46}} &  & \hyperlink{spruch:48}{\textbf{48}} \\
+\zeilepaar{Metall}{Erde} & \hyperlink{spruch:42}{\textbf{42}} & \hyperlink{spruch:40}{\textbf{40}} &  &  & \hyperlink{spruch:41}{\textbf{41}} \\
+\zeilepaar{Metall}{Wasser} & \hyperlink{spruch:37}{\textbf{37}} & \hyperlink{spruch:38}{\textbf{38}} & \hyperlink{spruch:39}{\textbf{39}} &  &  \\
+\hline
+\zeilepaar{Wasser}{Holz} &  & \hyperlink{spruch:49}{\textbf{49}} & \hyperlink{spruch:50}{\textbf{50}} & \hyperlink{spruch:51}{\textbf{51}} &  \\
+\zeilepaar{Wasser}{Feuer} & \hyperlink{spruch:56}{\textbf{56}} &  & \hyperlink{spruch:55}{\textbf{55}} & \hyperlink{spruch:57}{\textbf{57}} &  \\
+\zeilepaar{Wasser}{Erde} & \hyperlink{spruch:60}{\textbf{60}} & \hyperlink{spruch:59}{\textbf{59}} &  & \hyperlink{spruch:58}{\textbf{58}} &  \\
+\zeilepaar{Wasser}{Metall} & \hyperlink{spruch:53}{\textbf{53}} & \hyperlink{spruch:54}{\textbf{54}} & \hyperlink{spruch:52}{\textbf{52}} &  &  \\
+\end{tabular}
+\end{center}
+
+
+\addsec{Im Spiel}\markright{Im Spiel}
+
+Der Beutel ist nur der kürzeste Weg. Weil Brett und Buch auf denselben Farben und Linien beruhen, lässt sich fast alles, was in einer Partie geschieht, hier nachschlagen:
+
+\begin{itemize}[leftmargin=*, itemsep=0pt, parsep=0pt, topsep=2pt]
+  \item \textbf{Richtungen:} Jeder Zug, der auf einem farbigen Feld beginnt, einer Ecke oder einer Kreuzung, und auf einem andersfarbigen endet, ist eine Bewegung in eine der vier \hyperref[kap:beziehungen]{Richtungen}.
+  \item \textbf{Paare:} Ein solcher Zug verbindet zwei Farben in fester Reihenfolge, von wo nach wohin, und ist damit schon ein \hyperref[kap:paare]{Paar}. Ebenso bilden zwei Figuren verschiedener Farbe ein Paar, etwa wenn sie beim Schlagen ihre Plätze tauschen.
+  \item \textbf{Wendungen:} Ein Doppelzug mit derselben Figur besteht aus zwei Bewegungen; ihre Richtungen ergeben eine der zwölf \hyperref[kap:muster]{Wendungen}.
+  \item \textbf{Tripel:} Gewonnen ist eine Partie, sobald die dritte Figur ihr Ziel erreicht und herauszieht. Die drei Figuren ergeben in der Reihenfolge, in der sie herausgezogen wurden, ein \hyperref[kap:tripel]{Tripel}. So wird jede Partie zu einem Spruch. Ebenso lassen sich die ersten drei geschlagenen Blöcke lesen, nach der Farbe der Felder, auf denen sie standen: Sie zeigen, unter welchem Zeichen das Spiel beginnt.
+\end{itemize}
+
+\addsec{Deuten}\markright{Deuten}\enlargethispage{\baselineskip}
+
+Lies zuerst den Spruch, beim Tripel also Bild, Sinn und Urteil. Licht und Schatten nennen die beiden Seiten: was gelingt, wenn das Geschehen sein Maß hält, und was droht, wenn es das Maß verliert. Welche Seite passt zu deiner Lage? Verweise führen weiter zu den anderen Stufen. Die Sprüche geben Orientierung, keine Vorhersage.
+
+
+\newpage
+\begingroup
+\centering
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.3ex}
+\renewcommand{\raggedsection}{\centering}
+

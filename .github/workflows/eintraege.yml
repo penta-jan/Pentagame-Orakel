@@ -1,0 +1,27 @@
+# Erzeugt build/<sprache>/*.tex neu, sobald sich die YAML-Daten oder der Erzeuger ändern,
+# und legt das Ergebnis ins Repository. So kompiliert das Buch auch dort, wo kein Python läuft (Overleaf).
+name: Einträge erzeugen
+on:
+  push:
+    branches: [main]
+    paths: ['daten/**', 'tools/buch.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  erzeugen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pyyaml
+      - name: Einträge für alle Sprachen
+        run: for s in daten/*/; do python3 tools/buch.py "$(basename "$s")"; done
+      - name: Ins Repository legen, falls geändert
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898332+github-actions[bot]@users.noreply.github.com"
+          git add build
+          git diff --cached --quiet || { git commit -m "Einträge aus den YAML-Daten neu erzeugt"; git push; }

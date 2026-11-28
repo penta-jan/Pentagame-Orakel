@@ -44,13 +44,14 @@ Man kann das Pentagame auch räumlich sehen: als Blick von oben auf ein fünfsei
 \draw[black!80, line width=1.3pt, shorten <=0.617cm, shorten >=0.617cm] (-2.726,4.807) -- (-2.431,-0.421);
 \draw[black!80, line width=1.3pt, shorten <=0.617cm, shorten >=0.617cm] (-1.207,3.877) -- (0.478,-0.883);
 \draw[black!80, line width=1.3pt, shorten <=0.617cm, shorten >=0.617cm] (-1.207,3.877) -- (-2.431,-0.421);
+% obere Kugeln mit leicht abgewandelten Farben: eigene Schattierungen statt wiederverwendeter (manche PDF-Betrachter zeigen diese sonst nicht)
 \fill[black!6, fill opacity=0.55] (-0.478,5.565) -- (2.431,5.103) -- (1.980,4.060) -- (-1.207,3.877) -- (-2.726,4.807) -- cycle;
 \draw[black!70, line width=1.1pt] (-0.478,5.565) -- (2.431,5.103) -- (1.980,4.060) -- (-1.207,3.877) -- (-2.726,4.807) -- cycle;
-\shade[ball color=my_green] (-0.478,5.565) circle (1.118);\node[text=white, scale=1.9, inner sep=0pt] at (-0.478,5.565) {\cjk 木};
-\shade[ball color=my_red] (2.431,5.103) circle (1.118);\node[text=white, scale=1.9, inner sep=0pt] at (2.431,5.103) {\cjk 火};
-\shade[ball color=my_blue] (-2.726,4.807) circle (1.118);\node[text=white, scale=1.9, inner sep=0pt] at (-2.726,4.807) {\cjk 水};
-\shade[ball color=my_yellow] (1.980,4.060) circle (1.118);\node[text=black, scale=1.9, inner sep=0pt] at (1.980,4.060) {\cjk 土};
-\shade[ball color=my_white!88!black] (-1.207,3.877) circle (1.118);\draw[black!35, line width=0.3pt] (-1.207,3.877) circle (1.118);\node[text=black, scale=1.9, inner sep=0pt] at (-1.207,3.877) {\cjk 金};
+\shade[ball color=my_green!99!white] (-0.478,5.565) circle (1.118);\node[text=white, scale=1.9, inner sep=0pt] at (-0.478,5.565) {\cjk 木};
+\shade[ball color=my_red!99!white] (2.431,5.103) circle (1.118);\node[text=white, scale=1.9, inner sep=0pt] at (2.431,5.103) {\cjk 火};
+\shade[ball color=my_blue!99!white] (-2.726,4.807) circle (1.118);\node[text=white, scale=1.9, inner sep=0pt] at (-2.726,4.807) {\cjk 水};
+\shade[ball color=my_yellow!99!white] (1.980,4.060) circle (1.118);\node[text=black, scale=1.9, inner sep=0pt] at (1.980,4.060) {\cjk 土};
+\shade[ball color=my_white!87!black] (-1.207,3.877) circle (1.118);\draw[black!35, line width=0.3pt] (-1.207,3.877) circle (1.118);\node[text=black, scale=1.9, inner sep=0pt] at (-1.207,3.877) {\cjk 金};
 \node[font=\footnotesize\itshape, anchor=west, align=left, overlay] at (4.444,4.682) {oben:\\Ring mit Ecken};
 \node[font=\footnotesize\itshape, anchor=west, align=left, overlay] at (4.444,0.000) {unten:\\Pentagon mit\\Kreuzungen};
 \draw[-{Stealth[scale=1.1]}, black!60, line width=0.8pt] (0,8.583) -- (0,6.983) node[pos=0, above, font=\footnotesize\itshape] {Blick von oben};

@@ -21,7 +21,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Serif",
 h1{font-size:clamp(28px,4vw,40px);line-height:1.05;margin:0 0 6px;text-wrap:balance;font-weight:700}
 .lead{color:var(--mute);margin:0 0 20px;max-width:62ch}
 .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
-@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}#out{order:-1}}
 .board{width:100%;max-width:520px;aspect-ratio:1;margin:0 auto;display:block}
 .node{cursor:pointer;outline:none}
 .node circle.disc{stroke:var(--ink);stroke-width:1.5;transition:transform .15s}
@@ -111,7 +111,7 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
         <button class="b" id="loop" disabled aria-pressed="false">Loop mit Beat starten</button>
         <label class="t tempo">Tempo <input type="range" id="bpm" min="90" max="150" value="124" aria-label="Tempo in Schlägen pro Minute"> <span id="bpmv">124</span> BPM</label>
       </div>
-      <details class="synth" id="dronebox" open>
+      <details class="synth" id="dronebox">
         <summary>Drone</summary>
         <div class="ctrl" style="justify-content:flex-start;margin:0 0 8px"><button class="b sm" id="drone" aria-pressed="false" disabled>Drone an</button><span class="note" id="drone-n" style="margin:0;align-self:center"></span></div>
         <div class="sgrid">
@@ -123,7 +123,7 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
           <label class="sl chk"><input type="checkbox" id="d-q" checked> Quinte dazu</label>
         </div>
       </details>
-      <details class="synth" id="beatbox" open>
+      <details class="synth" id="beatbox">
         <summary>Beat</summary>
         <div class="presets" role="group" aria-label="Standardbeats">
           <button class="b sm" data-preset="house">House</button>
@@ -141,7 +141,7 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
         <label class="t"><input type="checkbox" id="lv"> Yin/Yang-Stufen (律 lǜ / 呂 lǚ)</label>
         <label class="t"><input type="checkbox" id="rhy"> Schrittgröße als Zeit</label>
       </div>
-      <details class="synth" id="synth" open>
+      <details class="synth" id="synth">
         <summary>Klang formen</summary>
         <div class="okt" role="group" aria-label="Oktave">
           <span class="rl2">Oktave</span>

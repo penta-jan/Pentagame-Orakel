@@ -1,0 +1,82 @@
+\usepackage[paperwidth=210mm,paperheight=297mm,margin=0pt,nohead,nofoot]{geometry}
+\pagestyle{empty}
+\usetikzlibrary{patterns,calc}
+% Maße in mm: Innenmaß etwa 43 x 64 x 26 (Karten 39 x 60, 60 Karten aus 300 g/m² Karton, mit Spiel)
+% Ausgleich für den Versatz beim Wenden (mm, gemessen am Canon MX495): positiv schiebt die Innenlinien auf Seite 2 nach rechts
+\def\versatz{2}
+\def\W{43}\def\H{64}\def\D{26}\def\T{15}\def\F{16}\def\G{10}\def\R{6}
+\colorlet{schnitt}{black!55}\colorlet{falz}{black!40}
+% Ecken voll gefüllt statt als Ring
+\tikzset{corn/.pic={\filldraw[draw=\stopaccent, fill, line width=0.3pt] (0,0) circle (\cvar);}}
+\newsavebox{\brettbox}
+\newcommand{\brett}{\resizebox{33mm}{!}{\usebox{\brettbox}}}
+% Netz liegt auf der Seite zentriert: x von -G bis 2W+2D (Mitte 64), Ursprung bei (41,140)
+\tikzset{netz/.style={shift={(41,140)}}, netzgespiegelt/.style={shift={(105+\versatz,140)}, xscale=-1, shift={(-64,0)}},
+         netzkopf/.style={shift={(41,204)}, yscale=-1}}% kurze Kante: an waagrechter Achse spiegeln
+\newcommand{\aussen}{%
+  \foreach \x in {0, \W+\D}{%
+    \node at (\x+\W/2,31) {\brett};
+    \node[font=\fontsize{12}{12}\selectfont\bfseries] at (\x+\W/2,51.3) {Pentagame};
+    \node[font=\fontsize{12}{12}\selectfont\bfseries] at (\x+\W/2,10.6) {Orakel};}
+  \foreach \x in {\W, 2*\W+\D}{%
+    \node[rotate=90, font=\fontsize{11}{11}\selectfont\bfseries] at (\x+\D/2,\H/2) {Pentagame Orakel};}
+  \node[rotate=180, font=\fontsize{10}{10}\selectfont\bfseries, align=center] at (\W/2,\H+\D/2) {Pentagame\\[1mm]Orakel};
+  \node[font=\fontsize{8}{8}\selectfont, align=center] at (\W+\D+\W/2,-\D/2) {Das Buch der\\60 Wandlungen};
+  \fill[pattern=north east lines, pattern color=black!25] (0,0) -- (-\G,4) -- (-\G,\H-4) -- (0,\H) -- cycle;
+  \node[rotate=90, font=\scriptsize, text=black!60, fill=white, inner sep=1pt] at (-\G/2,\H/2) {kleben};}
+\newcommand{\falzlinien}{%
+  \begin{scope}[falz, line width=0.3pt, dash pattern=on 2mm off 1.2mm]
+    \foreach \x in {0,\W,\W+\D,2*\W+\D} \draw (\x,0) -- (\x,\H);
+    \draw (0,\H) -- (\W,\H);
+    \draw (1,\H+\D) -- (\W-1,\H+\D);
+    \draw (\W,\H) -- (\W+\D,\H) (2*\W+\D,\H) -- (2*\W+2*\D,\H);
+    \draw (\W,0) -- (\W+\D,0) (2*\W+\D,0) -- (2*\W+2*\D,0);
+    \draw (\W+\D,0) -- (2*\W+\D,0);
+    \draw (\W+\D+1,-\D) -- (2*\W+\D-1,-\D);
+  \end{scope}}
+\newcommand{\schnittlinie}{%
+  \draw[schnitt, line width=0.35pt, line join=round]
+    (0,0) -- (-\G,4) -- (-\G,\H-4) -- (0,\H)
+    -- (0,\H+\D) -- (1,\H+\D) -- (1,\H+\D+\T-4) arc[start angle=180,end angle=90,radius=4]
+    -- (\W-5,\H+\D+\T) arc[start angle=90,end angle=0,radius=4] -- (\W-1,\H+\D) -- (\W,\H+\D) -- (\W,\H)
+    -- (\W+2,\H+\F) -- (\W+\D-2,\H+\F) -- (\W+\D,\H)
+    -- ({\W+\D+\W/2-\R},\H) arc[start angle=180,end angle=360,radius=\R] -- (2*\W+\D,\H)
+    -- (2*\W+\D+2,\H+\F) -- (2*\W+2*\D-2,\H+\F) -- (2*\W+2*\D,\H)
+    -- (2*\W+2*\D,0)
+    -- (2*\W+2*\D-2,-\F) -- (2*\W+\D+2,-\F) -- (2*\W+\D,0)
+    -- (2*\W+\D,-\D) -- (2*\W+\D-1,-\D) -- (2*\W+\D-1,-\D-\T+4) arc[start angle=0,end angle=-90,radius=4]
+    -- (\W+\D+5,-\D-\T) arc[start angle=-90,end angle=-180,radius=4] -- (\W+\D+1,-\D) -- (\W+\D,-\D) -- (\W+\D,0)
+    -- (\W+\D-2,-\F) -- (\W+2,-\F) -- (\W,0)
+    -- cycle;}
+\newcommand{\klebeziel}{% Innenseite: Streifen an der rechten Seitenfläche, auf den die Lasche geklebt wird
+  \fill[pattern=north east lines, pattern color=black!25] (2*\W+2*\D-\G,1) rectangle (2*\W+2*\D,\H-1);
+  \node[rotate=90, font=\scriptsize, text=black!60, fill=white, inner sep=1pt] at (2*\W+2*\D-\G/2,\H/2) {Lasche hier ankleben};}
+\newcommand{\legende}{%
+  \begin{tikzpicture}[x=1mm,y=1mm]
+  \draw[schnitt, line width=0.35pt] (0,0) -- (8,0); \node[anchor=west] at (9,0) {schneiden};
+  \draw[falz, line width=0.3pt, dash pattern=on 2mm off 1.2mm] (30,0) -- (38,0); \node[anchor=west] at (39,0) {falzen};
+  \fill[pattern=north east lines, pattern color=black!25] (58,-1.5) rectangle (66,1.5); \node[anchor=west] at (67,0) {Klebefläche};
+  \end{tikzpicture}}
+\newcommand{\anleitung}[2]{%
+  \node[anchor=north west, text width=150mm, font=\footnotesize, align=left] at ($(current page.south west)+(30,82)$) {%
+  \textbf{Schachtel für die 60 Tripel-Karten}\quad Innenmaß etwa 43\,×\,64\,×\,26\,mm.\par\smallskip
+  #1
+  \begin{enumerate}[leftmargin=*, itemsep=1pt, start=#2]
+  \item Entlang der durchgezogenen Linie ausschneiden, auch die halbrunde Griffmulde an der Vorderseite.
+  \item Alle gestrichelten Linien mit Lineal und Falzbein (oder einem leeren Kugelschreiber) vorritzen und so falten, dass das Brett außen liegt.
+  \item Die Klebelasche mit Klebstoff bestreichen und innen an den freien Rand der rechten Seitenfläche kleben; trocknen lassen.
+  \item Boden schließen: die beiden unteren Staubklappen einklappen, den Boden darüber, die Einsteckklappe hineinschieben. Nach Belieben festkleben.
+  \item Karten einlegen, obere Staubklappen einklappen, Deckel schließen.
+  \end{enumerate}\smallskip\legende};}
+\newcommand{\machbrett}{\sbox{\brettbox}{\setlength{\textwidth}{113.85mm}\boardcoloured
+  \renewcommand{\mygreen}{Holz}\renewcommand{\myred}{Feuer}\renewcommand{\myyellow}{Erde}\renewcommand{\mywhite}{Metall}\renewcommand{\myblue}{Wasser}%
+  \setboolean{details}{true}\renewcommand{\stopshade}{white}\pentcolours[50]{green,red,yellow,white,blue}%
+  \begin{pentdiag}[stops=50, radius=0.18\textwidth, background=white]\end{pentdiag}}}
+
+\begin{document}\machbrett
+\null\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]\begin{scope}[shift={(current page.south west)}]\begin{scope}[netz]\aussen\end{scope}\node[font=\footnotesize, text=black!60, align=center] at (105,22) {Außenseite. Danach das Blatt wenden und Seite 2 \emph{oder} Seite 3 auf die Rückseite drucken.};\end{scope}\end{tikzpicture}
+\clearpage
+\null\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]\begin{scope}[shift={(current page.south west)}]\begin{scope}[netzgespiegelt]\falzlinien\schnittlinie\klebeziel\end{scope}\node[font=\footnotesize\bfseries, text=black!60] at (105,290) {Innenseite – Blatt um die \emph{lange} Kante gewendet};\anleitung{\begin{enumerate}[leftmargin=*, itemsep=1pt]\item Erst einen Probedruck auf Normalpapier machen und gegen das Licht halten: Das Brett muss genau zwischen den Falzlinien liegen.\item Seite 1 auf Karton drucken. Blatt umdrehen und Seite 2 auf die Rückseite drucken, in tatsächlicher Größe (100\,\%).\end{enumerate}}{3}\end{scope}\end{tikzpicture}
+\clearpage
+\null\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]\begin{scope}[shift={(current page.south west)}]\begin{scope}[netzkopf]\falzlinien\schnittlinie\klebeziel\end{scope}\node[font=\footnotesize\bfseries, text=black!60] at (105,290) {Innenseite – Blatt um die \emph{kurze} Kante gewendet};\anleitung{\begin{enumerate}[leftmargin=*, itemsep=1pt]\item Erst einen Probedruck auf Normalpapier machen und gegen das Licht halten: Das Brett muss genau zwischen den Falzlinien liegen.\item Seite 1 auf Karton drucken. Blatt umdrehen und Seite 3 auf die Rückseite drucken, in tatsächlicher Größe (100\,\%).\end{enumerate}}{3}\end{scope}\end{tikzpicture}
+\end{document}

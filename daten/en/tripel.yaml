@@ -1,4 +1,4 @@
-# The 60 triples – English draft (translated from daten/de/tripel.yaml).
+# The 60 triples – English draft, British spelling (translated from daten/de/tripel.yaml).
 # elemente and wendung define the diagram and must stay as in the German file.
 1:
   elemente: [Holz, Feuer, Erde]
@@ -43,7 +43,7 @@
   bild: Green wood does not burn. The forester lets it dry for a year; then it warms the whole winter.
   sinn: What is unfinished needs rest; that reins in impatience.
   urteil: Good firewood must be seasoned.
-  licht: Take your time before you give yourself away. Your enthusiasm presses outward, but it is not yet ripe. First return to what nourishes you, and let the impatience die down. What you give afterward will last longer.
+  licht: Take your time before you give yourself away. Your enthusiasm presses outward, but it is not yet ripe. First return to what nourishes you, and let the impatience die down. What you give afterwards will last longer.
   schatten: Whoever only ever waits comes too late when they are needed. Whoever gives themselves away too early gives smoke instead of warmth.
 6:
   elemente: [Holz, Wasser, Erde]
@@ -88,7 +88,7 @@
   bild: The skipper lies at anchor. When the tide turns, the boat swings round, and the anchor holds it in the new current.
   sinn: Departure tugs at principles; those give calm amid change.
   urteil: Whoever is firmly anchored can turn.
-  licht: Give your hold some slack. Whoever holds on too tightly tears loose when the situation turns. Whoever leaves room can turn toward the new direction and still stay where they belong.
+  licht: Give your hold some slack. Whoever holds on too tightly tears loose when the situation turns. Whoever leaves room can turn towards the new direction and still stay where they belong.
   schatten: Whoever makes fast nowhere drifts off with every current. Whoever leaves no slack tears loose at the first counter-current.
 11:
   elemente: [Holz, Metall, Erde]
@@ -130,7 +130,7 @@
   elemente: [Feuer, Erde, Holz]
   wendung: III
   titel: The Charcoal Kiln
-  bild: The charcoal burner covers the woodpile with earth so that it smolders and does not burn. Day and night she keeps watch until it turns to charcoal.
+  bild: The charcoal burner covers the woodpile with earth so that it smoulders and does not burn. Day and night she keeps watch until it turns to charcoal.
   sinn: Zeal calls for measure; that preserves strength.
   urteil: Gain through decrease.
   licht: Take something away so that the essential remains. Not every ember has to flare up; damped and patiently tended, it grows denser and stronger. What you hold back now will carry further later.
@@ -174,8 +174,8 @@
 20:
   elemente: [Feuer, Metall, Erde]
   wendung: VIII
-  titel: The Plowshare
-  bild: The farmer collects old horseshoes and takes them to the smith. He welds them into a plowshare, and the iron serves the field.
+  titel: The Ploughshare
+  bild: The farmer collects old horseshoes and takes them to the smith. He welds them into a ploughshare, and the iron serves the field.
   sinn: Zeal reshapes what is worn out; that returns to service.
   urteil: Some things are fit for better than they were meant for.
   licht: Give what is worn out a new task. What seems used up still carries value. Bring it where it will be reshaped, and it will serve better than before.
@@ -184,7 +184,7 @@
   elemente: [Feuer, Metall, Holz]
   wendung: IX
   titel: The Fellowship
-  bild: The wheelwright draws the glowing tire onto the wheel. As it cools, the iron shrinks tight.
+  bild: The wheelwright draws the glowing tyre onto the wheel. As it cools, the iron shrinks tight.
   sinn: Warmth joins the bond; that unites what differs.
   urteil: Holding together makes strong.
   licht: Fit in without giving yourself up. A community does not hold because everyone is the same, but because each carries their share in their place and a common bond surrounds them. So what differs becomes something that can endure a long road.
@@ -214,7 +214,7 @@
   bild: Lava flows hissing into the sea and hardens into stone. Against the surf the coast grows outward year by year.
   sinn: The eruption defies the depths; those wrestle with the new ground.
   urteil: Where there was nothing, much can come to be.
-  licht: Let the old burst if it must. You rise up, and what stands against you rises up as well. It gets loud, and nothing stays as it was. But from this upheaval something new can arise. Whoever is patient afterward reaps more richly than before.
+  licht: Let the old burst if it must. You rise up, and what stands against you rises up as well. It gets loud, and nothing stays as it was. But from this upheaval something new can arise. Whoever is patient afterwards reaps more richly than before.
   schatten: An upheaval without end buries everything beneath it, even one's own people. Whoever always holds back their passion hardens.
 25:
   elemente: [Erde, Metall, Wasser]
@@ -247,10 +247,10 @@
   elemente: [Erde, Feuer, Holz]
   wendung: IV
   titel: The Star
-  bild: In spring the sun warms the bed. The gardener delights in the young green reaching toward her.
+  bild: In spring the sun warms the bed. The gardener delights in the young green reaching towards her.
   sinn: Care feeds on joy; that lives on what is growing.
-  urteil: All life strives toward the light.
-  licht: 'Turn toward what warms you. Whoever traces their origin finds not only limits but also what they live from: warmth, affection, meaning. Orient yourself by it, even if the way leads through hard ground.'
+  urteil: All life strives towards the light.
+  licht: 'Turn towards what warms you. Whoever traces their origin finds not only limits but also what they live from: warmth, affection, meaning. Orient yourself by it, even if the way leads through hard ground.'
   schatten: Whoever strives only for the light loses the ground beneath their feet. Whoever stays in the dark withers.
 29:
   elemente: [Erde, Feuer, Metall]
@@ -320,7 +320,7 @@
   wendung: XII
   titel: The Makeshift
   bild: 'The mower blunts his scythe on root stocks. He has it forged straight and sets out with it: the field has brought forth a weapon.'
-  sinn: Labor meets what is tough; that defies every edge.
+  sinn: Labour meets what is tough; that defies every edge.
   urteil: Necessity is the mother of invention.
   licht: Rise up when carrying becomes a burden. For a long time you have carried and endured. Now the hardness that means to run over you meets resistance, and that resistance is tougher. From what you have always had, you make the tool of your uprising.
   schatten: Whoever turns every tool into a weapon is left with nothing to harvest with. Whoever never resists is mown down like grass.
@@ -338,9 +338,9 @@
   wendung: II
   titel: The Quenching
   bild: The cutler brings the blade to a glow and quenches it in water. Hissing, it turns hard.
-  sinn: Rigor brings composure; that tames impetuousness.
+  sinn: Rigour brings composure; that tames impetuousness.
   urteil: Cooling tempers.
-  licht: 'Practice until it sits. This is a time of strict practice: tension and rest alternate, every step demands precision. It is strenuous and leaves little room for dreams. But from it come principles you can lean on.'
+  licht: 'Practise until it sits. This is a time of strict practice: tension and rest alternate, every step demands precision. It is strenuous and leaves little room for dreams. But from it come principles you can lean on.'
   schatten: Whoever is too harsh with themselves grows brittle. Whoever never challenges themselves stays soft.
 39:
   elemente: [Metall, Wasser, Erde]
@@ -376,7 +376,7 @@
   bild: The woodcutter cuts the felling notch. So the spruce falls where it shatters nothing.
   sinn: Farewell seeks a firm stance; that steers the end.
   urteil: Even falling has to be learned.
-  licht: 'When something must end, decide how. A fall cannot always be prevented, but it can be steered: toward where it hurts no one. Whoever stands firm can shape a farewell as well.'
+  licht: 'When something must end, decide how. A fall cannot always be prevented, but it can be steered: towards where it hurts no one. Whoever stands firm can shape a farewell as well.'
   schatten: Whoever wants to prevent every fall is overrun by the inevitable. Whoever lets everything fall as it may does damage.
 43:
   elemente: [Metall, Holz, Feuer]
@@ -490,7 +490,7 @@
   elemente: [Wasser, Feuer, Erde]
   wendung: VII
   titel: The Fresh Start
-  bild: The rain puts out the burning field; the ash fertilizes the soil.
+  bild: The rain puts out the burning field; the ash fertilises the soil.
   sinn: Stillness ends the turmoil; that leaves a fertile foundation.
   urteil: Whoever has lost everything has the chance of a true fresh start.
   licht: Begin where it has burned. What is lost cannot be brought back; but the ground that remains is more fertile than it seems. Wait for the right moment, then sow.
@@ -510,8 +510,8 @@
   titel: The Gleam
   bild: The silver refiner drives the silver in the fire until the last cloudy skin tears open and it gleams pure. Then he quenches the embers, and it sets.
   sinn: Patience keeps zeal in measure; that refines what is true.
-  urteil: What has been recognized wants to be made fast.
-  licht: 'Stay with it until the truth becomes visible. For a long time a cloudy layer covers what really matters; patience and heat dissolve it. When it gleams, the moment is brief: hold on to what you have recognized.'
+  urteil: What has been recognised wants to be made fast.
+  licht: 'Stay with it until the truth becomes visible. For a long time a cloudy layer covers what really matters; patience and heat dissolve it. When it gleams, the moment is brief: hold on to what you have recognised.'
   schatten: Whoever breaks off the refining too early holds only cloudy things. Whoever misses the moment when it gleams pure must start over.
 58:
   elemente: [Wasser, Erde, Metall]

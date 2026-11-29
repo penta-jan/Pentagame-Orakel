@@ -19,6 +19,13 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Serif",Georgia,serif;overflow-x:clip}
 .band{padding:clamp(20px,4vw,48px) max(5vw,16px);max-width:1180px;margin:0 auto}
 h1{font-size:clamp(28px,4vw,40px);line-height:1.05;margin:0 0 6px;text-wrap:balance;font-weight:700}
+.top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.top h1{flex:1}
+.lang{display:flex;gap:6px;flex:none}
+.lang button.b{min-width:52px;padding:8px 10px}
+.lang button.b[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.tempo-row{margin:14px 0 4px}
+.foot{color:var(--mute);font-size:13px;text-align:center;margin:32px 0 0}
 .lead{color:var(--mute);margin:0 0 20px;max-width:62ch}
 .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
 @media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}#out{order:-1}}
@@ -55,7 +62,6 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:0;f
 dt{color:var(--mute)}dd{margin:0}
 .txt{margin:0 0 12px;font-size:16px;hyphens:auto;text-wrap:pretty}.txt i{color:var(--mute)}
 .sub{color:var(--mute);font-size:15px;margin:-4px 0 14px}
-.buch{margin:18px 0 0;font-size:15px}.buch a{color:var(--ink);text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
 .synth{margin:18px 0 0;border:1px solid var(--line);border-radius:14px;padding:4px 16px 14px}
 .synth summary{font-weight:600;min-height:44px;display:flex;align-items:center;cursor:pointer}
 .sgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 20px}
@@ -97,99 +103,153 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
 </head>
 <body>
 <div class="band">
-  <h1>Pentagame-Orakel: Klang</h1>
-  <p class="lead">Wähle zwei oder drei Farben nacheinander. Jedes Element hat seinen Ton aus der chinesischen Fünftonleiter; Nähren und Bändigen steigen, Annehmen und Sich stellen fallen. Im Loop klingen die Töne auf den ersten drei Vierteln jedes Takts.</p>
+  <div class="top">
+    <h1 data-t="title">Pentagame-Orakel: Klang</h1>
+    <div class="lang" role="group" aria-label="Sprache / Language">
+      <button class="b sm" data-lang="de" lang="de" aria-pressed="true">DE</button>
+      <button class="b sm" data-lang="en" lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+  <p class="lead" data-t="lead"></p>
   <div class="grid">
     <div>
-      <svg class="board" id="board" viewBox="0 0 520 520" role="group" aria-label="Pentagame-Brett mit den fünf Elementen"></svg>
+      <svg class="board" id="board" viewBox="0 0 520 520" role="group" data-ia="boardA"></svg>
       <div class="ctrl">
-        <button class="b primary" id="again" disabled>Nochmal spielen</button>
-        <button class="b" id="draw">Aus dem Beutel ziehen</button>
-        <button class="b" id="clear" disabled>Neu wählen</button>
+        <button class="b primary" id="again" disabled data-t="again"></button>
+        <button class="b" id="draw" data-t="draw"></button>
+        <button class="b" id="clear" disabled data-t="clear"></button>
       </div>
       <div class="ctrl loop">
-        <button class="b" id="loop" disabled aria-pressed="false">Loop mit Beat starten</button>
-        <label class="t tempo">Tempo <input type="range" id="bpm" min="90" max="150" value="124" aria-label="Tempo in Schlägen pro Minute"> <span id="bpmv">124</span> BPM</label>
+        <button class="b" id="loop" disabled aria-pressed="false"></button>
+      </div>
+      <div class="opts">
+        <label class="t"><input type="checkbox" id="chord" checked> <span data-t="chord"></span></label>
+        <label class="t"><input type="checkbox" id="modes"> <span data-t="modes"></span></label>
+        <label class="t"><input type="checkbox" id="lv"> <span data-t="lv"></span></label>
+        <label class="t"><input type="checkbox" id="rhy"> <span data-t="rhy"></span></label>
       </div>
       <details class="synth" id="dronebox">
         <summary>Drone</summary>
-        <div class="ctrl" style="justify-content:flex-start;margin:0 0 8px"><button class="b sm" id="drone" aria-pressed="false" disabled>Drone an</button><span class="note" id="drone-n" style="margin:0;align-self:center"></span></div>
+        <div class="ctrl" style="justify-content:flex-start;margin:0 0 8px"><button class="b sm" id="drone" aria-pressed="false" disabled></button><span class="note" id="drone-n" style="margin:0;align-self:center"></span></div>
         <div class="sgrid">
-          <label class="sl">Lautstärke <output id="o-dlvl"></output><input type="range" id="d-lvl" min="0" max="1" step="0.01" value="0.5"></label>
-          <label class="sl">Lage <output id="o-doct"></output><input type="range" id="d-oct" min="-3" max="0" step="1" value="-2"></label>
+          <label class="sl"><span data-t="vol"></span> <output id="o-dlvl"></output><input type="range" id="d-lvl" min="0" max="1" step="0.01" value="0.5"></label>
+          <label class="sl"><span data-t="reg"></span> <output id="o-doct"></output><input type="range" id="d-oct" min="-3" max="0" step="1" value="-2"></label>
           <label class="sl">Filter <output id="o-dcut"></output><input type="range" id="d-cut" min="0" max="1" step="0.001" value="0.45"></label>
-          <label class="sl">Atmen <output id="o-dbr"></output><input type="range" id="d-br" min="0" max="1" step="0.01" value="0.4"></label>
-          <label class="sl">Schwebung <output id="o-ddet"></output><input type="range" id="d-det" min="0" max="30" step="0.5" value="7"></label>
-          <label class="sl chk"><input type="checkbox" id="d-q" checked> Quinte dazu</label>
+          <label class="sl"><span data-t="breath"></span> <output id="o-dbr"></output><input type="range" id="d-br" min="0" max="1" step="0.01" value="0.4"></label>
+          <label class="sl"><span data-t="detune"></span> <output id="o-ddet"></output><input type="range" id="d-det" min="0" max="30" step="0.5" value="7"></label>
+          <label class="sl chk"><input type="checkbox" id="d-q" checked> <span data-t="fifth"></span></label>
         </div>
       </details>
       <details class="synth" id="beatbox">
         <summary>Beat</summary>
-        <div class="presets" role="group" aria-label="Standardbeats">
+        <div class="presets" role="group" data-ia="presetsA">
           <button class="b sm" data-preset="house">House</button>
           <button class="b sm" data-preset="break">Breakbeat</button>
           <button class="b sm" data-preset="boombap">Hip-Hop</button>
-          <button class="b sm" data-preset="leer">Leeren</button>
+          <button class="b sm" data-preset="leer" data-t="empty"></button>
         </div>
         <div class="seqwrap"><div class="seqgrid" id="seqgrid"></div></div>
-        <p class="note">Tippe auf ein Feld, um einen Schlag zu setzen oder zu löschen; tippe auf den Namen einer Spur, um ihren Klang einzustellen. Die Elementtöne klingen auf den Schritten 1, 5 und 9, mit „Schrittgröße als Zeit“ im Abstand von drei Sechzehnteln je Kreisschritt und sechs je Sternschritt.</p>
+        <p class="note" data-t="beatNote"></p>
         <div class="trk" id="trk"></div>
       </details>
-      <div class="opts">
-        <label class="t"><input type="checkbox" id="chord" checked> Am Ende zusammen klingen lassen</label>
-        <label class="t"><input type="checkbox" id="modes"> 60 Tonarten (Tripel transponiert)</label>
-        <label class="t"><input type="checkbox" id="lv"> Yin/Yang-Stufen (律 lǜ / 呂 lǚ)</label>
-        <label class="t"><input type="checkbox" id="rhy"> Schrittgröße als Zeit</label>
+      <div class="ctrl tempo-row">
+        <label class="t tempo">Tempo <input type="range" id="bpm" min="90" max="150" value="124" data-ia="tempoA"> <span id="bpmv">124</span> BPM</label>
       </div>
       <details class="synth" id="synth">
-        <summary>Klang formen</summary>
-        <div class="okt" role="group" aria-label="Oktave">
-          <span class="rl2">Oktave</span>
-          <button class="b sm" id="okt-down" aria-label="Eine Oktave tiefer">− Oktave</button>
+        <summary data-t="shape"></summary>
+        <div class="okt" role="group" data-ia="octave">
+          <span class="rl2" data-t="octave"></span>
+          <button class="b sm" id="okt-down" data-ia="octDownA" data-t="octDown"></button>
           <output id="okt-v" aria-live="polite">0</output>
-          <button class="b sm" id="okt-up" aria-label="Eine Oktave höher">+ Oktave</button>
+          <button class="b sm" id="okt-up" data-ia="octUpA" data-t="octUp"></button>
         </div>
         <div class="sgrid">
-          <label class="sl wide">Klangfarbe
-            <select id="s-wave"><option value="glocke">Glocke</option><option value="sine">Sinus</option><option value="triangle">Dreieck</option><option value="sawtooth">Sägezahn</option><option value="square">Rechteck</option></select></label>
-          <label class="sl">Anschlag <output id="o-att"></output><input type="range" id="s-att" min="1" max="800" step="1" value="12"></label>
-          <label class="sl">Ausklang (Decay) <output id="o-dec"></output><input type="range" id="s-dec" min="0.1" max="6" step="0.05" value="1.9"></label>
+          <label class="sl wide"><span data-t="timbre"></span>
+            <select id="s-wave"><option value="glocke" data-t="bell"></option><option value="sine" data-t="sine"></option><option value="triangle" data-t="tri"></option><option value="sawtooth" data-t="saw"></option><option value="square" data-t="sq"></option></select></label>
+          <label class="sl"><span data-t="att"></span> <output id="o-att"></output><input type="range" id="s-att" min="1" max="800" step="1" value="12"></label>
+          <label class="sl"><span data-t="dec"></span> <output id="o-dec"></output><input type="range" id="s-dec" min="0.1" max="6" step="0.05" value="1.9"></label>
           <label class="sl">Echo <output id="o-echo"></output><input type="range" id="s-echo" min="0" max="0.8" step="0.01" value="0"></label>
-          <label class="sl">Echo-Zeit <output id="o-etime"></output><input type="range" id="s-etime" min="0.05" max="1" step="0.01" value="0.36"></label>
+          <label class="sl"><span data-t="etime"></span> <output id="o-etime"></output><input type="range" id="s-etime" min="0.05" max="1" step="0.01" value="0.36"></label>
         </div>
         <p class="sh">Filter</p>
         <div class="sgrid">
-          <label class="sl wide">Typ
-            <select id="s-ftyp"><option value="lowpass">Tiefpass</option><option value="highpass">Hochpass</option><option value="bandpass">Bandpass</option><option value="notch">Kerbfilter</option></select></label>
+          <label class="sl wide"><span data-t="type"></span>
+            <select id="s-ftyp"><option value="lowpass" data-t="lp"></option><option value="highpass" data-t="hp"></option><option value="bandpass" data-t="bp"></option><option value="notch" data-t="notch"></option></select></label>
           <label class="sl">Cutoff <output id="o-cut"></output><input type="range" id="s-cut" min="0" max="1" step="0.001" value="1"></label>
-          <label class="sl">Resonanz (Q) <output id="o-res"></output><input type="range" id="s-res" min="0.1" max="25" step="0.1" value="0.7"></label>
-          <label class="sl">Hüllkurve (Menge) <output id="o-fenv"></output><input type="range" id="s-fenv" min="-4" max="4" step="0.1" value="0"></label>
-          <label class="sl">Hüllkurve (Decay) <output id="o-fdec"></output><input type="range" id="s-fdec" min="0.02" max="3" step="0.01" value="0.3"></label>
-          <label class="sl">Key-Tracking <output id="o-fkey"></output><input type="range" id="s-fkey" min="0" max="1" step="0.05" value="0"></label>
+          <label class="sl"><span data-t="res"></span> <output id="o-res"></output><input type="range" id="s-res" min="0.1" max="25" step="0.1" value="0.7"></label>
+          <label class="sl"><span data-t="fenv"></span> <output id="o-fenv"></output><input type="range" id="s-fenv" min="-4" max="4" step="0.1" value="0"></label>
+          <label class="sl"><span data-t="fdec"></span> <output id="o-fdec"></output><input type="range" id="s-fdec" min="0.02" max="3" step="0.01" value="0.3"></label>
+          <label class="sl"><span data-t="fkey"></span> <output id="o-fkey"></output><input type="range" id="s-fkey" min="0" max="1" step="0.05" value="0"></label>
         </div>
         <p class="sh"><span class="lfodot" id="lfodot" aria-hidden="true"></span>LFO</p>
         <div class="sgrid">
-          <label class="sl wide">Ziel
-            <select id="s-lfot"><option value="aus">aus</option><option value="pitch">Tonhöhe (Vibrato)</option><option value="amp">Lautstärke (Tremolo)</option><option value="filter">Filter (Wah)</option></select></label>
-          <label class="sl">Form
-            <select id="s-lfow"><option value="sine">Sinus</option><option value="triangle">Dreieck</option><option value="square">Rechteck</option><option value="sawtooth">Sägezahn</option></select></label>
-          <label class="sl">Sync zum Tempo
-            <select id="s-lfos"><option value="frei">frei</option><option value="0.125">8 Takte</option><option value="0.25">4 Takte</option><option value="0.5">2 Takte</option><option value="1">1 Takt</option><option value="2">1/2</option><option value="4">1/4</option><option value="8">1/8</option><option value="16">1/16</option><option value="32">1/32</option><option value="64">1/64</option></select></label>
-          <label class="sl">Bereich
-            <select id="s-lfor"><option value="lang">langsam (0,01–1 Hz)</option><option value="mittel">mittel (0,1–20 Hz)</option><option value="audio">hörbar (20–2000 Hz)</option></select></label>
+          <label class="sl wide"><span data-t="target"></span>
+            <select id="s-lfot"><option value="aus" data-t="off"></option><option value="pitch" data-t="vib"></option><option value="amp" data-t="trem"></option><option value="filter" data-t="wah"></option></select></label>
+          <label class="sl"><span data-t="form"></span>
+            <select id="s-lfow"><option value="sine" data-t="sine"></option><option value="triangle" data-t="tri"></option><option value="square" data-t="sq"></option><option value="sawtooth" data-t="saw"></option></select></label>
+          <label class="sl"><span data-t="sync"></span>
+            <select id="s-lfos"><option value="frei" data-t="free"></option><option value="0.125" data-t="b8"></option><option value="0.25" data-t="b4"></option><option value="0.5" data-t="b2"></option><option value="1" data-t="b1"></option><option value="2">1/2</option><option value="4">1/4</option><option value="8">1/8</option><option value="16">1/16</option><option value="32">1/32</option><option value="64">1/64</option></select></label>
+          <label class="sl"><span data-t="range"></span>
+            <select id="s-lfor"><option value="lang" data-t="slow"></option><option value="mittel" data-t="mid"></option><option value="audio" data-t="aud"></option></select></label>
           <label class="sl">Rate <output id="o-rate"></output><input type="range" id="s-rate2" min="0" max="1" step="0.001" value="0.6"></label>
-          <label class="sl">Tiefe <output id="o-depth"></output><input type="range" id="s-depth" min="0" max="1" step="0.01" value="0.4"></label>
+          <label class="sl"><span data-t="depth"></span> <output id="o-depth"></output><input type="range" id="s-depth" min="0" max="1" step="0.01" value="0.4"></label>
         </div>
-        <div class="ctrl" style="margin-top:12px"><button class="b" id="s-reset">Grundklang</button></div>
+        <div class="ctrl" style="margin-top:12px"><button class="b" id="s-reset" data-t="reset"></button></div>
       </details>
-      <p class="note" style="text-align:center">Töne: Erde C (宮 gōng) · Metall D (商 shāng) · Holz E (角 jué) · Feuer G (徵 zhǐ) · Wasser A (羽 yǔ)</p>
+      <p class="note" style="text-align:center" id="tones"></p>
     </div>
     <div class="card" id="out" aria-live="polite"></div>
   </div>
+  <p class="foot" data-t="foot"></p>
 </div>
 <script>
 {
 const DATA=__DATA__;
+const L={
+de:{title:'Pentagame-Orakel: Klang',
+ lead:'Wähle zwei oder drei Farben nacheinander. Jedes Element hat seinen Ton aus der chinesischen Fünftonleiter; Nähren und Bändigen steigen, Annehmen und Sich stellen fallen. Im Loop klingen die Töne auf den ersten drei Vierteln jedes Takts.',
+ boardA:'Pentagame-Brett mit den fünf Elementen',again:'Nochmal spielen',draw:'Aus dem Beutel ziehen',clear:'Neu wählen',loopOn:'Loop mit Beat starten',loopOff:'Loop anhalten',tempoA:'Tempo in Schlägen pro Minute',
+ chord:'Am Ende zusammen klingen lassen',modes:'60 Tonarten (Tripel transponiert)',lv:'Yin/Yang-Stufen (律 lǜ / 呂 lǚ)',rhy:'Schrittgröße als Zeit',
+ vol:'Lautstärke',reg:'Lage',breath:'Atmen',detune:'Schwebung',fifth:'Quinte dazu',droneOn:'Drone an',droneOff:'Drone aus',asMel:'wie Melodie',okt:'Okt.',keynote:'Grundton',pickFirst:'Wähle zuerst ein Element.',
+ presetsA:'Standardbeats',empty:'Leeren',
+ beatNote:'Tippe auf ein Feld, um einen Schlag zu setzen oder zu löschen; tippe auf den Namen einer Spur, um ihren Klang einzustellen. Die Elementtöne klingen auf den Schritten 1, 5 und 9, mit „Schrittgröße als Zeit“ im Abstand von drei Sechzehnteln je Kreisschritt und sechs je Sternschritt.',
+ shape:'Klang formen',octave:'Oktave',octDown:'− Oktave',octUp:'+ Oktave',octDownA:'Eine Oktave tiefer',octUpA:'Eine Oktave höher',
+ timbre:'Klangfarbe',bell:'Glocke',sine:'Sinus',tri:'Dreieck',saw:'Sägezahn',sq:'Rechteck',att:'Anschlag',dec:'Ausklang (Decay)',etime:'Echo-Zeit',
+ type:'Typ',lp:'Tiefpass',hp:'Hochpass',bp:'Bandpass',notch:'Kerbfilter',res:'Resonanz (Q)',fenv:'Hüllkurve (Menge)',fdec:'Hüllkurve (Decay)',fkey:'Key-Tracking',open:'offen',
+ target:'Ziel',off:'aus',vib:'Tonhöhe (Vibrato)',trem:'Lautstärke (Tremolo)',wah:'Filter (Wah)',form:'Form',sync:'Sync zum Tempo',free:'frei',b8:'8 Takte',b4:'4 Takte',b2:'2 Takte',b1:'1 Takt',
+ range:'Bereich',slow:'langsam (0,01–1 Hz)',mid:'mittel (0,1–20 Hz)',aud:'hörbar (20–2000 Hz)',depth:'Tiefe',reset:'Grundklang',
+ tones:'Töne',foot:'By Jan Suchanek, alle Rechte vorbehalten',
+ none:'Noch keine Farbe gewählt. Tippe auf ein Element im Brett oder ziehe drei aus dem Beutel.',toneNote:'Die Tonhöhe ist relativ; gōng ist der Grundton.',
+ tone:'Ton',chosen:'gewählt als',element:'Element',pair:'Paar',triple:'Tripel',turn:'Wendung',sinn:'Der Sinn:',bild:'Das Bild:',licht:'Im Licht:',schatten:'Im Schatten:',
+ dirs:'Richtungen',fam:'Familie',mode:'Tonart',short:'kurz',long:'lang',up:'steigt ↗',down:'fällt ↘',more2:'Wähle eine zweite Farbe für ein Paar.',more3:'Wähle eine dritte Farbe für ein Tripel.',
+ fams:['Gleichschritt','Gegenschritt','Wechselschritt'],
+ modeOn:(p,n)=>`${p}-Modus auf ${n}`,semis:(w,k)=>`Wendung ${w} = ${k} Halbtöne über C`,yin:'Yin-Stufe 呂',yang:'Yang-Stufe 律',tri3:(w,y)=>`Wendung ${w}, ${y}-Dreieck`,
+ rows:{bd:'Bassdrum',sd:'Snare',cp:'Clap',hh:'Hi-Hat',oh:'Offene HH',bs:'Bass'},stepN:'Schritt',trkReset:n=>`${n} zurücksetzen`,
+ pitchEnv:'Pitch-Hüllkurve',envTime:'Hüllkurven-Zeit',tie:'Tie Pitch: auf Grundton des Spruchs stimmen',snap:'Rauschen (Snap)',colour:'Farbe',B:'H'},
+en:{title:'Pentagame Oracle: Sound',
+ lead:'Choose two or three colours one after another. Each element has its tone from the Chinese pentatonic scale; Nourishing and Restraining rise, Receiving and Confronting fall. In the loop the tones sound on the first three beats of each bar.',
+ boardA:'Pentagame board with the five elements',again:'Play again',draw:'Draw from the bag',clear:'Choose again',loopOn:'Start loop with beat',loopOff:'Stop loop',tempoA:'Tempo in beats per minute',
+ chord:'Let them sound together at the end',modes:'60 modes (triples transposed)',lv:'Yin/Yang pitches (律 lǜ / 呂 lǚ)',rhy:'Step size as time',
+ vol:'Volume',reg:'Register',breath:'Breathing',detune:'Detune',fifth:'Add the fifth',droneOn:'Drone on',droneOff:'Drone off',asMel:'as melody',okt:'oct.',keynote:'Keynote',pickFirst:'Choose an element first.',
+ presetsA:'Standard beats',empty:'Clear',
+ beatNote:'Tap a cell to set or remove a hit; tap the name of a track to adjust its sound. The element tones sound on steps 1, 5 and 9; with “Step size as time” they are three sixteenths apart per circle step and six per star step.',
+ shape:'Shape the sound',octave:'Octave',octDown:'− Octave',octUp:'+ Octave',octDownA:'One octave lower',octUpA:'One octave higher',
+ timbre:'Timbre',bell:'Bell',sine:'Sine',tri:'Triangle',saw:'Sawtooth',sq:'Square',att:'Attack',dec:'Decay',etime:'Echo time',
+ type:'Type',lp:'Low-pass',hp:'High-pass',bp:'Band-pass',notch:'Notch',res:'Resonance (Q)',fenv:'Envelope (amount)',fdec:'Envelope (decay)',fkey:'Key tracking',open:'open',
+ target:'Target',off:'off',vib:'Pitch (vibrato)',trem:'Volume (tremolo)',wah:'Filter (wah)',form:'Shape',sync:'Sync to tempo',free:'free',b8:'8 bars',b4:'4 bars',b2:'2 bars',b1:'1 bar',
+ range:'Range',slow:'slow (0.01–1 Hz)',mid:'medium (0.1–20 Hz)',aud:'audible (20–2000 Hz)',depth:'Depth',reset:'Default sound',
+ tones:'Tones',foot:'By Jan Suchanek, all rights reserved',
+ none:'No colour chosen yet. Tap an element on the board or draw three from the bag.',toneNote:'Pitch is relative; gōng is the keynote.',
+ tone:'tone',chosen:'chosen as',element:'Element',pair:'Pair',triple:'Triple',turn:'Turn',sinn:'The meaning:',bild:'The image:',licht:'In the light:',schatten:'In the shadow:',
+ dirs:'Directions',fam:'Family',mode:'Mode',short:'short',long:'long',up:'rises ↗',down:'falls ↘',more2:'Choose a second colour for a pair.',more3:'Choose a third colour for a triple.',
+ fams:['Same step','Counter-step','Changing step'],
+ modeOn:(p,n)=>`${p} mode on ${n}`,semis:(w,k)=>`turn ${w} = ${k} semitones above C`,yin:'Yin pitch 呂',yang:'Yang pitch 律',tri3:(w,y)=>`turn ${w}, ${y} triangle`,
+ rows:{bd:'Bass drum',sd:'Snare',cp:'Clap',hh:'Hi-hat',oh:'Open HH',bs:'Bass'},stepN:'step',trkReset:n=>`Reset ${n}`,
+ pitchEnv:'Pitch envelope',envTime:'Envelope time',tie:'Tie pitch: tune to the keynote of the reading',snap:'Noise (snap)',colour:'Colour',B:'B'}};
+let LANG='de';try{const q=localStorage.getItem('pento-lang');LANG=q==='en'||q==='de'?q:((navigator.language||'de').toLowerCase().startsWith('de')?'de':'en')}catch(e){}
+const tx=k=>L[LANG][k];
+const D=()=>DATA[LANG];
+const nm=e=>D().namen[e];
 const EL=['Holz','Feuer','Erde','Metall','Wasser'];
 const HZ={Holz:'木',Feuer:'火',Erde:'土',Metall:'金',Wasser:'水'};
 const PY={Holz:'mù',Feuer:'huǒ',Erde:'tǔ',Metall:'jīn',Wasser:'shuǐ'};
@@ -197,9 +257,10 @@ const TON={Holz:['角','jué'],Feuer:['徵','zhǐ'],Erde:['宮','gōng'],Metall:
 const PC={Erde:0,Metall:2,Holz:4,Feuer:7,Wasser:9};
 const COL={Holz:'var(--holz)',Feuer:'var(--feuer)',Erde:'var(--erde)',Metall:'var(--metall)',Wasser:'var(--wasser)'};
 const INK={Holz:'#fff',Feuer:'#fff',Erde:'#16171a',Metall:'#16171a',Wasser:'#fff'};
-const RICHT={1:['Nähren','+1',true,'生','shēng'],2:['Bändigen','+2',true,'克','kè'],3:['Sich stellen','−2',false,'侮','wǔ'],4:['Annehmen','−1',false,'泄','xiè']};
+const RICHT={1:[0,'+1',true,'生','shēng'],2:[0,'+2',true,'克','kè'],3:[0,'−2',false,'侮','wǔ'],4:[0,'−1',false,'泄','xiè']};
+const rname=st=>D().richt[st];
 const ROM=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
-const NN=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','H'];
+const NN0=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯'];const NN=new Proxy([],{get:(o,i)=>i==='11'?tx('B'):NN0[i]});
 const nn=m=>NN[m%12]+(Math.floor(m/12)-1);
 const step=(a,b)=>(EL.indexOf(b)-EL.indexOf(a)+5)%5;
 function melody(els){const m=[60+PC[els[0]]];for(let i=1;i<els.length;i++){const up=RICHT[step(els[i-1],els[i])][2];let x=m[i-1]+(up?1:-1);while(((x%12)+12)%12!==PC[els[i]])x+=up?1:-1;m.push(x)}return m}
@@ -217,7 +278,7 @@ function arrowLabel(a,b,st,curve,neg){const[x1,y1]=pos[a],[x2,y2]=pos[b];let mx=
  const off=curve?62:30;mx+=nx/nl*off;my+=ny/nl*off;const r=RICHT[st],col=neg?'var(--feuer)':'var(--ink)';
  return `<g class="alab" aria-hidden="true"><rect x="${mx-46}" y="${my-21}" width="92" height="42" rx="8" fill="var(--bg)" stroke="${col}" stroke-width="1.5"/>
  <text x="${mx}" y="${my-5}" text-anchor="middle" dominant-baseline="central" fill="${col}" style="font-size:15px;font-weight:600"><tspan style="font-family:'Noto Serif SC',serif">${r[3]}</tspan> ${r[4]}</text>
- <text x="${mx}" y="${my+11}" text-anchor="middle" dominant-baseline="central" fill="var(--mute)" style="font-size:12px">${r[0]}</text></g>`}
+ <text x="${mx}" y="${my+11}" text-anchor="middle" dominant-baseline="central" fill="var(--mute)" style="font-size:12px">${esc(rname(st))}</text></g>`}
 function draw(){
  let s=`<defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--feuer)"/></marker></defs>`;
  s+=`<circle cx="${C}" cy="${C}" r="${R}" fill="none" stroke="var(--line)" stroke-width="2"/>`;
@@ -226,28 +287,26 @@ function draw(){
   s+=`<path d="${arrowPath(sel[i-1],sel[i],curve)}" fill="none" stroke="${neg?'var(--feuer)':'var(--ink)'}" stroke-width="4" style="color:${neg?'var(--feuer)':'var(--ink)'}" marker-end="url(#${neg?'ahr':'ah'})"/>`;
   lab+=arrowLabel(sel[i-1],sel[i],st,curve,neg)}
  EL.forEach(e=>{const[x,y]=pos[e],k=sel.indexOf(e);const lx=x,ly=y+(y>C+20?62:-58);
-  s+=`<g class="node" tabindex="0" role="button" data-el="${e}" aria-label="${e}, Ton ${TON[e][1]}${k>=0?', gewählt als '+(k+1):''}">
+  s+=`<g class="node" tabindex="0" role="button" data-el="${e}" aria-label="${esc(nm(e))}, ${tx('tone')} ${TON[e][1]}${k>=0?', '+tx('chosen')+' '+(k+1):''}">
   <circle class="glow" id="g-${e}" cx="${x}" cy="${y}" r="52" fill="${COL[e]}"/>
   <circle class="ring" cx="${x}" cy="${y}" r="44" fill="none" stroke="transparent"/>
   <circle class="disc" cx="${x}" cy="${y}" r="36" fill="${COL[e]}"/>
   <text class="hz" x="${x}" y="${y}" fill="${INK[e]}">${HZ[e]}</text>
-  <text class="nm" x="${lx}" y="${ly}">${e} · ${PY[e]}</text>
+  <text class="nm" x="${lx}" y="${ly}">${esc(nm(e))} · ${PY[e]}</text>
   ${k>=0?`<circle cx="${x+28}" cy="${y-28}" r="13" fill="var(--ink)"/><text class="badge" x="${x+28}" y="${y-28}">${k+1}</text>`:''}</g>`});
  svg.innerHTML=s+lab;
  document.getElementById('again').disabled=!sel.length;document.getElementById('loop').disabled=sel.length<2&&!loopOn;document.getElementById('clear').disabled=!sel.length;
 }
-function chip(e,m){return `<span class="chip"><span class="dot" style="background:${COL[e]};color:${INK[e]}">${HZ[e]}</span>${esc(e)} <b>${nn(m)}</b></span>`}
-const rn=st=>`${RICHT[st][0]} (${RICHT[st][3]} ${RICHT[st][4]})`;
-const PDF='pentagame-orakel.pdf';
-function buch(seite,dest){return `<p class="buch"><a href="${PDF}#page=${seite}&amp;nameddest=${encodeURIComponent(dest)}" target="_blank" rel="noopener">Im Buch lesen, Seite ${seite-4} ↗</a></p>`}
+function chip(e,m){return `<span class="chip"><span class="dot" style="background:${COL[e]};color:${INK[e]}">${HZ[e]}</span>${esc(nm(e))} <b>${nn(m)}</b></span>`}
+const rn=st=>`${esc(rname(st))} (${RICHT[st][3]} ${RICHT[st][4]})`;
 const DD={lvl:.5,oct:-2,cut:.45,br:.4,det:7,q:1};const DIDS=['lvl','oct','cut','br','det'];
 try{const d=JSON.parse(localStorage.getItem('pento-drone')||'null');if(d)for(const k in DD)if(typeof d[k]==='number')DD[k]=d[k]}catch(e){}
 let drone=null,droneOn=false;
 const dCut=v=>Math.round(60*Math.pow(6000/60,v));
 function droneMidi(){return sel.length?current().mel[0]+12*DD.oct:null}
-function droneUI(){const f=(k,t)=>document.getElementById('o-'+k).textContent=t;f('dlvl',Math.round(DD.lvl*100)+' %');f('doct',DD.oct===0?'wie Melodie':DD.oct+' Okt.');f('dcut',dCut(DD.cut)+' Hz');f('dbr',Math.round(DD.br*100)+' %');f('ddet',DD.det+' ct');
- const b=document.getElementById('drone');b.disabled=!sel.length&&!droneOn;b.setAttribute('aria-pressed',droneOn);b.textContent=droneOn?'Drone aus':'Drone an';
- const m=droneMidi();document.getElementById('drone-n').textContent=sel.length?`Grundton: ${sel[0]} ${HZ[sel[0]]}, ${nn(m)}`:'Wähle zuerst ein Element.';
+function droneUI(){const f=(k,t)=>document.getElementById('o-'+k).textContent=t;f('dlvl',Math.round(DD.lvl*100)+' %');f('doct',DD.oct===0?tx('asMel'):DD.oct+' '+tx('okt'));f('dcut',dCut(DD.cut)+' Hz');f('dbr',Math.round(DD.br*100)+' %');f('ddet',DD.det+' ct');
+ const b=document.getElementById('drone');b.disabled=!sel.length&&!droneOn;b.setAttribute('aria-pressed',droneOn);b.textContent=droneOn?tx('droneOff'):tx('droneOn');
+ const m=droneMidi();document.getElementById('drone-n').textContent=sel.length?`${tx('keynote')}: ${nm(sel[0])} ${HZ[sel[0]]}, ${nn(m)}`:tx('pickFirst');
  try{localStorage.setItem('pento-drone',JSON.stringify(DD))}catch(e){}}
 function droneStart(){if(!ac()||drone)return;const t=ctx.currentTime,out=ctx.createGain(),flt=ctx.createBiquadFilter(),blfo=ctx.createOscillator(),bg=ctx.createGain();
  out.gain.setValueAtTime(0,t);out.gain.linearRampToValueAtTime(.16*DD.lvl,t+1.5);flt.type='lowpass';flt.Q.value=2;flt.frequency.value=dCut(DD.cut);
@@ -261,30 +320,38 @@ function droneSet(){if(!drone)return;const t=ctx.currentTime;drone.out.gain.setT
  drone.v[0].o.detune.setTargetAtTime(-DD.det,t,.1);drone.v[1].o.detune.setTargetAtTime(DD.det,t,.1);drone.v[3].o.detune.setTargetAtTime(DD.det/2,t,.1);drone.v[3].g.gain.setTargetAtTime(DD.q?.28:0,t,.1);droneTune(false)}
 function droneStop(){if(!drone)return;const d=drone,t=ctx.currentTime;drone=null;d.out.gain.cancelScheduledValues(t);d.out.gain.setValueAtTime(d.out.gain.value,t);d.out.gain.linearRampToValueAtTime(0,t+.8);setTimeout(()=>{d.v.forEach(x=>x.o.stop());d.out.disconnect()},1000)}
 function info(){
- if(!sel.length){out.innerHTML=`<p class="empty">Noch keine Farbe gewählt. Tippe auf ein Element im Brett oder ziehe drei aus dem Beutel.</p><p class="note">Die Töne: Erde C (gōng), Metall D (shāng), Holz E (jué), Feuer G (zhǐ), Wasser A (yǔ). Die Tonhöhe ist relativ; gōng ist der Grundton.</p>`;if(typeof droneUI==='function'){if(droneOn){droneOn=false;droneStop()}droneUI()}return}
+ if(!sel.length){out.innerHTML=`<p class="empty">${tx('none')}</p><p class="note">${tx('tones')}: ${tonList(', ')}. ${tx('toneNote')}</p>`;if(typeof droneUI==='function'){if(droneOn){droneOn=false;droneStop()}droneUI()}return}
  const {mel,label}=current();let h='';
- if(sel.length===1){const e=sel[0];h=`<p class="num">Element ${HZ[e]} ${PY[e]}</p><p class="title">${esc(e)}</p><p class="urteil">Ton ${TON[e][0]} ${TON[e][1]}</p>`+buch(DATA.elemente[e],'element:'+e)}
- else if(sel.length===2){const p=DATA.paare[sel[0]+'-'+sel[1]],r=RICHT[step(sel[0],sel[1])];
-  h=`<p class="num">Paar · ${esc(r[0])} (${r[3]} ${r[4]}, ${r[1]})</p><p class="title">${esc(p.titel)}</p>`;
-  h+=`<p class="txt"><i>Der Sinn:</i> ${esc(p.sinn)}</p><p class="urteil">${esc(p.urteil)}</p><p class="txt"><i>Im Licht:</i> ${esc(p.licht)}</p><p class="txt"><i>Im Schatten:</i> ${esc(p.schatten)}</p>`+buch(p.seite,'paar:'+sel[0]+'-'+sel[1])}
- else{const t=DATA.tripel.find(t=>t.el.join()==sel.join());const p1=DATA.paare[sel[0]+'-'+sel[1]],p2=DATA.paare[sel[1]+'-'+sel[2]];
-  h=`<p class="num">Tripel ${t.n} · Wendung ${esc(t.wr)} ${esc(t.wn)}</p><p class="title">${esc(t.titel)}</p><p class="sub">${esc(p1.titel)} &amp; ${esc(p2.titel)}</p>`;
-  h+=`<p class="txt"><i>Das Bild:</i> ${esc(t.bild)}</p><p class="txt"><i>Der Sinn:</i> ${esc(t.sinn)}</p><p class="urteil">${esc(t.urteil)}</p><p class="txt"><i>Im Licht:</i> ${esc(t.licht)}</p><p class="txt"><i>Im Schatten:</i> ${esc(t.schatten)}</p>`;
-  h+=`<dl><dt>Richtungen</dt><dd>${rn(step(sel[0],sel[1]))}, ${rn(step(sel[1],sel[2]))}</dd><dt>Familie</dt><dd>${familie()}${document.getElementById('rhy').checked?' · '+[gr(step(sel[0],sel[1])),gr(step(sel[1],sel[2]))].map(g=>g===1?'kurz':'lang').join(' – '):''}</dd>${label?`<dt>Tonart</dt><dd>${label}</dd>`:''}</dl>`+buch(t.seite,'spruch:'+t.n)}
- h+=`<div class="seq" style="margin-top:16px">${sel.map((e,i)=>(i?`<span class="arrow">${RICHT[step(sel[i-1],e)][2]?'steigt ↗':'fällt ↘'}</span>`:'')+chip(e,mel[i])).join('')}</div>`;
- if(sel.length<3)h+=`<p class="note">${sel.length===1?'Wähle eine zweite Farbe für ein Paar.':'Wähle eine dritte Farbe für ein Tripel.'}</p>`;
+ if(sel.length===1){const e=sel[0];const tn=tx('tone');h=`<p class="num">${tx('element')} ${HZ[e]} ${PY[e]}</p><p class="title">${esc(nm(e))}</p><p class="urteil">${tn[0].toUpperCase()+tn.slice(1)} ${TON[e][0]} ${TON[e][1]}</p>`}
+ else if(sel.length===2){const p=D().paare[sel[0]+'-'+sel[1]],r=RICHT[step(sel[0],sel[1])];
+  h=`<p class="num">${tx('pair')} · ${esc(rname(step(sel[0],sel[1])))} (${r[3]} ${r[4]}, ${r[1]})</p><p class="title">${esc(p.titel)}</p>`;
+  h+=`<p class="txt"><i>${tx('sinn')}</i> ${esc(p.sinn)}</p><p class="urteil">${esc(p.urteil)}</p><p class="txt"><i>${tx('licht')}</i> ${esc(p.licht)}</p><p class="txt"><i>${tx('schatten')}</i> ${esc(p.schatten)}</p>`}
+ else{const t=D().tripel.find(t=>t.el.join()==sel.join());const p1=D().paare[sel[0]+'-'+sel[1]],p2=D().paare[sel[1]+'-'+sel[2]];
+  h=`<p class="num">${tx('triple')} ${t.n} · ${tx('turn')} ${esc(t.wr)} ${esc(t.wn)}</p><p class="title">${esc(t.titel)}</p><p class="sub">${esc(p1.titel)} &amp; ${esc(p2.titel)}</p>`;
+  h+=`<p class="txt"><i>${tx('bild')}</i> ${esc(t.bild)}</p><p class="txt"><i>${tx('sinn')}</i> ${esc(t.sinn)}</p><p class="urteil">${esc(t.urteil)}</p><p class="txt"><i>${tx('licht')}</i> ${esc(t.licht)}</p><p class="txt"><i>${tx('schatten')}</i> ${esc(t.schatten)}</p>`;
+  h+=`<dl><dt>${tx('dirs')}</dt><dd>${rn(step(sel[0],sel[1]))}, ${rn(step(sel[1],sel[2]))}</dd><dt>${tx('fam')}</dt><dd>${familie()}${document.getElementById('rhy').checked?' · '+[gr(step(sel[0],sel[1])),gr(step(sel[1],sel[2]))].map(g=>g===1?tx('short'):tx('long')).join(' – '):''}</dd>${label?`<dt>${tx('mode')}</dt><dd>${label}</dd>`:''}</dl>`}
+ h+=`<div class="seq" style="margin-top:16px">${sel.map((e,i)=>(i?`<span class="arrow">${RICHT[step(sel[i-1],e)][2]?tx('up'):tx('down')}</span>`:'')+chip(e,mel[i])).join('')}</div>`;
+ if(sel.length<3)h+=`<p class="note">${sel.length===1?tx('more2'):tx('more3')}</p>`;
  out.innerHTML=h;if(typeof droneUI==='function'){droneUI();if(droneOn){if(!sel.length){droneOn=false;droneStop();droneUI()}else droneTune(false)}}}
 let OKT=0;try{OKT=Math.max(-2,Math.min(2,+localStorage.getItem('pento-okt')||0))}catch(e){}
 const LV=['II','VI','VII','IX','XI','XII','I','III','IV','V','VIII','X'];
 const LUE=[['黃鍾','huángzhōng'],['大呂','dàlǚ'],['太簇','tàicù'],['夾鍾','jiāzhōng'],['姑洗','gūxiǎn'],['仲呂','zhònglǚ'],['蕤賓','ruíbīn'],['林鍾','línzhōng'],['夷則','yízé'],['南呂','nánlǚ'],['無射','wúyì'],['應鍾','yìngzhōng']];
 const gr=st=>st===1||st===4?1:2;
 function offs(){const o=[0];for(let i=1;i<sel.length;i++)o.push(o[i-1]+(document.getElementById('rhy').checked?gr(step(sel[i-1],sel[i])):1));return o}
-function familie(){if(sel.length<3)return '';const a=step(sel[0],sel[1]),b=step(sel[1],sel[2]),sa=a<=2,sb=b<=2;return a===b?'Gleichschritt':sa!==sb?'Gegenschritt':'Wechselschritt'}
+function tonList(sep){return ['Erde','Metall','Holz','Feuer','Wasser'].map(e=>`${nm(e)} ${NN[PC[e]]} (${TON[e][0]} ${TON[e][1]})`).join(sep)}
+function applyLang(){document.documentElement.lang=LANG;document.title=tx('title');
+ document.querySelectorAll('[data-t]').forEach(el=>{const v=tx(el.dataset.t);if(typeof v==='string')el.textContent=v});
+ document.querySelectorAll('[data-ia]').forEach(el=>el.setAttribute('aria-label',tx(el.dataset.ia)));
+ document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===LANG));
+ document.getElementById('loop').textContent=loopOn?tx('loopOff'):tx('loopOn');
+ document.getElementById('tones').textContent=tx('tones')+': '+tonList(' · ');
+ draw();info()}
+function familie(){if(sel.length<3)return '';const a=step(sel[0],sel[1]),b=step(sel[1],sel[2]),sa=a<=2,sb=b<=2;const f=tx('fams');return a===b?f[0]:sa!==sb?f[1]:f[2]}
 function current(){let mel=melody(sel).map(m=>m+12*OKT),label='';
- if(sel.length===3&&document.getElementById('modes').checked){const t=DATA.tripel.find(t=>t.el.join()==sel.join());const k=ROM.indexOf(t.wr);const shift=(60+12*OKT+k)-mel[0];mel=mel.map(m=>m+shift);
-  label=`${TON[sel[0]][1]}-Modus auf ${NN[(60+k)%12]} (Wendung ${t.wr} = ${k} Halbtöne über C)`;
+ if(sel.length===3&&document.getElementById('modes').checked){const t=D().tripel.find(t=>t.el.join()==sel.join());const k=ROM.indexOf(t.wr);const shift=(60+12*OKT+k)-mel[0];mel=mel.map(m=>m+shift);
+  label=`${tx('modeOn')(TON[sel[0]][1],NN[(60+k)%12])} (${tx('semis')(t.wr,k)})`;
   if(document.getElementById('lv').checked){const j=LV.indexOf(t.wr);const st=j<6?2*j:2*(j-6)+1;mel=mel.map(m=>m-k+st);const l=LUE[st];
-   label=`${TON[sel[0]][1]}-Modus auf ${NN[st]}: ${l[0]} ${l[1]}, ${st%2?'Yin-Stufe 呂':'Yang-Stufe 律'} (Wendung ${t.wr}, ${j<6?'Yang':'Yin'}-Dreieck)`}}
+   label=`${tx('modeOn')(TON[sel[0]][1],NN[st])}: ${l[0]} ${l[1]}, ${st%2?tx('yin'):tx('yang')} (${tx('tri3')(t.wr,j<6?'Yang':'Yin')})`}}
  return {mel,label}}
 function hz(m){return 440*2**((m-69)/12)}
 const SY={};const DEF={wave:'glocke',att:12,dec:1.9,cut:1,res:0.7,ftyp:'lowpass',fenv:0,fdec:0.3,fkey:0,echo:0,etime:0.36,lfot:'aus',lfow:'sine',lfos:'frei',lfor:'mittel',rate2:0.6,depth:0.4};
@@ -293,7 +360,7 @@ const LR={lang:[.01,1],mittel:[.1,20],audio:[20,2000]};
 function lfoHz(){const sy=SY.lfos;if(sy==='frei'){const[a,b]=LR[SY.lfor];return a*Math.pow(b/a,SY.rate2)}const bpm=+document.getElementById('bpm').value;return bpm/60*(+sy)/4}
 function readSynth(){IDS.forEach(k=>{const el=document.getElementById('s-'+k);SY[k]=el.type==='range'?+el.value:el.value});
  const f=(k,t)=>{const o=document.getElementById('o-'+k);if(o)o.textContent=t};
- f('att',SY.att+' ms');f('dec',SY.dec.toFixed(2)+' s');f('cut',(SY.cut>=.999&&SY.ftyp==='lowpass')?'offen':cutHz(SY.cut)+' Hz');f('res',SY.res.toFixed(1));f('fenv',(SY.fenv>0?'+':'')+SY.fenv.toFixed(1)+' Okt.');f('fdec',Math.round(SY.fdec*1000)+' ms');f('fkey',Math.round(SY.fkey*100)+' %');f('echo',Math.round(SY.echo*100)+' %');f('etime',Math.round(SY.etime*1000)+' ms');
+ f('att',SY.att+' ms');f('dec',SY.dec.toFixed(2)+' s');f('cut',(SY.cut>=.999&&SY.ftyp==='lowpass')?tx('open'):cutHz(SY.cut)+' Hz');f('res',SY.res.toFixed(1));f('fenv',(SY.fenv>0?'+':'')+SY.fenv.toFixed(1)+' '+tx('okt'));f('fdec',Math.round(SY.fdec*1000)+' ms');f('fkey',Math.round(SY.fkey*100)+' %');f('echo',Math.round(SY.echo*100)+' %');f('etime',Math.round(SY.etime*1000)+' ms');
  {const h=lfoHz();f('rate',h>=100?Math.round(h)+' Hz':h>=1?h.toFixed(2)+' Hz':h.toFixed(3)+' Hz · '+(1/h).toFixed(1)+' s')}f('depth',Math.round(SY.depth*100)+' %');document.getElementById('s-rate2').disabled=document.getElementById('s-lfor').disabled=SY.lfos!=='frei';
  try{localStorage.setItem('pento-synth',JSON.stringify(SY))}catch(e){}}
 function applySynth(){readSynth();if(!ctx)return;const t=ctx.currentTime,d=SY.depth,on=SY.lfot;
@@ -323,18 +390,19 @@ const DRDEF={bd:{lvl:1,att:0,dec:.35,pitch:45,sweep:1.74,stime:.12,tie:0},sd:{lv
 let DR=JSON.parse(JSON.stringify(DRDEF)),TRK='bd';
 try{const d=JSON.parse(localStorage.getItem('pento-drums')||'null');if(d)for(const k in DRDEF)for(const q in DRDEF[k])if(d[k]&&typeof d[k][q]==='number')DR[k][q]=d[k][q]}catch(e){}
 const DRUI={
- bd:[['lvl','Lautstärke',0,1.5,.01,v=>Math.round(v*100)+' %'],['att','Attack',0,60,1,v=>v+' ms'],['dec','Decay',.05,1.5,.01,v=>Math.round(v*1000)+' ms'],['pitch','Pitch',25,120,1,v=>v+' Hz'],['sweep','Pitch-Hüllkurve',0,4,.05,v=>v.toFixed(2)+' Okt.'],['stime','Hüllkurven-Zeit',.01,.5,.005,v=>Math.round(v*1000)+' ms'],['tie','Tie Pitch: auf Grundton des Spruchs stimmen','chk']],
- sd:[['lvl','Lautstärke',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.04,.8,.01,v=>Math.round(v*1000)+' ms'],['pitch','Pitch',100,450,1,v=>v+' Hz'],['snap','Rauschen (Snap)',0,2,.01,v=>Math.round(v*100)+' %']],
- cp:[['lvl','Lautstärke',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.04,.8,.01,v=>Math.round(v*1000)+' ms'],['pitch','Farbe',500,5000,10,v=>v+' Hz']],
- hh:[['lvl','Lautstärke',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.01,.25,.005,v=>Math.round(v*1000)+' ms'],['pitch','Farbe',2500,14000,50,v=>v+' Hz']],
- oh:[['lvl','Lautstärke',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.05,1.2,.01,v=>Math.round(v*1000)+' ms'],['pitch','Farbe',2500,14000,50,v=>v+' Hz']],
- bs:[['lvl','Lautstärke',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.05,1.2,.01,v=>Math.round(v*1000)+' ms'],['cut','Filter',150,5000,10,v=>v+' Hz']]};
-function buildTrk(){const n=ROWS.find(r=>r[0]===TRK)[1];let h=`<h3>${n}</h3><div class="sgrid">`;
- DRUI[TRK].forEach(([q,lab,a,b,st,fm])=>{if(a==='chk')h+=`<label class="sl chk wide"><input type="checkbox" data-q="${q}" ${DR[TRK][q]?'checked':''}> ${lab}</label>`;
-  else h+=`<label class="sl">${lab} <output data-o="${q}">${fm(DR[TRK][q])}</output><input type="range" data-q="${q}" min="${a}" max="${b}" step="${st}" value="${DR[TRK][q]}"></label>`});
- h+=`</div><div class="ctrl" style="margin-top:8px"><button class="b sm" id="trk-reset">${n} zurücksetzen</button></div>`;
+ bd:[['lvl','vol',0,1.5,.01,v=>Math.round(v*100)+' %'],['att','Attack',0,60,1,v=>v+' ms'],['dec','Decay',.05,1.5,.01,v=>Math.round(v*1000)+' ms'],['pitch','Pitch',25,120,1,v=>v+' Hz'],['sweep','pitchEnv',0,4,.05,v=>v.toFixed(2)+' '+tx('okt')],['stime','envTime',.01,.5,.005,v=>Math.round(v*1000)+' ms'],['tie','tie','chk']],
+ sd:[['lvl','vol',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.04,.8,.01,v=>Math.round(v*1000)+' ms'],['pitch','Pitch',100,450,1,v=>v+' Hz'],['snap','snap',0,2,.01,v=>Math.round(v*100)+' %']],
+ cp:[['lvl','vol',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.04,.8,.01,v=>Math.round(v*1000)+' ms'],['pitch','colour',500,5000,10,v=>v+' Hz']],
+ hh:[['lvl','vol',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.01,.25,.005,v=>Math.round(v*1000)+' ms'],['pitch','colour',2500,14000,50,v=>v+' Hz']],
+ oh:[['lvl','vol',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.05,1.2,.01,v=>Math.round(v*1000)+' ms'],['pitch','colour',2500,14000,50,v=>v+' Hz']],
+ bs:[['lvl','vol',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.05,1.2,.01,v=>Math.round(v*1000)+' ms'],['cut','Filter',150,5000,10,v=>v+' Hz']]};
+const lab=k=>L[LANG][k]||k;
+function buildTrk(){const n=tx('rows')[TRK];let h=`<h3>${n}</h3><div class="sgrid">`;
+ DRUI[TRK].forEach(([q,lb,a,b,st,fm])=>{if(a==='chk')h+=`<label class="sl chk wide"><input type="checkbox" data-q="${q}" ${DR[TRK][q]?'checked':''}> ${lab(lb)}</label>`;
+  else h+=`<label class="sl">${lab(lb)} <output data-o="${q}">${fm(DR[TRK][q])}</output><input type="range" data-q="${q}" min="${a}" max="${b}" step="${st}" value="${DR[TRK][q]}"></label>`});
+ h+=`</div><div class="ctrl" style="margin-top:8px"><button class="b sm" id="trk-reset">${tx('trkReset')(n)}</button></div>`;
  const el=document.getElementById('trk');el.innerHTML=h;tieUI()}
-function tieUI(){if(TRK!=='bd')return;const r=document.querySelector('#trk input[data-q=pitch]');if(r){r.disabled=!!DR.bd.tie;const o=document.querySelector('#trk output[data-o=pitch]');o.textContent=DR.bd.tie?'Grundton':DR.bd.pitch+' Hz'}}
+function tieUI(){if(TRK!=='bd')return;const r=document.querySelector('#trk input[data-q=pitch]');if(r){r.disabled=!!DR.bd.tie;const o=document.querySelector('#trk output[data-o=pitch]');o.textContent=DR.bd.tie?tx('keynote'):DR.bd.pitch+' Hz'}}
 const saveDr=()=>{try{localStorage.setItem('pento-drums',JSON.stringify(DR))}catch(e){}};
 function kickHz(){if(DR.bd.tie&&sel.length){let f=hz(current().mel[0]);while(f>80)f/=2;while(f<40)f*=2;return f}return DR.bd.pitch}
 function kick(t){const P=DR.bd,o=ctx.createOscillator(),g=ctx.createGain(),f1=kickHz(),f0=f1*Math.pow(2,P.sweep),a=P.att/1000,pk=.9*P.lvl;
@@ -347,7 +415,7 @@ function hat(t,P,pk){nz(t,'highpass',P.pitch,pk*P.lvl,P.dec,hatBus)}
 function snare(t){const P=DR.sd,o=ctx.createOscillator();o.type='triangle';o.frequency.setValueAtTime(P.pitch,t);o.frequency.exponentialRampToValueAtTime(P.pitch*.68,t+.08);env(o,t,.35*P.lvl,P.dec*.67);o.start(t);o.stop(t+P.dec+.05);if(P.snap)nz(t,'highpass',P.pitch*8.2,.32*P.lvl*P.snap,P.dec)}
 function clap(t){const P=DR.cp;[0,.012,.024].forEach(d=>nz(t+d,'bandpass',P.pitch,.28*P.lvl,P.dec))}
 function bass(m,t){const o=ctx.createOscillator();o.type='sawtooth';o.frequency.value=hz(m);const f=ctx.createBiquadFilter();f.type='lowpass';const P=DR.bs;f.frequency.setValueAtTime(P.cut,t);f.frequency.exponentialRampToValueAtTime(Math.max(60,P.cut*.22),t+P.dec*.8);o.connect(f);env(f,t,.22*P.lvl,P.dec);o.start(t);o.stop(t+P.dec+.03)}
-const ROWS=[['bd','Bassdrum'],['sd','Snare'],['cp','Clap'],['hh','Hi-Hat'],['oh','Offene HH'],['bs','Bass']];
+const ROWS=['bd','sd','cp','hh','oh','bs'].map(k=>[k]);
 const st=a=>{const r=Array(16).fill(0);a.forEach(i=>r[i]=1);return r};
 const PRESETS={
  house:{bd:st([0,4,8,12]),sd:st([]),cp:st([4,12]),hh:st([0,1,3,4,5,7,8,9,11,12,13,15]),oh:st([2,6,10,14]),bs:st([2,6,10,14])},
@@ -358,7 +426,7 @@ let PAT=JSON.parse(JSON.stringify(PRESETS.house));
 try{const sp=JSON.parse(localStorage.getItem('pento-beat')||'null');if(sp&&ROWS.every(([k])=>Array.isArray(sp[k])&&sp[k].length===16))PAT=sp}catch(e){}
 const savePat=()=>{try{localStorage.setItem('pento-beat',JSON.stringify(PAT))}catch(e){}};
 function buildSeq(){const g=document.getElementById('seqgrid');let h='<span></span>';for(let i=0;i<16;i++)h+=`<span class="num2${i%4===0&&i?' gap':''}">${i%4===0?i+1:''}</span>`;
- ROWS.forEach(([k,n])=>{h+=`<button class="rl" data-trk="${k}" aria-pressed="${k===TRK}">${n}</button>`;for(let i=0;i<16;i++)h+=`<button class="sp${Math.floor(i/4)%2?' q':''}${i%4===0&&i?' gap':''}" data-r="${k}" data-i="${i}" aria-pressed="${!!PAT[k][i]}" aria-label="${n}, Schritt ${i+1}"></button>`});g.innerHTML=h}
+ ROWS.forEach(([k])=>{const n=tx('rows')[k];h+=`<button class="rl" data-trk="${k}" aria-pressed="${k===TRK}">${n}</button>`;for(let i=0;i<16;i++)h+=`<button class="sp${Math.floor(i/4)%2?' q':''}${i%4===0&&i?' gap':''}" data-r="${k}" data-i="${i}" aria-pressed="${!!PAT[k][i]}" aria-label="${n}, ${tx('stepN')} ${i+1}"></button>`});g.innerHTML=h}
 function syncSeq(){document.querySelectorAll('#seqgrid .sp').forEach(b=>b.setAttribute('aria-pressed',!!PAT[b.dataset.r][+b.dataset.i]))}
 function showStep(i){document.querySelectorAll('#seqgrid .sp.now').forEach(b=>b.classList.remove('now'));if(i>=0)document.querySelectorAll(`#seqgrid .sp[data-i="${i}"]`).forEach(b=>b.classList.add('now'))}
 function beat(i,t){if(PAT.bd[i])kick(t);if(PAT.sd[i])snare(t);if(PAT.cp[i])clap(t);
@@ -367,7 +435,7 @@ function beat(i,t){if(PAT.bd[i])kick(t);if(PAT.sd[i])snare(t);if(PAT.cp[i])clap(
  const mel=current().mel;if(mel.length>0&&PAT.bs[i])bass(mel[0]-24,t);
  const u=document.getElementById('rhy').checked?3:4,j=offs().findIndex(x=>x*u===i);if(j>=0&&j<mel.length){tone(mel[j],t,.6,.26);flash(sel[j],Math.max(0,t-ctx.currentTime))}}
 function sched(){const s16=60/+document.getElementById('bpm').value/4;while(nextT<ctx.currentTime+.12){beat(stepI,nextT);nextT+=s16;stepI=(stepI+1)%16}}
-function setLoop(on){loopOn=on;if(!on)showStep(-1);const b=document.getElementById('loop');b.setAttribute('aria-pressed',on);b.textContent=on?'Loop anhalten':'Loop mit Beat starten';
+function setLoop(on){loopOn=on;if(!on)showStep(-1);const b=document.getElementById('loop');b.setAttribute('aria-pressed',on);b.textContent=on?tx('loopOff'):tx('loopOn');
  clearInterval(loopTimer);if(on){if(!ac()){setLoop(false);return}timers.forEach(clearTimeout);timers=[];nextT=ctx.currentTime+.08;stepI=0;loopTimer=setInterval(sched,25);sched()}}
 function play(){if(!sel.length||loopOn)return;if(!ac())return
  timers.forEach(clearTimeout);timers=[];const {mel}=current();const t0=ctx.currentTime+.06,rh=document.getElementById('rhy').checked,gap=rh?.42:.62,o=offs();
@@ -385,7 +453,7 @@ const lvUI=()=>{const m=document.getElementById('modes').checked,l=document.getE
 document.getElementById('modes').addEventListener('change',()=>{lvUI();info();if(sel.length===3)play()});
 document.getElementById('lv').addEventListener('change',()=>{info();if(sel.length===3)play()});
 document.getElementById('rhy').addEventListener('change',()=>{info();if(sel.length>1)play()});
-draw();info();
+applyLang();
 try{const st=JSON.parse(localStorage.getItem('pento-synth')||'null');if(st)IDS.forEach(k=>{if(k in st){const el=document.getElementById('s-'+k);el.value=st[k]}})}catch(e){}
 IDS.forEach(k=>{const el=document.getElementById('s-'+k);el.addEventListener('input',applySynth);el.addEventListener('change',applySynth)});
 document.getElementById('bpm').addEventListener('input',applySynth);
@@ -410,6 +478,7 @@ DIDS.forEach(k=>{const el=document.getElementById('d-'+k);el.value=DD[k];el.addE
 document.getElementById('d-q').checked=!!DD.q;document.getElementById('d-q').addEventListener('change',e=>{DD.q=e.target.checked?1:0;droneUI();droneSet()});
 document.getElementById('drone').addEventListener('click',()=>{droneOn=!droneOn;if(droneOn)droneStart();else droneStop();droneUI()});
 droneUI();
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{LANG=b.dataset.lang;try{localStorage.setItem('pento-lang',LANG)}catch(e){}applyLang();setLoop(loopOn);droneUI();readSynth();buildSeq();buildTrk();setOkt(0)}));
 }
 </script>
 <script>if('serviceWorker' in navigator && location.protocol.startsWith('http')){navigator.serviceWorker.register('sw.js').catch(()=>{})}</script>

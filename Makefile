@@ -2,7 +2,7 @@
 #   make            Buch, Karten, Schachtel, Klang-App (Deutsch)
 #   make buch       nur main.pdf
 #   make en         englische Fassung main-en.pdf
-#   make klang      Klang-App neu (braucht main.pdf)
+#   make klang      Klang-App neu (de + en)
 #   make pruefen    vergleicht die Sprachfassungen der Daten (fehlende Übersetzungen)
 # Voraussetzungen: xelatex (TeX Live), Python 3 mit pyyaml und pypdf (pip install pyyaml pypdf)
 
@@ -43,7 +43,7 @@ schachtel/%.pdf: tools/%.koerper.tex tools/schachtel.py tex/praeambel.tex $(EINT
 	cd schachtel && $(TEXIN) $(XELATEX) $*.tex >/dev/null && $(TEXIN) $(XELATEX) $*.tex >/dev/null
 
 klang: klang/index.html
-klang/index.html: main.pdf klang/vorlage.html tools/klang.py $(DATEN)
+klang/index.html: klang/vorlage.html tools/klang.py $(DATEN)
 	python3 tools/klang.py
 
 pruefen:

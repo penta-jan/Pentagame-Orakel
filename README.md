@@ -77,7 +77,8 @@ So entsteht eine weitere Sprache:
 
 ## Klang-App
 
-- Lokal: `klang/index.html` im Browser öffnen. Sie läuft offline, der Buch-Link öffnet `klang/pentagame-orakel.pdf`.
+- Lokal: `klang/index.html` im Browser öffnen. Sie läuft offline, auf Deutsch und Englisch (Schalter oben rechts).
+- `make klang` (oder `python3 tools/klang.py`) baut sie aus `daten/de` und `daten/en` neu.
 - Als App: Der Workflow `.github/workflows/klang-pages.yml` veröffentlicht `klang/` bei jedem Push über GitHub Pages.
   Einmalig unter *Settings → Pages → Source* „GitHub Actions“ wählen.
   Danach die Pages-Adresse auf dem Handy öffnen und „Zum Startbildschirm“ wählen. Die App läuft dann auch offline.

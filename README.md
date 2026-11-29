@@ -102,3 +102,7 @@ Die Erkennung prüft drei unabhängige Belege und nimmt die Karte ab zwei übere
 - welche Elemente im Schaubild farbig sind (das Dreieck),
 - die Reihenfolge der drei Elementkreise,
 - das Pfeilmuster (Vergleich mit `templates.npz`, gewonnen aus `cards.pdf`).
+
+## Rechte
+
+© 2026 Jan Suchanek. Alle Rechte vorbehalten, siehe `LICENSE`.

@@ -355,7 +355,7 @@ function droneTune(now){if(!drone)return;const m=droneMidi();if(m==null)return;c
  drone.v.forEach(x=>{if(now)x.o.frequency.setValueAtTime(f*x.ratio,t);else x.o.frequency.setTargetAtTime(f*x.ratio,t,.15)})}
 function droneSet(){if(!drone)return;const t=ctx.currentTime;drone.out.gain.setTargetAtTime(.16*DD.lvl,t,.1);drone.flt.frequency.setTargetAtTime(dCut(DD.cut),t,.1);drone.bg.gain.setTargetAtTime(DD.br*1800,t,.1);
  drone.v[0].o.detune.setTargetAtTime(-DD.det,t,.1);drone.v[1].o.detune.setTargetAtTime(DD.det,t,.1);drone.v[3].o.detune.setTargetAtTime(DD.det/2,t,.1);drone.v[3].g.gain.setTargetAtTime(DD.q?.28:0,t,.1);droneTune(false)}
-function droneStop(){if(!drone)return;const d=drone,t=ctx.currentTime;drone=null;d.out.gain.cancelScheduledValues(t);d.out.gain.setValueAtTime(d.out.gain.value,t);d.out.gain.linearRampToValueAtTime(0,t+.8);setTimeout(()=>{d.v.forEach(x=>x.o.stop());d.out.disconnect()},1000)}
+function droneStop(){wakeSet();if(!drone)return;const d=drone,t=ctx.currentTime;drone=null;d.out.gain.cancelScheduledValues(t);d.out.gain.setValueAtTime(d.out.gain.value,t);d.out.gain.linearRampToValueAtTime(0,t+.8);setTimeout(()=>{d.v.forEach(x=>x.o.stop());d.out.disconnect()},1000)}
 function info(){
  if(!sel.length){out.innerHTML=`<p class="empty">${tx('none')}</p><p class="note">${tx('tones')}: ${tonList(', ')}. ${tx('toneNote')}</p>`;if(typeof droneUI==='function'){if(droneOn){droneOn=false;droneStop()}droneUI()}return}
  const {mel,label}=current();let h='';
@@ -427,6 +427,8 @@ function tone(m,t0,dur,lvl=.32){const f=hz(m),g=ctx.createGain(),flt=ctx.createB
  const oscs=parts.map(([p,amp])=>{const os=ctx.createOscillator(),og=ctx.createGain();os.type=SY.wave==='glocke'?'sine':SY.wave;os.frequency.value=f*p;og.gain.value=amp/(p===1?1:p*.8);pS.connect(os.detune);os.connect(og);og.connect(g);os.start(t0);os.stop(t0+dur+.05);return os});
  oscs[0].onended=()=>{try{fS.disconnect(flt.detune);oscs.forEach(o=>pS.disconnect(o.detune))}catch(e){}}}
 function flash(e,delay){if(!e)return;timers.push(setTimeout(()=>{const g=document.getElementById('g-'+e);if(!g)return;g.classList.add('on');setTimeout(()=>g.classList.remove('on'),260)},delay*1000))}
+// iPhone: Ton auch bei Stummschalter, wie eine Musik-App
+try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
 function ac(){try{if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();master=ctx.createDynamicsCompressor();master.threshold.value=-14;master.ratio.value=4;
  // Limiter vor dem Ausgang: nichts darf über 0 dB, auch der Beat nicht
  const lim=ctx.createDynamicsCompressor();lim.threshold.value=-4;lim.knee.value=0;lim.ratio.value=20;lim.attack.value=.001;lim.release.value=.1;const outG=ctx.createGain();outG.gain.value=.85;master.connect(lim);lim.connect(outG);outG.connect(ctx.destination);
@@ -486,9 +488,19 @@ function beat(i,t){if(PAT.bd[i])kick(t);if(PAT.sd[i])snare(t);if(PAT.cp[i])clap(
  timers.push(setTimeout(()=>{if(loopOn)showStep(i)},Math.max(0,(t-ctx.currentTime)*1000)));
  const mel=current().mel;if(mel.length>0&&PAT.bs[i])bass(mel[0]-24,t);
  const u=document.getElementById('rhy').checked?3:4,j=offs().findIndex(x=>x*u===i);if(j>=0&&j<mel.length){tone(mel[j],t,.6,.26);flash(sel[j],Math.max(0,t-ctx.currentTime))}}
-function sched(){const s16=60/+document.getElementById('bpm').value/4;while(nextT<ctx.currentTime+.12){beat(stepI,nextT);nextT+=s16;stepI=(stepI+1)%16}}
+// Im Hintergrund drosseln Browser Timer auf etwa 1 s; dann weiter vorausplanen, damit der Loop nicht abreißt
+const ahead=()=>document.hidden?1.6:.12;
+function sched(){if(!ctx)return;const s16=60/+document.getElementById('bpm').value/4;
+ // nach Unterbrechung (Anruf, gesperrter Bildschirm) nicht alle verpassten Schläge auf einmal nachholen
+ if(nextT<ctx.currentTime-.05)nextT=ctx.currentTime+.05;
+ while(nextT<ctx.currentTime+ahead()){beat(stepI,nextT);nextT+=s16;stepI=(stepI+1)%16}
+ if(timers.length>400)timers=timers.slice(-200)}
+// Bildschirm wach halten, solange Loop oder Drone klingen
+let wake=null;
+async function wakeSet(){const on=(loopOn||droneOn)&&!document.hidden;try{if(on&&!wake&&navigator.wakeLock){wake=await navigator.wakeLock.request('screen');wake.addEventListener('release',()=>{wake=null})}else if(!on&&wake){const w=wake;wake=null;await w.release()}}catch(e){}}
+document.addEventListener('visibilitychange',()=>{if(loopOn||droneOn){if(ctx&&ctx.state!=='running')ctx.resume().catch(()=>{});if(loopOn)sched()}wakeSet()});
 function setLoop(on){loopOn=on;if(!on)showStep(-1);const b=document.getElementById('loop');b.setAttribute('aria-pressed',on);b.textContent=on?tx('loopOff'):tx('loopOn');
- clearInterval(loopTimer);if(on){if(!ac()){setLoop(false);return}timers.forEach(clearTimeout);timers=[];nextT=ctx.currentTime+.08;stepI=0;loopTimer=setInterval(sched,25);sched()}}
+ clearInterval(loopTimer);if(on){if(!ac()){setLoop(false);return}timers.forEach(clearTimeout);timers=[];nextT=ctx.currentTime+.08;stepI=0;loopTimer=setInterval(sched,25);sched()}wakeSet()}
 function play(){if(!sel.length||loopOn)return;if(!ac())return
  timers.forEach(clearTimeout);timers=[];const {mel}=current();const t0=ctx.currentTime+.06,rh=document.getElementById('rhy').checked,gap=rh?.42:.62,o=offs();
  mel.forEach((m,i)=>{tone(m,t0+o[i]*gap,1.9);flash(sel[i],.06+o[i]*gap)});
@@ -503,6 +515,12 @@ document.getElementById('clear').addEventListener('click',()=>{sel=[];setLoop(fa
 function drawN(n){const b=[...EL];sel=[];for(let i=0;i<n;i++)sel.push(b.splice(Math.floor(Math.random()*b.length),1)[0]);draw();info();play()}
 document.getElementById('draw').addEventListener('click',()=>drawN(3));
 document.getElementById('draw2').addEventListener('click',()=>drawN(2));
+// Optionen und Tempo bleiben im Browser gespeichert
+const OPTS=['chord','modes','lv','rhy'],bpmEl=document.getElementById('bpm');
+try{const o=JSON.parse(localStorage.getItem('pento-opts')||'null');if(o){OPTS.forEach(k=>{if(typeof o[k]==='boolean')document.getElementById(k).checked=o[k]});
+ if(o.bpm>=+bpmEl.min&&o.bpm<=+bpmEl.max){bpmEl.value=o.bpm;document.getElementById('bpmv').textContent=bpmEl.value}}}catch(e){}
+const saveOpts=()=>{const o={bpm:+bpmEl.value};OPTS.forEach(k=>o[k]=document.getElementById(k).checked);try{localStorage.setItem('pento-opts',JSON.stringify(o))}catch(e){}};
+OPTS.forEach(k=>document.getElementById(k).addEventListener('change',saveOpts));bpmEl.addEventListener('change',saveOpts);
 const lvUI=()=>{const m=document.getElementById('modes').checked,l=document.getElementById('lv');l.disabled=!m;l.closest('label').style.opacity=m?1:.45};lvUI();
 document.getElementById('modes').addEventListener('change',()=>{lvUI();info();if(sel.length===3)play()});
 document.getElementById('lv').addEventListener('change',()=>{info();if(sel.length===3)play()});
@@ -530,7 +548,7 @@ trkEl.addEventListener('change',ev=>{if(ev.target.type==='range'&&!loopOn&&ac())
 trkEl.addEventListener('click',ev=>{if(ev.target.id==='trk-reset'){DR[TRK]=JSON.parse(JSON.stringify(DRDEF[TRK]));saveDr();buildTrk()}});
 DIDS.forEach(k=>{const el=document.getElementById('d-'+k);el.value=DD[k];el.addEventListener('input',()=>{DD[k]=+el.value;droneUI();droneSet()})});
 document.getElementById('d-q').checked=!!DD.q;document.getElementById('d-q').addEventListener('change',e=>{DD.q=e.target.checked?1:0;droneUI();droneSet()});
-document.getElementById('drone').addEventListener('click',()=>{droneOn=!droneOn;if(droneOn)droneStart();else droneStop();droneUI()});
+document.getElementById('drone').addEventListener('click',()=>{droneOn=!droneOn;if(droneOn)droneStart();else droneStop();droneUI();wakeSet()});
 droneUI();
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{LANG=b.dataset.lang;try{localStorage.setItem('pento-lang',LANG)}catch(e){}applyLang();setLoop(loopOn);droneUI();readSynth();buildSeq();buildTrk();setOkt(0)}));
 }

@@ -87,6 +87,7 @@ def tripel(T, Wd):
             out.append('\\newpage')
         out.append('\\tripelbild{%s}' % t['bild'])
         out.append('\\tripelvorgang{%s}' % t['sinn'])
+        out.append('\\tripelgemuet{%s}' % t['gemuet'])
         out.append('\\spruch{%d}{%s}{%s}{%s}{%s %s}{%s}{%s}' % (n, a, b, c, t['wendung'], Wd[t['wendung']]['name'], t['titel'], t['urteil']))
         out.append('  {%s}' % t['licht'])
         out.append('  {%s}' % t['schatten'])
@@ -111,6 +112,7 @@ def paare(P, T, ui):
             if k:
                 out.append('\\newpage')
             out.append('\\paarvorgang{%s}' % p['sinn'])
+            out.append('\\paargemuet{%s}' % p['gemuet'])
             out.append('\\paar{%s}{%s}{%s}{%s}' % (a, b, p['titel'], p['urteil']))
             out.append('  {%s}' % p['licht'])
             out.append('  {%s}' % p['schatten'])
@@ -136,6 +138,7 @@ def wendungen(Wd, T, R, ui):
              '\\begin{orakelblock}',
              '\\musterkopf{%s}{%s}{%d}{%d}{%s}{%s}{%s}' % (w, d['name'], s1, s2, rn(s1), rn(s2), rn((s1 + s2) % 5)),
              '\\textbf{%s}\\par' % d['urteil'],
+             '\\gemuetzeile{%s}' % d['gemuet'],
              '\\smallskip',
              '\\lichtschatten{%s}' % d['licht'],
              '  {%s}' % d['schatten'],
@@ -181,6 +184,7 @@ def richtungen(R, ui):
              '\\diagbox{\\beziehungsbrett{%d}}\\par' % s,
              '\\medskip',
              '\\textbf{%s}\\par' % r['urteil'],
+             '\\gemuetzeile{%s}' % r['gemuet'],
              '\\smallskip',
              '\\lichtschatten{%s}' % r['licht'],
              '  {%s}' % r['schatten'],

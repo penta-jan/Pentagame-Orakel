@@ -229,7 +229,7 @@
   \expandafter\renewcommand\csname\csname pfarb#3\endcsname\endcsname{#3}%
   \pentcolours[100]{green,red,yellow,white,blue}%
   \xdef\tripelstart{\csname elpos#1\endcsname}%
-  \begin{pentdiag}[stops=100, radius=0.17\textwidth, background=white]
+  \begin{pentdiag}[stops=100, radius=0.13\textwidth, background=white]
     \begin{pgfonlayer}{dreieck}% Dreieck der drei Elemente, hellgelb, unter dem Brett
       \fill[dreieckfarbe] (\csname elpos#1\endcsname.center) -- (\csname elpos#2\endcsname.center) -- (\csname elpos#3\endcsname.center) -- cycle;
       \draw[dreieckrand, line width=0.6pt, line join=round] (\csname elpos#1\endcsname.center) -- (\csname elpos#2\endcsname.center) -- (\csname elpos#3\endcsname.center) -- cycle;
@@ -351,6 +351,7 @@
    {\small \uiRichtung}~\hyperlink{beziehung:\paarnr}{\textit{\csname bzlabel\paarnr\endcsname~\csname bzname\paarnr\endcsname}}\par
    \smallskip
    \textbf{#4\\\dervorgang}\par\gdef\dervorgang{}
+   \gemuetzeile{\dasgemuet}\gdef\dasgemuet{}
    \smallskip
    \lichtschatten{#5}{#6}
    \linkteil
@@ -390,6 +391,12 @@
 \newcommand{\dervorgang}{}
 \newcommand{\tripelvorgang}[1]{\gdef\dervorgang{#1}}
 \newcommand{\paarvorgang}[1]{\gdef\dervorgang{#1}}
+% Dritte Lesart, die Gemütsbewegungen: \tripelgemuet und \paargemuet vor \spruch bzw. \paar
+\newcommand{\dasgemuet}{}
+\newcommand{\tripelgemuet}[1]{\gdef\dasgemuet{#1}}
+\newcommand{\paargemuet}[1]{\gdef\dasgemuet{#1}}
+% \gemuetzeile{Text}: die Gemüts-Zeile unter dem Urteil (Richtungen, Wendungen)
+\newcommand{\gemuetzeile}[1]{\vspace{0.3ex}{\justifying\setlength{\parindent}{0pt}\noindent\textit{\uiDasGemuet} #1\par}}
 \newcommand{\spruch}[9]{%
   \begin{orakelblock}
    \verz{#1}{#6}{spruch:#1}\hypertarget{spruch:#1}{{\Large\bfseries #1}}\par
@@ -404,13 +411,15 @@
    {\small\musterlink#5\endmusterlink:~\paartitellink{#2}{#3} \& \paartitellink{#3}{#4}}\par
    \smallskip
    {\justifying\setlength{\parindent}{0pt}\noindent\textit{\uiDasBild} \dasbild\par}
-   \smallskip
+   \vspace{0.3ex}
    {\justifying\setlength{\parindent}{0pt}\noindent\textit{\uiDerSinn} \dervorgang\par}
+   \vspace{0.3ex}
+   {\justifying\setlength{\parindent}{0pt}\noindent\textit{\uiDasGemuet} \dasgemuet\par}
    \smallskip
    \textbf{#7}\par
    \smallskip
    \lichtschatten{#8}{#9}
-  \end{orakelblock}\gdef\dasbild{}\gdef\dervorgang{}
+  \end{orakelblock}\gdef\dasbild{}\gdef\dervorgang{}\gdef\dasgemuet{}
 }
 
 % \wandlungskreis[art]: die fünf Elemente im Kreis, Holz oben, im Uhrzeigersinn.

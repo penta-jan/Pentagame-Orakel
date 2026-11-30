@@ -24,8 +24,8 @@ def sprache(sp):
     for n in sorted(T, key=int):
         t = T[n]
         tr.append(dict(n=int(n), el=list(t['elemente']), wr=t['wendung'], wn=clean(W[t['wendung']]['name']),
-                       **{k: clean(t[k]) for k in ['titel', 'urteil', 'bild', 'sinn', 'licht', 'schatten']}))
-    pa = {k: {f: clean(p[f]) for f in ['titel', 'urteil', 'sinn', 'licht', 'schatten']} for k, p in P.items()}
+                       **{k: clean(t[k]) for k in ['titel', 'urteil', 'bild', 'sinn', 'gemuet', 'licht', 'schatten']}))
+    pa = {k: {f: clean(p[f]) for f in ['titel', 'urteil', 'sinn', 'gemuet', 'licht', 'schatten']} for k, p in P.items()}
     assert len(tr) == 60 and len(pa) == 20
     return dict(tripel=tr, paare=pa, namen={e: clean(E[e]['name']) for e in EL},
                 richt={str(k): clean(R[k]['name']) for k in R})

@@ -3,7 +3,7 @@
   elemente: [Holz, Feuer, Erde]
   wendung: I
   titel: Das Haus
-  bild: Die Zieglerin heizt mit Holz und brennt Lehm zu Backstein. Aus den Ziegeln wächst ein Haus.
+  bild: Ziegler heizen mit Holz und brennen Lehm zu Backstein. Aus den Ziegeln wachsen Häuser.
   sinn: Ein Vorhaben stiftet Gemeinschaft; die schafft ein Zuhause.
   gemuet: Ärger, der etwas bewegt hat, wird zu Freude; die klingt nachdenklich nach.
   urteil: Was viele Hände tragen, wird ein Haus.
@@ -13,7 +13,7 @@
   elemente: [Holz, Feuer, Metall]
   wendung: II
   titel: Die Auslese
-  bild: Im Frühjahr treiben die Reben aus, und die Sommerhitze lässt die Trauben reifen. Im Herbst liest der Winzer nur die besten aus.
+  bild: Im Frühjahr treiben die Reben aus, und die Sommerhitze lässt die Trauben reifen. Im Herbst lesen die Winzer nur die besten aus.
   sinn: Wachstum mündet in Fülle; die entscheidet über den Wert.
   gemuet: Empörung schlägt in Begeisterung um; die vertreibt den Kummer.
   urteil: Am Ertrag zeigt sich das Jahr.
@@ -33,7 +33,7 @@
   elemente: [Holz, Wasser, Metall]
   wendung: IV
   titel: Der Reif
-  bild: Die Winzerin füllt das ausgetrocknete Fass mit Wasser. Die Dauben quellen gegen die Reifen, bis es dicht ist.
+  bild: Ein ausgetrocknetes Fass füllt man mit Wasser. Die Dauben quellen gegen die Reifen, bis es wieder dicht ist.
   sinn: Gedeihen schöpft aus der Tiefe; die findet Halt in einer festen Fassung.
   gemuet: Wut speist sich aus Angst, und die aus altem Kummer.
   urteil: Erst die Grenze macht dicht.
@@ -43,7 +43,7 @@
   elemente: [Holz, Wasser, Feuer]
   wendung: V
   titel: Die Geduld
-  bild: Grünes Holz brennt nicht. Die Försterin lässt es ein Jahr trocknen; dann wärmt es den ganzen Winter.
+  bild: Grünes Holz brennt nicht. Man lässt es ein Jahr trocknen; dann wärmt es den ganzen Winter.
   sinn: Unfertiges braucht Ruhe; die zügelt die Ungeduld.
   gemuet: Ungeduld wurzelt in Unsicherheit; die zügelt jeden Leichtsinn.
   urteil: Gut Brennholz muss lagern.
@@ -53,7 +53,7 @@
   elemente: [Holz, Wasser, Erde]
   wendung: VI
   titel: Das Ufer
-  bild: Der Fischer pflanzt Weiden ans Ufer, wo der Bach nagt. Ihre Wurzeln ziehen Wasser und halten das Land.
+  bild: Wo der Bach am Ufer nagt, pflanzt man Weiden. Ihre Wurzeln ziehen Wasser und halten das Land.
   sinn: Verwurzeltes lebt vom Wandel; der zehrt am Bestand.
   gemuet: Groll nährt sich aus Furcht; die ist taub für jedes vernünftige Wort.
   urteil: Was Wurzeln hat, hält auch anderes fest.
@@ -63,7 +63,7 @@
   elemente: [Holz, Erde, Metall]
   wendung: VII
   titel: Der Quader
-  bild: Der Steinmetz setzt Holzkeile in den Fels und wässert sie. Sie quellen, der Fels bricht, und aus der rohen Masse wird ein Block.
+  bild: Steinmetze treiben Holzkeile in den Fels und wässern sie. Das Holz quillt, der Fels bricht, und aus der rohen Masse wird ein Block.
   sinn: Absicht spaltet Ungeformtes; das bringt Gestalt hervor.
   gemuet: Empörung beendet das Grübeln; dann erst darf Trauer kommen.
   urteil: Feines wird aus Rohem.
@@ -73,7 +73,7 @@
   elemente: [Holz, Erde, Feuer]
   wendung: VIII
   titel: Der Acker
-  bild: Im Frühjahr bricht die Bäuerin den Acker um. Dann wärmt die Sonne die offene Erde, und die Saat geht auf.
+  bild: Im Frühjahr brechen die Bauern die Äcker um. Dann wärmt die Sonne die offene Erde, und die Saat geht auf.
   sinn: Aufbruch lockert Festgefahrenes; das empfängt nun Lebensfreude.
   gemuet: Tatkraft vertreibt die Sorge; der klare Kopf findet wieder Freude.
   urteil: Gebrochener Boden nimmt die Wärme auf.
@@ -93,7 +93,7 @@
   elemente: [Holz, Metall, Wasser]
   wendung: X
   titel: Der Anker
-  bild: Die Schifferin liegt vor Anker. Kippt die Tide, dreht sich das Boot, und der Anker hält es in der neuen Strömung.
+  bild: Das Schiff liegt vor Anker. Kippt die Tide, dreht es sich, und der Anker hält es in der neuen Strömung.
   sinn: Tatendrang zerrt an Grundsätzen; die geben Ruhe im Wandel.
   gemuet: Zorn lehnt sich gegen den Verlust auf; der Schmerz weckt Furcht vor dem nächsten.
   urteil: Wer fest verankert ist, kann sich drehen.
@@ -113,7 +113,7 @@
   elemente: [Holz, Metall, Feuer]
   wendung: XII
   titel: Der Eiskeller
-  bild: In der Sommerhitze schiebt der Wirt den Riegel vor die beschlagene Tür des Eiskellers. Drinnen bleibt es kalt, und die Speisen halten sich.
+  bild: In der Sommerhitze bleibt die eisenbeschlagene Tür des Eiskellers fest verriegelt. Drinnen ist es kalt, und die Vorräte halten sich.
   sinn: Vorsicht verwahrt den Ertrag; der trotzt jedem Übermaß.
   gemuet: Wut lehnt sich gegen den Schmerz auf; der lässt sich nicht weglachen.
   urteil: Trennung kann bewahren.
@@ -123,7 +123,7 @@
   elemente: [Feuer, Erde, Metall]
   wendung: I
   titel: Die Reife
-  bild: Die Sommersonne treibt das Korn. Im Spätsommer steht es gelb und schwer auf dem Halm, und die Bäuerin holt die Ernte ein.
+  bild: Die Sommersonne treibt das Korn. Im Spätsommer steht es gelb und schwer auf dem Halm, und die Bauern bringen die Ernte ein.
   sinn: Hingabe schenkt Gedeihen; das bringt Ertrag.
   gemuet: Freude wird nachdenklich; daraus wird Wehmut.
   urteil: Was reifen durfte, lässt sich ernten.
@@ -133,7 +133,7 @@
   elemente: [Feuer, Erde, Wasser]
   wendung: II
   titel: Die Scheune
-  bild: Den Sommer über macht der Bauer Heu und füllt die Scheune. Im Winter zeigt sich, ob der Vorrat reicht.
+  bild: Den Sommer über machen die Bauern Heu und füllen die Scheunen. Im Winter zeigt sich, ob der Vorrat reicht.
   sinn: Fülle wird zum Rückhalt; der bezwingt die Kargheit.
   gemuet: Heiterkeit wird zu Besinnung; die nimmt der Beklemmung die Spitze.
   urteil: Der Winter prüft den Sommer.
@@ -143,7 +143,7 @@
   elemente: [Feuer, Erde, Holz]
   wendung: III
   titel: Der Meiler
-  bild: Die Köhlerin deckt den Holzstoß mit Erde ab, damit er glimmt und nicht brennt. Tag und Nacht wacht sie, bis Kohle daraus wird.
+  bild: Köhler decken den Holzstoß mit Erde ab, damit er glimmt und nicht brennt. Tag und Nacht wachen sie, bis Kohle daraus wird.
   sinn: Eifer verlangt nach Maß; das bewahrt die Kraft.
   gemuet: Glück macht besonnen; Besonnenheit lässt sich von keinem Zorn treiben.
   urteil: Durch Verminderung gewinnen.
@@ -153,7 +153,7 @@
   elemente: [Feuer, Holz, Wasser]
   wendung: IV
   titel: Die Jahresringe
-  bild: 'Die Großmutter legt ein Scheit aufs Feuer und liest die Jahresringe: breite aus nassen Jahren, schmale aus trockenen.'
+  bild: 'Wer ein Scheit aufs Feuer legt, kann an den Jahresringen ablesen, wie das Wetter war: breite Ringe aus nassen Jahren, schmale aus trockenen.'
   sinn: Wärme lebt vom Gewachsenen; das erzählt von seiner Herkunft.
   gemuet: Begeisterung zehrt vom Tatendrang; der speist sich aus alter Angst.
   urteil: Alles hinterlässt Spuren.
@@ -163,7 +163,7 @@
   elemente: [Feuer, Holz, Erde]
   wendung: V
   titel: Das Beet
-  bild: Die Bäuerin heizt mit Holz. Im Frühjahr streut sie die Herdasche aufs Beet, wo der Keim durch die Kruste bricht.
+  bild: Im Winter heizt man mit Holz. Im Frühjahr kommt die Herdasche aufs Beet, wo der Keim durch die Kruste bricht.
   sinn: Herzlichkeit lebt vom Wachstum; das durchbricht Verhärtetes.
   gemuet: Freude lebt vom Tatendrang; der macht dem Zaudern ein Ende.
   urteil: Loslassen gibt Kraft.
@@ -183,7 +183,7 @@
   elemente: [Feuer, Metall, Wasser]
   wendung: VII
   titel: Der Kessel
-  bild: Der Hirte hängt den Kessel über das Feuer. Kocht er über, hängt er ihn höher.
+  bild: Der Kessel hängt über dem Feuer. Kocht er über, hängt man ihn höher.
   sinn: Hitze verlangt Abstand; der schafft Ruhe.
   gemuet: Fröhlichkeit vertreibt den Kummer; was davon bleibt, ist Vorsicht.
   urteil: Das rechte Maß findet sich im Tun.
@@ -193,7 +193,7 @@
   elemente: [Feuer, Metall, Erde]
   wendung: VIII
   titel: Die Pflugschar
-  bild: Die Bäuerin sammelt alte Hufeisen und bringt sie zum Schmied. Er schweißt daraus eine Pflugschar, und das Eisen dient dem Acker.
+  bild: Alte Hufeisen bringt man zum Schmied. Er schweißt daraus eine Pflugschar, und das Eisen dient dem Acker.
   sinn: Schaffensfreude formt Ausgedientes um; das kehrt in den Dienst zurück.
   gemuet: Freude lindert die Trauer; die erlöst vom Grübeln.
   urteil: Manches taugt zu Besserem, als es gedacht war.
@@ -203,7 +203,7 @@
   elemente: [Feuer, Metall, Holz]
   wendung: IX
   titel: Die Gemeinschaft
-  bild: Der Wagner zieht den glühenden Reifen auf das Rad. Beim Abkühlen schrumpft das Eisen fest.
+  bild: Der glühende Eisenreifen wird auf das Rad gezogen. Beim Abkühlen schrumpft er fest.
   sinn: Wärme fügt das Band; das verbindet Verschiedenes.
   gemuet: Heiterkeit mildert den Gram; der lässt den Zorn verrauchen.
   urteil: Zusammenhalt macht stark.
@@ -213,7 +213,7 @@
   elemente: [Feuer, Wasser, Holz]
   wendung: X
   titel: Die Sonnenwende
-  bild: In der längsten Nacht entzündet die Alte im Dorf ein Feuer. Von da an werden die Tage länger, und die Aussaat steht bevor.
+  bild: In der längsten Nacht entzünden die Leute im Dorf ein Feuer. Von da an werden die Tage länger, und die Aussaat rückt näher.
   sinn: Die Zuversicht trotzt der dunkelsten Zeit; darin verbirgt sich schon der Neubeginn.
   gemuet: Frohsinn trotzt der Furcht; die schlägt sonst in Wut um.
   urteil: Nach der längsten Nacht kehrt das Licht zurück.
@@ -223,7 +223,7 @@
   elemente: [Feuer, Wasser, Metall]
   wendung: XI
   titel: Der Bruch
-  bild: Der Bergmann erhitzt den Fels und begießt ihn mit Wasser. Endlich springt der Fels, und die Ader liegt offen.
+  bild: Bergleute erhitzen den Fels und begießen ihn mit Wasser. Endlich springt er, und die Ader liegt offen.
   sinn: Begeisterung stellt sich der Ernüchterung; die legt den Kern frei.
   gemuet: Lebensfreude trotzt der Verzagtheit; die nährt sich aus alten Wunden.
   urteil: Beharrlichkeit bricht den Fels.
@@ -243,7 +243,7 @@
   elemente: [Erde, Metall, Wasser]
   wendung: I
   titel: Der Schacht
-  bild: Die Bäuerin lässt den Brunnen tiefer graben, durch die erzhaltige Schicht hindurch. Darunter sammelt sich kaltes, klares Wasser, das nach Eisen schmeckt.
+  bild: Der Brunnen wird tiefer gegraben, durch die erzhaltige Schicht hindurch. Darunter sammelt sich kaltes, klares Wasser, das nach Eisen schmeckt.
   sinn: Geduld bringt Einsicht; die führt zum Grund der Dinge.
   gemuet: Nachdenken führt zur Trauer; die weckt das Bangen vor weiterem Verlust.
   urteil: In der Tiefe ist Klarheit.
@@ -253,7 +253,7 @@
   elemente: [Erde, Metall, Holz]
   wendung: II
   titel: Das Kraut
-  bild: 'Der Gärtner jätet das Beet, doch bevor er die Hacke ansetzt, besieht er jedes Kraut genau: Es könnte ein Heilkraut sein.'
+  bild: 'Wer ein Beet jätet, sieht sich jedes Kraut genau an, bevor er die Hacke ansetzt: Es könnte ein Heilkraut sein.'
   sinn: Sorgfalt schärft das Urteil; das ordnet Wachstum.
   gemuet: Besinnung lässt den Verlust spüren; der Schmerz lässt jeden Zorn verrauchen.
   urteil: Nicht jedes Kraut ist Unkraut.
@@ -263,7 +263,7 @@
   elemente: [Erde, Metall, Feuer]
   wendung: III
   titel: Der Feuerstahl
-  bild: Die Magd schlägt den Feuerstahl gegen den Feuerstein. Die Funken fallen in den Zunder, und sie bläst sie zur Flamme.
+  bild: Man schlägt den Feuerstahl gegen den Feuerstein. Die Funken fallen in den Zunder und werden behutsam zur Flamme geblasen.
   sinn: Vorbereitung gibt den Anstoß; der muss sich erst zur Begeisterung durchringen.
   gemuet: Erinnern führt zur Wehmut; die lässt sich von keiner Fröhlichkeit vertreiben.
   urteil: Ein Funke allein macht noch kein Feuer.
@@ -273,7 +273,7 @@
   elemente: [Erde, Feuer, Holz]
   wendung: IV
   titel: Das Gestirn
-  bild: Im Frühjahr wärmt die Sonne das Beet. Die Gärtnerin freut sich über das junge Grün, das sich ihr entgegenstreckt.
+  bild: Im Frühjahr wärmt die Sonne das Beet. Gärtner freuen sich über das junge Grün, das sich ihnen entgegenstreckt.
   sinn: Pflege nährt sich von Freude; die lebt vom Wachsenden.
   gemuet: Besinnung holt Übermut auf den Boden; der zehrt von altem Ärger.
   urteil: Alles Leben strebt zum Licht.
@@ -283,7 +283,7 @@
   elemente: [Erde, Feuer, Metall]
   wendung: V
   titel: Der Tiegel
-  bild: Die Töpferin brennt einen Tiegel aus Ton, bis er feuerfest ist. Darin schmilzt der Gießer Bronze.
+  bild: Ein Tiegel aus Ton wird gebrannt, bis er feuerfest ist. Darin schmelzen die Gießer Bronze.
   sinn: Belastbarkeit wächst in der Bewährung; die bezwingt auch Starres.
   gemuet: Nachsinnen schöpft aus Freude; die hellt jede Trübsal auf.
   urteil: Wer die Form bereit hat, kann das Werk beginnen.
@@ -293,7 +293,7 @@
   elemente: [Erde, Feuer, Wasser]
   wendung: VI
   titel: Der Stall
-  bild: Im Spätherbst dichtet der Bauer den Stall ab. Die Wärme der Tiere hält den Frost draußen.
+  bild: Im Spätherbst dichten die Bauern die Ställe ab. Die Wärme der Tiere hält den Frost draußen.
   sinn: Geborgenheit lebt von Nähe; die trotzt der Kälte.
   gemuet: Überlegung schöpft aus Heiterkeit; die trotzt jedem Schrecken.
   urteil: Wer zusammenrückt, übersteht den Winter.
@@ -303,7 +303,7 @@
   elemente: [Erde, Wasser, Holz]
   wendung: VII
   titel: Die Beete
-  bild: Der Kräuterkundige legt seinen Garten in Beeten mit festem Rand an. Sie halten den Regen, und jedes Kraut bekommt sein Wasser.
+  bild: Kräutergärten legt man in Beeten mit festem Rand an. Die halten den Regen, und jedes Kraut bekommt sein Wasser.
   sinn: Ein Rahmen fasst das Fließende; das nährt Vielfalt.
   gemuet: Nachdenken bannt die Angst; gefasste Furcht wird zu Entschlossenheit.
   urteil: Wo jedes seinen Platz hat, gedeiht vieles.
@@ -313,7 +313,7 @@
   elemente: [Erde, Wasser, Metall]
   wendung: VIII
   titel: Der Fund
-  bild: Die Goldwäscherin schwenkt Sand und Wasser aus dem Flussbett in der Pfanne. Der leichte Sand wird fortgespült, das schwere Gold bleibt.
+  bild: Goldwäscher schwenken Sand und Wasser aus dem Flussbett in der Pfanne. Der leichte Sand wird fortgespült, das schwere Gold bleibt.
   sinn: Langmut lenkt Bewegtes; das legt Wertvolles frei.
   gemuet: Überlegung ordnet die Ängste; Vorsicht lernt aus altem Kummer.
   urteil: Am Grunde liegt das Gold.
@@ -323,7 +323,7 @@
   elemente: [Erde, Wasser, Feuer]
   wendung: IX
   titel: Der Ton
-  bild: Der Töpfer formt nassen Ton auf der Scheibe. Erst getrocknet darf das Gefäß ins Feuer.
+  bild: Auf der Töpferscheibe wird nasser Ton geformt. Erst wenn das Gefäß getrocknet ist, darf es ins Feuer.
   sinn: Umsicht gibt der Ruhe Zeit; die schafft Bestand für die Bewährung.
   gemuet: Besonnenheit zähmt die Scheu; die dämpft den Übermut.
   urteil: Was trocknen durfte, besteht das Feuer.
@@ -333,7 +333,7 @@
   elemente: [Erde, Holz, Feuer]
   wendung: X
   titel: Das Reisig
-  bild: Die Bäuerin rodet Gestrüpp am Feldrand und bündelt das Reisig. Zum Heizen taugt es wenig; muss aber ein Feuer neu entfacht werden, ist sie froh darum.
+  bild: Am Feldrand wird Gestrüpp gerodet und das Reisig gebündelt. Zum Heizen taugt es wenig; doch wenn ein Feuer neu entfacht werden muss, ist man froh darum.
   sinn: Ordnung räumt Altlasten fort; das schafft Raum für neue Wärme.
   gemuet: Gelassenheit hält dem Zorn stand; der verraucht und wird zu Freude.
   urteil: Alles hat seine Verwendung.
@@ -343,7 +343,7 @@
   elemente: [Erde, Holz, Wasser]
   wendung: XI
   titel: Die Pfahlgründung
-  bild: Der Gründer rammt Pfähle in den sumpfigen Grund. Unter Wasser fault das Holz nicht, und die Stadt steht für Jahrhunderte darauf.
+  bild: Die Gründer der Stadt rammen Pfähle in den sumpfigen Grund. Unter Wasser fault das Holz nicht, und die Stadt steht jahrhundertelang darauf.
   sinn: Beständigkeit hält dem Aufrechten stand; das bewahrt sich in der Stille.
   gemuet: Besonnenheit widersteht dem Groll; der schöpft seine Kraft aus Ohnmacht.
   urteil: Was im Verborgenen ausharrt, trägt am längsten.
@@ -353,7 +353,7 @@
   elemente: [Erde, Holz, Metall]
   wendung: XII
   titel: Der Behelf
-  bild: 'Der Mäher schlägt seine Sense an Wurzelstöcken stumpf. Er lässt sie gerade schmieden und zieht damit los: Der Acker hat eine Waffe hervorgebracht.'
+  bild: 'Die Mäher schlagen ihre Sensen an Wurzelstöcken stumpf. Sie lassen sie gerade schmieden und ziehen damit los: Der Acker hat Waffen hervorgebracht.'
   sinn: Arbeit stößt auf Zähes; das trotzt jeder Schärfe.
   gemuet: Bedachtsamkeit widersteht der Wut; die lehnt sich gegen jeden Verlust auf.
   urteil: Not macht erfinderisch.
@@ -363,7 +363,7 @@
   elemente: [Metall, Wasser, Holz]
   wendung: I
   titel: Der Speicher
-  bild: Im Herbst schneidet die Bäuerin das Korn mit der Sichel und bewahrt einen Teil als Saat. Über den Winter liegt es trocken im Speicher; im Frühjahr sät sie es in den feuchten Acker.
+  bild: Im Herbst schneiden die Bauern das Korn mit der Sichel und bewahren einen Teil als Saat. Über den Winter liegt es trocken im Speicher; im Frühjahr kommt es in den feuchten Acker.
   sinn: Ertrag füllt die Rücklage; die wird zum neuen Anfang.
   gemuet: Verlust macht ängstlich, und Angst macht wütend.
   urteil: Gute Arbeit trägt mehrfach Frucht.
@@ -373,7 +373,7 @@
   elemente: [Metall, Wasser, Feuer]
   wendung: II
   titel: Das Härten
-  bild: Der Messerschmied bringt die Klinge zum Glühen und schreckt sie im Wasser ab. Zischend wird sie hart.
+  bild: Die Klinge wird zum Glühen gebracht und im Wasser abgeschreckt. Zischend wird sie hart.
   sinn: Strenge bringt Gelassenheit; die bändigt das Ungestüm.
   gemuet: Kummer macht vorsichtig; Vorsicht dämpft jedes Hochgefühl.
   urteil: Abkühlung stählt.
@@ -393,7 +393,7 @@
   elemente: [Metall, Erde, Feuer]
   wendung: IV
   titel: Die Suche
-  bild: Die Suchende folgt dem Erz hinab in den Stollen. Je tiefer sie kommt, desto wärmer wird das Gestein.
+  bild: 'Wer dem Erz hinab in den Stollen folgt, merkt: Je tiefer, desto wärmer wird das Gestein.'
   sinn: Eine Frage schöpft aus dem Grund; der rührt an die Leidenschaft.
   gemuet: Trauer erlöst vom Grübeln über vergangenes Glück.
   urteil: Wer zu tief schürft, dem droht Gefahr.
@@ -403,7 +403,7 @@
   elemente: [Metall, Erde, Wasser]
   wendung: V
   titel: Die Mühle
-  bild: Über Nacht staut die Müllerin den Mühlteich. Dann zieht sie das eisenbeschlagene Schütz, und mit Wucht treibt das Wasser das Rad.
+  bild: Über Nacht füllt sich der Mühlteich. Am Morgen wird das eisenbeschlagene Schütz gezogen, und mit Wucht treibt das Wasser das Rad.
   sinn: Ein Entschluss schöpft aus Aufgespartem; das bündelt die Kraft.
   gemuet: Wehmut schöpft aus Erinnerung; die besänftigt jede Furcht.
   urteil: Klug ist, wer alle Kräfte nutzt.
@@ -413,7 +413,7 @@
   elemente: [Metall, Erde, Holz]
   wendung: VI
   titel: Der Fall
-  bild: Der Holzfäller schlägt die Fallkerbe. So stürzt die Fichte dorthin, wo sie nichts zerschlägt.
+  bild: Holzfäller schlagen die Fallkerbe. So stürzt die Fichte dorthin, wo sie nichts zerschlägt.
   sinn: Abschied sucht festen Stand; der lenkt das Ende.
   gemuet: Abschied braucht Besinnung; die lässt sich von keinem Groll treiben.
   urteil: Auch Fallen will gelernt sein.
@@ -423,7 +423,7 @@
   elemente: [Metall, Holz, Feuer]
   wendung: VII
   titel: Die Scheite
-  bild: Am Morgen spaltet der Knecht Scheite und legt sie auf die Glut. Bald lodert das Herdfeuer wieder.
+  bild: Am Morgen werden Scheite gespalten und auf die Glut gelegt. Bald lodert das Herdfeuer wieder.
   sinn: Klarheit zerlegt das Grobe; das nährt nun die Freude.
   gemuet: Schmerz dämpft die Wut; gezähmt wird sie zu Lebensfreude.
   urteil: Wer das Holz bereitet, hält das Feuer.
@@ -433,7 +433,7 @@
   elemente: [Metall, Holz, Wasser]
   wendung: VIII
   titel: Das Boot
-  bild: Die Fischerin dechselt einen Lindenstamm zum Einbaum. Im Wasser gelagert, reißt er nicht, und er trägt sie geradewegs ans andere Ufer.
+  bild: Aus einem Lindenstamm wird ein Einbaum gedechselt. Im Wasser gelagert, reißt er nicht, und er trägt geradewegs ans andere Ufer.
   sinn: Scharfsinn formt Sperriges; das findet Halt im Fließenden.
   gemuet: Kummer dämpft den Ärger; der sucht Halt in der Vorsicht.
   urteil: Was schwierig schien, wird einmal federleicht.
@@ -443,7 +443,7 @@
   elemente: [Metall, Holz, Erde]
   wendung: IX
   titel: Die Wand
-  bild: Der Zimmermann sägt Bretter für die Schalung; Schicht um Schicht wird Lehm dazwischen gestampft. Fällt die Schalung, steht eine Wand aus Erde.
+  bild: Zimmerleute sägen Bretter für die Schalung; Schicht um Schicht wird Lehm dazwischen gestampft. Fällt die Schalung, steht eine Wand aus Erde.
   sinn: Genauigkeit fasst das Vorhaben; das gibt dem Losen Form.
   gemuet: Wo Trauer den Zorn mäßigt, reißt er nur noch aus dem Grübeln.
   urteil: Wo Heimat ist, herrscht Ordnung.
@@ -463,7 +463,7 @@
   elemente: [Metall, Feuer, Holz]
   wendung: XI
   titel: Die Obacht
-  bild: Vor der Stadtmauer lässt der Hauptmann alle Bäume schlagen. Sobald es dunkelt, brennen auf dem freien Feld Wachfeuer, und niemand kommt ungesehen heran.
+  bild: Vor der Stadtmauer werden alle Bäume geschlagen. Sobald es dunkelt, brennen auf dem freien Feld Wachfeuer, und niemand kommt ungesehen heran.
   sinn: Eine Grenze fordert Wachsamkeit; die braucht Nachschub.
   gemuet: Kummer widersetzt sich der Heiterkeit; die braucht neuen Tatendrang.
   urteil: Manche Trennung bedarf der Bewachung.
@@ -483,7 +483,7 @@
   elemente: [Wasser, Holz, Feuer]
   wendung: I
   titel: Die Blüte
-  bild: Nach der Schneeschmelze treibt die Wiese aus. Im Sommer steht sie in voller Blüte, und die Imkerin stellt ihre Bienenstöcke auf.
+  bild: Nach der Schneeschmelze treibt die Wiese aus. Im Sommer steht sie in voller Blüte, und die Imker stellen ihre Bienenstöcke auf.
   sinn: Stille bringt Neues hervor; das wird zur Freude.
   gemuet: Überwundene Angst wird zu Tatkraft; die mündet in Freude.
   urteil: Aus dem Schnee wächst die Blüte.
@@ -503,7 +503,7 @@
   elemente: [Wasser, Holz, Metall]
   wendung: III
   titel: Die Schur
-  bild: Im Spätwinter kommen die Lämmer, und die Schäferin hilft ihnen auf die Beine. Im Frühsommer schert sie die Herde; bis zum Herbst ist die Wolle nachgewachsen.
+  bild: Im Spätwinter kommen die Lämmer, und die Schäfer helfen ihnen auf die Beine. Im Frühsommer wird die Herde geschoren; bis zum Herbst ist die Wolle nachgewachsen.
   sinn: Ruhe bringt Junges hervor; das wächst über jeden Schnitt hinaus.
   gemuet: Verzweiflung schlägt in Empörung um; die lehnt sich gegen den Verlust auf.
   urteil: Was nachwächst, darf man teilen.
@@ -513,7 +513,7 @@
   elemente: [Wasser, Metall, Erde]
   wendung: IV
   titel: Die Probe
-  bild: Die Geldwechslerin streicht eine fremde Münze über den Probierstein und tropft Scheidewasser auf den Strich. Nur echtes Gold bleibt stehen.
+  bild: Eine fremde Münze wird über den Probierstein gestrichen, dann tropft Scheidewasser auf den Strich. Nur echtes Gold bleibt stehen.
   sinn: Zweifel sucht einen Maßstab; der braucht festen Grund.
   gemuet: Vorsicht lernt aus altem Schmerz; der nährt sich von langem Grübeln.
   urteil: Es ist nicht alles Gold, was glänzt.
@@ -533,7 +533,7 @@
   elemente: [Wasser, Metall, Feuer]
   wendung: VI
   titel: Der Brunnen
-  bild: Der Burgvogt lässt einen Brunnen in den Fels schlagen und das Tor beschlagen. Schießt der Feind Brandpfeile, hält das Tor stand.
+  bild: Auf der Burg wird ein Brunnen in den Fels geschlagen und das Tor mit Eisen beschlagen. Schießt der Feind Brandpfeile, hält das Tor stand.
   sinn: Gelassenheit schöpft aus Grundsätzen; die trotzen jedem Angriff.
   gemuet: Scheu nährt sich aus Kummer; der lässt sich von keiner Freude vertreiben.
   urteil: Wer sich selbst genügt, braucht Feinde nicht zu fürchten.
@@ -553,7 +553,7 @@
   elemente: [Wasser, Feuer, Holz]
   wendung: VIII
   titel: Die Rodung
-  bild: Die Siedlerin legt Feuer an das Unterholz, um Land urbar zu machen. Der Bach hält die Flammen in Schranken.
+  bild: Siedler legen Feuer an das Unterholz, um Land urbar zu machen. Der Bach hält die Flammen in Schranken.
   sinn: Besonnenheit setzt dem Eifer Grenzen; der zehrt vom Überwucherten.
   gemuet: Bangen trübt die Freude; die sucht neue Kraft im Tatendrang.
   urteil: Wer Land gewinnen will, muss das Feuer im Zaum halten.
@@ -563,7 +563,7 @@
   elemente: [Wasser, Feuer, Metall]
   wendung: IX
   titel: Das Aufscheinen
-  bild: Der Silberbrenner treibt das Silber im Feuer, bis die letzte trübe Haut aufreißt und es rein aufscheint. Dann löscht er die Glut, und es erstarrt.
+  bild: Im Feuer wird das Silber getrieben, bis die letzte trübe Haut aufreißt und es rein aufscheint. Dann wird die Glut gelöscht, und es erstarrt.
   sinn: Gleichmut hält den Eifer im Maß; der läutert das Wahre.
   gemuet: Vorsicht zügelt die Ausgelassenheit; maßvolle Freude vertreibt die Schwermut.
   urteil: Erkanntes will gefestigt sein.
@@ -583,7 +583,7 @@
   elemente: [Wasser, Erde, Feuer]
   wendung: XI
   titel: Der Lehm
-  bild: Der Bach nagt am Ufer und legt Ton frei. Der Töpfer brennt daraus Krüge für das ganze Dorf.
+  bild: Der Bach nagt am Ufer und legt Ton frei. Die Töpfer brennen daraus Krüge für das ganze Dorf.
   sinn: Ausdauer trägt das Feste ab; das gewinnt in der Begegnung Gestalt.
   gemuet: Panik sträubt sich gegen die Vernunft; die findet Halt in der Heiterkeit.
   urteil: Stetes Wirken legt frei, was vielen dient.

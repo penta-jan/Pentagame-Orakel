@@ -4,9 +4,9 @@
   elemente: [Holz, Feuer, Erde]
   wendung: I
   titel: The House
-  bild: The brickmaker fires her kiln with wood and burns clay into bricks. From the bricks a house grows.
+  bild: Brickmakers fire their kilns with wood and burn clay into bricks. From the bricks, houses grow.
   sinn: The undertaking brings people together; that makes a home.
-  gemuet: Anger that has moved something turns to joy, which lingers on in reflection.
+  gemuet: Anger that has changed something turns to joy, which lingers on thoughtfully.
   urteil: What many hands carry becomes a house.
   licht: Give the whole a frame. What you set in motion, others have taken up and carried on, and now it is becoming a shared place. You need not lay every stone yourself. But your original intention holds the whole together, and people will ask you what it was meant to be.
   schatten: Whoever wants to carry everything alone leaves others no room in their own house. Whoever withdraws as soon as others start building sees their plan fall apart into shapes not their own.
@@ -14,9 +14,9 @@
   elemente: [Holz, Feuer, Metall]
   wendung: II
   titel: The Selection
-  bild: In spring the vines put out shoots, and the summer heat ripens the grapes. In autumn the vintner picks only the best.
+  bild: In spring the vines put out shoots, and the summer heat ripens the grapes. In autumn the vintners pick only the best.
   sinn: Growth flows into abundance; that decides the worth.
-  gemuet: Indignation turns to joy, and joy drives away every sorrow.
+  gemuet: Indignation turns to enthusiasm, which drives sorrow away.
   urteil: The harvest shows what the year was.
   licht: Stand by what the year brings you. You prepared and tended; then came the heat, which was not in your hands. What now lies in the press is your vintage, with its strengths and weaknesses. Pick out what is good.
   schatten: Whoever counts only the good years despises half their work. Whoever praises every vintage learns nothing for the next.
@@ -26,7 +26,7 @@
   titel: The Nest
   bild: In spring the blackbird builds her nest in the hedge and feeds her young. When a summer storm breaks, she spreads her wings over them; soon they fly through the rain themselves.
   sinn: What is coming into being awakens care; that defies every threat.
-  gemuet: Anger turns into joy, and joy defies every fear.
+  gemuet: Rage turns into zest for life, which defies every apprehension.
   urteil: Whoever shelters also teaches to fly.
   licht: Give shelter as long as it is needed, and no longer. What you raise must soon face the weather alone. Stay close when it storms; the flight itself you cannot take from it.
   schatten: Whoever never lets go keeps the young in the nest. Whoever leaves too early abandons them in the first storm.
@@ -34,9 +34,9 @@
   elemente: [Holz, Wasser, Metall]
   wendung: IV
   titel: The Hoop
-  bild: The vintner fills the dried-out barrel with water. The staves swell against the hoops until it is tight.
-  sinn: Growth draws from the depths; that finds support in a firm setting.
-  gemuet: Anger draws on fear, and fear draws on old sorrow.
+  bild: A dried-out barrel is filled with water. The staves swell against the hoops until it is tight again.
+  sinn: Thriving draws from the depths; that finds support in a firm setting.
+  gemuet: Rage is fed by fear, and fear by old sorrow.
   urteil: Only the limit makes it tight.
   licht: 'Let your limits hold you. What nourishes you can only take effect if something holds you together: a rule, a commitment, a firm frame. Under its pressure you do not grow smaller, but firm.'
   schatten: Whoever bursts every limit loses what is inside them. Whoever lets themselves be bound too tightly breaks under it.
@@ -44,9 +44,9 @@
   elemente: [Holz, Wasser, Feuer]
   wendung: V
   titel: Patience
-  bild: Green wood does not burn. The forester lets it dry for a year; then it warms the whole winter.
+  bild: Green wood does not burn. Left to dry for a year, it warms the whole winter.
   sinn: What is unfinished needs rest; that reins in impatience.
-  gemuet: Impatience draws on fear, and fear reins in all exuberance.
+  gemuet: Impatience is rooted in uncertainty, which reins in all recklessness.
   urteil: Good firewood must be seasoned.
   licht: Take your time before you give yourself away. Your enthusiasm presses outward, but it is not yet ripe. First return to what nourishes you, and let the impatience die down. What you give afterwards will last longer.
   schatten: Whoever only ever waits comes too late when they are needed. Whoever gives themselves away too early gives smoke instead of warmth.
@@ -54,9 +54,9 @@
   elemente: [Holz, Wasser, Erde]
   wendung: VI
   titel: The Riverbank
-  bild: The fisherman plants willows on the bank where the stream gnaws at it. Their roots draw water and hold the land.
+  bild: Where the stream gnaws at the bank, willows are planted. Their roots draw water and hold the land.
   sinn: What is rooted lives on change; that wears away at what exists.
-  gemuet: Anger feeds on fear, and fear resists every reasonable thought.
+  gemuet: Resentment feeds on fear, which is deaf to every reasonable word.
   urteil: What has roots holds other things fast as well.
   licht: 'Hold on to what holds you. Your home nourishes you, and yet it is crumbling at its edges: certainties are lost, old ties come loose. Precisely because you are so deeply rooted in it, you can preserve what should remain and decide what may change.'
   schatten: Whoever resists every change to their home grows rigid with it. Whoever does nothing for it sees it lost piece by piece.
@@ -64,7 +64,7 @@
   elemente: [Holz, Erde, Metall]
   wendung: VII
   titel: The Block
-  bild: The stonemason drives wooden wedges into the rock and soaks them. They swell, the rock splits, and the raw mass becomes a block.
+  bild: Stonemasons drive wooden wedges into the rock and soak them. The wood swells, the rock splits, and the raw mass becomes a block.
   sinn: Intention splits the unformed; that brings forth shape.
   gemuet: Indignation ends the brooding; only then may grief come.
   urteil: The fine comes from the raw.
@@ -74,9 +74,9 @@
   elemente: [Holz, Erde, Feuer]
   wendung: VIII
   titel: The Field
-  bild: In spring the farmer breaks up the field. Then the sun warms the open earth, and the seed comes up.
+  bild: In spring the farmers break up the fields. Then the sun warms the open earth, and the seed comes up.
   sinn: Breaking out loosens what has set hard; that now receives the joy of life.
-  gemuet: Drive dispels worry, and reflection finds joy again.
+  gemuet: Drive dispels worry, and a clear head finds joy again.
   urteil: Broken ground takes in the warmth.
   licht: Make fallow land arable. Firm ground carries a great deal, but only when you break it open can it take in what brings it to life. Then the warmth works for you.
   schatten: Whoever digs too deep brings dead things to the surface. Whoever never breaks ground waits in vain for anything new.
@@ -86,7 +86,7 @@
   titel: The Dam
   bild: Night after night the beaver builds a dam of branches and mud. Behind it the pond rises, and he has his home.
   sinn: Will creates its own support; that gathers calm.
-  gemuet: Anger breaks the spell of brooding, and clear thought gives fear its measure.
+  gemuet: Rage breaks the spell of brooding, and clear thinking gives unrest its measure.
   urteil: Whoever builds steadily gains a home.
   licht: 'Stay with the task. Good work demands precision, and no carelessness goes without consequences. That may feel narrow. But the strict order has a purpose: in the end it brings you what nourishes you.'
   schatten: Whoever forces everything into rules soon has more regulations than life. Whoever lets everything run loses what they could have used.
@@ -94,9 +94,9 @@
   elemente: [Holz, Metall, Wasser]
   wendung: X
   titel: The Anchor
-  bild: The skipper lies at anchor. When the tide turns, the boat swings round, and the anchor holds it in the new current.
-  sinn: Departure tugs at principles; those give calm amid change.
-  gemuet: Anger rebels against loss; sorrow wakes the fear of the next.
+  bild: The ship lies at anchor. When the tide turns, it swings round, and the anchor holds it in the new current.
+  sinn: Drive tugs at principles; those give calm amid change.
+  gemuet: Anger rebels against loss; the pain wakes the fear of the next.
   urteil: Whoever is firmly anchored can turn.
   licht: Give your hold some slack. Whoever holds on too tightly tears loose when the situation turns. Whoever leaves room can turn towards the new direction and still stay where they belong.
   schatten: Whoever makes fast nowhere drifts off with every current. Whoever leaves no slack tears loose at the first counter-current.
@@ -105,8 +105,8 @@
   wendung: XI
   titel: The Overgrowing
   bild: The maple at the edge of the field grows around the chain someone put around it. The iron rusts and falls to the ground.
-  sinn: Growth outlasts constraint; that slowly falls apart.
-  gemuet: Anger fights against grief, which in the end releases brooding.
+  sinn: Vitality outlasts every constraint; that slowly falls apart.
+  gemuet: Resentment fights against grief, which in the end stops the thoughts going round in circles.
   urteil: Time heals all wounds.
   licht: Do not fight; grow. Against a harsh rule or a strong opponent, force achieves nothing. Take it into your life without submitting to it, and keep growing. In time it loses its power, and the space that was fought over belongs to you. Here patience is the wisest stratagem.
   schatten: Whoever absorbs every obstacle ends up carrying a lot that is not their own. Whoever resists instead of enclosing it chokes themselves.
@@ -114,9 +114,9 @@
   elemente: [Holz, Metall, Feuer]
   wendung: XII
   titel: The Icehouse
-  bild: In the summer heat the innkeeper slides the bolt across the frosted door of the icehouse. Inside it stays cold, and the food keeps.
+  bild: In the summer heat the iron-clad door of the icehouse stays firmly bolted. Inside it is cold, and the provisions keep.
   sinn: Caution keeps the harvest safe; that withstands every excess.
-  gemuet: Anger rebels against grief, which no joy can chase away.
+  gemuet: Rage rebels against the pain, which cannot be laughed away.
   urteil: Separation can preserve.
   licht: Lock away what needs protecting. Not every tumult raging outside has to come in to you.
   schatten: Whoever bolts everything suffocates behind their own doors. Whoever locks nothing away sees what they meant to keep go bad.
@@ -124,9 +124,9 @@
   elemente: [Feuer, Erde, Metall]
   wendung: I
   titel: Ripeness
-  bild: The summer sun drives the grain. In late summer it stands yellow and heavy on the stalk, and the farmer brings in the harvest.
+  bild: The summer sun drives the grain. In late summer it stands yellow and heavy on the stalk, and the farmers bring in the harvest.
   sinn: Devotion grants growth; that brings yield.
-  gemuet: Joy turns to reflection, and reflection to wistfulness.
+  gemuet: Joy grows thoughtful, and thoughtfulness turns to wistfulness.
   urteil: What was allowed to ripen can be harvested.
   licht: 'Let ripen what you began with joy. The hot days are over, but their strength is now in what has grown. Harvest at the right time: not while it is still green, and not only when it is spoiling on the stalk.'
   schatten: Whoever loves only the hot days misses the harvest. Whoever brings it in too early holds only what is unripe.
@@ -134,9 +134,9 @@
   elemente: [Feuer, Erde, Wasser]
   wendung: II
   titel: The Barn
-  bild: All summer the farmer makes hay and fills the barn. In winter it shows whether the stores will last.
+  bild: All summer the farmers make hay and fill the barns. In winter it shows whether the stores will last.
   sinn: Abundance becomes a reserve; that overcomes scarcity.
-  gemuet: Joy turns to composure, which gives every fear its measure.
+  gemuet: Cheerfulness turns to reflection, which takes the edge off anxiety.
   urteil: Winter tests summer.
   licht: Provide while it is warm. What you gather in good days must carry you through the lean ones. Only winter shows whether you have gathered enough.
   schatten: Whoever never believes they have enough never finds rest. Whoever eats the whole harvest at once goes hungry in winter.
@@ -144,9 +144,9 @@
   elemente: [Feuer, Erde, Holz]
   wendung: III
   titel: The Charcoal Kiln
-  bild: The charcoal burner covers the woodpile with earth so that it smoulders and does not burn. Day and night she keeps watch until it turns to charcoal.
+  bild: Charcoal burners cover the woodpile with earth so that it smoulders and does not burn. Day and night they keep watch until it turns to charcoal.
   sinn: Zeal calls for measure; that preserves strength.
-  gemuet: Joy settles into level-headedness, which lets no anger drive it.
+  gemuet: Happiness makes one level-headed, and level-headedness lets no anger drive it.
   urteil: Gain through decrease.
   licht: Take something away so that the essential remains. Not every ember has to flare up; damped and patiently tended, it grows denser and stronger. What you hold back now will carry further later.
   schatten: Whoever takes away too much smothers what they meant to keep. Whoever holds nothing back sees everything burn up like straw.
@@ -154,9 +154,9 @@
   elemente: [Feuer, Holz, Wasser]
   wendung: IV
   titel: The Tree Rings
-  bild: 'Grandmother puts a log on the fire and reads its rings: broad ones from wet years, narrow ones from dry.'
+  bild: 'Anyone laying a log on the fire can read the weather in its rings: broad rings from wet years, narrow ones from dry.'
   sinn: Warmth lives on what has grown; that tells of where it came from.
-  gemuet: Joy feeds on anger, and anger feeds on old fear.
+  gemuet: Enthusiasm feeds on drive, which is fed by old fear.
   urteil: Everything leaves traces.
   licht: Accept the ups and downs of your life. Fat years and lean years alternate, and both shape you. Whoever looks back can learn from it that what is to come is also open.
   schatten: Whoever only looks back misses what is coming. Whoever does not know their history repeats it.
@@ -164,9 +164,9 @@
   elemente: [Feuer, Holz, Erde]
   wendung: V
   titel: The Seedbed
-  bild: The farmer heats with wood. In spring she scatters the hearth ash on the bed where the seedling breaks through the crust.
-  sinn: Warmth lives on growth; that breaks through what has hardened.
-  gemuet: Joy lives on drive, and drive breaks every spell of brooding.
+  bild: In winter people heat with wood. In spring the hearth ash goes onto the bed, where the seedling breaks through the crust.
+  sinn: Warm-heartedness lives on growth; that breaks through what has hardened.
+  gemuet: Joy lives on drive, which puts an end to dithering.
   urteil: Letting go gives strength.
   licht: Gather yourself before you give. Take in what nourishes you, and let it loosen what has become hard and fixed in you. Only then pass it on. Your warmth now falls on prepared ground and makes it fertile.
   schatten: Whoever gives their surplus to the wrong place sees it blown away. Whoever holds it back lets nothing grow.
@@ -175,8 +175,8 @@
   wendung: VI
   titel: The Anvil
   bild: The anvil stands on an oak block. Glowing scale falls on it and scorches it, but the block bears the iron and absorbs every blow.
-  sinn: Zeal leans on what has grown; that bears the hardness.
-  gemuet: Joy feeds on anger, and anger rebels against loss.
+  sinn: Passion leans on what has grown; that bears the hardness.
+  gemuet: Laughter feeds on anger, and anger rebels against loss.
   urteil: Resistance is strength.
   licht: Rely on those who stand behind you. When you stumble, they catch you. So you hold firm even when the blows grow hard, and much can take shape on your steadiness.
   schatten: Whoever only endures is worn down. Whoever only strikes soon finds no one left who stands up to them.
@@ -184,9 +184,9 @@
   elemente: [Feuer, Metall, Wasser]
   wendung: VII
   titel: The Cauldron
-  bild: The shepherd hangs the cauldron over the fire. When it boils over, he hangs it higher.
+  bild: The cauldron hangs over the fire. When it boils over, it is hung higher.
   sinn: Heat calls for distance; that creates calm.
-  gemuet: Joy drives away sorrow; what remains of it is caution.
+  gemuet: Cheerfulness drives away sorrow; what remains of it is caution.
   urteil: The right measure is found in the doing.
   licht: Find the right measure by watching. What grows too fierce you do not force down; give it a little more distance. Small corrections at the right time keep what would otherwise boil over.
   schatten: Whoever keeps adjusting never finds rest. Whoever never adjusts ends up putting out their own fire.
@@ -194,9 +194,9 @@
   elemente: [Feuer, Metall, Erde]
   wendung: VIII
   titel: The Ploughshare
-  bild: The farmer collects old horseshoes and takes them to the smith. He welds them into a ploughshare, and the iron serves the field.
-  sinn: Zeal reshapes what is worn out; that returns to service.
-  gemuet: Joy eases grief, and grief releases brooding.
+  bild: Old horseshoes are taken to the smith. He welds them into a ploughshare, and the iron serves the field.
+  sinn: Creative zeal reshapes what is worn out; that returns to service.
+  gemuet: Joy eases grief, which releases one from brooding.
   urteil: Some things are fit for better than they were meant for.
   licht: Give what is worn out a new task. What seems used up still carries value. Bring it where it will be reshaped, and it will serve better than before.
   schatten: Whoever keeps everything old suffocates in clutter. Whoever throws everything old away wastes what could be of use.
@@ -204,9 +204,9 @@
   elemente: [Feuer, Metall, Holz]
   wendung: IX
   titel: The Fellowship
-  bild: The wheelwright draws the glowing tyre onto the wheel. As it cools, the iron shrinks tight.
+  bild: The glowing iron tyre is drawn onto the wheel. As it cools, it shrinks tight.
   sinn: Warmth joins the bond; that unites what differs.
-  gemuet: Joy softens grief, and grief lets anger subside.
+  gemuet: Cheerfulness softens sorrow, and sorrow lets anger subside.
   urteil: Holding together makes strong.
   licht: Fit in without giving yourself up. A community does not hold because everyone is the same, but because each carries their share in their place and a common bond surrounds them. So what differs becomes something that can endure a long road.
   schatten: Whoever only submits to constraints loses what is their own. Whoever shuns every firm form falls apart under the first load.
@@ -214,9 +214,9 @@
   elemente: [Feuer, Wasser, Holz]
   wendung: X
   titel: The Solstice
-  bild: On the longest night the old woman of the village lights a fire. From then on the days grow longer, and sowing time is near.
+  bild: On the longest night the villagers light a fire. From then on the days grow longer, and sowing time draws near.
   sinn: Confidence defies the darkest time; in that the new beginning already lies hidden.
-  gemuet: Joy defies fear, which would otherwise turn to anger.
+  gemuet: Good cheer defies fear, which would otherwise turn to rage.
   urteil: After the longest night the light returns.
   licht: 'Keep the light awake when it is darkest. Against the cold a fire does little, but it shows that you are waiting for the turn. The stillness of winter is not emptiness: what stands against you now becomes the ground for what breaks forth in spring.'
   schatten: Whoever only fights the dark time finds no rest in it. Whoever gives in to it entirely misses the turn.
@@ -224,9 +224,9 @@
   elemente: [Feuer, Wasser, Metall]
   wendung: XI
   titel: The Breaking
-  bild: The miner heats the rock and douses it with water. At last the rock cracks, and the vein lies open.
-  sinn: Zeal confronts sobriety; that lays bare the core.
-  gemuet: Joy defies fear, and fear learns from old sorrow.
+  bild: Miners heat the rock and douse it with water. At last it cracks, and the vein lies open.
+  sinn: Enthusiasm confronts sobriety; that lays bare the core.
+  gemuet: Zest for life defies despondency, which feeds on old wounds.
   urteil: Persistence breaks the rock.
   licht: Keep at it, even when the resistance is great. A hardened situation will not yield to a single attempt. Where zeal and sobriety take turns, day after day, even the most rigid thing begins to crack.
   schatten: Whoever only pushes and never pauses achieves nothing. Whoever gives up too early never reaches the heart of the matter.
@@ -236,7 +236,7 @@
   titel: The Land
   bild: Lava flows hissing into the sea and hardens into stone. Against the surf the coast grows outward year by year.
   sinn: The eruption defies the depths; those wrestle with the new ground.
-  gemuet: Joy defies fear, and fear defies every reasonable thought.
+  gemuet: High spirits scoff at fear, which listens to no reasonable argument.
   urteil: Where there was nothing, much can come to be.
   licht: Let the old burst if it must. You rise up, and what stands against you rises up as well. It gets loud, and nothing stays as it was. But from this upheaval something new can arise. Whoever is patient afterwards reaps more richly than before.
   schatten: An upheaval without end buries everything beneath it, even one's own people. Whoever always holds back their passion hardens.
@@ -244,9 +244,9 @@
   elemente: [Erde, Metall, Wasser]
   wendung: I
   titel: The Shaft
-  bild: The farmer has the well dug deeper, through the layer of ore. Below it gathers cold, clear water that tastes of iron.
+  bild: The well is dug deeper, through the layer of ore. Below it gathers cold, clear water that tastes of iron.
   sinn: Patience brings insight; that leads to the bottom of things.
-  gemuet: Reflection leads to grief, which wakes the fear of further loss.
+  gemuet: Reflection leads to grief, which wakes the dread of further loss.
   urteil: In the depths there is clarity.
   licht: Go deep when you seek clarity. What lies near the surface is mixed with everything that seeps in from above. Further down it has passed through many layers and become pure; from there you can draw.
   schatten: Whoever settles for the first thing at hand draws whatever has just seeped in. Whoever keeps digging deeper never comes back up.
@@ -254,9 +254,9 @@
   elemente: [Erde, Metall, Holz]
   wendung: II
   titel: The Herb
-  bild: 'The gardener weeds the bed, but before he sets the hoe he looks closely at every plant: it might be a healing herb.'
+  bild: 'Whoever weeds a bed looks closely at every plant before setting the hoe to it: it might be a healing herb.'
   sinn: Care sharpens judgment; that puts growth in order.
-  gemuet: Reflection leads to grief, which lets all anger subside.
+  gemuet: Reflection lets the loss be felt; the pain makes all anger subside.
   urteil: Not every herb is a weed.
   licht: Examine before you judge. What seems a nuisance to you may be healing; what you want to pull out may have its place. Only whoever looks closely can decide what stays and what goes.
   schatten: Whoever lets everything stand soon has nothing but rank growth. Whoever pulls out without looking loses what would have healed them.
@@ -264,9 +264,9 @@
   elemente: [Erde, Metall, Feuer]
   wendung: III
   titel: The Fire Steel
-  bild: The maid strikes the fire steel against the flint. The sparks fall into the tinder, and she blows them into a flame.
+  bild: The fire steel is struck against the flint. The sparks fall into the tinder and are gently blown into a flame.
   sinn: Preparation gives the impulse; that must still struggle through to enthusiasm.
-  gemuet: Reflection leads to wistfulness, which joy cannot chase away.
+  gemuet: Remembering leads to wistfulness, which no merriment can chase away.
   urteil: A spark alone does not make a fire.
   licht: Prepare what is meant to catch. A spark alone kindles nothing; it needs something that takes it in, and someone who blows on it gently. Whoever accompanies a beginning provides the tinder and the long breath.
   schatten: Whoever only gives impulses sees them fizzle out. Whoever helps along too hastily is exhausted before anything gets going.
@@ -274,9 +274,9 @@
   elemente: [Erde, Feuer, Holz]
   wendung: IV
   titel: The Star
-  bild: In spring the sun warms the bed. The gardener delights in the young green reaching towards her.
+  bild: In spring the sun warms the bed. Gardeners delight in the young green reaching towards them.
   sinn: Care feeds on joy; that lives on what is growing.
-  gemuet: Reflection brings joy down to earth, and joy feeds on old anger.
+  gemuet: Reflection brings high spirits down to earth; they feed on old anger.
   urteil: All life strives towards the light.
   licht: 'Turn towards what warms you. Whoever traces their origin finds not only limits but also what they live from: warmth, affection, meaning. Orient yourself by it, even if the way leads through hard ground.'
   schatten: Whoever strives only for the light loses the ground beneath their feet. Whoever stays in the dark withers.
@@ -284,9 +284,9 @@
   elemente: [Erde, Feuer, Metall]
   wendung: V
   titel: The Crucible
-  bild: The potter fires a crucible of clay until it is fireproof. In it the founder melts bronze.
+  bild: A clay crucible is fired until it is fireproof. In it the founders melt bronze.
   sinn: Resilience grows in the trial; that overcomes even the rigid.
-  gemuet: Reflection draws on joy, and joy drives away every sorrow.
+  gemuet: Musing draws on joy, which brightens all gloom.
   urteil: Whoever has the vessel ready can begin the work.
   licht: Prepare the ground before you expose yourself to what is difficult. What is well prepared withstands great heat. You then give from abundance, not from exhaustion.
   schatten: Whoever attempts the difficult without support breaks the first time. Whoever too often endures the heat for others grows brittle.
@@ -294,9 +294,9 @@
   elemente: [Erde, Feuer, Wasser]
   wendung: VI
   titel: The Stable
-  bild: In late autumn the farmer seals the stable. The warmth of the animals keeps the frost outside.
+  bild: In late autumn the farmers seal the stables. The warmth of the animals keeps the frost outside.
   sinn: Shelter lives on closeness; that defies the cold.
-  gemuet: Reflection draws on joy, and joy defies every fear.
+  gemuet: Deliberation draws on cheerfulness, which defies every fright.
   urteil: Whoever moves closer together survives the winter.
   licht: 'Let yourself be warmed so that you can protect. You offer others shelter, and in return they give you what you would not have alone: warmth, closeness, life in the house. Together you endure what rages outside.'
   schatten: Whoever seals themselves in completely suffocates in their own stale air. Whoever leaves the cracks open freezes along with all who seek shelter with them.
@@ -304,7 +304,7 @@
   elemente: [Erde, Wasser, Holz]
   wendung: VII
   titel: The Garden Beds
-  bild: The herbalist lays out his garden in beds with firm edges. They hold the rain, and every herb gets its water.
+  bild: Herb gardens are laid out in beds with firm edges. They hold the rain, and every herb gets its water.
   sinn: The frame contains what flows; that nourishes variety.
   gemuet: Reflection contains fear; fear once grasped becomes resolve.
   urteil: Where each has its place, much thrives.
@@ -314,9 +314,9 @@
   elemente: [Erde, Wasser, Metall]
   wendung: VIII
   titel: The Find
-  bild: The gold panner swirls sand and water from the riverbed in her pan. The light sand is washed away, the heavy gold remains.
-  sinn: Patience guides what moves; that uncovers what is valuable.
-  gemuet: Reflection gives fear its measure, and caution learns from old sorrow.
+  bild: Gold panners swirl sand and water from the riverbed in their pans. The light sand is washed away, the heavy gold remains.
+  sinn: Forbearance guides what moves; that uncovers what is valuable.
+  gemuet: Deliberation puts fears in order, and caution learns from old sorrow.
   urteil: At the bottom lies the gold.
   licht: 'Step in, then let go. You slow what flows and let it do its work: it carries away what is light and leaves behind what has weight. What remains is the valuable thing that was always in you.'
   schatten: Whoever sifts too coarsely loses the precious along with the unimportant. Whoever sifts too finely keeps the sand as well.
@@ -324,9 +324,9 @@
   elemente: [Erde, Wasser, Feuer]
   wendung: IX
   titel: The Clay
-  bild: The potter shapes wet clay on the wheel. Only once it has dried may the vessel go into the fire.
-  sinn: Care gives stillness time; that creates soundness for the trial.
-  gemuet: Composure tames fear, and fear dampens exuberance.
+  bild: 'Wet clay is shaped on the potter''s wheel. Only once the vessel has dried may it go into the fire.'
+  sinn: Circumspection gives stillness time; that creates soundness for the trial.
+  gemuet: Composure tames timidity, which dampens exuberance.
   urteil: What was allowed to dry withstands the fire.
   licht: 'Now care comes before enthusiasm. Shaping, letting dry, waiting: step by step, and every shortcut would take its revenge. It is laborious. But when everything is ready, the warmth comes to you, and you become what you are meant to be.'
   schatten: Whoever exposes themselves too early to the heat of a matter perishes in it. Whoever never dares remains unformed.
@@ -334,9 +334,9 @@
   elemente: [Erde, Holz, Feuer]
   wendung: X
   titel: The Brushwood
-  bild: The farmer clears scrub at the edge of the field and bundles the brushwood. It is of little use for heating; but when a fire must be kindled anew, she is glad of it.
-  sinn: Order clears away the old burden; that makes room for new warmth.
-  gemuet: Level-headedness withstands anger, which blows over and turns to joy.
+  bild: Scrub is cleared at the edge of the field and the brushwood bundled. It is of little use for heating; but when a fire must be kindled anew, one is glad of it.
+  sinn: Order clears away old burdens; that makes room for new warmth.
+  gemuet: Equanimity withstands anger, which blows over and turns to joy.
   urteil: Everything has its use.
   licht: Turn the burden into strength. Something foreign pushes into your life, tugs at your order, takes away your peace. Face it. What has pressed upon you can become the fire that tempers you.
   schatten: Whoever fears every intrusion stays soft and untested. Whoever lets everything run wild loses themselves beneath it.
@@ -344,9 +344,9 @@
   elemente: [Erde, Holz, Wasser]
   wendung: XI
   titel: The Pile Foundation
-  bild: The founder drives piles into the marshy ground. Under water the wood does not rot, and the city stands on it for centuries.
+  bild: 'The city''s founders drive piles into the marshy ground. Under water the wood does not rot, and the city stands on it for centuries.'
   sinn: Constancy withstands what stands upright; that preserves itself in stillness.
-  gemuet: Level-headedness withstands anger, which draws its strength from fear.
+  gemuet: Level-headedness withstands resentment, which draws its strength from helplessness.
   urteil: What endures in hiding carries longest.
   licht: Endure, even where no one sees. What carries you often lies deep in heavy ground, surrounded by wet and pressure. Precisely there it keeps its strength and carries what is built above it.
   schatten: Whoever buries themselves completely never sees the light again. Whoever does not found deep enough lets sink what is built on them.
@@ -354,9 +354,9 @@
   elemente: [Erde, Holz, Metall]
   wendung: XII
   titel: The Makeshift
-  bild: 'The mower blunts his scythe on root stocks. He has it forged straight and sets out with it: the field has brought forth a weapon.'
+  bild: 'The mowers blunt their scythes on root stocks. They have them forged straight and set out with them: the field has brought forth weapons.'
   sinn: Labour meets what is tough; that defies every edge.
-  gemuet: Level-headedness withstands anger, and anger rebels against every loss.
+  gemuet: Prudence withstands rage, which rebels against every loss.
   urteil: Necessity is the mother of invention.
   licht: Rise up when carrying becomes a burden. For a long time you have carried and endured. Now the hardness that means to run over you meets resistance, and that resistance is tougher. From what you have always had, you make the tool of your uprising.
   schatten: Whoever turns every tool into a weapon is left with nothing to harvest with. Whoever never resists is mown down like grass.
@@ -364,9 +364,9 @@
   elemente: [Metall, Wasser, Holz]
   wendung: I
   titel: The Granary
-  bild: In autumn the farmer cuts the grain with the sickle and keeps part of it as seed. Over winter it lies dry in the granary; in spring she sows it in the moist field.
+  bild: In autumn the farmers cut the grain with the sickle and keep part of it as seed. Over winter it lies dry in the granary; in spring it goes into the moist field.
   sinn: The yield fills the reserve; that becomes a new beginning.
-  gemuet: Grief wakes fear, and fear turns to anger.
+  gemuet: Loss makes one afraid, and fear makes one angry.
   urteil: Good work bears fruit more than once.
   licht: Pass on what has nourished you, but do not use it all up. What you set aside today carries those who come after you. Keeping to measure is not miserliness but care.
   schatten: Whoever uses everything up has nothing to sow next spring. Whoever only hoards lets their own go hungry today.
@@ -374,9 +374,9 @@
   elemente: [Metall, Wasser, Feuer]
   wendung: II
   titel: The Quenching
-  bild: The cutler brings the blade to a glow and quenches it in water. Hissing, it turns hard.
+  bild: The blade is brought to a glow and quenched in water. Hissing, it turns hard.
   sinn: Rigour brings composure; that tames impetuousness.
-  gemuet: Sorrow makes one cautious, and caution dampens all exuberance.
+  gemuet: Sorrow makes one cautious, and caution dampens every elation.
   urteil: Cooling tempers.
   licht: 'Practise until it sits. This is a time of strict practice: tension and rest alternate, every step demands precision. It is strenuous and leaves little room for dreams. But from it come principles you can lean on.'
   schatten: Whoever is too harsh with themselves grows brittle. Whoever never challenges themselves stays soft.
@@ -386,7 +386,7 @@
   titel: The River
   bild: The rain washes gold out of the mountains. The river carries it along until it settles.
   sinn: What is valuable entrusts itself to change; that carries it across every border.
-  gemuet: Loss wakes fear, which resists every reasonable thought.
+  gemuet: Loss makes one anxious, and anxiety heeds no reason.
   urteil: What is carried away is not lost.
   licht: Let yourself be carried, and pass on what has been entrusted to you. Some things of value find rest not where they came into being but far from it. Whoever accompanies need not hold on.
   schatten: Whoever lets themselves be carried off by everything keeps nothing. Whoever lets go of nothing never becomes light enough to be carried.
@@ -394,9 +394,9 @@
   elemente: [Metall, Erde, Feuer]
   wendung: IV
   titel: The Search
-  bild: The seeker follows the ore down into the gallery. The deeper she goes, the warmer the rock becomes.
+  bild: Whoever follows the ore down into the gallery finds that the deeper one goes, the warmer the rock.
   sinn: The question draws from the ground; that stirs passion.
-  gemuet: Grief releases brooding, which draws on past joy.
+  gemuet: Grief releases one from brooding over past happiness.
   urteil: Whoever digs too deep is in danger.
   licht: Search, but know your limit. What you seek lies deeper than you thought, and the further you go, the hotter it gets. Take with you what you have found, and turn back before it burns you.
   schatten: Whoever keeps drilling deeper gets burned in the end. Whoever turns back at once leaves the valuable unfound.
@@ -404,9 +404,9 @@
   elemente: [Metall, Erde, Wasser]
   wendung: V
   titel: The Mill
-  bild: Overnight the miller dams the millpond. Then she pulls the iron-clad sluice gate, and the water drives the wheel with force.
+  bild: Overnight the millpond fills. In the morning the iron-clad sluice gate is drawn, and the water drives the wheel with force.
   sinn: Resolve draws on what has been saved; that bundles strength.
-  gemuet: Grief draws on reflection, which gives fear its measure.
+  gemuet: Wistfulness draws on memory, which soothes every fear.
   urteil: Wise is whoever uses every force.
   licht: Gather yourself before you act. What comes together in stillness later unfolds a force no hasty attempt would have had. Hold back until there is enough; then release it all at once.
   schatten: Whoever only ever holds back dams things up until the dam breaks. Whoever spends everything at once never has the strength for the big step.
@@ -414,9 +414,9 @@
   elemente: [Metall, Erde, Holz]
   wendung: VI
   titel: The Fall
-  bild: The woodcutter cuts the felling notch. So the spruce falls where it shatters nothing.
+  bild: Woodcutters cut the felling notch. So the spruce falls where it shatters nothing.
   sinn: Farewell seeks a firm stance; that steers the end.
-  gemuet: Farewell needs reflection, which lets no anger drive it.
+  gemuet: Farewell needs reflection, which lets no resentment drive it.
   urteil: Even falling has to be learned.
   licht: 'When something must end, decide how. A fall cannot always be prevented, but it can be steered: towards where it hurts no one. Whoever stands firm can shape a farewell as well.'
   schatten: Whoever wants to prevent every fall is overrun by the inevitable. Whoever lets everything fall as it may does damage.
@@ -424,9 +424,9 @@
   elemente: [Metall, Holz, Feuer]
   wendung: VII
   titel: The Logs
-  bild: In the morning the farmhand splits logs and lays them on the embers. Soon the hearth fire blazes again.
+  bild: In the morning logs are split and laid on the embers. Soon the hearth fire blazes again.
   sinn: Clarity breaks down what is coarse; that now nourishes joy.
-  gemuet: Grief tempers anger, and tempered anger turns to joy.
+  gemuet: Pain tempers rage; once tamed, it turns to zest for life.
   urteil: Whoever readies the wood keeps the fire.
   licht: Prepare what keeps the warmth alive. What is too coarse burns badly; split and made ready, it feeds the embers. Small, steady effort keeps a fire that has burned for a long time.
   schatten: Whoever chops everything up soon has nothing but fragments. Whoever never splits smothers enthusiasm under what is too coarse.
@@ -434,9 +434,9 @@
   elemente: [Metall, Holz, Wasser]
   wendung: VIII
   titel: The Boat
-  bild: The fisherwoman adzes a linden trunk into a dugout. Kept in water, it does not crack, and it carries her straight to the other shore.
-  sinn: Clarity shapes what is unwieldy; that finds support in what flows.
-  gemuet: Grief tempers anger, and anger seeks a hold in fear.
+  bild: A linden trunk is adzed into a dugout. Kept in water, it does not crack, and it carries one straight to the other shore.
+  sinn: Acuity shapes what is unwieldy; that finds support in what flows.
+  gemuet: Sorrow tempers annoyance, which seeks a hold in caution.
   urteil: What seemed difficult will one day be light as a feather.
   licht: Go straight through. Something unwieldy lay in your way. With clear decisions you have made of it something that carries you, to the other shore. The shortest way did not lead around the obstacle but through it.
   schatten: Whoever takes away too much to reach the goal quickly loses what carries them. Whoever leaves a matter lying too long finds it dried out and cracked.
@@ -444,7 +444,7 @@
   elemente: [Metall, Holz, Erde]
   wendung: IX
   titel: The Wall
-  bild: The carpenter saws boards for the formwork; layer by layer, clay is rammed between them. When the formwork comes down, a wall of earth stands.
+  bild: Carpenters saw boards for the formwork; layer by layer, clay is rammed between them. When the formwork comes down, a wall of earth stands.
   sinn: Precision gives the plan a frame; that gives form to what is loose.
   gemuet: Where grief moderates anger, anger only breaks the spell of brooding.
   urteil: Where there is home, there is order.
@@ -456,7 +456,7 @@
   titel: The Refining
   bild: The ore lies in the embers until the metal separates from the slag. The slag is spread on the road.
   sinn: What is genuine passes the test; that leaves firm ground behind.
-  gemuet: Grief withstands joy, which in time turns to reflection.
+  gemuet: Sorrow withstands merriment, which in time grows reflective.
   urteil: Good is even better without the bad.
   licht: 'Let fall what does not belong to you. You have gone through a hard time in which much of you burned away. Now you notice: what fell away was not the valuable part. It becomes useful elsewhere, as firm ground for other paths. And you stand clearer than before.'
   schatten: Whoever mourns every loss does not see how clear they have become. Whoever avoids every crisis keeps carrying their ballast.
@@ -464,7 +464,7 @@
   elemente: [Metall, Feuer, Holz]
   wendung: XI
   titel: The Watch
-  bild: Before the city wall the captain has all the trees felled. As soon as it grows dark, watch fires burn on the open field, and no one approaches unseen.
+  bild: Before the city wall all the trees are felled. As soon as it grows dark, watch fires burn on the open field, and no one approaches unseen.
   sinn: The border demands vigilance; that needs supplies.
   gemuet: Sorrow resists cheerfulness, which needs fresh drive.
   urteil: Some separations need guarding.
@@ -476,7 +476,7 @@
   titel: The Rut
   bild: In the first cold nights the stags roar. The master stag takes on every challenger until the rut is over and he goes into winter worn out.
   sinn: Claim measures itself against passion; that defies the scarcity to come.
-  gemuet: Grief withstands joy, and joy defies every fear.
+  gemuet: Wistfulness resists joy, which will not be intimidated.
   urteil: Whoever takes on every fight pays with their strength.
   licht: 'Stand up for what is yours. There are times when you must assert yourself, loudly and visibly, against anyone who disputes your place. But measure your strength: every fight is followed by a winter.'
   schatten: Whoever accepts every quarrel has no reserves left when it turns cold. Whoever never raises their voice has their place taken by another.
@@ -484,9 +484,9 @@
   elemente: [Wasser, Holz, Feuer]
   wendung: I
   titel: The Blossom
-  bild: After the snowmelt the meadow puts out shoots. In summer it stands in full bloom, and the beekeeper sets up her hives.
+  bild: After the snowmelt the meadow puts out shoots. In summer it stands in full bloom, and the beekeepers set up their hives.
   sinn: Stillness brings forth something new; that turns into joy.
-  gemuet: Fear overcome becomes drive, and drive becomes joy.
+  gemuet: Fear overcome becomes drive, and drive flows into joy.
   urteil: From the snow grows the blossom.
   licht: Trust that what is still bears fruit. What lay in you over the winter now puts out shoots, and soon it blooms so that others delight in it. Do not push too hard; it comes when its time has come.
   schatten: Whoever tries to force success brings forth only stunted things. Whoever misses the awakening is still waiting when it is all over.
@@ -496,7 +496,7 @@
   titel: The Departure
   bild: The flood tears a willow branch away. Where it is stranded, it takes root.
   sinn: Upheaval sets something new free; that conquers a hold for itself.
-  gemuet: Fear turns to anger, which breaks the spell of brooding.
+  gemuet: Unease turns to annoyance, which shakes off all misgivings.
   urteil: Whoever can leave will find a place.
   licht: Let yourself be carried along when it tears you loose. What held you until now is gone, but you carry within you the strength to take root. Wherever you arrive, you can begin anew.
   schatten: Whoever clings to every shore never arrives. Whoever is stranded everywhere only briefly takes root nowhere.
@@ -504,9 +504,9 @@
   elemente: [Wasser, Holz, Metall]
   wendung: III
   titel: The Shearing
-  bild: In late winter the lambs arrive, and the shepherdess helps them onto their feet. In early summer she shears the flock; by autumn the wool has grown back.
+  bild: In late winter the lambs arrive, and the shepherds help them onto their feet. In early summer the flock is shorn; by autumn the wool has grown back.
   sinn: Rest brings forth the young; that grows beyond every cut.
-  gemuet: Fear turns to indignation, which rebels against loss.
+  gemuet: Despair turns to indignation, which rebels against loss.
   urteil: What grows back may be shared.
   licht: Accompany what you raise through the whole year. First you help it onto its feet, then you take something from it, and it keeps on growing. Whoever accompanies well takes only what can grow back.
   schatten: Whoever takes too early leaves their own to freeze. Whoever never takes anything lets what has grown run wild.
@@ -514,9 +514,9 @@
   elemente: [Wasser, Metall, Erde]
   wendung: IV
   titel: The Touchstone
-  bild: The money changer draws a foreign coin across the touchstone and drips acid onto the streak. Only real gold remains.
+  bild: A foreign coin is drawn across the touchstone, then acid is dripped onto the streak. Only real gold remains.
   sinn: Doubt seeks a standard; that needs firm ground.
-  gemuet: Caution learns from sorrow, and sorrow releases brooding.
+  gemuet: Caution learns from old pain, which feeds on long brooding.
   urteil: All that glitters is not gold.
   licht: Ask where your certainties come from. What was handed to you as valuable is not genuine for that reason alone. Test it before you build on it, and test just as well what you pass on yourself.
   schatten: Whoever tests everything can no longer accept anything. Whoever tests nothing is paid in false coin.
@@ -526,7 +526,7 @@
   titel: The Thinning
   bild: On a clear moonlit night the dew freezes on the apple blossom. Many blossoms are frostbitten; the tree bears the rest all the more strongly.
   sinn: The cold becomes the measure; that thins out the excess.
-  gemuet: Caution learns from grief, and grief lets anger subside.
+  gemuet: Restraint learns from grief, which lets resentment subside.
   urteil: Less sometimes bears more.
   licht: Accept what is taken from you. An untimely setback strikes you, and some of what you began is lost. Gather your strength on what remains; it will thrive all the better for it.
   schatten: Whoever mourns the loss sometimes overlooks what is left. Whoever wants to lose nothing spreads themselves too thin.
@@ -534,9 +534,9 @@
   elemente: [Wasser, Metall, Feuer]
   wendung: VI
   titel: The Well
-  bild: The castellan has a well cut into the rock and the gate clad in iron. When the enemy shoots fire arrows, the gate holds.
+  bild: At the castle a well is cut into the rock and the gate clad in iron. When the enemy shoots fire arrows, the gate holds.
   sinn: Composure draws on principles; those withstand every attack.
-  gemuet: Caution learns from sorrow, which joy cannot chase away.
+  gemuet: Shyness feeds on sorrow, which no joy can chase away.
   urteil: Whoever is self-sufficient need not fear enemies.
   licht: Lean on what is firm in you. You have principles that have proven themselves, and people of clear judgment at your side. They hold firm where it gets hottest. Under their protection you keep calm.
   schatten: Whoever only entrenches themselves behind principles helps no one. Whoever goes into a quarrel without them gets lost in it.
@@ -545,8 +545,8 @@
   wendung: VII
   titel: The Fresh Start
   bild: The rain puts out the burning field; the ash fertilises the soil.
-  sinn: Stillness ends the turmoil; that leaves a fertile foundation.
-  gemuet: Fear dampens exuberance, and joy subdued turns to reflection.
+  sinn: Silence ends the turmoil; that leaves a fertile foundation.
+  gemuet: Awe dampens exuberance, and quiet joy grows reflective.
   urteil: Whoever has lost everything has the chance of a true fresh start.
   licht: Begin where it has burned. What is lost cannot be brought back; but the ground that remains is more fertile than it seems. Wait for the right moment, then sow.
   schatten: Whoever holds on to what is lost anyway goes down with it. Whoever flees at the first sign leaves behind what could have been saved.
@@ -554,9 +554,9 @@
   elemente: [Wasser, Feuer, Holz]
   wendung: VIII
   titel: The Clearing
-  bild: The settler sets fire to the undergrowth to make land arable. The stream keeps the flames in check.
+  bild: Settlers set fire to the undergrowth to make land arable. The stream keeps the flames in check.
   sinn: Prudence sets limits to zeal; that feeds on what is overgrown.
-  gemuet: Fear dampens joy, and joy seeks new strength in anger.
+  gemuet: Apprehension clouds joy, which seeks new strength in drive.
   urteil: Whoever wants to win land must keep the fire in check.
   licht: Use the force at your disposal, but set it limits. What you want to lay open needs a fire you cannot fully control. Decide beforehand where it should end; then what you gain belongs to you.
   schatten: Whoever unleashes the force unchecked destroys more than they gain. Whoever never dares stays in the thicket.
@@ -564,9 +564,9 @@
   elemente: [Wasser, Feuer, Metall]
   wendung: IX
   titel: The Gleam
-  bild: The silver refiner drives the silver in the fire until the last cloudy skin tears open and it gleams pure. Then he quenches the embers, and it sets.
-  sinn: Patience keeps zeal in measure; that refines what is true.
-  gemuet: Fear dampens exuberance, and measured joy drives away every sorrow.
+  bild: In the fire the silver is refined until the last cloudy skin tears open and it gleams pure. Then the embers are quenched, and it sets.
+  sinn: Equanimity keeps zeal in measure; that refines what is true.
+  gemuet: Caution reins in high spirits, and measured joy dispels melancholy.
   urteil: What has been recognised wants to be made fast.
   licht: 'Stay with it until the truth becomes visible. For a long time a cloudy layer covers what really matters; patience and heat dissolve it. When it gleams, the moment is brief: hold on to what you have recognised.'
   schatten: Whoever breaks off the refining too early holds only cloudy things. Whoever misses the moment when it gleams pure must start over.
@@ -576,7 +576,7 @@
   titel: Clarity
   bild: The stream carries off earth until it meets rock. Over thousands of years it carves the gorge, and its water runs clear.
   sinn: Perseverance dissolves the tangled; that releases clarity.
-  gemuet: Fear bristles against reflection, which in the end leads to grief.
+  gemuet: Fear shies away from reflection, which in the end leads to grief.
   urteil: In time, muddy water runs clear.
   licht: Work your way through what is murky. For a long time you have struggled against something heavy that clouded and slowed you. You faced it. Now you reach firm ground, something clear that no one can take from you. Out of the toil comes clarity.
   schatten: Whoever digs ever deeper into a problem sees only its walls. Whoever avoids every effort never sees clearly.
@@ -584,9 +584,9 @@
   elemente: [Wasser, Erde, Feuer]
   wendung: XI
   titel: The Loam
-  bild: The stream gnaws at the bank and lays clay bare. From it the potter fires jugs for the whole village.
+  bild: The stream gnaws at the bank and lays clay bare. From it the potters fire jugs for the whole village.
   sinn: Endurance wears away what is firm; that takes shape in the encounter.
-  gemuet: Fear bristles against reason, which finds its hold in joy.
+  gemuet: Panic bristles against reason, which finds its hold in cheerfulness.
   urteil: Steady work uncovers what serves many.
   licht: Work patiently on what seems firm. You cannot get at what is firm directly, but steady work uncovers what lies within it. Someone else gives it form, and in the end many are helped.
   schatten: Whoever always lets themselves be carried forgets that they themselves can move something. Whoever keeps what has been uncovered for themselves has dug in vain.
@@ -596,7 +596,7 @@
   titel: The Silt
   bild: The river overflows its banks and leaves rich silt behind. When the water recedes, the land turns greener and more fertile than before.
   sinn: The flood calls the familiar into question; that must measure itself against the new.
-  gemuet: Fear bristles against reflection, which lets no anger drive it.
+  gemuet: Uncertainty resists all deliberation, yet deliberation lets no anger drive it.
   urteil: Renewal comes from outside.
   licht: Allow something to wash over you. What floods you seems at first to bring only disorder. But it leaves something behind that you could not have created alone, and from it something new grows.
   schatten: Whoever shuts themselves off from every influence stays poor. Whoever lets themselves be swept away by everything keeps nothing in which anything could take root.

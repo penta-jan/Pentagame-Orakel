@@ -103,7 +103,10 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
 .about p{margin:0 0 12px;hyphens:auto;text-wrap:pretty}
 .about .back{margin:8px 0 18px}
 .backl{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:10px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none}
-.backl:focus-visible,.foot a:focus-visible{outline:3px solid var(--wasser);outline-offset:2px}
+.don{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);font-size:15px;text-decoration:none;margin:0 0 12px}
+.don:hover{background:var(--ink);color:var(--bg)}
+.foot .don{color:var(--ink)}
+.backl:focus-visible,.don:focus-visible,.foot a:focus-visible{outline:3px solid var(--wasser);outline-offset:2px}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#ffffff">
@@ -218,7 +221,7 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
   </div>
   </div>
   <section class="about" id="about" hidden aria-labelledby="about-h"></section>
-  <p class="foot"><span id="aboutW"><a href="#ueber" id="aboutL" data-t="aboutL"></a> · </span><span data-t="foot"></span></p>
+  <p class="foot"><a class="don" href="https://www.paypal.com/ncp/payment/AYPMS7FFSSY36" target="_blank" rel="noopener" data-t="donate"></a><br><span id="aboutW"><a href="#ueber" id="aboutL" data-t="aboutL"></a> · </span><span data-t="foot"></span></p>
 </div>
 <script>
 {
@@ -236,7 +239,7 @@ de:{title:'Pentagame-Orakel: Klang',
  type:'Typ',lp:'Tiefpass',hp:'Hochpass',bp:'Bandpass',notch:'Kerbfilter',res:'Resonanz (Q)',fenv:'Hüllkurve (Menge)',fdec:'Hüllkurve (Decay)',fkey:'Key-Tracking',open:'offen',
  target:'Ziel',off:'aus',vib:'Tonhöhe (Vibrato)',trem:'Lautstärke (Tremolo)',wah:'Filter (Wah)',form:'Form',sync:'Sync',free:'frei',tonSync:'Ton',wahC:'Wah-Mitte 3 × Ton',lfoTonNote:'Sync zum Ton: Jeder Ton bekommt seinen eigenen LFO, dessen Rate ein Vielfaches seiner Tonhöhe ist. Bei ×1/128 und ×1/32 bleibt er langsam (Vibrato, Tremolo, Wah) und schwingt umso schneller, je höher der Ton; ab ×1/8 wird er hörbar und färbt den Klang wie FM, AM oder ein Filter. Die Anzeige gilt für den Grundton.',b8:'8 Takte',b4:'4 Takte',b2:'2 Takte',b1:'1 Takt',
  range:'Bereich',slow:'langsam (0,01–1 Hz)',mid:'mittel (0,1–20 Hz)',aud:'hörbar (20–2000 Hz)',depth:'Tiefe',reset:'Grundklang',
- share:'Link teilen',copied:'Link kopiert ✓',copyMe:'Link zum Kopieren:',tones:'Töne',foot:'By Jan Suchanek, alle Rechte vorbehalten',aboutL:'Über diese App',back:'← Zurück zur App',
+ share:'Link teilen',copied:'Link kopiert ✓',copyMe:'Link zum Kopieren:',tones:'Töne',foot:'By Jan Suchanek, alle Rechte vorbehalten',aboutL:'Über diese App',donate:'Spenden über PayPal',back:'← Zurück zur App',
  none:'Noch keine Farbe gewählt. Tippe auf ein Element im Brett oder lass ein Paar oder Tripel ziehen.',toneNote:'Die Tonhöhe ist relativ; gōng ist der Grundton.',
  tone:'Ton',chosen:'gewählt als',element:'Element',pair:'Paar',triple:'Tripel',turn:'Wendung',sinn:'Der Sinn:',bild:'Das Bild:',gemuet:'Das Gemüt:',licht:'Im Licht:',schatten:'Im Schatten:',
  dirs:'Richtungen',fam:'Familie',mode:'Tonart',short:'kurz',long:'lang',up:'steigt ↗',down:'fällt ↘',more2:'Wähle eine zweite Farbe für ein Paar.',more3:'Wähle eine dritte Farbe für ein Tripel.',
@@ -256,7 +259,7 @@ en:{title:'Pentagame Oracle: Sound',
  type:'Type',lp:'Low-pass',hp:'High-pass',bp:'Band-pass',notch:'Notch',res:'Resonance (Q)',fenv:'Envelope (amount)',fdec:'Envelope (decay)',fkey:'Key tracking',open:'open',
  target:'Target',off:'off',vib:'Pitch (vibrato)',trem:'Volume (tremolo)',wah:'Filter (wah)',form:'Shape',sync:'Sync',free:'free',tonSync:'tone',wahC:'Wah centre 3 × tone',lfoTonNote:'Sync to tone: each tone gets its own LFO whose rate is a multiple of its pitch. At ×1/128 and ×1/32 it stays slow (vibrato, tremolo, wah) and moves faster the higher the tone; from ×1/8 it becomes audible and colours the sound like FM, AM or a filter. The display refers to the keynote.',b8:'8 bars',b4:'4 bars',b2:'2 bars',b1:'1 bar',
  range:'Range',slow:'slow (0.01–1 Hz)',mid:'medium (0.1–20 Hz)',aud:'audible (20–2000 Hz)',depth:'Depth',reset:'Default sound',
- share:'Share link',copied:'Link copied ✓',copyMe:'Link to copy:',tones:'Tones',foot:'By Jan Suchanek, all rights reserved',aboutL:'About this app',back:'← Back to the app',
+ share:'Share link',copied:'Link copied ✓',copyMe:'Link to copy:',tones:'Tones',foot:'By Jan Suchanek, all rights reserved',aboutL:'About this app',donate:'Donate via PayPal',back:'← Back to the app',
  none:'No colour chosen yet. Tap an element on the board or draw a pair or a triple.',toneNote:'Pitch is relative; gōng is the keynote.',
  tone:'tone',chosen:'chosen as',element:'Element',pair:'Pair',triple:'Triple',turn:'Turn',sinn:'The meaning:',bild:'The image:',gemuet:'The feeling:',licht:'In the light:',schatten:'In the shadow:',
  dirs:'Directions',fam:'Family',mode:'Mode',short:'short',long:'long',up:'rises ↗',down:'falls ↘',more2:'Choose a second colour for a pair.',more3:'Choose a third colour for a triple.',
@@ -277,6 +280,7 @@ de:{h:'Über diese App',s:[
  ['Spielen',['Der Loop wiederholt die Töne zu einem Beat, den du im Step-Sequencer selbst setzen kannst. Darunter liegen eine Drone auf dem Grundton der Auswahl und ein kleiner Synthesizer, mit dem sich Klangfarbe, Filter und Bewegung formen lassen. Deine Einstellungen bleiben in diesem Browser gespeichert.',
   'Mit „Link teilen“ gibst du eine Auswahl weiter: Der Link öffnet dieselben Farben in derselben Reihenfolge und damit denselben Spruch.',
   'Die App lässt sich auf dem Handy oder Rechner installieren und funktioniert danach auch ohne Netz. Es gibt kein Konto und keine Auswertung; nur die Schriften werden beim ersten Laden von Google Fonts geholt.']],
+ ['Unterstützen',['Die App ist frei zugänglich und ohne Werbung. Wenn sie dir etwas bedeutet, kannst du das Projekt mit einer Spende über PayPal unterstützen; der Knopf dafür steht unten auf jeder Seite. PayPal öffnet sich in einem neuen Fenster, die App selbst gibt dabei nichts weiter.']],
  ['Rechte',['Pentagame-Orakel von Jan Suchanek. Texte, Sprüche und App: alle Rechte vorbehalten.']]]},
 en:{h:'About this app',s:[
  ['What it is',['Pentagame Oracle: Sound is the sounding companion to the book <i>Pentagame Oracle</i>. Here the board with its five colours becomes an instrument: each corner is a tone, and each move between two corners a short melody. For every choice the app shows the matching saying from the book.']],
@@ -290,6 +294,7 @@ en:{h:'About this app',s:[
  ['Playing',['The loop repeats the tones over a beat that you can set yourself in the step sequencer. Below it are a drone on the keynote of your choice and a small synthesiser for shaping timbre, filter and movement. Your settings are kept in this browser.',
   'With “Share link” you can pass on a choice: the link opens the same colours in the same order, and so the same saying.',
   'You can install the app on a phone or computer, and it then works offline too. There is no account and no tracking; only the fonts are fetched from Google Fonts on first load.']],
+ ['Support',['The app is free to use and has no adverts. If it means something to you, you can support the project with a donation via PayPal; the button is at the bottom of every page. PayPal opens in a new window, and the app itself passes nothing on.']],
  ['Rights',['Pentagame Oracle by Jan Suchanek. Texts, sayings and app: all rights reserved.']]]}};
 let LANG='de';try{const q=localStorage.getItem('pento-lang');LANG=q==='en'||q==='de'?q:((navigator.language||'de').toLowerCase().startsWith('de')?'de':'en')}catch(e){}
 const tx=k=>L[LANG][k];

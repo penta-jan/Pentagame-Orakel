@@ -12,6 +12,11 @@ on:
     branches: [main]
     paths: ['klang/**']
   workflow_dispatch:
+    inputs:
+      nur_anzeigen:
+        description: 'Nur Ordner auf dem Server anzeigen, nichts hochladen'
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -31,4 +36,5 @@ jobs:
           SFTP_PASSWORD: ${{ secrets.SFTP_PASSWORD }}
           SFTP_KEY: ${{ secrets.SFTP_KEY }}
           SFTP_KNOWN_HOSTS: ${{ secrets.SFTP_KNOWN_HOSTS }}
+          SFTP_NUR_ANZEIGEN: ${{ inputs.nur_anzeigen }}
         run: bash tools/sftp-hochladen.sh

@@ -61,6 +61,20 @@ else
 fi
 
 ziel=${SFTP_PATH%/}
+
+# Nur anzeigen (Workflow-Option „Nur Ordner anzeigen“): Ordner und Dateien der obersten zwei Ebenen,
+# um herauszufinden, in welchem Ordner die Website liegt. Lädt nichts hoch und ändert nichts.
+if [ "${SFTP_NUR_ANZEIGEN:-}" = "true" ]; then
+  echo "Ordner und Dateien ab dem Startordner, zwei Ebenen tief (Ordner enden mit /):"
+  lftp "${login[@]}" -p "$SFTP_PORT" "sftp://$SFTP_HOST" <<EOF || fehler "Anmelden fehlgeschlagen (Meldung in der Zeile darüber)."
+set sftp:connect-program "$ssh"
+set net:max-retries 2
+set net:timeout 30
+find --maxdepth=3 .
+bye
+EOF
+  exit 0
+fi
 # sw.js zuletzt: Erst wenn alle Dateien oben sind, holen installierte Apps die neue Fassung.
 lftp "${login[@]}" -p "$SFTP_PORT" "sftp://$SFTP_HOST" <<EOF ||
 set sftp:connect-program "$ssh"

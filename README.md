@@ -82,9 +82,8 @@ So entsteht eine weitere Sprache:
 - Als App: Der Workflow `.github/workflows/klang-pages.yml` veröffentlicht `klang/` bei jedem Push über GitHub Pages.
   Einmalig unter *Settings → Pages → Source* „GitHub Actions“ wählen.
   Danach die Pages-Adresse auf dem Handy öffnen und „Zum Startbildschirm“ wählen. Die App läuft dann auch offline.
-- Auf pentagame.org: Der Workflow `.github/workflows/klang-sftp.yml` lädt `klang/` bei jedem Push nach `main` (oder von Hand unter *Actions → Klang-App nach pentagame.org → Run workflow*) per SFTP auf den Server, z. B. nach https://pentagame.org/orakel/.
-  Einmalig unter *Settings → Secrets and variables → Actions* die Secrets `SFTP_HOST`, `SFTP_USER`, `SFTP_PATH` und `SFTP_PASSWORD` (oder `SFTP_KEY`) anlegen, bei Bedarf `SFTP_PORT`.
-  Hochgeladen und überschrieben wird nur, auf dem Server gelöscht wird nichts. Das Skript dazu: `tools/sftp-hochladen.sh`.
+- Adresse: https://orakel.pentagame.org/ (eigene Domain für GitHub Pages: bei Strato ein CNAME-Eintrag `orakel.pentagame.org` → `penta-jan.github.io`, in GitHub unter *Settings → Pages → Custom domain*).
+  Alte Links auf `penta-jan.github.io/Pentagame-Orakel/…` leiten dorthin weiter.
 - Die Gestaltung der App steht in `klang/vorlage.html`. `index.html` nicht von Hand ändern, es wird überschrieben.
 - Adventskalender: Teil der App unter `index.html#advent` (`klang/advent.html` leitet dorthin weiter). 24 Türen, hinter jeder ein Tripel; welche Tripel, ergibt sich zufällig aus dem Jahr, für alle gleich. Ein Tippen auf die drei Kreise wählt das Tripel und spielt es ab. Zum Ausprobieren eines Tages: `index.html?tag=5#advent`. Die App verlinkt den Kalender vom 1. Dezember bis 6. Januar in der Fußzeile.
 

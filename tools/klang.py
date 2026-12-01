@@ -1,5 +1,5 @@
-"""Baut die Klang-App: klang/index.html aus klang/vorlage.html + Texten aus daten/{de,en}/*.yaml,
-dazu den Adventskalender klang/advent.html aus klang/advent-vorlage.html.
+"""Baut die Klang-App: klang/index.html aus klang/vorlage.html + Texten aus daten/{de,en}/*.yaml.
+Der Adventskalender ist Teil der App (#advent); klang/advent.html leitet nur dorthin weiter.
 
 Nach jeder neuen Fassung in klang/sw.js die VERSION hochzählen, damit installierte Apps aktualisieren.
 """
@@ -42,8 +42,3 @@ def schreibe(vorlage, ziel, daten):
 S = {sp: sprache(sp) for sp in SPRACHEN}
 k = os.path.join(WURZEL, 'klang')
 schreibe('vorlage.html', 'index.html', S)
-# Adventskalender: nur Nummer, Farben und Titel der Tripel
-schreibe('advent-vorlage.html', 'advent.html', dict(
-    tripel=[dict(n=t['n'], el=t['el'], titel={sp: S[sp]['tripel'][i]['titel'] for sp in SPRACHEN})
-            for i, t in enumerate(S['de']['tripel'])],
-    namen={sp: S[sp]['namen'] for sp in SPRACHEN}))

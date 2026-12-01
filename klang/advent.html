@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pentagame-Orakel: Adventskalender</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&family=Noto+Serif+SC:wght@600&display=swap" rel="stylesheet">
+<style>
+/* Adventskalender zur Klang-App: 24 Türen, hinter jeder ein Tripel als drei gestapelte Kreise.
+   Vergangene Türen sind offen, die von heute öffnet sich auf Antippen, künftige bleiben zu.
+   Die drei Kreise führen in die Klang-App (index.html#holz-feuer-erde). */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#16171a,#ecebe6);--mute:light-dark(#6b6d73,#9a9ca3);--line:light-dark(#d9d9dc,#34363c);--card:light-dark(#f6f6f4,#1b1c20);
+--holz:#3f9b4a;--feuer:#d8402f;--erde:#e9b928;--metall:light-dark(#f4f4f2,#e9e9e6);--wasser:#2f5fb8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Serif",Georgia,serif;overflow-x:clip}
+.band{padding:clamp(20px,4vw,48px) max(5vw,16px);max-width:880px;margin:0 auto}
+.top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.05;margin:0 0 6px;text-wrap:balance;font-weight:700;flex:1}
+.lang{display:flex;gap:6px;flex:none}
+button.b{font:inherit;font-size:15px;min-height:40px;min-width:52px;padding:6px 10px;border-radius:10px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+button.b[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lead{color:var(--mute);margin:0 0 22px;max-width:62ch}
+.cal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:0 auto}
+@media(max-width:600px){.cal{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}}
+.cell{position:relative;aspect-ratio:3/4;perspective:700px}
+.in{position:absolute;inset:0;border-radius:12px;background:var(--card);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--ink);text-decoration:none}
+.in svg{height:78%;width:auto;display:block;overflow:visible}
+.in .d{position:absolute;top:5px;left:8px;font-size:12px;color:var(--mute)}
+a.in:hover{border-color:var(--ink)}
+a.in:hover svg{transform:scale(1.05)}
+.in svg{transition:transform .2s}
+.door{position:absolute;inset:0;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--mute);font:inherit;font-size:clamp(20px,4.5vw,30px);font-weight:700;display:grid;place-items:center;padding:0;
+ transform-origin:left center;transition:transform 1s cubic-bezier(.3,.7,.2,1),opacity 1s ease-in;backface-visibility:hidden}
+.door.today{border-color:var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;box-shadow:0 0 0 4px var(--bg),0 0 0 6px var(--erde)}
+.door.today:hover{transform:rotateY(-12deg)}
+.cell.open .door{transform:rotateY(-115deg);opacity:0;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.door{transition:opacity .3s}.door.today:hover,.cell.open .door{transform:none}.in svg{transition:none}}
+button.door:focus-visible,a.in:focus-visible,button.b:focus-visible,.foot a:focus-visible{outline:3px solid var(--wasser);outline-offset:2px}
+.state{text-align:center;margin:22px 0 0;font-weight:600}
+.foot{color:var(--mute);font-size:13px;text-align:center;margin:32px 0 0}
+.foot a{color:inherit;text-underline-offset:3px}
+.backl{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:10px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-size:16px;margin:0 0 14px}
+</style>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+</head>
+<body>
+<div class="band">
+  <div class="top">
+    <h1 data-t="title">Pentagame-Orakel: Adventskalender</h1>
+    <div class="lang" role="group" aria-label="Sprache / Language">
+      <button class="b" data-lang="de" lang="de" aria-pressed="true">DE</button>
+      <button class="b" data-lang="en" lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+  <p class="lead" data-t="lead"></p>
+  <div class="cal" id="cal"></div>
+  <p class="state" id="state" aria-live="polite"></p>
+  <p class="foot"><a class="backl" href="index.html" data-t="back"></a><br><span data-t="foot"></span></p>
+</div>
+<script>
+{
+const DATA={"tripel": [{"n": 1, "el": ["Holz", "Feuer", "Erde"], "titel": {"de": "Das Haus", "en": "The House"}}, {"n": 2, "el": ["Holz", "Feuer", "Metall"], "titel": {"de": "Die Auslese", "en": "The Selection"}}, {"n": 3, "el": ["Holz", "Feuer", "Wasser"], "titel": {"de": "Das Nest", "en": "The Nest"}}, {"n": 4, "el": ["Holz", "Wasser", "Metall"], "titel": {"de": "Der Reif", "en": "The Hoop"}}, {"n": 5, "el": ["Holz", "Wasser", "Feuer"], "titel": {"de": "Die Geduld", "en": "Patience"}}, {"n": 6, "el": ["Holz", "Wasser", "Erde"], "titel": {"de": "Das Ufer", "en": "The Riverbank"}}, {"n": 7, "el": ["Holz", "Erde", "Metall"], "titel": {"de": "Der Quader", "en": "The Block"}}, {"n": 8, "el": ["Holz", "Erde", "Feuer"], "titel": {"de": "Der Acker", "en": "The Field"}}, {"n": 9, "el": ["Holz", "Erde", "Wasser"], "titel": {"de": "Der Damm", "en": "The Dam"}}, {"n": 10, "el": ["Holz", "Metall", "Wasser"], "titel": {"de": "Der Anker", "en": "The Anchor"}}, {"n": 11, "el": ["Holz", "Metall", "Erde"], "titel": {"de": "Die Überwallung", "en": "The Overgrowing"}}, {"n": 12, "el": ["Holz", "Metall", "Feuer"], "titel": {"de": "Der Eiskeller", "en": "The Icehouse"}}, {"n": 13, "el": ["Feuer", "Erde", "Metall"], "titel": {"de": "Die Reife", "en": "Ripeness"}}, {"n": 14, "el": ["Feuer", "Erde", "Wasser"], "titel": {"de": "Die Scheune", "en": "The Barn"}}, {"n": 15, "el": ["Feuer", "Erde", "Holz"], "titel": {"de": "Der Meiler", "en": "The Charcoal Kiln"}}, {"n": 16, "el": ["Feuer", "Holz", "Wasser"], "titel": {"de": "Die Jahresringe", "en": "The Tree Rings"}}, {"n": 17, "el": ["Feuer", "Holz", "Erde"], "titel": {"de": "Das Beet", "en": "The Seedbed"}}, {"n": 18, "el": ["Feuer", "Holz", "Metall"], "titel": {"de": "Der Amboss", "en": "The Anvil"}}, {"n": 19, "el": ["Feuer", "Metall", "Wasser"], "titel": {"de": "Der Kessel", "en": "The Cauldron"}}, {"n": 20, "el": ["Feuer", "Metall", "Erde"], "titel": {"de": "Die Pflugschar", "en": "The Ploughshare"}}, {"n": 21, "el": ["Feuer", "Metall", "Holz"], "titel": {"de": "Die Gemeinschaft", "en": "The Fellowship"}}, {"n": 22, "el": ["Feuer", "Wasser", "Holz"], "titel": {"de": "Die Sonnenwende", "en": "The Solstice"}}, {"n": 23, "el": ["Feuer", "Wasser", "Metall"], "titel": {"de": "Der Bruch", "en": "The Breaking"}}, {"n": 24, "el": ["Feuer", "Wasser", "Erde"], "titel": {"de": "Das Land", "en": "The Land"}}, {"n": 25, "el": ["Erde", "Metall", "Wasser"], "titel": {"de": "Der Schacht", "en": "The Shaft"}}, {"n": 26, "el": ["Erde", "Metall", "Holz"], "titel": {"de": "Das Kraut", "en": "The Herb"}}, {"n": 27, "el": ["Erde", "Metall", "Feuer"], "titel": {"de": "Der Feuerstahl", "en": "The Fire Steel"}}, {"n": 28, "el": ["Erde", "Feuer", "Holz"], "titel": {"de": "Das Gestirn", "en": "The Star"}}, {"n": 29, "el": ["Erde", "Feuer", "Metall"], "titel": {"de": "Der Tiegel", "en": "The Crucible"}}, {"n": 30, "el": ["Erde", "Feuer", "Wasser"], "titel": {"de": "Der Stall", "en": "The Stable"}}, {"n": 31, "el": ["Erde", "Wasser", "Holz"], "titel": {"de": "Die Beete", "en": "The Garden Beds"}}, {"n": 32, "el": ["Erde", "Wasser", "Metall"], "titel": {"de": "Der Fund", "en": "The Find"}}, {"n": 33, "el": ["Erde", "Wasser", "Feuer"], "titel": {"de": "Der Ton", "en": "The Clay"}}, {"n": 34, "el": ["Erde", "Holz", "Feuer"], "titel": {"de": "Das Reisig", "en": "The Brushwood"}}, {"n": 35, "el": ["Erde", "Holz", "Wasser"], "titel": {"de": "Die Pfahlgründung", "en": "The Pile Foundation"}}, {"n": 36, "el": ["Erde", "Holz", "Metall"], "titel": {"de": "Der Behelf", "en": "The Makeshift"}}, {"n": 37, "el": ["Metall", "Wasser", "Holz"], "titel": {"de": "Der Speicher", "en": "The Granary"}}, {"n": 38, "el": ["Metall", "Wasser", "Feuer"], "titel": {"de": "Das Härten", "en": "The Quenching"}}, {"n": 39, "el": ["Metall", "Wasser", "Erde"], "titel": {"de": "Der Strom", "en": "The River"}}, {"n": 40, "el": ["Metall", "Erde", "Feuer"], "titel": {"de": "Die Suche", "en": "The Search"}}, {"n": 41, "el": ["Metall", "Erde", "Wasser"], "titel": {"de": "Die Mühle", "en": "The Mill"}}, {"n": 42, "el": ["Metall", "Erde", "Holz"], "titel": {"de": "Der Fall", "en": "The Fall"}}, {"n": 43, "el": ["Metall", "Holz", "Feuer"], "titel": {"de": "Die Scheite", "en": "The Logs"}}, {"n": 44, "el": ["Metall", "Holz", "Wasser"], "titel": {"de": "Das Boot", "en": "The Boat"}}, {"n": 45, "el": ["Metall", "Holz", "Erde"], "titel": {"de": "Die Wand", "en": "The Wall"}}, {"n": 46, "el": ["Metall", "Feuer", "Erde"], "titel": {"de": "Die Läuterung", "en": "The Refining"}}, {"n": 47, "el": ["Metall", "Feuer", "Holz"], "titel": {"de": "Die Obacht", "en": "The Watch"}}, {"n": 48, "el": ["Metall", "Feuer", "Wasser"], "titel": {"de": "Die Brunft", "en": "The Rut"}}, {"n": 49, "el": ["Wasser", "Holz", "Feuer"], "titel": {"de": "Die Blüte", "en": "The Blossom"}}, {"n": 50, "el": ["Wasser", "Holz", "Erde"], "titel": {"de": "Der Aufbruch", "en": "The Departure"}}, {"n": 51, "el": ["Wasser", "Holz", "Metall"], "titel": {"de": "Die Schur", "en": "The Shearing"}}, {"n": 52, "el": ["Wasser", "Metall", "Erde"], "titel": {"de": "Die Probe", "en": "The Touchstone"}}, {"n": 53, "el": ["Wasser", "Metall", "Holz"], "titel": {"de": "Die Auswahl", "en": "The Thinning"}}, {"n": 54, "el": ["Wasser", "Metall", "Feuer"], "titel": {"de": "Der Brunnen", "en": "The Well"}}, {"n": 55, "el": ["Wasser", "Feuer", "Erde"], "titel": {"de": "Der Neubeginn", "en": "The Fresh Start"}}, {"n": 56, "el": ["Wasser", "Feuer", "Holz"], "titel": {"de": "Die Rodung", "en": "The Clearing"}}, {"n": 57, "el": ["Wasser", "Feuer", "Metall"], "titel": {"de": "Das Aufscheinen", "en": "The Gleam"}}, {"n": 58, "el": ["Wasser", "Erde", "Metall"], "titel": {"de": "Die Klärung", "en": "Clarity"}}, {"n": 59, "el": ["Wasser", "Erde", "Feuer"], "titel": {"de": "Der Lehm", "en": "The Loam"}}, {"n": 60, "el": ["Wasser", "Erde", "Holz"], "titel": {"de": "Die Schwemme", "en": "The Silt"}}], "namen": {"de": {"Holz": "Holz", "Feuer": "Feuer", "Erde": "Erde", "Metall": "Metall", "Wasser": "Wasser"}, "en": {"Holz": "Wood", "Feuer": "Fire", "Erde": "Earth", "Metall": "Metal", "Wasser": "Water"}}};
+const L={
+de:{title:'Pentagame-Orakel: Adventskalender',
+ lead:'Hinter jeder Tür wartet ein Tripel aus drei Farben. Öffne die Tür von heute und tippe auf die drei Kreise: Die Klang-App spielt das Tripel und zeigt seinen Spruch.',
+ open:n=>`Tür ${n} öffnen`,shut:n=>`Tür ${n}, noch geschlossen`,
+ go:(n,t,k,e)=>`${n}. Dezember: Tripel ${t}, „${k}“ (${e}). In der Klang-App öffnen`,
+ before:'Der Kalender beginnt am 1. Dezember.',now:n=>`Heute ist Tür ${n} dran.`,done:n=>`Tür ${n} ist offen. Tippe auf die drei Kreise.`,after:'Frohe Weihnachten! Alle Türen sind offen.',
+ back:'← Zur Klang-App',foot:'By Jan Suchanek, alle Rechte vorbehalten'},
+en:{title:'Pentagame Oracle: Advent Calendar',
+ lead:'Behind every door waits a triple of three colours. Open today’s door and tap the three circles: the sound app plays the triple and shows its saying.',
+ open:n=>`Open door ${n}`,shut:n=>`Door ${n}, still closed`,
+ go:(n,t,k,e)=>`${n} December: triple ${t}, “${k}” (${e}). Open in the sound app`,
+ before:'The calendar starts on 1 December.',now:n=>`Today it is door ${n}.`,done:n=>`Door ${n} is open. Tap the three circles.`,after:'Merry Christmas! All doors are open.',
+ back:'← To the sound app',foot:'By Jan Suchanek, all rights reserved'}};
+let LANG='de';try{const q=localStorage.getItem('pento-lang');LANG=q==='en'||q==='de'?q:((navigator.language||'de').toLowerCase().startsWith('de')?'de':'en')}catch(e){}
+const tx=k=>L[LANG][k];
+const HZ={Holz:'木',Feuer:'火',Erde:'土',Metall:'金',Wasser:'水'};
+const COL={Holz:'var(--holz)',Feuer:'var(--feuer)',Erde:'var(--erde)',Metall:'var(--metall)',Wasser:'var(--wasser)'};
+const INK={Holz:'#fff',Feuer:'#fff',Erde:'#16171a',Metall:'#16171a',Wasser:'#fff'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// Welcher Tag ist heute? Vor Dezember: keine Tür; 1.–24. Dezember: diese Tür; danach bis in den Januar: alle offen.
+// Zum Ausprobieren: advent.html?tag=5 tut so, als wäre der 5. Dezember.
+const now=new Date();let YEAR=now.getFullYear(),DAY;
+if(now.getMonth()===11)DAY=now.getDate();else if(now.getMonth()===0){YEAR--;DAY=25}else DAY=0;
+{const q=+new URLSearchParams(location.search).get('tag');if(q>=0&&q<=25&&new URLSearchParams(location.search).has('tag'))DAY=q}
+DAY=Math.min(DAY,25);
+
+// 24 der 60 Tripel, zufällig, aber für alle gleich und jedes Jahr anders (Zufallsgenerator mit dem Jahr als Startwert)
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const R=rng(YEAR*7919),IX=DATA.tripel.map((_,i)=>i);
+for(let i=IX.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[IX[i],IX[j]]=[IX[j],IX[i]]}
+const TAG=IX.slice(0,24).map(i=>DATA.tripel[i]);
+
+const KEY='pento-advent-'+YEAR;let OPEN=[];try{OPEN=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){}
+const isOpen=n=>n<DAY||(n===DAY&&OPEN.includes(n));
+
+function circles(t){return `<svg viewBox="0 0 40 116" aria-hidden="true">${t.el.map((e,i)=>{const y=20+i*38;
+ return `<circle cx="20" cy="${y}" r="17" fill="${COL[e]}" stroke="var(--ink)" stroke-width="1.5"/><text x="20" y="${y}" fill="${INK[e]}" text-anchor="middle" dominant-baseline="central" style="font-family:'Noto Serif SC',serif;font-weight:600;font-size:17px">${HZ[e]}</text>`}).join('')}</svg>`}
+function inside(n){const t=TAG[n-1],nm=DATA.namen[LANG],e=t.el.map(x=>nm[x]).join(' → '),k=t.titel[LANG];
+ return `<a class="in" href="index.html#${t.el.map(x=>x.toLowerCase()).join('-')}" aria-label="${esc(tx('go')(n,t.n,k,e))}" title="${esc(k)}"><span class="d" aria-hidden="true">${n}</span>${circles(t)}</a>`}
+function cell(n){const o=isOpen(n);let h=`<div class="cell${o?' open':''}" data-n="${n}">`;
+ if(n<DAY||n===DAY)h+=inside(n);
+ if(n<DAY)return h+'</div>';
+ h+=n===DAY?`<button class="door today" aria-label="${esc(tx('open')(n))}"${o?' tabindex="-1" aria-hidden="true"':''}>${n}</button>`:`<div class="door" role="img" aria-label="${esc(tx('shut')(n))}">${n}</div>`;
+ return h+'</div>'}
+function state(){document.getElementById('state').textContent=DAY===0?tx('before'):DAY>24?tx('after'):isOpen(DAY)?tx('done')(DAY):tx('now')(DAY)}
+function render(){document.documentElement.lang=LANG;document.title=tx('title');
+ document.querySelectorAll('[data-t]').forEach(el=>el.textContent=tx(el.dataset.t));
+ document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===LANG));
+ let h='';for(let n=1;n<=24;n++)h+=cell(n);document.getElementById('cal').innerHTML=h;state()}
+document.getElementById('cal').addEventListener('click',ev=>{const d=ev.target.closest('button.door');if(!d)return;
+ const c=d.closest('.cell'),n=+c.dataset.n;if(!OPEN.includes(n))OPEN.push(n);try{localStorage.setItem(KEY,JSON.stringify(OPEN))}catch(e){}
+ c.classList.add('open');d.setAttribute('tabindex','-1');d.setAttribute('aria-hidden','true');state();
+ const a=c.querySelector('a.in');a&&a.focus({preventScroll:true})});
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{LANG=b.dataset.lang;try{localStorage.setItem('pento-lang',LANG)}catch(e){}render()}));
+render();
+}
+</script>
+<script>if('serviceWorker' in navigator && location.protocol.startsWith('http')){navigator.serviceWorker.register('sw.js').catch(()=>{})}</script>
+</body>
+</html>

@@ -1,4 +1,5 @@
-"""Baut die Klang-App: klang/index.html aus klang/vorlage.html + Texten aus daten/{de,en}/*.yaml.
+"""Baut die Klang-App: klang/index.html aus klang/vorlage.html + Texten aus daten/{de,en}/*.yaml,
+dazu den Adventskalender klang/advent.html aus klang/advent-vorlage.html.
 
 Nach jeder neuen Fassung in klang/sw.js die VERSION hochzählen, damit installierte Apps aktualisieren.
 """
@@ -31,9 +32,18 @@ def sprache(sp):
                 richt={str(k): clean(R[k]['name']) for k in R})
 
 
-alle = json.dumps({sp: sprache(sp) for sp in SPRACHEN}, ensure_ascii=False)
+def schreibe(vorlage, ziel, daten):
+    v = open(os.path.join(k, vorlage), encoding='utf-8').read()
+    assert '__DATA__' in v
+    open(os.path.join(k, ziel), 'w', encoding='utf-8').write(v.replace('__DATA__', json.dumps(daten, ensure_ascii=False)))
+    print('klang/' + ziel + ' geschrieben')
+
+
+S = {sp: sprache(sp) for sp in SPRACHEN}
 k = os.path.join(WURZEL, 'klang')
-vorlage = open(os.path.join(k, 'vorlage.html'), encoding='utf-8').read()
-assert '__DATA__' in vorlage
-open(os.path.join(k, 'index.html'), 'w', encoding='utf-8').write(vorlage.replace('__DATA__', alle))
-print('klang/index.html geschrieben')
+schreibe('vorlage.html', 'index.html', S)
+# Adventskalender: nur Nummer, Farben und Titel der Tripel
+schreibe('advent-vorlage.html', 'advent.html', dict(
+    tripel=[dict(n=t['n'], el=t['el'], titel={sp: S[sp]['tripel'][i]['titel'] for sp in SPRACHEN})
+            for i, t in enumerate(S['de']['tripel'])],
+    namen={sp: S[sp]['namen'] for sp in SPRACHEN}))

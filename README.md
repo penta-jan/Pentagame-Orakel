@@ -83,6 +83,7 @@ So entsteht eine weitere Sprache:
   Einmalig unter *Settings → Pages → Source* „GitHub Actions“ wählen.
   Danach die Pages-Adresse auf dem Handy öffnen und „Zum Startbildschirm“ wählen. Die App läuft dann auch offline.
 - Die Gestaltung der App steht in `klang/vorlage.html`. `index.html` nicht von Hand ändern, es wird überschrieben.
+- Adventskalender: `klang/advent.html`, gebaut aus `klang/advent-vorlage.html` (ebenfalls von `make klang`). 24 Türen, hinter jeder ein Tripel; welche Tripel, ergibt sich zufällig aus dem Jahr, für alle gleich. Die drei Kreise führen in die App. Zum Ausprobieren eines Tages: `advent.html?tag=5`. Die App verlinkt den Kalender vom 1. Dezember bis 6. Januar in der Fußzeile.
 
 ## Karten und Schachtel drucken
 

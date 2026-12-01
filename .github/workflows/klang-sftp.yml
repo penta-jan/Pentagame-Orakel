@@ -1,6 +1,6 @@
 # Lädt die Klang-App (Ordner klang/) per SFTP auf den eigenen Server, z. B. https://pentagame.org/orakel/.
 # Einmalig unter Settings → Secrets and variables → Actions → „New repository secret“ anlegen:
-#   SFTP_HOST      Servername, z. B. pentagame.org
+#   SFTP_HOST      Servername des SFTP-Zugangs, nicht die Webadresse (bei Strato z. B. 123456789.ssh.w1.strato.hosting)
 #   SFTP_USER      Benutzername
 #   SFTP_PATH      Zielordner, wie das SFTP-Konto ihn sieht, z. B. /orakel
 #   SFTP_PASSWORD  Passwort  – oder stattdessen –  SFTP_KEY  privater SSH-Schlüssel (ganzer Text)

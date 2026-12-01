@@ -97,6 +97,9 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
 #okt-v{font-variant-numeric:tabular-nums;min-width:2.4em;text-align:center;font-weight:600}
 .empty{color:var(--mute);font-size:17px;margin:0}
 .note{color:var(--mute);font-size:13px;margin:14px 0 0}
+.ctrl.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;max-width:440px;margin-left:auto;margin-right:auto}
+.ctrl.two+.ctrl.two{margin-top:0}
+.ctrl.share{justify-content:flex-start;margin:18px 0 0}
 .foot a{color:inherit;text-underline-offset:3px}
 .about{max-width:68ch;margin:8px 0 0}
 .about h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 14px;font-weight:700;text-wrap:balance}
@@ -130,14 +133,13 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
   <div class="grid">
     <div class="col">
       <svg class="board" id="board" viewBox="0 0 520 520" role="group" data-ia="boardA"></svg>
-      <div class="ctrl">
+      <div class="ctrl two">
         <button class="b" id="rnd" data-t="rnd"></button>
-        <button class="b primary" id="again" disabled data-t="again"></button>
         <button class="b" id="clear" disabled data-t="clear"></button>
       </div>
-      <div class="ctrl loop">
+      <div class="ctrl two loop">
+        <button class="b primary" id="again" disabled data-t="again"></button>
         <button class="b" id="loop" disabled aria-pressed="false"></button>
-        <button class="b" id="share" disabled data-t="share"></button>
       </div>
       <div class="opts">
         <label class="t"><input type="checkbox" id="chord" checked> <span data-t="chord"></span></label>
@@ -347,7 +349,7 @@ function draw(){
   ${k>=0?`<circle cx="${x+28}" cy="${y-28}" r="13" fill="var(--ink)"/><text class="badge" x="${x+28}" y="${y-28}">${k+1}</text>`:''}</g>`});
  svg.innerHTML=s+lab;
  document.getElementById('again').disabled=!sel.length;document.getElementById('loop').disabled=sel.length<2&&!loopOn;document.getElementById('clear').disabled=!sel.length;
- document.getElementById('share').disabled=!sel.length;if(location.hash!=='#ueber')setHash();
+if(location.hash!=='#ueber')setHash();
 }
 function chip(e,m){return `<span class="chip"><span class="dot" style="background:${COL[e]};color:${INK[e]}">${HZ[e]}</span>${esc(nm(e))} <b>${nn(m)}</b></span>`}
 const rn=st=>`${esc(rname(st))} (${RICHT[st][3]} ${RICHT[st][4]})`;
@@ -384,6 +386,7 @@ function info(){
   h+=`<dl><dt>${tx('dirs')}</dt><dd>${rn(step(sel[0],sel[1]))}, ${rn(step(sel[1],sel[2]))}</dd><dt>${tx('fam')}</dt><dd>${familie()}${document.getElementById('rhy').checked?' · '+[gr(step(sel[0],sel[1])),gr(step(sel[1],sel[2]))].map(g=>g===1?tx('short'):tx('long')).join(' – '):''}</dd>${label?`<dt>${tx('mode')}</dt><dd>${label}</dd>`:''}</dl>`}
  h+=`<div class="seq" style="margin-top:16px">${sel.map((e,i)=>(i?`<span class="arrow">${RICHT[step(sel[i-1],e)][2]?tx('up'):tx('down')}</span>`:'')+chip(e,mel[i])).join('')}</div>`;
  if(sel.length<3)h+=`<p class="note">${sel.length===1?tx('more2'):tx('more3')}</p>`;
+ h+=`<div class="ctrl share"><button class="b sm" id="share">${tx('share')}</button></div>`;
  out.innerHTML=h;if(typeof SY!=='undefined'&&SY.lfos)readSynth();if(typeof droneUI==='function'){droneUI();if(droneOn){if(!sel.length){droneOn=false;droneStop();droneUI()}else droneTune(false)}}}
 let OKT=0;try{OKT=Math.max(-2,Math.min(2,+localStorage.getItem('pento-okt')||0))}catch(e){}
 const LV=['II','VI','VII','IX','XI','XII','I','III','IV','V','VIII','X'];
@@ -556,7 +559,7 @@ let shareT=0;
 async function share(){if(!sel.length)return;const url=location.href.split('#')[0]+selHash(),b=document.getElementById('share');
  if(navigator.share){try{await navigator.share({title:tx('title'),text:shareText(),url});return}catch(e){if(e.name==='AbortError')return}}
  try{await navigator.clipboard.writeText(url);b.textContent=tx('copied');clearTimeout(shareT);shareT=setTimeout(()=>b.textContent=tx('share'),2200)}catch(e){prompt(tx('copyMe'),url)}}
-document.getElementById('share').addEventListener('click',share);
+out.addEventListener('click',ev=>{if(ev.target.closest('#share'))share()});
 document.getElementById('rnd').addEventListener('click',zufall);
 // Optionen und Tempo bleiben im Browser gespeichert
 const OPTS=['chord','modes','lv','rhy'],bpmEl=document.getElementById('bpm');

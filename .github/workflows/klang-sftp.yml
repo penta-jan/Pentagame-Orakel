@@ -1,0 +1,34 @@
+# Lädt die Klang-App (Ordner klang/) per SFTP auf den eigenen Server, z. B. https://pentagame.org/orakel/.
+# Einmalig unter Settings → Secrets and variables → Actions → „New repository secret“ anlegen:
+#   SFTP_HOST      Servername, z. B. pentagame.org
+#   SFTP_USER      Benutzername
+#   SFTP_PATH      Zielordner, wie das SFTP-Konto ihn sieht, z. B. /orakel
+#   SFTP_PASSWORD  Passwort  – oder stattdessen –  SFTP_KEY  privater SSH-Schlüssel (ganzer Text)
+#   optional: SFTP_PORT (wenn nicht 22), SFTP_KNOWN_HOSTS (Serverschlüssel, sonst beim Hochladen abgefragt)
+# Solange die Angaben fehlen, endet der Lauf mit einer Warnung, ohne Fehler.
+name: Klang-App nach pentagame.org
+on:
+  push:
+    branches: [main]
+    paths: ['klang/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: klang-sftp
+  cancel-in-progress: false
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Per SFTP hochladen
+        env:
+          SFTP_HOST: ${{ secrets.SFTP_HOST }}
+          SFTP_PORT: ${{ secrets.SFTP_PORT }}
+          SFTP_USER: ${{ secrets.SFTP_USER }}
+          SFTP_PATH: ${{ secrets.SFTP_PATH }}
+          SFTP_PASSWORD: ${{ secrets.SFTP_PASSWORD }}
+          SFTP_KEY: ${{ secrets.SFTP_KEY }}
+          SFTP_KNOWN_HOSTS: ${{ secrets.SFTP_KNOWN_HOSTS }}
+        run: bash tools/sftp-hochladen.sh

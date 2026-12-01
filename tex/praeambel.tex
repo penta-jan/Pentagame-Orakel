@@ -303,12 +303,13 @@
   {\par\justifying\setlength{\parindent}{\normalparindent}\setlength{\parskip}{0pt}}
   {\par}
 
-% \lichtschatten{Licht}{Schatten}: zweiteilige Deutung im Blocksatz (Yin und Yang)
+% \lichtschatten{Licht}{Schatten}: zweiteilige Deutung im Blocksatz (Yin und Yang),
+% ohne Überschriften: zuerst der allgemeine Schatten, dann das persönliche Licht
 \newcommand{\lichtschatten}[2]{%
   {\justifying\setlength{\parindent}{0pt}%
-   \noindent\textit{\uiImLicht} #1\par
+   \noindent #2\par
    \smallskip
-   \noindent\textit{\uiImSchatten} #2\par}}
+   \noindent #1\par}}
 
 % Ein Block (Beziehung, Muster, Spruch) bleibt immer auf einer Seite
 % Oben ausgerichtet mit festem Abstand zur Kopfzeile; \linkteil schiebt die Links an den Seitenfuß

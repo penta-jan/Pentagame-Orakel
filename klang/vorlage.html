@@ -371,10 +371,10 @@ function info(){
  if(sel.length===1){const e=sel[0];const tn=tx('tone');h=`<p class="num">${tx('element')} ${HZ[e]} ${PY[e]}</p><p class="title">${esc(nm(e))}</p><p class="urteil">${tn[0].toUpperCase()+tn.slice(1)} ${TON[e][0]} ${TON[e][1]}</p>`}
  else if(sel.length===2){const p=D().paare[sel[0]+'-'+sel[1]],r=RICHT[step(sel[0],sel[1])];
   h=`<p class="num">${tx('pair')} · ${esc(rname(step(sel[0],sel[1])))} (${r[3]} ${r[4]}, ${r[1]})</p><p class="title">${esc(p.titel)}</p>`;
-  h+=`<p class="urteil">${esc(p.urteil)}</p><p class="txt"><i>${tx('sinn')}</i> ${esc(p.sinn)}</p><p class="txt"><i>${tx('gemuet')}</i> ${esc(p.gemuet)}</p><p class="txt"><i>${tx('licht')}</i> ${esc(p.licht)}</p><p class="txt"><i>${tx('schatten')}</i> ${esc(p.schatten)}</p>`}
+  h+=`<p class="urteil">${esc(p.urteil)}</p><p class="txt"><i>${tx('sinn')}</i> ${esc(p.sinn)}</p><p class="txt"><i>${tx('gemuet')}</i> ${esc(p.gemuet)}</p><p class="txt">${esc(p.schatten)}</p><p class="txt">${esc(p.licht)}</p>`}
  else{const t=D().tripel.find(t=>t.el.join()==sel.join());const p1=D().paare[sel[0]+'-'+sel[1]],p2=D().paare[sel[1]+'-'+sel[2]];
   h=`<p class="num">${tx('triple')} ${t.n} · ${tx('turn')} ${esc(t.wr)} ${esc(t.wn)}</p><p class="title">${esc(t.titel)}</p><p class="sub">${esc(p1.titel)} &amp; ${esc(p2.titel)}</p>`;
-  h+=`<p class="txt"><i>${tx('bild')}</i> ${esc(t.bild)}</p><p class="txt"><i>${tx('sinn')}</i> ${esc(t.sinn)}</p><p class="txt"><i>${tx('gemuet')}</i> ${esc(t.gemuet)}</p><p class="urteil">${esc(t.urteil)}</p><p class="txt"><i>${tx('licht')}</i> ${esc(t.licht)}</p><p class="txt"><i>${tx('schatten')}</i> ${esc(t.schatten)}</p>`;
+  h+=`<p class="txt"><i>${tx('bild')}</i> ${esc(t.bild)}</p><p class="txt"><i>${tx('sinn')}</i> ${esc(t.sinn)}</p><p class="txt"><i>${tx('gemuet')}</i> ${esc(t.gemuet)}</p><p class="urteil">${esc(t.urteil)}</p><p class="txt">${esc(t.schatten)}</p><p class="txt">${esc(t.licht)}</p>`;
   h+=`<dl><dt>${tx('dirs')}</dt><dd>${rn(step(sel[0],sel[1]))}, ${rn(step(sel[1],sel[2]))}</dd><dt>${tx('fam')}</dt><dd>${familie()}${document.getElementById('rhy').checked?' · '+[gr(step(sel[0],sel[1])),gr(step(sel[1],sel[2]))].map(g=>g===1?tx('short'):tx('long')).join(' – '):''}</dd>${label?`<dt>${tx('mode')}</dt><dd>${label}</dd>`:''}</dl>`}
  h+=`<div class="seq" style="margin-top:16px">${sel.map((e,i)=>(i?`<span class="arrow">${RICHT[step(sel[i-1],e)][2]?tx('up'):tx('down')}</span>`:'')+chip(e,mel[i])).join('')}</div>`;
  if(sel.length<3)h+=`<p class="note">${sel.length===1?tx('more2'):tx('more3')}</p>`;

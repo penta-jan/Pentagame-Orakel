@@ -2,7 +2,7 @@
 # Einmalig unter Settings → Secrets and variables → Actions → „New repository secret“ anlegen:
 #   SFTP_HOST      Servername des SFTP-Zugangs, nicht die Webadresse (bei Strato z. B. 123456789.ssh.w1.strato.hosting)
 #   SFTP_USER      Benutzername
-#   SFTP_PATH      Zielordner, wie das SFTP-Konto ihn sieht, z. B. /orakel
+#   SFTP_PATH      Zielordner, wie das SFTP-Konto ihn sieht, z. B. /orakel; „/“, wenn der Zugang schon auf diesen Ordner beschränkt ist
 #   SFTP_PASSWORD  Passwort  – oder stattdessen –  SFTP_KEY  privater SSH-Schlüssel (ganzer Text)
 #   optional: SFTP_PORT (wenn nicht 22), SFTP_KNOWN_HOSTS (Serverschlüssel, sonst beim Hochladen abgefragt)
 # Solange die Angaben fehlen, endet der Lauf mit einer Warnung, ohne Fehler.

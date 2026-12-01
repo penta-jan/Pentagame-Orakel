@@ -61,6 +61,9 @@ else
 fi
 
 ziel=${SFTP_PATH%/}
+# „/“ oder „.“: direkt in den Ordner, in dem das SFTP-Konto nach dem Anmelden startet
+# (z. B. bei einem Zugang, der auf genau einen Ordner beschränkt ist)
+[ -z "$ziel" ] || [ "$ziel" = "." ] && ziel=.
 
 # Nur anzeigen (Workflow-Option „Nur Ordner anzeigen“): Ordner und Dateien der obersten zwei Ebenen,
 # um herauszufinden, in welchem Ordner die Website liegt. Lädt nichts hoch und ändert nichts.

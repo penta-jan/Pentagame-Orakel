@@ -13,7 +13,7 @@
    COLOUR and TYPE: weißer Grund, tiefe Tinte, die fünf Elementfarben als einzige Farben; Noto Serif wie im Buch
    LAYOUT: Brett oben groß, darunter bzw. daneben der Spruch und die Töne; unter 600px gestapelt */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#16171a,#ecebe6);--mute:light-dark(#6b6d73,#9a9ca3);--line:light-dark(#d9d9dc,#34363c);--card:light-dark(#f6f6f4,#1b1c20);
---holz:#3f9b4a;--feuer:#d8402f;--erde:#e9b928;--metall:light-dark(#f4f4f2,#e9e9e6);--wasser:#2f5fb8}
+--holz:#3f9b4a;--feuer:#d8402f;--erde:#e9b928;--metall:light-dark(#f4f4f2,#e9e9e6);--metall-glow:light-dark(#a9aaa6,#e9e9e6);--wasser:#2f5fb8}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Serif",Georgia,serif;overflow-x:clip}
@@ -39,6 +39,8 @@ h1{font-size:clamp(28px,4vw,40px);line-height:1.05;margin:0 0 6px;text-wrap:bala
 .badge{font-size:15px;font-weight:700;text-anchor:middle;dominant-baseline:central;fill:var(--bg);pointer-events:none}
 .glow{opacity:0;transition:opacity .5s}
 .glow.on{opacity:.55;transition:opacity .05s}
+.glow.cand{opacity:.16;transition:opacity .25s}
+.glow.spin{opacity:.75;transition:opacity .04s}
 @media(prefers-reduced-motion:reduce){.glow,.glow.on{transition:none}}
 .ctrl{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px;justify-content:center}
 button.b{font:inherit;font-size:16px;min-height:44px;padding:8px 16px;border-radius:10px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
@@ -95,6 +97,9 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
 #okt-v{font-variant-numeric:tabular-nums;min-width:2.4em;text-align:center;font-weight:600}
 .empty{color:var(--mute);font-size:17px;margin:0}
 .note{color:var(--mute);font-size:13px;margin:14px 0 0}
+.ctrl.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;max-width:440px;margin-left:auto;margin-right:auto}
+.ctrl.two+.ctrl.two{margin-top:0}
+.ctrl.share{justify-content:flex-start;margin:18px 0 0}
 .foot a{color:inherit;text-underline-offset:3px}
 .about{max-width:68ch;margin:8px 0 0}
 .about h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 14px;font-weight:700;text-wrap:balance}
@@ -128,15 +133,13 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
   <div class="grid">
     <div class="col">
       <svg class="board" id="board" viewBox="0 0 520 520" role="group" data-ia="boardA"></svg>
-      <div class="ctrl">
-        <button class="b" id="draw2" data-t="draw2"></button>
-        <button class="b" id="draw" data-t="draw"></button>
-        <button class="b primary" id="again" disabled data-t="again"></button>
+      <div class="ctrl two">
+        <button class="b" id="rnd" data-t="rnd"></button>
         <button class="b" id="clear" disabled data-t="clear"></button>
       </div>
-      <div class="ctrl loop">
+      <div class="ctrl two loop">
+        <button class="b primary" id="again" disabled data-t="again"></button>
         <button class="b" id="loop" disabled aria-pressed="false"></button>
-        <button class="b" id="share" disabled data-t="share"></button>
       </div>
       <div class="opts">
         <label class="t"><input type="checkbox" id="chord" checked> <span data-t="chord"></span></label>
@@ -229,7 +232,7 @@ const DATA=__DATA__;
 const L={
 de:{title:'Pentagame-Orakel: Klang',
  lead:'Wähle zwei oder drei Farben nacheinander. Jedes Element hat seinen Ton aus der chinesischen Fünftonleiter; Nähren und Bändigen steigen, Annehmen und Sich stellen fallen. Im Loop klingen die Töne auf den ersten drei Vierteln jedes Takts.',
- boardA:'Pentagame-Brett mit den fünf Elementen',again:'Nochmal abspielen',draw:'Tripel ziehen',draw2:'Paar ziehen',clear:'Neu wählen',loopOn:'Loop mit Beat starten',loopOff:'Loop anhalten',tempoA:'Tempo in Schlägen pro Minute',
+ boardA:'Pentagame-Brett mit den fünf Elementen',again:'Nochmal abspielen',rnd:'Zufallswahl',clear:'Neu wählen',loopOn:'Loop mit Beat starten',loopOff:'Loop anhalten',tempoA:'Tempo in Schlägen pro Minute',
  chord:'Am Ende zusammen klingen lassen',modes:'60 Tonarten (Tripel transponiert)',lv:'Yin/Yang-Stufen (律 lǜ / 呂 lǚ)',rhy:'Schrittgröße als Zeit',
  vol:'Lautstärke',reg:'Lage',breath:'Atmen',detune:'Schwebung',fifth:'Quinte dazu',droneOn:'Drone an',droneOff:'Drone aus',asMel:'wie Melodie',okt:'Okt.',keynote:'Grundton',pickFirst:'Wähle zuerst ein Element.',
  presetsA:'Standardbeats',empty:'Leeren',
@@ -240,7 +243,7 @@ de:{title:'Pentagame-Orakel: Klang',
  target:'Ziel',off:'aus',vib:'Tonhöhe (Vibrato)',trem:'Lautstärke (Tremolo)',wah:'Filter (Wah)',form:'Form',sync:'Sync',free:'frei',tonSync:'Ton',wahC:'Wah-Mitte 3 × Ton',lfoTonNote:'Sync zum Ton: Jeder Ton bekommt seinen eigenen LFO, dessen Rate ein Vielfaches seiner Tonhöhe ist. Bei ×1/128 und ×1/32 bleibt er langsam (Vibrato, Tremolo, Wah) und schwingt umso schneller, je höher der Ton; ab ×1/8 wird er hörbar und färbt den Klang wie FM, AM oder ein Filter. Die Anzeige gilt für den Grundton.',b8:'8 Takte',b4:'4 Takte',b2:'2 Takte',b1:'1 Takt',
  range:'Bereich',slow:'langsam (0,01–1 Hz)',mid:'mittel (0,1–20 Hz)',aud:'hörbar (20–2000 Hz)',depth:'Tiefe',reset:'Grundklang',
  share:'Link teilen',copied:'Link kopiert ✓',copyMe:'Link zum Kopieren:',tones:'Töne',foot:'By Jan Suchanek, alle Rechte vorbehalten',aboutL:'Über diese App',donate:'Spenden über PayPal',back:'← Zurück zur App',
- none:'Noch keine Farbe gewählt. Tippe auf ein Element im Brett oder lass ein Paar oder Tripel ziehen.',toneNote:'Die Tonhöhe ist relativ; gōng ist der Grundton.',
+ none:'Noch keine Farbe gewählt. Tippe auf ein Element im Brett oder ziehe mit „Zufallswahl“ eine Farbe nach der anderen.',toneNote:'Die Tonhöhe ist relativ; gōng ist der Grundton.',
  tone:'Ton',chosen:'gewählt als',element:'Element',pair:'Paar',triple:'Tripel',turn:'Wendung',sinn:'Der Sinn:',bild:'Das Bild:',gemuet:'Das Gemüt:',licht:'Im Licht:',schatten:'Im Schatten:',
  dirs:'Richtungen',fam:'Familie',mode:'Tonart',short:'kurz',long:'lang',up:'steigt ↗',down:'fällt ↘',more2:'Wähle eine zweite Farbe für ein Paar.',more3:'Wähle eine dritte Farbe für ein Tripel.',
  fams:['Gleichschritt','Gegenschritt','Wechselschritt'],
@@ -249,7 +252,7 @@ de:{title:'Pentagame-Orakel: Klang',
  pitchEnv:'Pitch-Hüllkurve',envTime:'Hüllkurven-Zeit',tie:'Tie Pitch: auf Grundton des Spruchs stimmen',snap:'Rauschen (Snap)',colour:'Farbe',B:'H'},
 en:{title:'Pentagame Oracle: Sound',
  lead:'Choose two or three colours one after another. Each element has its tone from the Chinese pentatonic scale; Nourishing and Restraining rise, Receiving and Confronting fall. In the loop the tones sound on the first three beats of each bar.',
- boardA:'Pentagame board with the five elements',again:'Replay',draw:'Draw a triple',draw2:'Draw a pair',clear:'Choose again',loopOn:'Start loop with beat',loopOff:'Stop loop',tempoA:'Tempo in beats per minute',
+ boardA:'Pentagame board with the five elements',again:'Replay',rnd:'Random pick',clear:'Choose again',loopOn:'Start loop with beat',loopOff:'Stop loop',tempoA:'Tempo in beats per minute',
  chord:'Let them sound together at the end',modes:'60 modes (triples transposed)',lv:'Yin/Yang pitches (律 lǜ / 呂 lǚ)',rhy:'Step size as time',
  vol:'Volume',reg:'Register',breath:'Breathing',detune:'Detune',fifth:'Add the fifth',droneOn:'Drone on',droneOff:'Drone off',asMel:'as melody',okt:'oct.',keynote:'Keynote',pickFirst:'Choose an element first.',
  presetsA:'Standard beats',empty:'Clear',
@@ -260,7 +263,7 @@ en:{title:'Pentagame Oracle: Sound',
  target:'Target',off:'off',vib:'Pitch (vibrato)',trem:'Volume (tremolo)',wah:'Filter (wah)',form:'Shape',sync:'Sync',free:'free',tonSync:'tone',wahC:'Wah centre 3 × tone',lfoTonNote:'Sync to tone: each tone gets its own LFO whose rate is a multiple of its pitch. At ×1/128 and ×1/32 it stays slow (vibrato, tremolo, wah) and moves faster the higher the tone; from ×1/8 it becomes audible and colours the sound like FM, AM or a filter. The display refers to the keynote.',b8:'8 bars',b4:'4 bars',b2:'2 bars',b1:'1 bar',
  range:'Range',slow:'slow (0.01–1 Hz)',mid:'medium (0.1–20 Hz)',aud:'audible (20–2000 Hz)',depth:'Depth',reset:'Default sound',
  share:'Share link',copied:'Link copied ✓',copyMe:'Link to copy:',tones:'Tones',foot:'By Jan Suchanek, all rights reserved',aboutL:'About this app',donate:'Donate via PayPal',back:'← Back to the app',
- none:'No colour chosen yet. Tap an element on the board or draw a pair or a triple.',toneNote:'Pitch is relative; gōng is the keynote.',
+ none:'No colour chosen yet. Tap an element on the board or use “Random pick” to draw one colour after another.',toneNote:'Pitch is relative; gōng is the keynote.',
  tone:'tone',chosen:'chosen as',element:'Element',pair:'Pair',triple:'Triple',turn:'Turn',sinn:'The meaning:',bild:'The image:',gemuet:'The feeling:',licht:'In the light:',schatten:'In the shadow:',
  dirs:'Directions',fam:'Family',mode:'Mode',short:'short',long:'long',up:'rises ↗',down:'falls ↘',more2:'Choose a second colour for a pair.',more3:'Choose a third colour for a triple.',
  fams:['Same step','Counter-step','Changing step'],
@@ -271,7 +274,7 @@ const ABOUT={
 de:{h:'Über diese App',s:[
  ['Was sie ist',['Pentagame-Orakel: Klang ist die klingende Begleitung zum Buch <i>Pentagame-Orakel</i>. Das Brett mit seinen fünf Farben wird hier zum Instrument: Jede Ecke ist ein Ton, jeder Zug zwischen zwei Ecken eine kleine Melodie. Zu jeder Auswahl zeigt die App den passenden Spruch aus dem Buch.']],
  ['Das Orakel',['Pentagame wird auf einem Fünfstern gespielt, einem Pentagramm, dessen Spitzen ein Kreis verbindet. Seine fünf Farben folgen den fünf Wandlungsphasen des Wu Xing: Holz, Feuer, Erde, Metall und Wasser. Das Buch liest sie als Elemente eines Orakels. Eine Farbe nennt das Thema, zwei in ihrer Reihenfolge zeigen eine Bewegung (eines von 20 Paaren), drei einen ganzen Vorgang (eines von 60 Tripeln).',
-  'Am Brett befragt man das Orakel, indem man ohne hinzusehen Figuren aus einem Beutel zieht. Hier übernehmen das „Paar ziehen“ und „Tripel ziehen“: Sie wählen zwei oder drei verschiedene Farben zufällig und in zufälliger Reihenfolge. Du kannst die Farben aber auch selbst nacheinander antippen.',
+  'Am Brett befragt man das Orakel, indem man ohne hinzusehen Figuren aus einem Beutel zieht. Hier übernimmt das die „Zufallswahl“: Jeder Druck zieht eine weitere Farbe, die noch nicht gewählt ist, bis zu dreien; der nächste Druck beginnt von vorn. Du kannst die Farben auch selbst antippen oder beides mischen.',
   'Jeder Spruch lässt sich dreifach lesen: als Bild, das die Elemente beim Wort nimmt; als Sinn, gestützt auf die konfuzianischen Tugenden; und als Gemüt, nach den fünf Gemütsbewegungen der chinesischen Medizin. Was es für dich bedeutet, sagen Licht und Schatten.',
   'Die Sprüche sind keine Übersetzung eines alten Textes, sondern eine moderne Deutung entlang der Zyklen des Wu Xing.']],
  ['Die Töne',['Jedes Element hat seinen Ton aus der chinesischen Fünftonleiter: Erde gōng 宮, Metall shāng 商, Holz jué 角, Feuer zhǐ 徵 und Wasser yǔ 羽, hier auf C, D, E, G und A. Die Tonhöhe ist relativ; gōng ist der Grundton.',
@@ -285,7 +288,7 @@ de:{h:'Über diese App',s:[
 en:{h:'About this app',s:[
  ['What it is',['Pentagame Oracle: Sound is the sounding companion to the book <i>Pentagame Oracle</i>. Here the board with its five colours becomes an instrument: each corner is a tone, and each move between two corners a short melody. For every choice the app shows the matching saying from the book.']],
  ['The oracle',['Pentagame is played on a five-pointed star, a pentagram whose points are joined by a circle. Its five colours follow the five phases of change of Wu Xing: Wood, Fire, Earth, Metal and Water. The book reads them as the elements of an oracle. One colour names the theme, two in their order show a movement (one of 20 pairs), three a whole process (one of 60 triples).',
-  'At the board you consult the oracle by drawing pieces from a bag without looking. Here “Draw a pair” and “Draw a triple” do that for you: they pick two or three different colours at random and in random order. You can also tap the colours yourself, one after another.',
+  'At the board you consult the oracle by drawing pieces from a bag without looking. Here “Random pick” does that for you: each press draws one more colour that has not been chosen yet, up to three; the next press starts afresh. You can also tap the colours yourself, or mix both.',
   'Each saying can be read in three ways: as an image that takes the elements at their word; as a meaning, drawing on the Confucian virtues; and as a feeling, following the five emotions of Chinese medicine. What it means for you is said by light and shadow.',
   'The sayings are not a translation of an old text but a modern interpretation along the cycles of Wu Xing.']],
  ['The tones',['Each element has its tone from the Chinese pentatonic scale: Earth gōng 宮, Metal shāng 商, Wood jué 角, Fire zhǐ 徵 and Water yǔ 羽, here on C, D, E, G and A. Pitch is relative; gōng is the keynote.',
@@ -338,7 +341,7 @@ function draw(){
   lab+=arrowLabel(sel[i-1],sel[i],st,curve,neg)}
  EL.forEach(e=>{const[x,y]=pos[e],k=sel.indexOf(e);const lx=x,ly=y+(y>C+20?62:-58);
   s+=`<g class="node" tabindex="0" role="button" data-el="${e}" aria-label="${esc(nm(e))}, ${tx('tone')} ${TON[e][1]}${k>=0?', '+tx('chosen')+' '+(k+1):''}">
-  <circle class="glow" id="g-${e}" cx="${x}" cy="${y}" r="52" fill="${COL[e]}"/>
+  <circle class="glow" id="g-${e}" cx="${x}" cy="${y}" r="52" fill="${e==='Metall'?'var(--metall-glow)':COL[e]}"/>
   <circle class="ring" cx="${x}" cy="${y}" r="44" fill="none" stroke="transparent"/>
   <circle class="disc" cx="${x}" cy="${y}" r="36" fill="${COL[e]}"/>
   <text class="hz" x="${x}" y="${y}" fill="${INK[e]}">${HZ[e]}</text>
@@ -346,7 +349,7 @@ function draw(){
   ${k>=0?`<circle cx="${x+28}" cy="${y-28}" r="13" fill="var(--ink)"/><text class="badge" x="${x+28}" y="${y-28}">${k+1}</text>`:''}</g>`});
  svg.innerHTML=s+lab;
  document.getElementById('again').disabled=!sel.length;document.getElementById('loop').disabled=sel.length<2&&!loopOn;document.getElementById('clear').disabled=!sel.length;
- document.getElementById('share').disabled=!sel.length;if(location.hash!=='#ueber')setHash();
+if(location.hash!=='#ueber')setHash();
 }
 function chip(e,m){return `<span class="chip"><span class="dot" style="background:${COL[e]};color:${INK[e]}">${HZ[e]}</span>${esc(nm(e))} <b>${nn(m)}</b></span>`}
 const rn=st=>`${esc(rname(st))} (${RICHT[st][3]} ${RICHT[st][4]})`;
@@ -383,6 +386,7 @@ function info(){
   h+=`<dl><dt>${tx('dirs')}</dt><dd>${rn(step(sel[0],sel[1]))}, ${rn(step(sel[1],sel[2]))}</dd><dt>${tx('fam')}</dt><dd>${familie()}${document.getElementById('rhy').checked?' · '+[gr(step(sel[0],sel[1])),gr(step(sel[1],sel[2]))].map(g=>g===1?tx('short'):tx('long')).join(' – '):''}</dd>${label?`<dt>${tx('mode')}</dt><dd>${label}</dd>`:''}</dl>`}
  h+=`<div class="seq" style="margin-top:16px">${sel.map((e,i)=>(i?`<span class="arrow">${RICHT[step(sel[i-1],e)][2]?tx('up'):tx('down')}</span>`:'')+chip(e,mel[i])).join('')}</div>`;
  if(sel.length<3)h+=`<p class="note">${sel.length===1?tx('more2'):tx('more3')}</p>`;
+ h+=`<div class="ctrl share"><button class="b sm" id="share">${tx('share')}</button></div>`;
  out.innerHTML=h;if(typeof SY!=='undefined'&&SY.lfos)readSynth();if(typeof droneUI==='function'){droneUI();if(droneOn){if(!sel.length){droneOn=false;droneStop();droneUI()}else droneTune(false)}}}
 let OKT=0;try{OKT=Math.max(-2,Math.min(2,+localStorage.getItem('pento-okt')||0))}catch(e){}
 const LV=['II','VI','VII','IX','XI','XII','I','III','IV','V','VIII','X'];
@@ -528,23 +532,35 @@ function play(){if(!sel.length||loopOn)return;if(!ac())return
  mel.forEach((m,i)=>{tone(m,t0+o[i]*gap,1.9);flash(sel[i],.06+o[i]*gap)});
  if(sel.length>1&&document.getElementById('chord').checked){const tc=t0+(o[o.length-1]+1)*gap+.35;mel.forEach((m,i)=>{tone(m,tc,2.6);flash(sel[i],tc-ctx.currentTime)})}}
 function pick(e){if(sel.length===3)sel=[];const k=sel.indexOf(e);if(k>=0){if(k===sel.length-1)sel.pop();else return}else sel.push(e);draw();info();play()}
-svg.addEventListener('click',ev=>{const n=ev.target.closest('.node');if(n)pick(n.dataset.el)});
-svg.addEventListener('keydown',ev=>{const n=ev.target.closest('.node');if(n&&(ev.key==='Enter'||ev.key===' ')){ev.preventDefault();const e=n.dataset.el;pick(e);const f=svg.querySelector(`.node[data-el="${e}"]`);f&&f.focus()}});
+svg.addEventListener('click',ev=>{const n=ev.target.closest('.node');if(n){spinStop();pick(n.dataset.el)}});
+svg.addEventListener('keydown',ev=>{const n=ev.target.closest('.node');if(n&&(ev.key==='Enter'||ev.key===' ')){ev.preventDefault();spinStop();const e=n.dataset.el;pick(e);const f=svg.querySelector(`.node[data-el="${e}"]`);f&&f.focus()}});
 document.getElementById('again').addEventListener('click',()=>{if(loopOn)setLoop(false);play()});
 document.getElementById('loop').addEventListener('click',()=>setLoop(!loopOn));
 document.getElementById('bpm').addEventListener('input',e=>{document.getElementById('bpmv').textContent=e.target.value});
-document.getElementById('clear').addEventListener('click',()=>{sel=[];setLoop(false);draw();info()});
-function drawN(n){const b=[...EL];sel=[];for(let i=0;i<n;i++)sel.push(b.splice(Math.floor(Math.random()*b.length),1)[0]);draw();info();play();
- // schmal: Spruch steht unter den Knöpfen, ein Stück hochrollen, damit sein Anfang sichtbar wird
- if(matchMedia('(max-width:760px)').matches){const t=out.getBoundingClientRect().top;if(t>innerHeight*.7)scrollBy({top:t-innerHeight*.4,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}}
+document.getElementById('clear').addEventListener('click',()=>{spinStop();sel=[];setLoop(false);draw();info()});
+// Zufallswahl: zieht eine weitere, noch nicht gewählte Farbe. Drei Sekunden lang läuft ein Licht
+// reihum über die Farben, die noch kommen können, wird langsamer und bleibt auf der gezogenen stehen.
+let spinT=null;
+function spinGlow(cand,cur){EL.forEach(e=>{const g=document.getElementById('g-'+e);if(!g)return;g.classList.toggle('cand',cand.includes(e)&&e!==cur);g.classList.toggle('spin',e===cur)})}
+function spinStop(){if(!spinT)return;clearTimeout(spinT);spinT=null;spinGlow([],null);document.getElementById('rnd').removeAttribute('aria-disabled')}
+function zufall(){if(spinT)return;if(sel.length===3){sel=[];draw();info()}
+ const cand=EL.filter(e=>!sel.includes(e)),goal=cand[Math.floor(Math.random()*cand.length)],n=cand.length;
+ const d=[];if(matchMedia('(prefers-reduced-motion: reduce)').matches)d.push(400);
+ else{let t=0,x=55;while(t<2500){d.push(x);t+=x;x*=1.09}d.push(3000-t)}
+ const start=((cand.indexOf(goal)-(d.length-1))%n+n)%n;let k=0;
+ document.getElementById('rnd').setAttribute('aria-disabled','true');
+ const tick=()=>{if(k<d.length){spinGlow(cand,cand[(start+k)%n]);spinT=setTimeout(tick,d[k++]);return}
+  spinT=null;spinGlow([],null);document.getElementById('rnd').removeAttribute('aria-disabled');pick(goal);
+  // schmal: Spruch steht unter den Knöpfen, ein Stück hochrollen, damit sein Anfang sichtbar wird
+  if(sel.length>1&&matchMedia('(max-width:760px)').matches){const t=out.getBoundingClientRect().top;if(t>innerHeight*.7)scrollBy({top:t-innerHeight*.4,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}};
+ tick()}
 function shareText(){if(sel.length===3)return D().tripel.find(t=>t.el.join()==sel.join()).titel;if(sel.length===2)return D().paare[sel[0]+'-'+sel[1]].titel;return nm(sel[0])}
 let shareT=0;
 async function share(){if(!sel.length)return;const url=location.href.split('#')[0]+selHash(),b=document.getElementById('share');
  if(navigator.share){try{await navigator.share({title:tx('title'),text:shareText(),url});return}catch(e){if(e.name==='AbortError')return}}
  try{await navigator.clipboard.writeText(url);b.textContent=tx('copied');clearTimeout(shareT);shareT=setTimeout(()=>b.textContent=tx('share'),2200)}catch(e){prompt(tx('copyMe'),url)}}
-document.getElementById('share').addEventListener('click',share);
-document.getElementById('draw').addEventListener('click',()=>drawN(3));
-document.getElementById('draw2').addEventListener('click',()=>drawN(2));
+out.addEventListener('click',ev=>{if(ev.target.closest('#share'))share()});
+document.getElementById('rnd').addEventListener('click',zufall);
 // Optionen und Tempo bleiben im Browser gespeichert
 const OPTS=['chord','modes','lv','rhy'],bpmEl=document.getElementById('bpm');
 try{const o=JSON.parse(localStorage.getItem('pento-opts')||'null');if(o){OPTS.forEach(k=>{if(typeof o[k]==='boolean')document.getElementById(k).checked=o[k]});

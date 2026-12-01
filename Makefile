@@ -43,7 +43,7 @@ schachtel/%.pdf: tools/%.koerper.tex tools/schachtel.py tex/praeambel.tex $(EINT
 	cd schachtel && $(TEXIN) $(XELATEX) $*.tex >/dev/null && $(TEXIN) $(XELATEX) $*.tex >/dev/null
 
 klang: klang/index.html
-klang/index.html: klang/vorlage.html klang/advent-vorlage.html tools/klang.py $(DATEN)
+klang/index.html: klang/vorlage.html tools/klang.py $(DATEN)
 	python3 tools/klang.py
 
 pruefen:

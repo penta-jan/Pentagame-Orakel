@@ -99,7 +99,8 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
 .note{color:var(--mute);font-size:13px;margin:14px 0 0}
 .ctrl.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;max-width:440px;margin-left:auto;margin-right:auto}
 .ctrl.two+.ctrl.two{margin-top:0}
-.ctrl.share{justify-content:flex-start;margin:18px 0 0}
+.ctrl.share{justify-content:flex-start;align-items:center;margin:18px 0 0}
+.about .don{margin:4px 0 8px}
 .foot a{color:inherit;text-underline-offset:3px}
 .about{max-width:68ch;margin:8px 0 0}
 .about h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 14px;font-weight:700;text-wrap:balance}
@@ -108,9 +109,8 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
 .about p{margin:0 0 12px;hyphens:auto;text-wrap:pretty}
 .about .back{margin:8px 0 18px}
 .backl{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:10px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none}
-.don{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);font-size:15px;text-decoration:none;margin:0 0 12px}
+.don{display:inline-flex;align-items:center;min-height:40px;padding:6px 12px;border-radius:10px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);font-size:15px;text-decoration:none}
 .don:hover{background:var(--ink);color:var(--bg)}
-.foot .don{color:var(--ink)}
 .backl:focus-visible,.don:focus-visible,.foot a:focus-visible{outline:3px solid var(--wasser);outline-offset:2px}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
@@ -224,7 +224,7 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
   </div>
   </div>
   <section class="about" id="about" hidden aria-labelledby="about-h"></section>
-  <p class="foot"><a class="don" href="https://www.paypal.com/ncp/payment/AYPMS7FFSSY36" target="_blank" rel="noopener" data-t="donate"></a><br><span id="aboutW"><a href="#ueber" id="aboutL" data-t="aboutL"></a> · </span><span data-t="foot"></span></p>
+  <p class="foot"><span id="aboutW"><a href="#ueber" id="aboutL" data-t="aboutL"></a> · </span><span data-t="foot"></span></p>
 </div>
 <script>
 {
@@ -270,6 +270,7 @@ en:{title:'Pentagame Oracle: Sound',
  modeOn:(p,n)=>`${p} mode on ${n}`,semis:(w,k)=>`turn ${w} = ${k} semitones above C`,yin:'Yin pitch 呂',yang:'Yang pitch 律',tri3:(w,y)=>`turn ${w}, ${y} triangle`,
  rows:{bd:'Bass drum',sd:'Snare',cp:'Clap',hh:'Hi-hat',oh:'Open HH',bs:'Bass'},stepN:'step',trkReset:n=>`Reset ${n}`,
  pitchEnv:'Pitch envelope',envTime:'Envelope time',tie:'Tie pitch: tune to the keynote of the reading',snap:'Noise (snap)',colour:'Colour',B:'B'}};
+const DON='https://www.paypal.com/ncp/payment/AYPMS7FFSSY36',donA=()=>`<a class="don" href="${DON}" target="_blank" rel="noopener">${tx('donate')}</a>`;
 const ABOUT={
 de:{h:'Über diese App',s:[
  ['Was sie ist',['Pentagame-Orakel: Klang ist die klingende Begleitung zum Buch <i>Pentagame-Orakel</i>. Das Brett mit seinen fünf Farben wird hier zum Instrument: Jede Ecke ist ein Ton, jeder Zug zwischen zwei Ecken eine kleine Melodie. Zu jeder Auswahl zeigt die App den passenden Spruch aus dem Buch.']],
@@ -283,7 +284,7 @@ de:{h:'Über diese App',s:[
  ['Spielen',['Der Loop wiederholt die Töne zu einem Beat, den du im Step-Sequencer selbst setzen kannst. Darunter liegen eine Drone auf dem Grundton der Auswahl und ein kleiner Synthesizer, mit dem sich Klangfarbe, Filter und Bewegung formen lassen. Deine Einstellungen bleiben in diesem Browser gespeichert.',
   'Mit „Link teilen“ gibst du eine Auswahl weiter: Der Link öffnet dieselben Farben in derselben Reihenfolge und damit denselben Spruch.',
   'Die App lässt sich auf dem Handy oder Rechner installieren und funktioniert danach auch ohne Netz. Es gibt kein Konto und keine Auswertung; nur die Schriften werden beim ersten Laden von Google Fonts geholt.']],
- ['Unterstützen',['Die App ist frei zugänglich und ohne Werbung. Wenn sie dir etwas bedeutet, kannst du das Projekt mit einer Spende über PayPal unterstützen; der Knopf dafür steht unten auf jeder Seite. PayPal öffnet sich in einem neuen Fenster, die App selbst gibt dabei nichts weiter.']],
+ ['Unterstützen',['Die App ist frei zugänglich und ohne Werbung. Wenn sie dir etwas bedeutet, kannst du das Projekt mit einer Spende über PayPal unterstützen; der Knopf dafür steht unter jedem Spruch neben „Link teilen“ und hier. PayPal öffnet sich in einem neuen Fenster, die App selbst gibt dabei nichts weiter.','@don']],
  ['Rechte',['Pentagame-Orakel von Jan Suchanek. Texte, Sprüche und App: alle Rechte vorbehalten.']]]},
 en:{h:'About this app',s:[
  ['What it is',['Pentagame Oracle: Sound is the sounding companion to the book <i>Pentagame Oracle</i>. Here the board with its five colours becomes an instrument: each corner is a tone, and each move between two corners a short melody. For every choice the app shows the matching saying from the book.']],
@@ -297,7 +298,7 @@ en:{h:'About this app',s:[
  ['Playing',['The loop repeats the tones over a beat that you can set yourself in the step sequencer. Below it are a drone on the keynote of your choice and a small synthesiser for shaping timbre, filter and movement. Your settings are kept in this browser.',
   'With “Share link” you can pass on a choice: the link opens the same colours in the same order, and so the same saying.',
   'You can install the app on a phone or computer, and it then works offline too. There is no account and no tracking; only the fonts are fetched from Google Fonts on first load.']],
- ['Support',['The app is free to use and has no adverts. If it means something to you, you can support the project with a donation via PayPal; the button is at the bottom of every page. PayPal opens in a new window, and the app itself passes nothing on.']],
+ ['Support',['The app is free to use and has no adverts. If it means something to you, you can support the project with a donation via PayPal; the button is below every saying, next to “Share link”, and here. PayPal opens in a new window, and the app itself passes nothing on.','@don']],
  ['Rights',['Pentagame Oracle by Jan Suchanek. Texts, sayings and app: all rights reserved.']]]}};
 let LANG='de';try{const q=localStorage.getItem('pento-lang');LANG=q==='en'||q==='de'?q:((navigator.language||'de').toLowerCase().startsWith('de')?'de':'en')}catch(e){}
 const tx=k=>L[LANG][k];
@@ -386,7 +387,7 @@ function info(){
   h+=`<dl><dt>${tx('dirs')}</dt><dd>${rn(step(sel[0],sel[1]))}, ${rn(step(sel[1],sel[2]))}</dd><dt>${tx('fam')}</dt><dd>${familie()}${document.getElementById('rhy').checked?' · '+[gr(step(sel[0],sel[1])),gr(step(sel[1],sel[2]))].map(g=>g===1?tx('short'):tx('long')).join(' – '):''}</dd>${label?`<dt>${tx('mode')}</dt><dd>${label}</dd>`:''}</dl>`}
  h+=`<div class="seq" style="margin-top:16px">${sel.map((e,i)=>(i?`<span class="arrow">${RICHT[step(sel[i-1],e)][2]?tx('up'):tx('down')}</span>`:'')+chip(e,mel[i])).join('')}</div>`;
  if(sel.length<3)h+=`<p class="note">${sel.length===1?tx('more2'):tx('more3')}</p>`;
- h+=`<div class="ctrl share"><button class="b sm" id="share">${tx('share')}</button></div>`;
+ h+=`<div class="ctrl share"><button class="b sm" id="share">${tx('share')}</button>${donA()}</div>`;
  out.innerHTML=h;if(typeof SY!=='undefined'&&SY.lfos)readSynth();if(typeof droneUI==='function'){droneUI();if(droneOn){if(!sel.length){droneOn=false;droneStop();droneUI()}else droneTune(false)}}}
 let OKT=0;try{OKT=Math.max(-2,Math.min(2,+localStorage.getItem('pento-okt')||0))}catch(e){}
 const LV=['II','VI','VII','IX','XI','XII','I','III','IV','V','VIII','X'];
@@ -402,7 +403,7 @@ function applyLang(){document.documentElement.lang=LANG;document.title=tx('title
  document.getElementById('loop').textContent=loopOn?tx('loopOff'):tx('loopOn');
  document.getElementById('tones').textContent=tx('tones')+': '+tonList(' · ');
  buildAbout();draw();info()}
-function buildAbout(){const A=ABOUT[LANG];document.getElementById('about').innerHTML=`<p class="back"><a class="backl" href="${selHash()||'#'}">${tx('back')}</a></p><h2 id="about-h" tabindex="-1">${A.h}</h2>`+A.s.map(([h,ps])=>`<h3>${h}</h3>`+ps.map(p=>`<p>${p}</p>`).join('')).join('')}
+function buildAbout(){const A=ABOUT[LANG];document.getElementById('about').innerHTML=`<p class="back"><a class="backl" href="${selHash()||'#'}">${tx('back')}</a></p><h2 id="about-h" tabindex="-1">${A.h}</h2>`+A.s.map(([h,ps])=>`<h3>${h}</h3>`+ps.map(p=>p==='@don'?`<p>${donA()}</p>`:`<p>${p}</p>`).join('')).join('')}
 // Auswahl steht in der Adresse (#holz-feuer-erde), so lässt sich ein Spruch teilen
 const selHash=()=>sel.length?'#'+sel.map(e=>e.toLowerCase()).join('-'):'';
 function setHash(){try{history.replaceState(null,'',location.pathname+location.search+selHash())}catch(e){}}

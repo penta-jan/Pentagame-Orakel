@@ -627,7 +627,11 @@ const lvUI=()=>{const m=document.getElementById('modes').checked,l=document.getE
 document.getElementById('modes').addEventListener('change',()=>{lvUI();info();if(sel.length===3)play()});
 document.getElementById('lv').addEventListener('change',()=>{info();if(sel.length===3)play()});
 document.getElementById('rhy').addEventListener('change',()=>{info();if(sel.length>1)play()});
-{const h=fromHash();if(h)sel=h}applyLang();route();
+{const h=fromHash();if(h)sel=h}
+// Vom 1. bis 24. Dezember startet die App im Adventskalender, solange nicht noch Türen zu öffnen sind –
+// aber nur ohne eigene Adresse: geteilte Links und QR-Codes der Karten (#holz-feuer-erde) öffnen weiter ihr Tripel.
+if(!location.hash&&ADV.day>=1&&ADV.day<=24)try{history.replaceState(null,'',location.pathname+location.search+'#advent')}catch(e){}
+applyLang();route();
 try{const st=JSON.parse(localStorage.getItem('pento-synth')||'null');if(st)IDS.forEach(k=>{if(k in st){const el=document.getElementById('s-'+k);el.value=st[k]}})}catch(e){}
 IDS.forEach(k=>{const el=document.getElementById('s-'+k);el.addEventListener('input',applySynth);el.addEventListener('change',applySynth)});
 document.getElementById('bpm').addEventListener('input',applySynth);

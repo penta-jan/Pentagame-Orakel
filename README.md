@@ -19,6 +19,8 @@ Das Buch besteht aus drei Teilen: Gerüst, Daten und Fließtext.
 | `anhang.tex` | Anhang „Starke und schwache Siege“ (zurzeit nicht eingebunden) |
 | `maximen_261126.txt` | Arbeitsliste der Sprüche |
 | `cards.tex` / `cards.pdf` | 60 Tripel-Karten, 39 × 60 mm, 3 Bögen A4 quer mit Schnittmarken (erzeugt) |
+| `cards-back.tex` / `cards-back.pdf` | Rückseiten der Karten: je ein QR-Code, der die Klang-App mit dem Tripel der Vorderseite öffnet (erzeugt) |
+| `cards-duplex.tex` / `cards-duplex.pdf` | Vorder- und Rückseiten abwechselnd, für zweiseitigen Druck (erzeugt) |
 | `schachtel/` | Faltschachtel für die Karten, einseitig und zweiseitig (erzeugt) |
 | `klang/` | Klang-App: Spruch hören, Synth, Beat, Drone; installierbar als PWA |
 | `erkennung/` | Prototyp: Karte per Foto erkennen (Python, OpenCV) |
@@ -92,6 +94,16 @@ So entsteht eine weitere Sprache:
 In tatsächlicher Größe drucken (100 %, nicht „an Seite anpassen“), zum Beispiel:
 
     lp -d <Drucker> -o media=A4 -o fit-to-page=false cards.pdf
+
+Karten mit Rückseite: `cards-duplex.pdf` zweiseitig drucken, **Wenden um die kurze Kante**, 100 %:
+
+    lp -d <Drucker> -o media=A4 -o fit-to-page=false -o sides=two-sided-short-edge cards-duplex.pdf
+
+Jede Rückseite trägt einen QR-Code auf `https://orakel.pentagame.org/#<element>-<element>-<element>`; er öffnet die Klang-App mit dem Tripel der Vorderseite.
+Die Rückseiten sind gespiegelt angeordnet und verraten das Tripel nicht, die Karten lassen sich also verdeckt ziehen.
+Ohne Duplexdrucker: `cards.pdf` drucken, Blätter um die kurze Kante wenden und wieder einlegen, dann `cards-back.pdf`.
+Am besten erst einen Bogen probedrucken und gegen das Licht halten: Die Schnittmarken beider Seiten sollen übereinanderliegen.
+Verschiebt der Drucker die Rückseite, gleicht `VERSATZ_X, VERSATZ_Y` (mm) in `tools/karten.py` das aus.
 
 Schachtel zweiseitig: Seite 1 drucken, Blatt wenden, dann Seite 2 (Wenden um die lange Kante) oder Seite 3 (um die kurze Kante).
 Den Versatz beim Wenden gleicht `\def\versatz{…}` (mm) in `tools/schachtel-zweiseitig.koerper.tex` aus.

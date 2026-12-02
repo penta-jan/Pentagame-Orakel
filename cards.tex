@@ -10,15 +10,6 @@
 \newlength{\xo}\setlength{\xo}{12mm}
 \newlength{\yo}\setlength{\yo}{15mm}
 \newsavebox{\kartebox}
-\newcommand{\karte}[8]{% #1 Spalte, #2 Reihe, #3 Nr, #4-6 Elemente, #7 Wendung, #8 Titel
-  \sbox{\kartebox}{\parbox[c][\kh][c]{\kw}{\centering
-    {\LARGE\bfseries #3}\par\vspace{1.2mm}
-    {\setlength{\textwidth}{113.85mm}\resizebox{31mm}{!}{\tripelbrett{#4}{#5}{#6}{\tripelmuster#7\endtripelmuster}}}\par\vspace{1.5mm}
-    \mycombination[0.62em]{#4}{#5}{#6}\par\vspace{1.8mm}
-    {\small\bfseries #8}\par}}%
-  \begin{tikzpicture}[remember picture,overlay]
-    \node[anchor=north west,inner sep=0pt] at ([xshift=\xo+#1\kw, yshift=-\yo-#2\kh]current page.north west) {\usebox{\kartebox}};
-  \end{tikzpicture}}
 \newcommand{\schnittmarken}{%
   \begin{tikzpicture}[remember picture,overlay,line width=0.3pt]
     \foreach \i in {0,...,7}{% senkrechte Schnitte: Marken oben und unten
@@ -28,6 +19,18 @@
       \draw ([xshift=6mm, yshift=-\yo-\j\kh]current page.north west) -- ++(4.5mm,0);
       \draw ([xshift=-6mm, yshift=-\yo-\j\kh]current page.north east) -- ++(-4.5mm,0);}
   \end{tikzpicture}}
+\newcommand{\setzen}[2]{% #1 Spalte, #2 Reihe: \kartebox an ihren Platz im Raster
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=north west,inner sep=0pt] at ([xshift=\xo+#1\kw, yshift=-\yo-#2\kh]current page.north west) {\usebox{\kartebox}};
+  \end{tikzpicture}}
+
+\newcommand{\karte}[8]{% #1 Spalte, #2 Reihe, #3 Nr, #4-6 Elemente, #7 Wendung, #8 Titel
+  \sbox{\kartebox}{\parbox[c][\kh][c]{\kw}{\centering
+    {\LARGE\bfseries #3}\par\vspace{1.2mm}
+    {\setlength{\textwidth}{113.85mm}\resizebox{31mm}{!}{\tripelbrett{#4}{#5}{#6}{\tripelmuster#7\endtripelmuster}}}\par\vspace{1.5mm}
+    \mycombination[0.62em]{#4}{#5}{#6}\par\vspace{1.8mm}
+    {\small\bfseries #8}\par}}%
+  \setzen{#1}{#2}}
 \begin{document}
 \null\schnittmarken
 \karte{0}{0}{1}{Holz}{Feuer}{Erde}{I Fortschreiten}{Das Haus}

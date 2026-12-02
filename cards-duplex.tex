@@ -1,0 +1,12 @@
+\documentclass{article}
+\usepackage[paperwidth=297mm,paperheight=210mm,margin=0pt]{geometry}
+\usepackage{pdfpages}
+% Vorder- und Rückseiten abwechselnd; zweiseitig drucken, Wenden um die kurze Kante, 100 %
+\begin{document}
+\includepdf[pages=1,noautoscale]{cards}
+\includepdf[pages=1,noautoscale]{cards-back}
+\includepdf[pages=2,noautoscale]{cards}
+\includepdf[pages=2,noautoscale]{cards-back}
+\includepdf[pages=3,noautoscale]{cards}
+\includepdf[pages=3,noautoscale]{cards-back}
+\end{document}

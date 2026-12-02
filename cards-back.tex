@@ -1,0 +1,102 @@
+\documentclass[12pt,paper=a4,paper=landscape]{scrbook}
+\newcommand{\sprache}{de}
+\input{tex/praeambel}
+
+\usepackage[paperwidth=297mm,paperheight=210mm,margin=0pt,nohead,nofoot]{geometry}
+\pagestyle{empty}
+% Kartenraster: 7 Spalten x 3 Reihen, Karte 39 mm x 60 mm
+\newlength{\kw}\setlength{\kw}{39mm}
+\newlength{\kh}\setlength{\kh}{60mm}
+\newlength{\xo}\setlength{\xo}{12mm}
+\newlength{\yo}\setlength{\yo}{15mm}
+\newsavebox{\kartebox}
+\newcommand{\schnittmarken}{%
+  \begin{tikzpicture}[remember picture,overlay,line width=0.3pt]
+    \foreach \i in {0,...,7}{% senkrechte Schnitte: Marken oben und unten
+      \draw ([xshift=\xo+\i\kw, yshift=-5mm]current page.north west) -- ++(0,-8.5mm);
+      \draw ([xshift=\xo+\i\kw, yshift=5mm]current page.south west) -- ++(0,8.5mm);}
+    \foreach \j in {0,...,3}{% waagrechte Schnitte: Marken links und rechts
+      \draw ([xshift=6mm, yshift=-\yo-\j\kh]current page.north west) -- ++(4.5mm,0);
+      \draw ([xshift=-6mm, yshift=-\yo-\j\kh]current page.north east) -- ++(-4.5mm,0);}
+  \end{tikzpicture}}
+\newcommand{\setzen}[2]{% #1 Spalte, #2 Reihe: \kartebox an ihren Platz im Raster
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=north west,inner sep=0pt] at ([xshift=\xo+#1\kw, yshift=-\yo-#2\kh]current page.north west) {\usebox{\kartebox}};
+  \end{tikzpicture}}
+
+\usepackage[forget]{qrcode}
+\newcommand{\rueck}[3]{% #1 Spalte, #2 Reihe, #3 Adresse (# als \#)
+  \sbox{\kartebox}{\parbox[c][\kh][c]{\kw}{\centering
+    {\footnotesize\bfseries Pentagame-Orakel}\par\vspace{4mm}
+    \qrcode[height=27mm,level=M]{#3}\par\vspace{4mm}
+    {\scriptsize Scannen: Tripel hören}\par\vspace{0.8mm}
+    {\scriptsize\color{black!60}orakel.pentagame.org}\par}}%
+  \setzen{#1}{#2}}
+\setlength{\xo}{\dimexpr\xo+0mm\relax}\setlength{\yo}{\dimexpr\yo+0mm\relax}% Versatz der Rückseiten
+\begin{document}
+\null\schnittmarken
+\rueck{6}{0}{https://orakel.pentagame.org/\#holz-feuer-erde}
+\rueck{5}{0}{https://orakel.pentagame.org/\#holz-feuer-metall}
+\rueck{4}{0}{https://orakel.pentagame.org/\#holz-feuer-wasser}
+\rueck{3}{0}{https://orakel.pentagame.org/\#holz-wasser-metall}
+\rueck{2}{0}{https://orakel.pentagame.org/\#holz-wasser-feuer}
+\rueck{1}{0}{https://orakel.pentagame.org/\#holz-wasser-erde}
+\rueck{0}{0}{https://orakel.pentagame.org/\#holz-erde-metall}
+\rueck{6}{1}{https://orakel.pentagame.org/\#holz-erde-feuer}
+\rueck{5}{1}{https://orakel.pentagame.org/\#holz-erde-wasser}
+\rueck{4}{1}{https://orakel.pentagame.org/\#holz-metall-wasser}
+\rueck{3}{1}{https://orakel.pentagame.org/\#holz-metall-erde}
+\rueck{2}{1}{https://orakel.pentagame.org/\#holz-metall-feuer}
+\rueck{1}{1}{https://orakel.pentagame.org/\#feuer-erde-metall}
+\rueck{0}{1}{https://orakel.pentagame.org/\#feuer-erde-wasser}
+\rueck{6}{2}{https://orakel.pentagame.org/\#feuer-erde-holz}
+\rueck{5}{2}{https://orakel.pentagame.org/\#feuer-holz-wasser}
+\rueck{4}{2}{https://orakel.pentagame.org/\#feuer-holz-erde}
+\rueck{3}{2}{https://orakel.pentagame.org/\#feuer-holz-metall}
+\rueck{2}{2}{https://orakel.pentagame.org/\#feuer-metall-wasser}
+\rueck{1}{2}{https://orakel.pentagame.org/\#feuer-metall-erde}
+\rueck{0}{2}{https://orakel.pentagame.org/\#feuer-metall-holz}
+\clearpage
+\null\schnittmarken
+\rueck{6}{0}{https://orakel.pentagame.org/\#feuer-wasser-holz}
+\rueck{5}{0}{https://orakel.pentagame.org/\#feuer-wasser-metall}
+\rueck{4}{0}{https://orakel.pentagame.org/\#feuer-wasser-erde}
+\rueck{3}{0}{https://orakel.pentagame.org/\#erde-metall-wasser}
+\rueck{2}{0}{https://orakel.pentagame.org/\#erde-metall-holz}
+\rueck{1}{0}{https://orakel.pentagame.org/\#erde-metall-feuer}
+\rueck{0}{0}{https://orakel.pentagame.org/\#erde-feuer-holz}
+\rueck{6}{1}{https://orakel.pentagame.org/\#erde-feuer-metall}
+\rueck{5}{1}{https://orakel.pentagame.org/\#erde-feuer-wasser}
+\rueck{4}{1}{https://orakel.pentagame.org/\#erde-wasser-holz}
+\rueck{3}{1}{https://orakel.pentagame.org/\#erde-wasser-metall}
+\rueck{2}{1}{https://orakel.pentagame.org/\#erde-wasser-feuer}
+\rueck{1}{1}{https://orakel.pentagame.org/\#erde-holz-feuer}
+\rueck{0}{1}{https://orakel.pentagame.org/\#erde-holz-wasser}
+\rueck{6}{2}{https://orakel.pentagame.org/\#erde-holz-metall}
+\rueck{5}{2}{https://orakel.pentagame.org/\#metall-wasser-holz}
+\rueck{4}{2}{https://orakel.pentagame.org/\#metall-wasser-feuer}
+\rueck{3}{2}{https://orakel.pentagame.org/\#metall-wasser-erde}
+\rueck{2}{2}{https://orakel.pentagame.org/\#metall-erde-feuer}
+\rueck{1}{2}{https://orakel.pentagame.org/\#metall-erde-wasser}
+\rueck{0}{2}{https://orakel.pentagame.org/\#metall-erde-holz}
+\clearpage
+\null\schnittmarken
+\rueck{6}{0}{https://orakel.pentagame.org/\#metall-holz-feuer}
+\rueck{5}{0}{https://orakel.pentagame.org/\#metall-holz-wasser}
+\rueck{4}{0}{https://orakel.pentagame.org/\#metall-holz-erde}
+\rueck{3}{0}{https://orakel.pentagame.org/\#metall-feuer-erde}
+\rueck{2}{0}{https://orakel.pentagame.org/\#metall-feuer-holz}
+\rueck{1}{0}{https://orakel.pentagame.org/\#metall-feuer-wasser}
+\rueck{0}{0}{https://orakel.pentagame.org/\#wasser-holz-feuer}
+\rueck{6}{1}{https://orakel.pentagame.org/\#wasser-holz-erde}
+\rueck{5}{1}{https://orakel.pentagame.org/\#wasser-holz-metall}
+\rueck{4}{1}{https://orakel.pentagame.org/\#wasser-metall-erde}
+\rueck{3}{1}{https://orakel.pentagame.org/\#wasser-metall-holz}
+\rueck{2}{1}{https://orakel.pentagame.org/\#wasser-metall-feuer}
+\rueck{1}{1}{https://orakel.pentagame.org/\#wasser-feuer-erde}
+\rueck{0}{1}{https://orakel.pentagame.org/\#wasser-feuer-holz}
+\rueck{6}{2}{https://orakel.pentagame.org/\#wasser-feuer-metall}
+\rueck{5}{2}{https://orakel.pentagame.org/\#wasser-erde-metall}
+\rueck{4}{2}{https://orakel.pentagame.org/\#wasser-erde-feuer}
+\rueck{3}{2}{https://orakel.pentagame.org/\#wasser-erde-holz}
+\end{document}

@@ -1,0 +1,156 @@
+\documentclass[12pt,paper=a4,paper=landscape]{scrbook}
+\newcommand{\sprache}{de}
+\input{tex/praeambel}
+
+\usepackage[paperwidth=297mm,paperheight=210mm,margin=0pt,nohead,nofoot]{geometry}
+\pagestyle{empty}
+% Kartenraster: 7 Spalten x 3 Reihen, Karte 39 mm x 60 mm
+\newlength{\kw}\setlength{\kw}{39mm}
+\newlength{\kh}\setlength{\kh}{60mm}
+\newlength{\xo}\setlength{\xo}{12mm}
+\newlength{\yo}\setlength{\yo}{15mm}
+\newsavebox{\kartebox}
+\newcommand{\schnittmarken}{%
+  \begin{tikzpicture}[remember picture,overlay,line width=0.3pt]
+    \foreach \i in {0,...,7}{% senkrechte Schnitte: Marken oben und unten
+      \draw ([xshift=\xo+\i\kw, yshift=-5mm]current page.north west) -- ++(0,-8.5mm);
+      \draw ([xshift=\xo+\i\kw, yshift=5mm]current page.south west) -- ++(0,8.5mm);}
+    \foreach \j in {0,...,3}{% waagrechte Schnitte: Marken links und rechts
+      \draw ([xshift=6mm, yshift=-\yo-\j\kh]current page.north west) -- ++(4.5mm,0);
+      \draw ([xshift=-6mm, yshift=-\yo-\j\kh]current page.north east) -- ++(-4.5mm,0);}
+  \end{tikzpicture}}
+\newcommand{\setzen}[2]{% #1 Spalte, #2 Reihe: \kartebox an ihren Platz im Raster
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=north west,inner sep=0pt] at ([xshift=\xo+#1\kw, yshift=-\yo-#2\kh]current page.north west) {\usebox{\kartebox}};
+  \end{tikzpicture}}
+\begin{document}
+\null\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm,shift={(current page.north west)},line width=0.4pt]
+\node[anchor=north west,text width=170mm,align=left,font=\small] at (20,14) {\textbf{Justierbogen, Vorderseite.} Zweiseitig drucken wie die Karten: Wenden um die kurze Kante, tatsächliche Größe (100\,\%). Dann die Rückseite lesen.};
+\draw (20,190) -- (120,190); \draw (20,188) -- (20,192); \draw (120,188) -- (120,192);
+\node[anchor=west,font=\footnotesize] at (124,190) {Diese Linie ist 100\,mm lang. Ist sie kürzer oder länger, verkleinert oder vergrößert der Drucker.};
+\draw (50,65) -- (50,145); \draw (25,105) -- (75,105);
+\draw (148.5,65) -- (148.5,145); \draw (123.5,105) -- (173.5,105);
+\draw (247,65) -- (247,145); \draw (222,105) -- (272,105);
+\end{tikzpicture}
+\clearpage
+\null\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm,shift={(current page.north west)},line width=0.3pt]
+\node[anchor=north west,text width=257mm,align=left,font=\small] at (20,14) {\textbf{Justierbogen, Rückseite.} Gegen das Licht halten, diese Seite zu dir. Wo die \emph{senkrechte} Linie der Vorderseite die \emph{waagrechte} Skala kreuzt, steht der Wert für \texttt{VERSATZ\_X}; wo die \emph{waagrechte} Linie die \emph{senkrechte} Skala kreuzt, der für \texttt{VERSATZ\_Y} (in mm, halbe Striche schätzen). Es zählt die mittlere Skala. Zeigen links und rechts deutlich andere Werte, verkleinert der Drucker: dann „Tatsächliche Größe“ bzw. 100\,\% wählen.};
+\draw (35,83) -- ++(0,-3.5); \draw (65,90) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (35,79) {$-$15}; \node[font=\tiny,anchor=west] at (69.5,90) {$-$15};
+\draw (36,83) -- ++(0,-2); \draw (65,91) -- ++(2,0);
+\draw (37,83) -- ++(0,-2); \draw (65,92) -- ++(2,0);
+\draw (38,83) -- ++(0,-2); \draw (65,93) -- ++(2,0);
+\draw (39,83) -- ++(0,-2); \draw (65,94) -- ++(2,0);
+\draw (40,83) -- ++(0,-3.5); \draw (65,95) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (40,79) {$-$10}; \node[font=\tiny,anchor=west] at (69.5,95) {$-$10};
+\draw (41,83) -- ++(0,-2); \draw (65,96) -- ++(2,0);
+\draw (42,83) -- ++(0,-2); \draw (65,97) -- ++(2,0);
+\draw (43,83) -- ++(0,-2); \draw (65,98) -- ++(2,0);
+\draw (44,83) -- ++(0,-2); \draw (65,99) -- ++(2,0);
+\draw (45,83) -- ++(0,-3.5); \draw (65,100) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (45,79) {$-$5}; \node[font=\tiny,anchor=west] at (69.5,100) {$-$5};
+\draw (46,83) -- ++(0,-2); \draw (65,101) -- ++(2,0);
+\draw (47,83) -- ++(0,-2); \draw (65,102) -- ++(2,0);
+\draw (48,83) -- ++(0,-2); \draw (65,103) -- ++(2,0);
+\draw (49,83) -- ++(0,-2); \draw (65,104) -- ++(2,0);
+\draw (50,83) -- ++(0,-3.5); \draw (65,105) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (50,79) {0}; \node[font=\tiny,anchor=west] at (69.5,105) {0};
+\draw (51,83) -- ++(0,-2); \draw (65,106) -- ++(2,0);
+\draw (52,83) -- ++(0,-2); \draw (65,107) -- ++(2,0);
+\draw (53,83) -- ++(0,-2); \draw (65,108) -- ++(2,0);
+\draw (54,83) -- ++(0,-2); \draw (65,109) -- ++(2,0);
+\draw (55,83) -- ++(0,-3.5); \draw (65,110) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (55,79) {+5}; \node[font=\tiny,anchor=west] at (69.5,110) {+5};
+\draw (56,83) -- ++(0,-2); \draw (65,111) -- ++(2,0);
+\draw (57,83) -- ++(0,-2); \draw (65,112) -- ++(2,0);
+\draw (58,83) -- ++(0,-2); \draw (65,113) -- ++(2,0);
+\draw (59,83) -- ++(0,-2); \draw (65,114) -- ++(2,0);
+\draw (60,83) -- ++(0,-3.5); \draw (65,115) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (60,79) {+10}; \node[font=\tiny,anchor=west] at (69.5,115) {+10};
+\draw (61,83) -- ++(0,-2); \draw (65,116) -- ++(2,0);
+\draw (62,83) -- ++(0,-2); \draw (65,117) -- ++(2,0);
+\draw (63,83) -- ++(0,-2); \draw (65,118) -- ++(2,0);
+\draw (64,83) -- ++(0,-2); \draw (65,119) -- ++(2,0);
+\draw (65,83) -- ++(0,-3.5); \draw (65,120) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (65,79) {+15}; \node[font=\tiny,anchor=west] at (69.5,120) {+15};
+\draw (35,83) -- (65,83); \draw (65,90) -- (65,120);
+\draw (133.5,83) -- ++(0,-3.5); \draw (163.5,90) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (133.5,79) {$-$15}; \node[font=\tiny,anchor=west] at (168.0,90) {$-$15};
+\draw (134.5,83) -- ++(0,-2); \draw (163.5,91) -- ++(2,0);
+\draw (135.5,83) -- ++(0,-2); \draw (163.5,92) -- ++(2,0);
+\draw (136.5,83) -- ++(0,-2); \draw (163.5,93) -- ++(2,0);
+\draw (137.5,83) -- ++(0,-2); \draw (163.5,94) -- ++(2,0);
+\draw (138.5,83) -- ++(0,-3.5); \draw (163.5,95) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (138.5,79) {$-$10}; \node[font=\tiny,anchor=west] at (168.0,95) {$-$10};
+\draw (139.5,83) -- ++(0,-2); \draw (163.5,96) -- ++(2,0);
+\draw (140.5,83) -- ++(0,-2); \draw (163.5,97) -- ++(2,0);
+\draw (141.5,83) -- ++(0,-2); \draw (163.5,98) -- ++(2,0);
+\draw (142.5,83) -- ++(0,-2); \draw (163.5,99) -- ++(2,0);
+\draw (143.5,83) -- ++(0,-3.5); \draw (163.5,100) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (143.5,79) {$-$5}; \node[font=\tiny,anchor=west] at (168.0,100) {$-$5};
+\draw (144.5,83) -- ++(0,-2); \draw (163.5,101) -- ++(2,0);
+\draw (145.5,83) -- ++(0,-2); \draw (163.5,102) -- ++(2,0);
+\draw (146.5,83) -- ++(0,-2); \draw (163.5,103) -- ++(2,0);
+\draw (147.5,83) -- ++(0,-2); \draw (163.5,104) -- ++(2,0);
+\draw (148.5,83) -- ++(0,-3.5); \draw (163.5,105) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (148.5,79) {0}; \node[font=\tiny,anchor=west] at (168.0,105) {0};
+\draw (149.5,83) -- ++(0,-2); \draw (163.5,106) -- ++(2,0);
+\draw (150.5,83) -- ++(0,-2); \draw (163.5,107) -- ++(2,0);
+\draw (151.5,83) -- ++(0,-2); \draw (163.5,108) -- ++(2,0);
+\draw (152.5,83) -- ++(0,-2); \draw (163.5,109) -- ++(2,0);
+\draw (153.5,83) -- ++(0,-3.5); \draw (163.5,110) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (153.5,79) {+5}; \node[font=\tiny,anchor=west] at (168.0,110) {+5};
+\draw (154.5,83) -- ++(0,-2); \draw (163.5,111) -- ++(2,0);
+\draw (155.5,83) -- ++(0,-2); \draw (163.5,112) -- ++(2,0);
+\draw (156.5,83) -- ++(0,-2); \draw (163.5,113) -- ++(2,0);
+\draw (157.5,83) -- ++(0,-2); \draw (163.5,114) -- ++(2,0);
+\draw (158.5,83) -- ++(0,-3.5); \draw (163.5,115) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (158.5,79) {+10}; \node[font=\tiny,anchor=west] at (168.0,115) {+10};
+\draw (159.5,83) -- ++(0,-2); \draw (163.5,116) -- ++(2,0);
+\draw (160.5,83) -- ++(0,-2); \draw (163.5,117) -- ++(2,0);
+\draw (161.5,83) -- ++(0,-2); \draw (163.5,118) -- ++(2,0);
+\draw (162.5,83) -- ++(0,-2); \draw (163.5,119) -- ++(2,0);
+\draw (163.5,83) -- ++(0,-3.5); \draw (163.5,120) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (163.5,79) {+15}; \node[font=\tiny,anchor=west] at (168.0,120) {+15};
+\draw (133.5,83) -- (163.5,83); \draw (163.5,90) -- (163.5,120);
+\draw (232,83) -- ++(0,-3.5); \draw (262,90) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (232,79) {$-$15}; \node[font=\tiny,anchor=west] at (266.5,90) {$-$15};
+\draw (233,83) -- ++(0,-2); \draw (262,91) -- ++(2,0);
+\draw (234,83) -- ++(0,-2); \draw (262,92) -- ++(2,0);
+\draw (235,83) -- ++(0,-2); \draw (262,93) -- ++(2,0);
+\draw (236,83) -- ++(0,-2); \draw (262,94) -- ++(2,0);
+\draw (237,83) -- ++(0,-3.5); \draw (262,95) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (237,79) {$-$10}; \node[font=\tiny,anchor=west] at (266.5,95) {$-$10};
+\draw (238,83) -- ++(0,-2); \draw (262,96) -- ++(2,0);
+\draw (239,83) -- ++(0,-2); \draw (262,97) -- ++(2,0);
+\draw (240,83) -- ++(0,-2); \draw (262,98) -- ++(2,0);
+\draw (241,83) -- ++(0,-2); \draw (262,99) -- ++(2,0);
+\draw (242,83) -- ++(0,-3.5); \draw (262,100) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (242,79) {$-$5}; \node[font=\tiny,anchor=west] at (266.5,100) {$-$5};
+\draw (243,83) -- ++(0,-2); \draw (262,101) -- ++(2,0);
+\draw (244,83) -- ++(0,-2); \draw (262,102) -- ++(2,0);
+\draw (245,83) -- ++(0,-2); \draw (262,103) -- ++(2,0);
+\draw (246,83) -- ++(0,-2); \draw (262,104) -- ++(2,0);
+\draw (247,83) -- ++(0,-3.5); \draw (262,105) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (247,79) {0}; \node[font=\tiny,anchor=west] at (266.5,105) {0};
+\draw (248,83) -- ++(0,-2); \draw (262,106) -- ++(2,0);
+\draw (249,83) -- ++(0,-2); \draw (262,107) -- ++(2,0);
+\draw (250,83) -- ++(0,-2); \draw (262,108) -- ++(2,0);
+\draw (251,83) -- ++(0,-2); \draw (262,109) -- ++(2,0);
+\draw (252,83) -- ++(0,-3.5); \draw (262,110) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (252,79) {+5}; \node[font=\tiny,anchor=west] at (266.5,110) {+5};
+\draw (253,83) -- ++(0,-2); \draw (262,111) -- ++(2,0);
+\draw (254,83) -- ++(0,-2); \draw (262,112) -- ++(2,0);
+\draw (255,83) -- ++(0,-2); \draw (262,113) -- ++(2,0);
+\draw (256,83) -- ++(0,-2); \draw (262,114) -- ++(2,0);
+\draw (257,83) -- ++(0,-3.5); \draw (262,115) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (257,79) {+10}; \node[font=\tiny,anchor=west] at (266.5,115) {+10};
+\draw (258,83) -- ++(0,-2); \draw (262,116) -- ++(2,0);
+\draw (259,83) -- ++(0,-2); \draw (262,117) -- ++(2,0);
+\draw (260,83) -- ++(0,-2); \draw (262,118) -- ++(2,0);
+\draw (261,83) -- ++(0,-2); \draw (262,119) -- ++(2,0);
+\draw (262,83) -- ++(0,-3.5); \draw (262,120) -- ++(3.5,0);
+\node[font=\tiny,anchor=south] at (262,79) {+15}; \node[font=\tiny,anchor=west] at (266.5,120) {+15};
+\draw (232,83) -- (262,83); \draw (262,90) -- (262,120);
+\end{tikzpicture}
+\end{document}

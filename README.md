@@ -21,6 +21,7 @@ Das Buch besteht aus drei Teilen: Gerüst, Daten und Fließtext.
 | `cards.tex` / `cards.pdf` | 60 Tripel-Karten, 39 × 60 mm, 3 Bögen A4 quer mit Schnittmarken (erzeugt) |
 | `cards-back.tex` / `cards-back.pdf` | Rückseiten der Karten: je ein QR-Code, der die Klang-App mit dem Tripel der Vorderseite öffnet (erzeugt) |
 | `cards-duplex.tex` / `cards-duplex.pdf` | Vorder- und Rückseiten abwechselnd, für zweiseitigen Druck (erzeugt) |
+| `cards-justieren.tex` / `cards-justieren.pdf` | Justierbogen: misst, wie weit der Drucker die Rückseiten verschiebt (erzeugt) |
 | `schachtel/` | Faltschachtel für die Karten, einseitig und zweiseitig (erzeugt) |
 | `klang/` | Klang-App: Spruch hören, Synth, Beat, Drone; installierbar als PWA |
 | `erkennung/` | Prototyp: Karte per Foto erkennen (Python, OpenCV) |
@@ -87,7 +88,7 @@ So entsteht eine weitere Sprache:
 - Adresse: https://orakel.pentagame.org/ (eigene Domain für GitHub Pages: bei Strato ein CNAME-Eintrag `orakel.pentagame.org` → `penta-jan.github.io`, in GitHub unter *Settings → Pages → Custom domain*).
   Alte Links auf `penta-jan.github.io/Pentagame-Orakel/…` leiten dorthin weiter.
 - Die Gestaltung der App steht in `klang/vorlage.html`. `index.html` nicht von Hand ändern, es wird überschrieben.
-- Adventskalender: Teil der App unter `index.html#advent` (`klang/advent.html` leitet dorthin weiter). 24 Türen, hinter jeder ein Tripel; welche Tripel, ergibt sich zufällig aus dem Jahr, für alle gleich. Ein Tippen auf die drei Kreise wählt das Tripel und spielt es ab. Zum Ausprobieren eines Tages: `index.html?tag=5#advent`. Die App verlinkt den Kalender vom 1. Dezember bis 6. Januar in der Fußzeile.
+- Adventskalender: Teil der App unter `index.html#advent` (`klang/advent.html` leitet dorthin weiter). 24 Türen, hinter jeder ein Tripel; welche Tripel, ergibt sich zufällig aus dem Jahr, für alle gleich. Ein Tippen auf die drei Kreise wählt das Tripel und spielt es ab. Zum Ausprobieren eines Tages: `index.html?tag=5#advent`. Vom 1. Dezember bis 6. Januar steht unter jedem Spruch ein Knopf „Adventskalender“ neben „Spenden über PayPal“.
 
 ## Karten und Schachtel drucken
 
@@ -102,8 +103,13 @@ Karten mit Rückseite: `cards-duplex.pdf` zweiseitig drucken, **Wenden um die ku
 Jede Rückseite trägt einen QR-Code auf `https://orakel.pentagame.org/#<element>-<element>-<element>`; er öffnet die Klang-App mit dem Tripel der Vorderseite.
 Die Rückseiten sind gespiegelt angeordnet und verraten das Tripel nicht, die Karten lassen sich also verdeckt ziehen.
 Ohne Duplexdrucker: `cards.pdf` drucken, Blätter um die kurze Kante wenden und wieder einlegen, dann `cards-back.pdf`.
-Am besten erst einen Bogen probedrucken und gegen das Licht halten: Die Schnittmarken beider Seiten sollen übereinanderliegen.
-Verschiebt der Drucker die Rückseite, gleicht `VERSATZ_X, VERSATZ_Y` (mm) in `tools/karten.py` das aus.
+Verschieben sich Vorder- und Rückseite gegeneinander (viele Drucker lassen an den Rändern einige Millimeter frei und versetzen oder verkleinern dabei die Seite):
+
+1. `cards-justieren.pdf` genauso zweiseitig drucken (kurze Kante, 100 %).
+2. Das Blatt gegen das Licht halten, Rückseite zu dir. Wo die senkrechte Linie der Vorderseite die waagrechte Skala kreuzt, steht der Wert für `VERSATZ_X`; wo die waagrechte Linie die senkrechte Skala kreuzt, der für `VERSATZ_Y` (mm, die mittlere Skala zählt).
+3. Beide Werte in `tools/karten.py` eintragen (`VERSATZ_X, VERSATZ_Y = …`), `make karten`, dann `cards-duplex.pdf` drucken.
+
+Der Versatz hängt vom Drucker ab; für einen anderen Drucker neu messen.
 
 Schachtel zweiseitig: Seite 1 drucken, Blatt wenden, dann Seite 2 (Wenden um die lange Kante) oder Seite 3 (um die kurze Kante).
 Den Versatz beim Wenden gleicht `\def\versatz{…}` (mm) in `tools/schachtel-zweiseitig.koerper.tex` aus.

@@ -1,7 +1,8 @@
 # Pentagame-Orakel: alles aus den Daten erzeugen.
 #   make            Buch, Karten, Schachtel, Klang-App (Deutsch)
 #   make buch       nur main.pdf
-#   make karten     Karten: cards.pdf (vorne), cards-back.pdf (QR-Codes), cards-duplex.pdf (beides, zweiseitig)
+#   make karten     Karten: cards.pdf (vorne), cards-back.pdf (QR-Codes), cards-duplex.pdf (beides, zweiseitig),
+#                   cards-justieren.pdf (Justierbogen für den Versatz der Rückseiten)
 #   make en         englische Fassung main-en.pdf
 #   make klang      Klang-App neu (de + en)
 #   make pruefen    vergleicht die Sprachfassungen der Daten (fehlende Übersetzungen)
@@ -34,16 +35,18 @@ main.pdf: main.tex buch.tex tex/praeambel.tex $(wildcard kapitel/de/*.tex) pentp
 	$(XELATEX) main.tex >/dev/null && $(XELATEX) main.tex >/dev/null
 
 # Vorderseiten, Rückseiten mit QR-Code zur Klang-App, beides abwechselnd für zweiseitigen Druck
-karten: cards.pdf cards-back.pdf cards-duplex.pdf
+karten: cards.pdf cards-back.pdf cards-duplex.pdf cards-justieren.pdf
 cards.tex: $(DATEN) tools/karten.py
 	python3 tools/karten.py
-cards-back.tex cards-duplex.tex: cards.tex ;
+cards-back.tex cards-duplex.tex cards-justieren.tex: cards.tex ;
 cards.pdf: cards.tex tex/praeambel.tex pentpack.sty $(EINTRAEGE)
 	$(XELATEX) cards.tex >/dev/null && $(XELATEX) cards.tex >/dev/null
 cards-back.pdf: cards-back.tex tex/praeambel.tex $(EINTRAEGE)
 	$(XELATEX) cards-back.tex >/dev/null && $(XELATEX) cards-back.tex >/dev/null
 cards-duplex.pdf: cards-duplex.tex cards.pdf cards-back.pdf
 	$(XELATEX) cards-duplex.tex >/dev/null
+cards-justieren.pdf: cards-justieren.tex tex/praeambel.tex $(EINTRAEGE)
+	$(XELATEX) cards-justieren.tex >/dev/null && $(XELATEX) cards-justieren.tex >/dev/null
 
 schachtel: schachtel/schachtel.pdf schachtel/schachtel-zweiseitig.pdf
 schachtel/%.pdf: tools/%.koerper.tex tools/schachtel.py tex/praeambel.tex $(EINTRAEGE)

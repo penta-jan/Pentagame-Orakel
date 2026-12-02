@@ -88,7 +88,7 @@ So entsteht eine weitere Sprache:
 - Adresse: https://orakel.pentagame.org/ (eigene Domain für GitHub Pages: bei Strato ein CNAME-Eintrag `orakel.pentagame.org` → `penta-jan.github.io`, in GitHub unter *Settings → Pages → Custom domain*).
   Alte Links auf `penta-jan.github.io/Pentagame-Orakel/…` leiten dorthin weiter.
 - Die Gestaltung der App steht in `klang/vorlage.html`. `index.html` nicht von Hand ändern, es wird überschrieben.
-- Adventskalender: Teil der App unter `index.html#advent` (`klang/advent.html` leitet dorthin weiter). 24 Türen, hinter jeder ein Tripel; welche Tripel, ergibt sich zufällig aus dem Jahr, für alle gleich. Ein Tippen auf die drei Kreise wählt das Tripel und spielt es ab. Zum Ausprobieren eines Tages: `index.html?tag=5#advent`. Die App verlinkt den Kalender vom 1. Dezember bis 6. Januar in der Fußzeile.
+- Adventskalender: Teil der App unter `index.html#advent` (`klang/advent.html` leitet dorthin weiter). 24 Türen, hinter jeder ein Tripel; welche Tripel, ergibt sich zufällig aus dem Jahr, für alle gleich. Ein Tippen auf die drei Kreise wählt das Tripel und spielt es ab. Zum Ausprobieren eines Tages: `index.html?tag=5#advent`. Vom 1. Dezember bis 6. Januar steht unter jedem Spruch ein Knopf „Adventskalender“ neben „Spenden über PayPal“.
 
 ## Karten und Schachtel drucken
 

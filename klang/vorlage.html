@@ -160,9 +160,9 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
       </div>
       <div class="opts">
         <label class="t"><input type="checkbox" id="chord" checked> <span data-t="chord"></span></label>
-        <label class="t"><input type="checkbox" id="modes"> <span data-t="modes"></span></label>
-        <label class="t"><input type="checkbox" id="lv"> <span data-t="lv"></span></label>
-        <label class="t"><input type="checkbox" id="rhy"> <span data-t="rhy"></span></label>
+        <label class="t"><input type="checkbox" id="modes" checked> <span data-t="modes"></span></label>
+        <label class="t"><input type="checkbox" id="lv" checked> <span data-t="lv"></span></label>
+        <label class="t"><input type="checkbox" id="rhy" checked> <span data-t="rhy"></span></label>
       </div>
       <div class="more">
       <details class="synth" id="dronebox">
@@ -242,7 +242,7 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
   </div>
   <section class="about" id="about" hidden aria-labelledby="about-h"></section>
   <section class="about advent" id="advent" hidden aria-labelledby="adv-h"></section>
-  <p class="foot"><span id="advW" hidden><a href="#advent" data-t="advL"></a> · </span><span id="aboutW"><a href="#ueber" id="aboutL" data-t="aboutL"></a> · </span><span data-t="foot"></span></p>
+  <p class="foot"><span id="aboutW"><a href="#ueber" id="aboutL" data-t="aboutL"></a> · </span>By <a href="https://jan-suchanek.de" target="_blank" rel="noopener">Jan Suchanek</a><span data-t="footR"></span></p>
 </div>
 <script>
 {
@@ -260,7 +260,7 @@ de:{title:'Pentagame-Orakel: Klang',
  type:'Typ',lp:'Tiefpass',hp:'Hochpass',bp:'Bandpass',notch:'Kerbfilter',res:'Resonanz (Q)',fenv:'Hüllkurve (Menge)',fdec:'Hüllkurve (Decay)',fkey:'Key-Tracking',open:'offen',
  target:'Ziel',off:'aus',vib:'Tonhöhe (Vibrato)',trem:'Lautstärke (Tremolo)',wah:'Filter (Wah)',form:'Form',sync:'Sync',free:'frei',tonSync:'Ton',wahC:'Wah-Mitte 3 × Ton',lfoTonNote:'Sync zum Ton: Jeder Ton bekommt seinen eigenen LFO, dessen Rate ein Vielfaches seiner Tonhöhe ist. Bei ×1/128 und ×1/32 bleibt er langsam (Vibrato, Tremolo, Wah) und schwingt umso schneller, je höher der Ton; ab ×1/8 wird er hörbar und färbt den Klang wie FM, AM oder ein Filter. Die Anzeige gilt für den Grundton.',b8:'8 Takte',b4:'4 Takte',b2:'2 Takte',b1:'1 Takt',
  range:'Bereich',slow:'langsam (0,01–1 Hz)',mid:'mittel (0,1–20 Hz)',aud:'hörbar (20–2000 Hz)',depth:'Tiefe',reset:'Grundklang',
- share:'Link teilen',copied:'Link kopiert ✓',copyMe:'Link zum Kopieren:',tones:'Töne',foot:'By Jan Suchanek, alle Rechte vorbehalten',aboutL:'Über diese App',advL:'Adventskalender',
+ share:'Link teilen',copied:'Link kopiert ✓',copyMe:'Link zum Kopieren:',tones:'Töne',footR:', alle Rechte vorbehalten',aboutL:'Über diese App',advL:'Adventskalender',
  advLead:'Hinter jeder Tür wartet ein Tripel aus drei Farben. Öffne die Tür von heute und tippe auf die drei Kreise: Das Tripel erklingt, und sein Spruch erscheint.',
  advOpen:n=>`Tür ${n} öffnen`,advShut:n=>`Tür ${n}, noch geschlossen`,advGo:(n,t,k,e)=>`${n}. Dezember: Tripel ${t}, „${k}“ (${e}). Anhören`,
  advBefore:'Der Kalender beginnt am 1. Dezember.',advNow:n=>`Heute ist Tür ${n} dran.`,advDone:n=>`Tür ${n} ist offen. Tippe auf die drei Kreise.`,advAfter:'Frohe Weihnachten! Alle Türen sind offen.',donate:'Spenden über PayPal',back:'← Zurück zur App',
@@ -283,7 +283,7 @@ en:{title:'Pentagame Oracle: Sound',
  type:'Type',lp:'Low-pass',hp:'High-pass',bp:'Band-pass',notch:'Notch',res:'Resonance (Q)',fenv:'Envelope (amount)',fdec:'Envelope (decay)',fkey:'Key tracking',open:'open',
  target:'Target',off:'off',vib:'Pitch (vibrato)',trem:'Volume (tremolo)',wah:'Filter (wah)',form:'Shape',sync:'Sync',free:'free',tonSync:'tone',wahC:'Wah centre 3 × tone',lfoTonNote:'Sync to tone: each tone gets its own LFO whose rate is a multiple of its pitch. At ×1/128 and ×1/32 it stays slow (vibrato, tremolo, wah) and moves faster the higher the tone; from ×1/8 it becomes audible and colours the sound like FM, AM or a filter. The display refers to the keynote.',b8:'8 bars',b4:'4 bars',b2:'2 bars',b1:'1 bar',
  range:'Range',slow:'slow (0.01–1 Hz)',mid:'medium (0.1–20 Hz)',aud:'audible (20–2000 Hz)',depth:'Depth',reset:'Default sound',
- share:'Share link',copied:'Link copied ✓',copyMe:'Link to copy:',tones:'Tones',foot:'By Jan Suchanek, all rights reserved',aboutL:'About this app',advL:'Advent calendar',
+ share:'Share link',copied:'Link copied ✓',copyMe:'Link to copy:',tones:'Tones',footR:', all rights reserved',aboutL:'About this app',advL:'Advent calendar',
  advLead:'Behind every door waits a triple of three colours. Open today’s door and tap the three circles: the triple sounds and its saying appears.',
  advOpen:n=>`Open door ${n}`,advShut:n=>`Door ${n}, still closed`,advGo:(n,t,k,e)=>`${n} December: triple ${t}, “${k}” (${e}). Listen`,
  advBefore:'The calendar starts on 1 December.',advNow:n=>`Today it is door ${n}.`,advDone:n=>`Door ${n} is open. Tap the three circles.`,advAfter:'Merry Christmas! All doors are open.',donate:'Donate via PayPal',back:'← Back to the app',
@@ -309,7 +309,7 @@ de:{h:'Über diese App',s:[
   'Mit „Link teilen“ gibst du eine Auswahl weiter: Der Link öffnet dieselben Farben in derselben Reihenfolge und damit denselben Spruch.',
   'Die App lässt sich auf dem Handy oder Rechner installieren und funktioniert danach auch ohne Netz. Es gibt kein Konto und keine Auswertung; nur die Schriften werden beim ersten Laden von Google Fonts geholt.']],
  ['Unterstützen',['Die App ist frei zugänglich und ohne Werbung. Wenn sie dir etwas bedeutet, kannst du das Projekt mit einer Spende über PayPal unterstützen; der Knopf dafür steht unter jedem Spruch neben „Link teilen“ und hier. PayPal öffnet sich in einem neuen Fenster, die App selbst gibt dabei nichts weiter.','@don']],
- ['Rechte',['Pentagame-Orakel von Jan Suchanek. Texte, Sprüche und App: alle Rechte vorbehalten.']]]},
+ ['Rechte',['Pentagame-Orakel von <a href="https://jan-suchanek.de" target="_blank" rel="noopener">Jan Suchanek</a>. Texte, Sprüche und App: alle Rechte vorbehalten.']]]},
 en:{h:'About this app',s:[
  ['What it is',['Pentagame Oracle: Sound is the sounding companion to the book <i>Pentagame Oracle</i>. Here the board with its five colours becomes an instrument: each corner is a tone, and each move between two corners a short melody. For every choice the app shows the matching saying from the book.']],
  ['The oracle',['Pentagame is played on a five-pointed star, a pentagram whose points are joined by a circle. Its five colours follow the five phases of change of Wu Xing: Wood, Fire, Earth, Metal and Water. The book reads them as the elements of an oracle. One colour names the theme, two in their order show a movement (one of 20 pairs), three a whole process (one of 60 triples).',
@@ -323,7 +323,7 @@ en:{h:'About this app',s:[
   'With “Share link” you can pass on a choice: the link opens the same colours in the same order, and so the same saying.',
   'You can install the app on a phone or computer, and it then works offline too. There is no account and no tracking; only the fonts are fetched from Google Fonts on first load.']],
  ['Support',['The app is free to use and has no adverts. If it means something to you, you can support the project with a donation via PayPal; the button is below every saying, next to “Share link”, and here. PayPal opens in a new window, and the app itself passes nothing on.','@don']],
- ['Rights',['Pentagame Oracle by Jan Suchanek. Texts, sayings and app: all rights reserved.']]]}};
+ ['Rights',['Pentagame Oracle by <a href="https://jan-suchanek.de" target="_blank" rel="noopener">Jan Suchanek</a>. Texts, sayings and app: all rights reserved.']]]}};
 let LANG='de';try{const q=localStorage.getItem('pento-lang');LANG=q==='en'||q==='de'?q:((navigator.language||'de').toLowerCase().startsWith('de')?'de':'en')}catch(e){}
 const tx=k=>L[LANG][k];
 const D=()=>DATA[LANG];
@@ -411,7 +411,7 @@ function info(){
   h+=`<dl><dt>${tx('dirs')}</dt><dd>${rn(step(sel[0],sel[1]))}, ${rn(step(sel[1],sel[2]))}</dd><dt>${tx('fam')}</dt><dd>${familie()}${document.getElementById('rhy').checked?' · '+[gr(step(sel[0],sel[1])),gr(step(sel[1],sel[2]))].map(g=>g===1?tx('short'):tx('long')).join(' – '):''}</dd>${label?`<dt>${tx('mode')}</dt><dd>${label}</dd>`:''}</dl>`}
  h+=`<div class="seq" style="margin-top:16px">${sel.map((e,i)=>(i?`<span class="arrow">${RICHT[step(sel[i-1],e)][2]?tx('up'):tx('down')}</span>`:'')+chip(e,mel[i])).join('')}</div>`;
  if(sel.length<3)h+=`<p class="note">${sel.length===1?tx('more2'):tx('more3')}</p>`;
- h+=`<div class="ctrl share"><button class="b sm" id="share">${tx('share')}</button>${donA()}</div>`;
+ h+=`<div class="ctrl share"><button class="b sm" id="share">${tx('share')}</button>${donA()}${ADV.zeit?`<a class="don" href="#advent">${tx('advL')}</a>`:''}</div>`;
  out.innerHTML=h;if(typeof SY!=='undefined'&&SY.lfos)readSynth();if(typeof droneUI==='function'){droneUI();if(droneOn){if(!sel.length){droneOn=false;droneStop();droneUI()}else droneTune(false)}}}
 let OKT=0;try{OKT=Math.max(-2,Math.min(2,+localStorage.getItem('pento-okt')||0))}catch(e){}
 const LV=['II','VI','VII','IX','XI','XII','I','III','IV','V','VIII','X'];
@@ -458,7 +458,7 @@ function route(){const v=location.hash==='#ueber'?'about':location.hash==='#adve
  if(v==='app'){const h=fromHash();if(h&&h.join()!==sel.join()){if(loopOn&&h.length<2)setLoop(false);sel=h;draw();info()}}
  else{if(v==='advent')buildAdvent();document.querySelectorAll(`#${v} .backl`).forEach(b=>b.setAttribute('href',selHash()||'#'))}
  document.getElementById('app').hidden=v!=='app';document.getElementById('about').hidden=v!=='about';document.getElementById('advent').hidden=v!=='advent';
- document.getElementById('aboutW').hidden=v==='about';document.getElementById('advW').hidden=!ADV.zeit||v==='advent';
+ document.getElementById('aboutW').hidden=v==='about';
  if(v!=='app'){if(loopOn)setLoop(false);window.scrollTo(0,0);const h=document.getElementById(v==='about'?'about-h':'adv-h');h&&h.focus({preventScroll:true})}}
 // Kalender: Tür öffnen; die drei Kreise wählen das Tripel und spielen es im selben Tippen ab (sonst sperrt der Browser den Ton)
 document.getElementById('advent').addEventListener('click',ev=>{

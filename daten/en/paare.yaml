@@ -43,7 +43,7 @@ Feuer-Holz:
   schatten: Whoever devours everything they meet soon stands in emptiness. Whoever does not reach out withers, though enough is offered.
 Feuer-Metall:
   titel: The Heat
-  sinn: Warmth loosens what has grown rigid.
+  sinn: Love loosens what has grown rigid.
   gemuet: 'Affection softens one''s stance and stirs wistfulness.'
   urteil: Heat makes metal supple.
   licht: 'Set in motion what has frozen. A rule, a hardened attitude, a deadlocked situation: cold force achieves nothing. Keep at it steadily until it yields, and then give it form.'
@@ -64,7 +64,7 @@ Erde-Metall:
   schatten: Whoever uses up what has ripened too quickly soon stands empty-handed. Whoever never gives it out keeps their treasure to themselves.
 Erde-Feuer:
   titel: The Vessel
-  sinn: Reliability takes shape in warmth.
+  sinn: Trust takes shape in warmth.
   gemuet: Care uses up affection until it runs dry.
   urteil: In the fire soft clay turns firm.
   licht: 'Let the embers transform you. You are reliable, sturdy, patient. Now you may let yourself be warmed: by joy, by closeness, by an enthusiasm that need not be your own. Only that gives your reliability its shape.'
@@ -78,7 +78,7 @@ Erde-Wasser:
   schatten: Whoever never checks their boundaries is surprised by what undermines them. Whoever draws none is flooded by everything.
 Erde-Holz:
   titel: The Firm Ground
-  sinn: Constancy defies all that is new.
+  sinn: Loyalty defies all that is new.
   gemuet: Persistence challenges drive and makes it impatient.
   urteil: Firm soil holds the root.
   licht: 'Do not let yourself be dug up. Something new is pushing in on you: a plan, a person, a change. Do not simply give way. Precisely by holding firm, you give the new the support it needs to stand.'
@@ -106,7 +106,7 @@ Metall-Holz:
   schatten: Whoever ends everything ends up alone. Whoever never ends anything has their life overgrown.
 Metall-Feuer:
   titel: The Door
-  sinn: Composure withstands every passion.
+  sinn: Temperance withstands every passion.
   gemuet: Collectedness challenges enthusiasm and makes it seethe.
   urteil: The iron door withstands the embers.
   licht: 'Stay true to yourself when it gets hot. Passion, pressure, feelings that could bend you out of shape: expose yourself to them without losing yourself. You may feel the heat and still keep your form.'
@@ -120,7 +120,7 @@ Wasser-Holz:
   schatten: Whoever gives too much smothers what they mean to foster. Whoever gives too little lets it wither.
 Wasser-Metall:
   titel: The Spring
-  sinn: Reflection draws on clear principles.
+  sinn: Wisdom draws on clear principles.
   gemuet: Calm leans on clarity until it grows cool.
   urteil: The spring rises from the rock.
   licht: 'Return to what you know clearly. In the unrest you look for something firm, and you find it in yourself: principles, certainties, a clear yes and a clear no. From there your actions can spring fresh.'

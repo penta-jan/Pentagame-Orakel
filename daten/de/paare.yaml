@@ -43,7 +43,7 @@ Feuer-Holz:
   schatten: Wer alles verschlingt, was ihm begegnet, steht bald im Leeren. Wer nicht zugreift, verkümmert, obwohl ihm genug angeboten wird.
 Feuer-Metall:
   titel: Die Hitze
-  sinn: Wärme löst, was erstarrt ist.
+  sinn: Liebe löst, was erstarrt ist.
   gemuet: Herzlichkeit erweicht die Haltung und weckt Wehmut.
   urteil: Hitze macht Metall geschmeidig.
   licht: 'Bring in Bewegung, was erstarrt ist. Eine Regel, eine verhärtete Haltung, eine festgefahrene Lage: Mit kalter Gewalt richtest du nichts aus. Bleib beharrlich dran, bis es nachgibt, und gib ihm dann Form.'
@@ -64,7 +64,7 @@ Erde-Metall:
   schatten: Wer das Gereifte zu schnell verbraucht, steht bald mit leeren Händen da. Wer es nie herausgibt, behält seinen Schatz für sich.
 Erde-Feuer:
   titel: Das Gefäß
-  sinn: Verlässlichkeit gewinnt in der Wärme Gestalt.
+  sinn: Vertrauen gewinnt in der Wärme Gestalt.
   gemuet: Fürsorge zehrt an der Herzlichkeit, bis sie erschöpft ist.
   urteil: Im Feuer wird weicher Ton fest.
   licht: 'Lass dich von der Glut verwandeln. Du bist verlässlich, tragfähig, geduldig. Jetzt darfst du dich erwärmen lassen: von Freude, von Nähe, von einer Begeisterung, die nicht deine eigene sein muss. Erst sie gibt deiner Verlässlichkeit Gestalt.'
@@ -78,7 +78,7 @@ Erde-Wasser:
   schatten: Wer seine Grenzen nie überprüft, wird von dem überrascht, was sie unterspült. Wer keine zieht, wird von allem überflutet.
 Erde-Holz:
   titel: Der feste Grund
-  sinn: Beständigkeit trotzt allem Neuen.
+  sinn: Treue trotzt allem Neuen.
   gemuet: Beharren fordert den Tatendrang heraus und macht ihn ungeduldig.
   urteil: Fester Boden hält die Wurzel.
   licht: 'Lass dich nicht umgraben. Etwas Neues drängt zu dir herein: ein Plan, ein Mensch, eine Veränderung. Gib nicht einfach nach. Gerade indem du festhältst, gibst du dem Neuen den Halt, den es zum Stehen braucht.'
@@ -106,7 +106,7 @@ Metall-Holz:
   schatten: Wer alles beendet, steht am Ende allein. Wer nie etwas beendet, dem wächst das Leben zu.
 Metall-Feuer:
   titel: Die Tür
-  sinn: Haltung widersteht jeder Leidenschaft.
+  sinn: Mäßigung widersteht jeder Leidenschaft.
   gemuet: Gefasstheit fordert die Begeisterung heraus und bringt sie in Wallung.
   urteil: Die eiserne Tür hält der Glut stand.
   licht: 'Bleib dir treu, wenn es heiß wird. Leidenschaft, Druck, Gefühle, die dich verformen könnten: Setz dich ihnen aus, ohne dich zu verlieren. Du darfst die Hitze spüren und behältst doch deine Form.'
@@ -120,7 +120,7 @@ Wasser-Holz:
   schatten: Wer zu viel gibt, erstickt, was er fördern will. Wer zu wenig gibt, lässt es verdorren.
 Wasser-Metall:
   titel: Die Quelle
-  sinn: Besinnung schöpft aus klaren Grundsätzen.
+  sinn: Weisheit schöpft aus klaren Grundsätzen.
   gemuet: Gelassenheit stützt sich auf Klarheit, bis sie kühl wird.
   urteil: Die Quelle entspringt dem Fels.
   licht: 'Kehr zu dem zurück, was du klar weißt. In der Unruhe suchst du etwas Festes, und du findest es in dir: Grundsätze, Gewissheiten, ein klares Ja und ein klares Nein. Daraus kann dein Handeln frisch hervorgehen.'

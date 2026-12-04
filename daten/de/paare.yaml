@@ -16,28 +16,28 @@ Holz-Wasser:
 Holz-Erde:
   titel: Der Keim
   sinn: Aufbruch durchbricht jede Gewohnheit.
-  gemuet: Aufbruchslust weckt Bedenken.
+  gemuet: Tatendrang weckt Bedenken.
   urteil: Der Keim bricht aus der Erde.
   licht: 'Brich auf, was festgefahren ist. Gewohnheiten, Abläufe, eingefahrene Beziehungen: Etwas in dir will wachsen und braucht Raum. Dein Wille ist zart und doch stärker als die Kruste. Wo du durchbrichst, kommt auch für andere wieder Bewegung hinein.'
   schatten: Wer zu weit unten ansetzt, verbraucht seine Kraft, bevor er ans Licht kommt. Wer vor jedem Widerstand zurückweicht, kommt nie heraus.
 Holz-Metall:
   titel: Der Wurzelstock
   sinn: Gewachsenes widersteht fremdem Maß.
-  gemuet: Selbstvertrauen fordert fremde Ansprüche heraus und stößt auf Strenge.
+  gemuet: Selbstvertrauen widersetzt sich Ansprüchen von außen und stößt auf Strenge.
   urteil: Zähe Wurzelstöcke machen die Sense stumpf.
   licht: 'Gib nicht jedem Anspruch nach. Man will dich kleiner, bequemer, gefälliger: mit Regeln, Kritik, Erwartungen. Halte dagegen, nicht mit Gewalt, sondern mit deiner eigenen Spannung, mit dem, was in dir gewachsen ist.'
   schatten: Wer jeden Anspruch abweist, wird am Ende mit Gewalt gebrochen. Wer jedem nachgibt, wird nach fremdem Maß zurechtgestutzt.
 Feuer-Erde:
   titel: Die Asche
   sinn: Begeisterung wird zur Grundlage.
-  gemuet: Nach der Begeisterung kommt das Grübeln.
+  gemuet: Nach dem Hochgefühl kommt das Grübeln.
   urteil: Das Feuer erlischt, und seine Asche düngt den Boden.
   licht: 'Lass die Begeisterung zur Ruhe kommen. Die Flammen sind kleiner geworden, aber nichts ist verloren: Was du mit Leidenschaft begonnen hast, wird jetzt fruchtbar. Auf diesem Boden können andere säen.'
   schatten: Wer nur noch von vergangener Begeisterung lebt, sät nichts Neues. Wer sich immer nur begeistert, hinterlässt nichts, worauf andere bauen können.
 Feuer-Holz:
   titel: Die Flamme
   sinn: Leidenschaft lebt von neuen Vorhaben.
-  gemuet: Freude verlangt immer neue Vorhaben und macht ungeduldig.
+  gemuet: Freude verlangt immer neue Pläne und macht ungeduldig.
   urteil: Die Flamme greift nach dem Holz.
   licht: 'Nimm, was dich nährt. Deine Leidenschaft braucht Stoff: Pläne, Ideen, Menschen und Vorhaben, die dich einmal entzündet haben. Greif zu, ohne dich zu schämen.'
   schatten: Wer alles verschlingt, was ihm begegnet, steht bald im Leeren. Wer nicht zugreift, verkümmert, obwohl ihm genug angeboten wird.
@@ -51,14 +51,14 @@ Feuer-Metall:
 Feuer-Wasser:
   titel: Der Schauer
   sinn: Eifer trotzt jeder Ernüchterung.
-  gemuet: Begeisterung trotzt der Vorsicht und weckt Bangen.
+  gemuet: Begeisterung setzt sich über Vorsicht hinweg und weckt Bangen.
   urteil: Das Feuer zischt im Regen und brennt dennoch weiter.
   licht: 'Erlaube der Ernüchterung nicht, deine Leidenschaft zu löschen. Zweifel, nüchterne Einwände, ein kaltes Wort: Weich ihnen nicht aus. Was danach noch brennt, ist echt.'
   schatten: Wer gegen jeden Einwand aufbraust, verbraucht sich im Streit. Wer beim ersten Zweifel aufgibt, war nie wirklich begeistert.
 Erde-Metall:
   titel: Das Gold
   sinn: Lange Geduld bringt Wertvolles hervor.
-  gemuet: Geduldiges Nachdenken führt zu strengem Urteil.
+  gemuet: Gründliches Nachdenken führt zu strengem Urteil.
   urteil: Im Gestein wächst das Gold heran.
   licht: 'Vertrau der langen Geduld. Du hast gepflegt, gehütet, durchgetragen, oft ohne zu sehen, wozu. Jetzt zeigt sich, was darin herangereift ist: etwas Klares und Wertvolles. Lass es ans Licht.'
   schatten: Wer das Gereifte zu schnell verbraucht, steht bald mit leeren Händen da. Wer es nie herausgibt, behält seinen Schatz für sich.
@@ -79,7 +79,7 @@ Erde-Wasser:
 Erde-Holz:
   titel: Der feste Grund
   sinn: Beständigkeit trotzt allem Neuen.
-  gemuet: Beständigkeit fordert den Tatendrang heraus und macht ihn ungeduldig.
+  gemuet: Beharren fordert den Tatendrang heraus und macht ihn ungeduldig.
   urteil: Fester Boden hält die Wurzel.
   licht: 'Lass dich nicht umgraben. Etwas Neues drängt zu dir herein: ein Plan, ein Mensch, eine Veränderung. Gib nicht einfach nach. Gerade indem du festhältst, gibst du dem Neuen den Halt, den es zum Stehen braucht.'
   schatten: Wer zu fest ist, lässt nichts Neues ein. Wer überall nachgibt, kann nichts halten, wenn der Sturm kommt.
@@ -93,21 +93,21 @@ Metall-Wasser:
 Metall-Erde:
   titel: Der Berg
   sinn: Klarheit kehrt zu ihrem Grund zurück.
-  gemuet: Klarheit zehrt an der Geborgenheit und weckt Sorge.
+  gemuet: Nüchternheit zehrt an der Geborgenheit und weckt Sorge.
   urteil: Das Erz kommt aus dem Berg.
   licht: 'Kehr zurück zu dem, was dich hervorgebracht hat. Hinter deiner Klarheit und Strenge liegt ein Grund, der dich getragen hat: Menschen, die für dich gesorgt haben, ein Ort, eine lange Geduld. Nimm an, was er dir gibt; deine Härte bekommt dadurch Wärme.'
   schatten: Wer nie von seiner Herkunft loskommt, wird nie er selbst. Wer sie vergisst, weiß nicht mehr, woraus er gemacht ist.
 Metall-Holz:
   titel: Die Klinge
   sinn: Eine klare Entscheidung beschneidet, was wuchert.
-  gemuet: Klarheit beschneidet den Tatendrang und weckt Unmut.
+  gemuet: Klarheit stutzt den Tatendrang und weckt Unmut.
   urteil: Die Klinge schneidet das Holz.
   licht: 'Entscheide klar. Etwas ist zu groß geworden, zu wild, zu verzweigt. Sieh es und handle: ein Nein, ein Ende, ein Abschied. Das ist nicht kalt. Wo etwas Altes fällt, kann Neues wachsen.'
   schatten: Wer alles beendet, steht am Ende allein. Wer nie etwas beendet, dem wächst das Leben zu.
 Metall-Feuer:
   titel: Die Tür
   sinn: Haltung widersteht jeder Leidenschaft.
-  gemuet: Gefasstheit fordert die Leidenschaft heraus und bringt sie in Wallung.
+  gemuet: Gefasstheit fordert die Begeisterung heraus und bringt sie in Wallung.
   urteil: Die eiserne Tür hält der Glut stand.
   licht: 'Bleib dir treu, wenn es heiß wird. Leidenschaft, Druck, Gefühle, die dich verformen könnten: Setz dich ihnen aus, ohne dich zu verlieren. Du darfst die Hitze spüren und behältst doch deine Form.'
   schatten: Wer jeder Hitze standhalten will, wird spröde. Wer jeder nachgibt, verliert seine Form.
@@ -121,7 +121,7 @@ Wasser-Holz:
 Wasser-Metall:
   titel: Die Quelle
   sinn: Besinnung schöpft aus klaren Grundsätzen.
-  gemuet: Gelassenheit schöpft aus Klarheit, bis sie kühl wird.
+  gemuet: Gelassenheit stützt sich auf Klarheit, bis sie kühl wird.
   urteil: Die Quelle entspringt dem Fels.
   licht: 'Kehr zu dem zurück, was du klar weißt. In der Unruhe suchst du etwas Festes, und du findest es in dir: Grundsätze, Gewissheiten, ein klares Ja und ein klares Nein. Daraus kann dein Handeln frisch hervorgehen.'
   schatten: Wer zu lange an seinen Grundsätzen festhält, wird hart. Wer keine hat, verliert sich.
@@ -135,7 +135,7 @@ Wasser-Feuer:
 Wasser-Erde:
   titel: Die Rinne
   sinn: Ausdauer arbeitet sich an der Grenze ab.
-  gemuet: Ausdauer fordert die Gewohnheit heraus und weckt Sorge.
+  gemuet: Beharrlichkeit fordert die Gewohnheit heraus und weckt Sorge.
   urteil: Wasser gräbt sich eine Rinne.
   licht: Stell dich deinen Grenzen. Manche kannst du nicht einfach überspülen. Arbeite dich an ihnen ab, geduldig und beharrlich, Jahr um Jahr. Mit der Zeit formst du selbst das Ufer, das dich führt.
   schatten: Wer sich zu tief in einen Kampf eingräbt, findet nicht mehr heraus. Wer jedem Widerstand ausweicht, verliert jede Richtung.

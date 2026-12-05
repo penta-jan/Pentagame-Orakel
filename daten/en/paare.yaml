@@ -9,7 +9,7 @@ Holz-Feuer:
 Holz-Wasser:
   titel: The Root
   sinn: Growth draws on its origin.
-  gemuet: Resolve uses up inner calm until insecurity remains.
+  gemuet: Resolve uses up inner calm.
   urteil: The root draws water from the depths.
   licht: 'Drink before you grow on. Turn to what nourishes you: stillness, knowledge, where you come from. This is no standstill; in this time the strength gathers that will later push upwards.'
   schatten: Whoever grows only outwards has nothing to draw on in the first drought. Whoever only withdraws into the depths never comes into the light.
@@ -23,7 +23,7 @@ Holz-Erde:
 Holz-Metall:
   titel: The Rootstock
   sinn: What has grown resists a foreign measure.
-  gemuet: Self-confidence defies demands from outside and meets with severity.
+  gemuet: Self-confidence stands up to outside demands.
   urteil: Tough rootstocks blunt the scythe.
   licht: 'Do not give in to every demand. People want you smaller, more convenient, more pleasing: with rules, criticism, expectations. Push back, not with force, but with your own tension, with what has grown in you.'
   schatten: Whoever rejects every demand is broken by force in the end. Whoever gives in to every one is trimmed to someone else's measure.
@@ -37,7 +37,7 @@ Feuer-Erde:
 Feuer-Holz:
   titel: The Flame
   sinn: Passion lives on new plans.
-  gemuet: Joy keeps demanding new ventures and makes one impatient.
+  gemuet: Joy always wants more, and grows impatient.
   urteil: The flame reaches for the wood.
   licht: 'Take what nourishes you. Your passion needs fuel: plans, ideas, people and undertakings that once set you alight. Reach for them without shame.'
   schatten: Whoever devours everything they meet soon stands in emptiness. Whoever does not reach out withers, though enough is offered.
@@ -51,7 +51,7 @@ Feuer-Metall:
 Feuer-Wasser:
   titel: The Shower
   sinn: Zeal defies every disillusion.
-  gemuet: Enthusiasm brushes caution aside and stirs apprehension.
+  gemuet: Enthusiasm ignores caution and stirs unease.
   urteil: The fire hisses in the rain and burns on all the same.
   licht: 'Do not let disillusion put out your passion. Doubts, sober objections, a cold word: do not avoid them. What still burns afterwards is genuine.'
   schatten: Whoever flares up at every objection wears themselves out in quarrels. Whoever gives up at the first doubt was never truly enthusiastic.
@@ -72,14 +72,14 @@ Erde-Feuer:
 Erde-Wasser:
   titel: The Embankment
   sinn: Firm support contains what flows.
-  gemuet: Composure dams the feelings in and leaves hesitation behind.
+  gemuet: Too much composure makes one hesitant.
   urteil: The embankment holds the water.
   licht: 'Give what flows something to hold on to. Around you much is in motion: feelings, ideas, people who do not know where to go. With you they find a boundary where they can gather. That is not narrowness but protection.'
   schatten: Whoever never checks their boundaries is surprised by what undermines them. Whoever draws none is flooded by everything.
 Erde-Holz:
   titel: The Firm Ground
   sinn: Loyalty defies all that is new.
-  gemuet: Persistence challenges drive and makes it impatient.
+  gemuet: Persistence makes drive impatient.
   urteil: Firm soil holds the root.
   licht: 'Do not let yourself be dug up. Something new is pushing in on you: a plan, a person, a change. Do not simply give way. Precisely by holding firm, you give the new the support it needs to stand.'
   schatten: Whoever is too firm lets nothing new in. Whoever gives way everywhere can hold nothing when the storm comes.
@@ -93,7 +93,7 @@ Metall-Wasser:
 Metall-Erde:
   titel: The Mountain
   sinn: Clarity returns to its ground.
-  gemuet: Sobriety draws on security and stirs worry.
+  gemuet: Sobriety stirs worry about security.
   urteil: The ore comes from the mountain.
   licht: 'Return to what brought you forth. Behind your clarity and strictness lies a ground that carried you: people who cared for you, a place, a long patience. Accept what it gives you; your hardness gains warmth from it.'
   schatten: Whoever never gets free of their origins never becomes themselves. Whoever forgets them no longer knows what they are made of.
@@ -107,7 +107,7 @@ Metall-Holz:
 Metall-Feuer:
   titel: The Door
   sinn: Temperance withstands every passion.
-  gemuet: Collectedness challenges enthusiasm and makes it seethe.
+  gemuet: Collectedness makes enthusiasm seethe.
   urteil: The iron door withstands the embers.
   licht: 'Stay true to yourself when it gets hot. Passion, pressure, feelings that could bend you out of shape: expose yourself to them without losing yourself. You may feel the heat and still keep your form.'
   schatten: Whoever wants to withstand every heat becomes brittle. Whoever yields to every heat loses their form.
@@ -128,7 +128,7 @@ Wasser-Metall:
 Wasser-Feuer:
   titel: The Quenching
   sinn: Calm cools every agitation.
-  gemuet: Caution curbs enthusiasm and leaves restlessness behind.
+  gemuet: Curbed enthusiasm grows restless.
   urteil: Water puts out the embers.
   licht: 'Bring calm into the agitation. Around you things are burning: quarrels, excitement, passions running out of control. Stay calm; your calm spreads, and what was just blazing comes to its senses.'
   schatten: Whoever puts out every passion soon sits in the cold. Whoever soothes too timidly achieves nothing.

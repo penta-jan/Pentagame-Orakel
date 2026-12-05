@@ -9,7 +9,7 @@ Holz-Feuer:
 Holz-Wasser:
   titel: Die Wurzel
   sinn: Wachstum schöpft aus der Herkunft.
-  gemuet: Entschlossenheit zehrt an der inneren Ruhe, bis Unsicherheit bleibt.
+  gemuet: Entschlossenheit verbraucht die innere Ruhe.
   urteil: Die Wurzel zieht Wasser aus der Tiefe.
   licht: 'Trink, bevor du weiterwächst. Wende dich dem zu, was dich nährt: der Stille, dem Wissen, deiner Herkunft. Das ist kein Stillstand; in dieser Zeit sammelt sich die Kraft, die später nach oben drängt.'
   schatten: Wer nur nach außen wächst, hat in der ersten Dürre nichts, woraus er schöpfen kann. Wer sich nur in die Tiefe zurückzieht, kommt nie ans Licht.
@@ -37,7 +37,7 @@ Feuer-Erde:
 Feuer-Holz:
   titel: Die Flamme
   sinn: Leidenschaft lebt von neuen Vorhaben.
-  gemuet: Freude verlangt immer neue Pläne und macht ungeduldig.
+  gemuet: Freude will immer Neues und macht ungeduldig.
   urteil: Die Flamme greift nach dem Holz.
   licht: 'Nimm, was dich nährt. Deine Leidenschaft braucht Stoff: Pläne, Ideen, Menschen und Vorhaben, die dich einmal entzündet haben. Greif zu, ohne dich zu schämen.'
   schatten: Wer alles verschlingt, was ihm begegnet, steht bald im Leeren. Wer nicht zugreift, verkümmert, obwohl ihm genug angeboten wird.
@@ -51,7 +51,7 @@ Feuer-Metall:
 Feuer-Wasser:
   titel: Der Schauer
   sinn: Eifer trotzt jeder Ernüchterung.
-  gemuet: Begeisterung setzt sich über Vorsicht hinweg und weckt Bangen.
+  gemuet: Begeisterung überhört Vorsicht und weckt Bangen.
   urteil: Das Feuer zischt im Regen und brennt dennoch weiter.
   licht: 'Erlaube der Ernüchterung nicht, deine Leidenschaft zu löschen. Zweifel, nüchterne Einwände, ein kaltes Wort: Weich ihnen nicht aus. Was danach noch brennt, ist echt.'
   schatten: Wer gegen jeden Einwand aufbraust, verbraucht sich im Streit. Wer beim ersten Zweifel aufgibt, war nie wirklich begeistert.
@@ -65,21 +65,21 @@ Erde-Metall:
 Erde-Feuer:
   titel: Das Gefäß
   sinn: Vertrauen gewinnt in der Wärme Gestalt.
-  gemuet: Fürsorge zehrt an der Herzlichkeit, bis sie erschöpft ist.
+  gemuet: Fürsorge zehrt die Herzlichkeit auf.
   urteil: Im Feuer wird weicher Ton fest.
   licht: 'Lass dich von der Glut verwandeln. Du bist verlässlich, tragfähig, geduldig. Jetzt darfst du dich erwärmen lassen: von Freude, von Nähe, von einer Begeisterung, die nicht deine eigene sein muss. Erst sie gibt deiner Verlässlichkeit Gestalt.'
   schatten: Wer sich zu schnell mitreißen lässt, hält nicht stand. Wer sich nie berühren lässt, bleibt formlos.
 Erde-Wasser:
   titel: Der Wall
   sinn: Fester Halt fasst das Fließende.
-  gemuet: Besonnenheit dämmt die Gefühle ein und lässt Zögern zurück.
+  gemuet: Zu viel Besonnenheit macht zögerlich.
   urteil: Der Wall hält das Wasser.
   licht: 'Gib dem Fließenden Halt. Um dich herum ist viel in Bewegung: Gefühle, Ideen, Menschen, die nicht wissen, wohin. Bei dir finden sie eine Grenze, an der sie sich sammeln können. Das ist keine Enge, sondern Schutz.'
   schatten: Wer seine Grenzen nie überprüft, wird von dem überrascht, was sie unterspült. Wer keine zieht, wird von allem überflutet.
 Erde-Holz:
   titel: Der feste Grund
   sinn: Treue trotzt allem Neuen.
-  gemuet: Beharren fordert den Tatendrang heraus und macht ihn ungeduldig.
+  gemuet: Beharren macht den Tatendrang ungeduldig.
   urteil: Fester Boden hält die Wurzel.
   licht: 'Lass dich nicht umgraben. Etwas Neues drängt zu dir herein: ein Plan, ein Mensch, eine Veränderung. Gib nicht einfach nach. Gerade indem du festhältst, gibst du dem Neuen den Halt, den es zum Stehen braucht.'
   schatten: Wer zu fest ist, lässt nichts Neues ein. Wer überall nachgibt, kann nichts halten, wenn der Sturm kommt.
@@ -93,7 +93,7 @@ Metall-Wasser:
 Metall-Erde:
   titel: Der Berg
   sinn: Klarheit kehrt zu ihrem Grund zurück.
-  gemuet: Nüchternheit zehrt an der Geborgenheit und weckt Sorge.
+  gemuet: Nüchternheit weckt Sorge um die Geborgenheit.
   urteil: Das Erz kommt aus dem Berg.
   licht: 'Kehr zurück zu dem, was dich hervorgebracht hat. Hinter deiner Klarheit und Strenge liegt ein Grund, der dich getragen hat: Menschen, die für dich gesorgt haben, ein Ort, eine lange Geduld. Nimm an, was er dir gibt; deine Härte bekommt dadurch Wärme.'
   schatten: Wer nie von seiner Herkunft loskommt, wird nie er selbst. Wer sie vergisst, weiß nicht mehr, woraus er gemacht ist.
@@ -121,21 +121,21 @@ Wasser-Holz:
 Wasser-Metall:
   titel: Die Quelle
   sinn: Weisheit schöpft aus klaren Grundsätzen.
-  gemuet: Gelassenheit stützt sich auf Erkenntnis, bis sie kühl wird.
+  gemuet: Zu viel Erkenntnis macht die Gelassenheit kühl.
   urteil: Die Quelle entspringt dem Fels.
   licht: 'Kehr zu dem zurück, was du klar weißt. In der Unruhe suchst du etwas Festes, und du findest es in dir: Grundsätze, Gewissheiten, ein klares Ja und ein klares Nein. Daraus kann dein Handeln frisch hervorgehen.'
   schatten: Wer zu lange an seinen Grundsätzen festhält, wird hart. Wer keine hat, verliert sich.
 Wasser-Feuer:
   titel: Das Löschen
   sinn: Gelassenheit kühlt jede Erregung.
-  gemuet: Vorsicht bremst die Begeisterung und hinterlässt Unruhe.
+  gemuet: Gebremste Begeisterung wird unruhig.
   urteil: Wasser löscht die Glut.
   licht: 'Bring Ruhe in die Aufregung. Um dich herum brennt es: Streit, Aufregung, Leidenschaften, die außer Kontrolle geraten. Bleib ruhig; deine Ruhe breitet sich aus, und was eben noch loderte, kommt zur Besinnung.'
   schatten: Wer jede Leidenschaft löscht, sitzt bald im Kalten. Wer zu zaghaft beschwichtigt, bewirkt nichts.
 Wasser-Erde:
   titel: Die Rinne
   sinn: Ausdauer arbeitet sich an der Grenze ab.
-  gemuet: Beharrlichkeit fordert die Gewohnheit heraus und weckt Sorge.
+  gemuet: Zähigkeit stört Gewohntes und weckt Sorge.
   urteil: Wasser gräbt sich eine Rinne.
   licht: Stell dich deinen Grenzen. Manche kannst du nicht einfach überspülen. Arbeite dich an ihnen ab, geduldig und beharrlich, Jahr um Jahr. Mit der Zeit formst du selbst das Ufer, das dich führt.
   schatten: Wer sich zu tief in einen Kampf eingräbt, findet nicht mehr heraus. Wer jedem Widerstand ausweicht, verliert jede Richtung.

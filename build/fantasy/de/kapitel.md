@@ -266,3 +266,135 @@ Der Mönch ließ sich nicht vertreiben. Er zog Gräben und baute Dämme, Jahr um
 
 Der Zwerg sah hinüber zu dem, was vom Moor geblieben war, wo es noch immer an manchen Stellen rauchte, und brummte leise: »Ein Aufruhr ohne Ende begräbt alles unter sich, auch die eigenen Leute.«
 
+## 25 · Der Schacht
+*Mönch → Ritter → Hexe · I Fortschreiten · „In der Tiefe ist Klarheit.“*
+
+Im Hochsommer wurde das Wasser im Dorfbrunnen trüb, und die Kinder bekamen Fieber. Die Hexe brauchte für ihren Trank reines Wasser, doch auch der Brunnen des Klosters war flach und schmeckte nach Erde.
+
+Der Mönch ließ den Eimer hinab und zog ihn halb voll Schlamm herauf. Er stand lange am Rand. Die Hexe trat neben ihn und sah hinunter in das trübe Wasser. »Geh in die Tiefe, wenn du Klarheit suchst«, sagte sie. »Was nah an der Oberfläche liegt, ist vermischt mit allem, was von oben hineinsickert. Weiter unten ist es durch viele Schichten gegangen und rein geworden; daraus kannst du schöpfen.«
+
+Den ganzen Spätsommer grub der Mönch, Elle um Elle, durch Lehm und Kies, bis er auf kaltes, klares Wasser stieß. Den ersten Eimer gab er dem Ritter, der ihn noch in derselben Stunde zur Hexe brachte. Sie kochte ihren Trank, und das Fieber ging zurück.
+
+Im Herbst grub der Mönch noch immer, obwohl das Wasser längst reichte. Der Ritter sah ihm von oben zu und rief hinunter: »Wer immer tiefer gräbt, kommt nicht mehr herauf.«
+
+## 26 · Das Kraut
+*Mönch → Ritter → Bäuerin · II Prüfen · „Nicht jedes Kraut ist Unkraut.“*
+
+Bevor der Ritter wieder auf Fahrt ging, gab ihm der Mönch das alte Kräuterbuch des Klosters mit, in dem jedes Kraut gezeichnet war. Er selbst hielt nicht viel davon. Im Klostergarten riss er aus, was nicht in Reihen wuchs.
+
+Im Herbst kam der Ritter zurück, mit einer Wunde am Arm, die nicht heilen wollte. Er blätterte lange im Buch und fand das Kraut, das er suchte: Beinwell. Es wuchs am Zaun der Bäuerin, die es gerade ausreißen wollte. Er verlangte es von ihr. Sie lachte, das sei Unkraut, und gab es ihm.
+
+Die Bäuerin legte ihm die Blätter auf, und nach zwei Wochen schloss sich die Wunde. Der Mönch sah es und blätterte schweigend in dem Buch, das er nie gelesen hatte. Der Ritter legte ihm die Hand auf die Schulter. »Prüfe, bevor du urteilst«, sagte er. »Was dir lästig erscheint, kann heilsam sein; was du ausreißen willst, hat vielleicht seinen Platz. Nur wer genau hinsieht, kann entscheiden, was bleibt und was geht.«
+
+Im nächsten Frühjahr ließ der Mönch eine Ecke des Gartens wachsen, wie sie wollte. Bald stand dort mehr Distel als Heilkraut, und die Bäuerin sagte lachend: »Wer alles stehen lässt, hat bald nur noch Wildwuchs.«
+
+## 27 · Der Feuerstahl
+*Mönch → Ritter → Zwerg · III Begleiten · „Ein Funke allein macht noch kein Feuer.“*
+
+Bevor der Ritter mit dem Zwerg über den Pass zog, gab ihm der Mönch eine Dose mit Zunder, den er den ganzen Sommer aus Baumschwämmen gekocht, geklopft und getrocknet hatte. Der Ritter wog sie in der Hand; sie war leicht. »Bereite vor, was zünden soll«, sagte der Mönch. »Ein Funke allein entfacht nichts; er braucht etwas, das ihn aufnimmt, und jemanden, der ihn behutsam anbläst.«
+
+Auf dem Pass fiel Schnee. Am Abend schlug der Zwerg mit seinem Feuerstein Funken um Funken ins nasse Reisig, fluchte und schlug weiter. Dann verlangte er den Zunder, alles auf einmal. Der Ritter verweigerte ihn ihm. Er nahm nur eine Prise, fing einen Funken darin und blies hinein, lange und behutsam, bis es glomm.
+
+Das Feuer brannte die ganze Nacht. Der Zwerg saß davor und schwieg ausnahmsweise. Der Ritter dachte an den Mönch, der jetzt im Kloster saß und nichts von diesem Feuer wusste, und an das, was er noch gesagt hatte: »Wer einen Anfang begleitet, sorgt für den Zunder und für den langen Atem.«
+
+Im Frühjahr brachte er dem Mönch die halb volle Dose zurück. Der Zwerg, der dabei war, schlug gleich wieder Funken in die Luft, aus Spaß, und der Ritter sagte trocken: »Wer nur Anstöße gibt, sieht sie verpuffen.«
+
+## 28 · Das Gestirn
+*Mönch → Zwerg → Bäuerin · IV Ergründen · „Alles Leben strebt zum Licht.“*
+
+Den ganzen Winter saß der Mönch in der kalten Schreibstube und schrieb die alten Bücher des Klosters ab, Zeile um Zeile. Die Tage waren kurz, und seine Augen wurden schwach. Da lieh er sich vom Zwerg dessen Laterne, die heller brannte als jede andere.
+
+Der Zwerg aber brauchte für sie Kerzen, gute, die nicht rußten. Er ging zur Bäuerin, die Bienen hielt, und nahm sich das Wachs, das sie für den Markt aufgehoben hatte, so viel er tragen konnte. Sie schimpfte ihm nach, aber sie ließ ihn gehen.
+
+Im Frühjahr kam die Bäuerin selbst ans Kloster, um nach ihrem Wachs zu sehen. Sie fand den Mönch blass über seinen Blättern, die Laterne neben sich, obwohl draußen die Sonne schien. Sie stieß das Fenster auf und blieb eine Weile stehen. »Wende dich dem zu, was dich wärmt«, sagte sie. »Wer seinem Ursprung nachgeht, findet nicht nur Grenzen, sondern auch das, woraus er lebt: Wärme, Zuwendung, Sinn.« Und als er nicht aufstand: »Richte dich danach aus, auch wenn der Weg durch harten Boden führt.«
+
+Der Mönch trug seinen Tisch hinaus in den Kreuzgang und schrieb von da an im Licht. Der Zwerg holte seine Laterne zurück, betrachtete die vielen Kerzenstummel und brummte: »Wer im Dunkeln bleibt, verkümmert.«
+
+## 29 · Der Tiegel
+*Mönch → Zwerg → Ritter · V Ausholen · „Wer die Form bereit hat, kann das Werk beginnen.“*
+
+Der Sturm hatte die Fenster der Klosterkirche zerschlagen. Der Mönch wollte das Blei für die neuen Fassungen selbst gießen, lieh sich vom Zwerg einen Tiegel und stellte ihn, kalt wie er war, mitten in die Glut. Mit einem Knall sprang er entzwei, und das Blei lief in die Asche.
+
+Der Zwerg polterte, als er die Scherben sah. Einen neuen Tiegel könne er nur aus dem weißen Ton machen, der drei Tagesreisen entfernt im Tal liege. Er verlangte vom Ritter dessen Pferd, um ihn zu holen. Der Ritter wollte nicht, doch er gab es ihm, und eine Woche später kam der Zwerg mit zwei Säcken zurück.
+
+Den neuen Tiegel ließ er langsam trocknen, erst im Schatten, dann am Rand der Esse, und wärmte ihn an, bevor er ihn in die Glut setzte. Der Mönch sah ihm dabei zu, müde von den Nächten, in denen er die Kirche notdürftig mit Tüchern verhängt hatte. »Bereite den Grund, bevor du dich dem Schwierigen aussetzt«, sagte der Zwerg, ohne aufzusehen. »Was gut vorbereitet ist, hält große Hitze aus. Du gibst dann aus der Fülle, nicht aus der Erschöpfung.«
+
+Das Blei floss, und bis zum Winter waren die Fenster wieder heil. Der Ritter holte sein Pferd zurück und sah den Mönch, der schon wieder für andere die Nacht durchwachte. »Wer zu oft für andere die Hitze aushält, wird mürbe«, sagte er leise.
+
+## 30 · Der Stall
+*Mönch → Zwerg → Hexe · VI Beistehen · „Wer zusammenrückt, übersteht den Winter.“*
+
+In dem Winter, in dem der Schnee bis an die Dächer reichte, öffnete der Mönch den großen Stall des Klosters für das ganze Dorf. Menschen und Tiere drängten sich darin, und trotzdem war es bitterkalt.
+
+Am dritten Abend kam der Zwerg mit einem eisernen Kessel voller Glut. Der Mönch zögerte, denn überall lag Stroh. Der Zwerg stellte den Kessel auf einen Stein in der Mitte und setzte sich daneben, um zu wachen. »Lass dich wärmen, damit du schützen kannst«, brummte er. »Du bietest anderen Obdach, und sie geben dir dafür, was du allein nicht hättest: Wärme, Nähe, Leben im Haus.« Da nahm der Mönch die Glut an.
+
+Bald kam auch die Hexe, durchgefroren. Als sie den Zwerg sah, mit dem sie seit dem Sommer im Streit lag, verlangte sie, dass er gehe. Der Zwerg weigerte sich und blieb bei seinem Kessel. Am Ende schlief sie doch dort, in der Ecke bei den Ziegen. Draußen tobte der Sturm drei Tage lang, und am Morgen sagte der Mönch zu allen: »Gemeinsam haltet ihr aus, was draußen tobt.«
+
+Am vierten Tag war es im Stall so warm, dass die Luft stickig wurde, und der Mönch wollte auch noch die letzten Ritzen mit Stroh stopfen. Die Hexe hielt ihn zurück: »Wer sich ganz abdichtet, erstickt in der eigenen Abluft.«
+
+## 31 · Die Beete
+*Mönch → Hexe → Bäuerin · VII Pflegen · „Wo jedes seinen Platz hat, gedeiht vieles.“*
+
+Der Mönch legte einen neuen Garten an, mit Wegen und Rändern aus Buchs, Beet neben Beet. Doch im Sommer trocknete alles aus. Er ging zur Hexe und verlangte, dass sie ihm einen Teil ihrer Quelle überlasse. Die Hexe ließ sich lange bitten; dann zog sie mit ihrem Stab eine Linie durch das Gras, und das Wasser folgte ihr bis an die Gartenmauer.
+
+Der Mönch leitete es in schmalen Rinnen zwischen den Beeten hindurch und fasste jede Rinne mit Steinen ein. Die Hexe sah ihm eine Weile zu. »Gib dem Lebendigen einen Rahmen«, sagte sie. »Wo du Grenzen ziehst, bleibt, was nährt, an seinem Ort. Dann bekommt jedes, was es braucht, und vieles Verschiedene kann nebeneinander gedeihen.«
+
+Im Herbst gab die Hexe der Bäuerin Ableger aus ihrem eigenen Garten: Salbei, Raute, Melisse und Kräuter, die sonst niemand hatte. Die Bäuerin pflanzte sie in die Beete des Mönchs, jedes an seinen Platz, und im nächsten Sommer blühte dort mehr, als das Kloster je gesehen hatte.
+
+Der Mönch aber begann, auch die Wege einzufassen und dann die Ränder der Ränder. Die Bäuerin sah ihm eine Weile zu und sagte: »Wer alles einfasst, hat bald mehr Grenzen als Inhalt.«
+
+## 32 · Der Fund
+*Mönch → Hexe → Ritter · VIII Erschließen · „Am Grunde liegt das Gold.“*
+
+Der Ritter hatte gehört, im Fluss liege Gold, und stand jeden Tag bis zu den Knien im Wasser, mit einem Sieb so fein, dass er nur Sand herauszog. Der Mönch sah es eine Weile mit an.
+
+Dann ging er zur Hexe und verlangte, dass sie den Fluss eine Woche lang ruhig fließen lasse. Sie wollte wissen, wozu, und er sagte es ihr nicht; sie tat es trotzdem. Der Mönch legte eine Reihe Steine quer durch das Wasser, nicht hoch, gerade so, dass die Strömung dahinter langsamer wurde. Dann ging er zurück an seine Arbeit.
+
+Am nächsten Morgen nahm die Hexe dem Ritter das feine Sieb aus der Hand und warf es ans Ufer. »Wer zu fein siebt, behält auch den Sand«, sagte sie. Eine Woche später gingen sie zusammen zu den Steinen. Der leichte Sand war fortgespült, und zwischen den Kieseln glänzte es.
+
+Der Ritter kniete nieder. Am Abend kam der Mönch vorbei, und der Ritter hielt ihm eine Handvoll Körner hin. Der Mönch nahm die Steine wieder aus dem Fluss, einen nach dem anderen. »Greif ein und lass dann los«, sagte er. »Es trägt fort, was leicht ist, und lässt liegen, was Gewicht hat. Was übrig bleibt, ist das Wertvolle, das immer schon in dir lag.«
+
+## 33 · Der Ton
+*Mönch → Hexe → Zwerg · IX Festigen · „Was trocknen durfte, besteht das Feuer.“*
+
+Das Dach der Klosterkirche brauchte neue Ziegel, Tausende. Der Mönch formte sie den ganzen Frühsommer, einen nach dem anderen, und legte sie in Reihen auf die Wiese. Dann verlangte er von der Hexe, dass sie den Regen fernhalte, bis sie trocken seien. Die Hexe murrte, die Felder bräuchten Regen; doch sie hielt ihn zurück, drei Wochen lang.
+
+Der Zwerg, der die Ziegel brennen sollte, kam jeden zweiten Tag, klopfte daran und wollte den Ofen anheizen. Die Hexe verlangte, dass er warte, und schickte ihn zurück an seine Esse. Er ging polternd.
+
+Der Mönch wendete die Ziegel jeden Morgen, damit sie gleichmäßig trockneten. Die Hexe stand am Wiesenrand und sah zu, wie er sich mühsam aufrichtete. »Sorgfalt geht jetzt vor Begeisterung«, sagte sie. »Formen, trocknen lassen, warten: Schritt für Schritt, und jede Abkürzung würde sich rächen. Das ist mühsam.« Er lächelte und wendete weiter. Nach einer Weile setzte sie hinzu: »Doch wenn alles bereit ist, kommt die Wärme zu dir, und du wirst, was du werden sollst.«
+
+Als der Zwerg endlich anheizen durfte, sprang kein einziger Ziegel. Er betrachtete die Reihen, rot und hart, klopfte dem Mönch auf den Rücken und knurrte, halb anerkennend: »Wer es nie wagt, bleibt ungeformt.«
+
+## 34 · Das Reisig
+*Mönch → Bäuerin → Zwerg · X Umkehren · „Alles hat seine Verwendung.“*
+
+Die Brombeeren der Bäuerin wuchsen über die Klostermauer, erst ein paar Ranken, dann ein ganzes Dickicht, das sich über die Beete des Mönchs legte. Die Bäuerin wollte sie stehen lassen, der Beeren wegen. Der Mönch stellte sich dagegen. Woche um Woche schnitt er die Ranken zurück, mit zerkratzten Armen, und warf sie über die Mauer.
+
+Die Bäuerin sammelte das Reisig auf, ärgerlich, und trug es zum Zwerg, denn Dornen brennen heiß. Der Zwerg heizte damit seine Esse und schmiedete dem Mönch eine neue Hacke, die er im Feuer der Ranken härtete, bis sie blau anlief.
+
+Er brachte sie selbst ans Kloster. Der Mönch drehte sie lange in den zerkratzten Händen. »Mach aus der Last eine Kraft«, sagte der Zwerg und grinste. »Das, was dich bedrängt hat, kann zum Feuer werden, das dich härtet.«
+
+Mit der neuen Hacke hielt der Mönch die Mauer frei, und die Bäuerin pflückte ihre Beeren auf ihrer Seite. Als er einmal hinübersah, wo die Ranken inzwischen ihren eigenen Garten überwucherten, sagte er: »Wer alles wuchern lässt, verliert sich selbst darunter.«
+
+## 35 · Die Pfahlgründung
+*Mönch → Bäuerin → Hexe · XI Standhalten · „Was im Verborgenen ausharrt, trägt am längsten.“*
+
+Am Bach sollte eine Mühle stehen, doch der Grund war weich wie Brei. Den ganzen Sommer rammte der Mönch Pfähle in den Schlamm, einen neben den anderen, und von außen sah man nichts davon. Die Bäuerin, die auf ihr Mehl wartete, verlangte, er solle endlich bauen. Er weigerte sich und rammte weiter.
+
+Als ihm das Holz ausging, holte die Bäuerin, halb aus Ungeduld, halb aus Mitleid, Erlenstämme aus dem Bruchwald der Hexe. Die Hexe ließ sie gewähren und rief ihr nach, Erle werde unter Wasser hart wie Stein.
+
+Im Herbst stand der Mönch auf dem fertigen Boden der Mühle und stampfte mit dem Fuß darauf. Nichts wankte. Er sah hinunter ins dunkle Wasser, wo die Pfähle verborgen standen, und sagte, mehr zu sich als zu jemandem: »Halte aus, auch wo es niemand sieht. Gerade dort bewahrt es seine Kraft und trägt, was über ihm gebaut wird.«
+
+Im Frühjahr drehte sich das Mühlrad. Der Schuppen, den die Bäuerin im selben Sommer ohne Pfähle daneben gesetzt hatte, stand schon schief. Der Mönch betrachtete ihn und sagte: »Wer nicht tief genug gründet, lässt sinken, was auf ihm baut.«
+
+## 36 · Der Behelf
+*Mönch → Bäuerin → Ritter · XII Umwälzen · „Not macht erfinderisch.“*
+
+Seit Jahren brachte die Bäuerin ihr Korn in den Speicher des Klosters, und der Mönch trug jeden Sack selbst die Treppe hinauf. In diesem Herbst setzte er den ersten Sack ab und richtete sich auf. »Steh auf, wenn das Tragen zur Last wird«, sagte er sich. »Lange hast du getragen und ausgehalten.« Dann sagte er der Bäuerin, sie solle ihr Korn diesmal selbst verwahren. Sie war gekränkt, aber er blieb dabei.
+
+Die Bäuerin räumte ihre Kammer leer, flickte das Dach mit Brettern vom alten Wagen und stellte die Säcke auf Böcke gegen die Mäuse. Es war ein Behelf, aber er hielt.
+
+Im Winter kam der Ritter. Der Graf hatte ihn in Dienst genommen, um die Abgaben einzutreiben, und er verlangte die Hälfte ihrer Säcke. Die Bäuerin stellte sich in die Tür, den Dreschflegel in der Hand, und rührte sich nicht. Der Ritter sah sie lange an, dann den Flegel, und zog ab.
+
+Am Abend erzählte sie es dem Mönch. Er lachte zum ersten Mal seit Langem. »Aus dem, was du immer schon hattest, machst du das Werkzeug deines Aufstands«, sagte er. Dann wurde er ernst: »Wer jedes Werkzeug zur Waffe macht, hat am Ende nichts mehr, womit er ernten kann.«
+

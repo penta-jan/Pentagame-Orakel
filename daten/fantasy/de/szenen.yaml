@@ -1,0 +1,65 @@
+# Von Hand gestaltete Begegnungen; sie ersetzen den erzeugten Entwurf.
+# Platzhalter holen die Sprüche unverändert aus daten/de/paare.yaml:
+#   {L1} erster Satz des Lichts, {L1-2} Sätze 1 bis 2, {L} das ganze Licht; {S}, {S1}, {S2} ebenso für den Schatten.
+# Regel: Das Licht gilt dem, der in der Lage von A ist. Es spricht B als Rat an A oder A zu sich selbst;
+# den Schatten sagt meist der andere als Warnung. Ding: geben und sich auflehnen eigenes, nehmen und verlangen fremdes.
+Holz-Feuer:
+  ding: Brief
+  text: 'Die Maid gab dem Drachen einen Brief, auf dem ihr ganzer Plan stand. Als er die Kralle danach ausstreckte, zögerte sie. »{L1}«, sagte der Drache. »{L3} {L4}« Da ließ sie los, und der Brief ging in Flammen auf. Später sagte sie: »{S}«'
+Holz-Wasser:
+  ding: Kelch
+  text: 'Die Maid bat die Hexe um einen Schluck aus ihrem Kelch. Die Hexe reichte ihn ihr, ohne ihn loszulassen. »{L1}«, sagte sie. »{L2}« Die Maid trank, und als sie den Kelch zurückgab, sagte sie: »{S}«'
+Holz-Erde:
+  ding: Versprechen
+  text: 'Die Maid stand vor der Hütte des Einsiedlers und verlangte von ihm ein Versprechen: dass er mit ihr gehe. Er schüttelte den Kopf. »{L1}«, sagte sie. »{L3} {L4}« Der Einsiedler sah lange auf seine Hände. »{S}«'
+Holz-Metall:
+  ding: Locke
+  text: 'Der Ritter bat die Maid um eine Locke als Zeichen ihrer Gunst. Sie verbarg ihr Haar unter dem Tuch. »{L1}«, sagte sie, mehr zu sich selbst als zu ihm. »{L3}« Der Ritter verneigte sich steif. »{S}«'
+Feuer-Erde:
+  ding: Schale Glut
+  text: 'Der Drache brachte dem Einsiedler eine Schale Glut für seinen kalten Herd. Das Feuer darin war klein geworden. »{L1}«, sagte der Einsiedler und stellte die Schale auf den Stein. »{L3} {L4}« Der Drache sah zu, wie die Glut verglomm, und murrte: »{S1}«'
+Feuer-Holz:
+  ding: Korb Äpfel
+  text: 'Der Drache nahm den Korb Äpfel an, den die Maid ihm hinhielt. »{L1}«, sagte sie. »{L4}« Er verschlang alle auf einmal. Die Maid sah in den leeren Korb und sagte: »{S1}«'
+Feuer-Metall:
+  ding: Rüstung
+  text: 'Der Drache verlangte die Rüstung des Ritters. Der Ritter rührte sich nicht. »{L1}«, sagte sich der Drache und hauchte ihn an, bis das Eisen warm wurde. »{L4}« Der Ritter löste die erste Schnalle und sagte: »{S}«'
+Feuer-Wasser:
+  ding: Fackel
+  text: 'Die Hexe verlangte, dass der Drache seine Fackel lösche, doch er verbarg sie hinter seinem Flügel. Da sprach sie ein kaltes Wort, und es begann zu regnen. »{L1}«, sagte sich der Drache. »{L4}« Die Fackel zischte, aber sie brannte. Die Hexe nickte. »{S2}«'
+Erde-Metall:
+  ding: Schatz
+  text: 'Der Einsiedler holte unter dem Bodenbrett ein Kästchen hervor, das er jahrelang gehütet hatte, und gab dem Ritter den Schatz darin. »{L2}«, sagte der Ritter. »{L3} {L4}« Der Einsiedler schloss das leere Kästchen. »{S1}«'
+Erde-Feuer:
+  ding: Feuer
+  text: 'Der Einsiedler bat den Drachen um sein Feuer, um einen Krug aus Ton zu brennen. »{L1}«, sagte der Drache und blies in den Ofen. »{L3}« Als der Krug fertig war, klang er hell. Der Einsiedler sagte: »{S}«'
+Erde-Wasser:
+  ding: Zauberspruch
+  text: 'Der Einsiedler verlangte von der Hexe einen Zauberspruch gegen das Hochwasser, das seine Hütte bedrohte. Sie lachte. »{L1}«, sagte sie. »Das kannst du selbst. {L4} {L5}« Der Einsiedler griff zur Schaufel. »{S2}«'
+Erde-Holz:
+  ding: Mantel
+  text: 'Die Maid bat den Einsiedler um seinen Mantel, um damit weiterzuziehen. Er behielt ihn an. »{L3}«, sagte er sich. »{L4}« Die Maid zog ohne Mantel weiter und rief zurück: »{S1}«'
+Metall-Wasser:
+  ding: Ring
+  text: 'Nach der Ernte gab der Ritter der Hexe einen Ring aus seinem Anteil. »{L1}«, hatte sie ihm einst geraten. »{L2}« Nun war er gekommen, um zu danken. Die Hexe drehte den Ring am Finger: »{S1}«'
+Metall-Erde:
+  ding: Laib Brot
+  text: 'Der Ritter kehrte in die Hütte des Einsiedlers zurück, der ihn als Kind aufgezogen hatte, und nahm das Brot an, das der Alte ihm brach. »{L1}«, sagte der Einsiedler. »{L4}« Der Ritter aß schweigend. Beim Abschied sagte er: »{S1}«'
+Metall-Holz:
+  ding: Brief
+  text: 'Der Ritter verlangte von der Maid den Brief, den sie seit Wochen bei sich trug. »{L1}«, sagte er sich, als sie ihn hergab. »{L3}« Er zerschnitt ihn mit dem Dolch. »{L5}« Die Maid sah den Fetzen nach: »{S1}«'
+Metall-Feuer:
+  ding: Eid
+  text: 'Der Drache verlangte vom Ritter einen Eid der Treue, doch der Ritter verweigerte ihn. Die Hitze stieg ihm ins Gesicht. »{L1}«, sagte er sich. »{L4}« Der Drache schnaubte: »{S}«'
+Wasser-Holz:
+  ding: Zauberspruch
+  text: 'Die Hexe flüsterte der Maid einen Zauberspruch ins Ohr, den sie in vielen Wintern gesammelt hatte. »{L1}«, sagte sie sich. »{L4}« Die Maid wiederholte ihn so oft, dass die Hexe lachen musste und sie mahnte: »{S1}«'
+Wasser-Metall:
+  ding: Siegel
+  text: 'Die Hexe lieh sich das Siegel des Ritters. »{L1}«, sagte der Ritter, als er es ihr gab. »{L3}« Sie drückte es in das Wachs, so fest, dass es brach. »{S}«'
+Wasser-Feuer:
+  ding: Fackel
+  text: 'Die Hexe verlangte die Fackel des Drachen, denn im Dorf brannte es schon. »{L1}«, sagte sie. »{L4}« Der Drache gab sie her und knurrte: »{S1}«'
+Wasser-Erde:
+  ding: Glas
+  text: 'Der Einsiedler bat die Hexe, in ihr Glas schauen zu dürfen, um zu sehen, wohin der Bach im Frühjahr laufen würde. Sie verbarg es unter ihrem Tuch. »{L1}«, sagte sie. »{L3} {L4}« Der Einsiedler ging zurück an seinen Damm. »{S2}«'

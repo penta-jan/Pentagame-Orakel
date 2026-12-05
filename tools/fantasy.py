@@ -6,6 +6,7 @@ Aufruf: python3 tools/fantasy.py   → build/fantasy/de/begegnungen.md
 """
 import hashlib
 import os
+import re
 import yaml
 
 EL = ['Holz', 'Feuer', 'Erde', 'Metall', 'Wasser']
@@ -67,8 +68,29 @@ def handlung(a, b, s, F, D, H):
     return satz, ding
 
 
-def begegnung(a, b, s, F, D, H, P):
+def saetze(text):
+    return re.split(r'(?<=[.!?:;])\s+(?=[A-ZÄÖÜ»])', text.strip())
+
+
+def fuelle(vorlage, p):
+    """Ersetzt {L1}, {L2-3}, {L}, {S}, {S1} … durch Sätze aus Licht und Schatten."""
+    quellen = {'L': saetze(p['licht']), 'S': saetze(p['schatten'])}
+
+    def ersatz(m):
+        q, von, bis = m.group(1), m.group(2), m.group(3)
+        if not von:
+            return ' '.join(quellen[q])
+        a = int(von); b = int(bis) if bis else a
+        return ' '.join(quellen[q][a - 1:b])
+    text = re.sub(r'\{([LS])(?:(\d+)(?:-(\d+))?)?\}', ersatz, vorlage)
+    # Vor dem Begleitsatz fällt der Punkt in der Rede weg: »Komm«, sagte sie.
+    return re.sub(r'\.«,', '«,', text)
+
+
+def begegnung(a, b, s, F, D, H, P, Z=None):
     p = P['%s-%s' % (a, b)]
+    if Z and '%s-%s' % (a, b) in Z:
+        return fuelle(Z['%s-%s' % (a, b)]['text'], p)
     A, B = F[a], F[b]
     satz, _ = handlung(a, b, s, F, D, H)
     sagte = wahl(['und sagte zu %s' % B['pron']['dat'], 'und sprach zu %s' % B['pron']['dat']], a, b, 'sagte')
@@ -84,7 +106,9 @@ def main():
     H = lade(d('fantasy', 'de', 'handlungen.yaml'))
     P = lade(d('de', 'paare.yaml'))
     R = lade(d('de', 'richtungen.yaml'))
-    out = ['# Die zwanzig Begegnungen', '', '*Entwurf, automatisch erzeugt aus `daten/fantasy/de` und den Sprüchen in `daten/de/paare.yaml`.*', '']
+    zp = d('fantasy', 'de', 'szenen.yaml')
+    Z = lade(zp) if os.path.exists(zp) else {}
+    out = ['# Die zwanzig Begegnungen', '', '*Entwurf. Handlung aus `daten/fantasy/de/szenen.yaml`, Sprüche unverändert aus `daten/de/paare.yaml`.*', '']
     n = 0
     for a in EL:
         out += ['## %s' % F[a]['name'], '']
@@ -93,7 +117,7 @@ def main():
             p = P['%s-%s' % (a, b)]
             out += ['### %s · %s' % (BUCHSTABEN[n], p['titel']),
                     '*%s → %s · %s · „%s“*' % (F[a]['name'], F[b]['name'], H[s]['name'], p['urteil']), '',
-                    begegnung(a, b, s, F, D, H, P), '']
+                    begegnung(a, b, s, F, D, H, P, Z), '']
             n += 1
     ziel_dir = os.path.join(basis, 'build', 'fantasy', 'de')
     os.makedirs(ziel_dir, exist_ok=True)

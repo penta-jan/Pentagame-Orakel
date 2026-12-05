@@ -1,43 +1,46 @@
-# Dinge je Element. g: Genus des Kernworts (m/f/n); vor: Mengenwort ohne Artikel, z. B. "Beutel" (dann zählt dessen Genus).
-# abstrakt: Rat, Lied usw. stehen mit unbestimmtem Artikel statt mit Possessiv.
-# eigen: Attribute der Figur; geteilt: Dinge, die alle weitergeben können, hier dem passenden Element zugeordnet.
+# Dinge je Element, mittelalterlich. g: Genus (m/f/n). abstrakt: Eid, Zauberspruch usw. stehen mit unbestimmtem Artikel.
+# eigen: Attribute der Figur; geteilt: Dinge, die alle weitergeben können, dem passenden Element zugeordnet.
+# Das Schwert des Ritters gibt er nie her; es kann nur verlangt oder verborgen werden.
 Holz:
   eigen:
+    - {wort: Locke, g: f}
     - {wort: Zweig, g: m}
-    - {wort: Wanderstab, g: m}
-    - {wort: Apfel, g: m}
+    - {wort: Stab, g: m}
+    - {wort: Korb Äpfel, g: m}
   geteilt:
-    - {wort: Handvoll Samen, g: f}
-    - {wort: Landkarte, g: f}
+    - {wort: Brief, g: m}
+    - {wort: Spinnrad, g: n}
 Feuer:
   eigen:
     - {wort: Fackel, g: f}
-    - {wort: Glutschale, g: f}
+    - {wort: Schale Glut, g: f}
+    - {wort: Schatz, g: m}
   geteilt:
     - {wort: Pferd, g: n}
-    - {wort: Botschaft, g: f, abstrakt: true}
-    - {wort: Lied, g: n, abstrakt: true}
 Erde:
   eigen:
-    - {wort: Buch, g: n}
-    - {wort: Laib Brot, g: m}
-  geteilt:
     - {wort: Mantel, g: m}
-    - {wort: Kapuze, g: f}
+    - {wort: Laib Brot, g: m}
+    - {wort: Buch, g: n}
+    - {wort: Krug, g: m}
+  geteilt:
+    - {wort: Schemel, g: m}
     - {wort: Versprechen, g: n, abstrakt: true}
 Metall:
   eigen:
-    - {wort: Schwert, g: n}
-    - {wort: Schlüssel, g: m}
+    - {wort: Rüstung, g: f}
+    - {wort: Dolch, g: m}
+    - {wort: Siegel, g: n}
   geteilt:
-    - {wort: Beutel Gold, g: m}
     - {wort: Ring, g: m}
-    - {wort: Messer, g: n}
+    - {wort: Schlüssel, g: m}
+    - {wort: Eid, g: m, abstrakt: true}
+    - {wort: Schwur, g: m, abstrakt: true}
 Wasser:
   eigen:
     - {wort: Kelch, g: m}
     - {wort: Trank, g: m}
+    - {wort: Glas, g: n}
   geteilt:
-    - {wort: Rat, g: m, abstrakt: true}
     - {wort: Zauberspruch, g: m, abstrakt: true}
     - {wort: Geheimnis, g: n, abstrakt: true}

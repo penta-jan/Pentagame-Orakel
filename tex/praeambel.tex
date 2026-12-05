@@ -261,7 +261,7 @@
   \kreislink{#1}{#3}}
 
 % Farbe der Überschriften von Beziehungen und Mustern (Nummern bleiben schwarz)
-\colorlet{ueberschriftfarbe}{red!80!black}
+% \colorlet{ueberschriftfarbe}{red!80!black}  % früher für Titel von Elementen, Richtungen, Wendungen und Paarnummern; jetzt alles schwarz
 
 % \blink{Nähren}: Name einer Beziehung als Link auf ihre Seite
 % \bnlink{Nähren}: nur der Name der Richtung, als Link
@@ -290,7 +290,7 @@
   \smallskip
   \musterbrett{#3}{#4}\par
   \smallskip
-  {\large\bfseries\color{ueberschriftfarbe} #2}\par
+  {\large\bfseries #2}\par
   \smallskip
   {\small\uiSchritte{\bnlink{#5}}{\bnlink{#6}}\\
   \uiDreieck{\csname musterdreieck #1\endcsname}\par}

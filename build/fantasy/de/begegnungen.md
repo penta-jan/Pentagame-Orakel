@@ -7,7 +7,7 @@
 ### A · Das Brennen
 *Maid → Drache · geben · „Holz brennt und wird zu Licht und Wärme.“*
 
-Die Maid gab dem Drachen einen Brief, auf dem ihr ganzer Plan stand. Als er die Kralle danach ausstreckte, zögerte sie. »Lass deinen Plan zünden«, sagte der Drache. »Dass der Plan dabei aufgebraucht wird, ist kein Verlust: Dafür war er da.« Da ließ sie los, und der Brief ging in Flammen auf. Später sagte sie: »Wer seine Vorhaben zu schnell verschleudert, hat bald nichts mehr, woran er sich freuen kann. Wer sie nie aus der Hand gibt, begeistert niemanden.«
+Die Maid gab dem Drachen ihr Tagebuch, in dem all ihre Wünsche standen. Als er Atem holte, zögerte sie. »Lass deinen Plan zünden«, sagte der Drache. »Dass der Plan dabei aufgebraucht wird, ist kein Verlust: Dafür war er da.« Da ließ sie los, und die Seiten stiegen als Funken in den Himmel. Später sagte sie: »Wer seine Vorhaben zu schnell verschleudert, hat bald nichts mehr, woran er sich freuen kann. Wer sie nie aus der Hand gibt, begeistert niemanden.«
 
 ### B · Die Wurzel
 *Maid → Hexe · nehmen · „Die Wurzel zieht Wasser aus der Tiefe.“*
@@ -29,7 +29,7 @@ Der Ritter bat die Maid um eine Locke als Zeichen ihrer Gunst. Sie verbarg ihr H
 ### E · Die Asche
 *Drache → Einsiedler · geben · „Das Feuer erlischt, und seine Asche düngt den Boden.“*
 
-Der Drache brachte dem Einsiedler eine Schale Glut für seinen kalten Herd. Das Feuer darin war klein geworden. »Lass die Begeisterung zur Ruhe kommen«, sagte der Einsiedler und stellte die Schale auf den Stein. »Was du mit Leidenschaft begonnen hast, wird jetzt fruchtbar. Auf diesem Boden können andere säen.« Der Drache sah zu, wie die Glut verglomm, und murrte: »Wer nur noch von vergangener Begeisterung lebt, sät nichts Neues.«
+Der Drache brannte dem Einsiedler mit einem einzigen Atemzug das verwilderte Feld nieder. Als die Flammen kleiner wurden, trat der Einsiedler an den Rand der schwarzen Erde. »Lass die Begeisterung zur Ruhe kommen«, sagte er. »Was du mit Leidenschaft begonnen hast, wird jetzt fruchtbar. Auf diesem Boden können andere säen.« Der Drache betrachtete den rauchenden Acker und murrte: »Wer nur noch von vergangener Begeisterung lebt, sät nichts Neues.«
 
 ### F · Die Flamme
 *Drache → Maid · nehmen · „Die Flamme greift nach dem Holz.“*
@@ -39,12 +39,12 @@ Der Drache nahm den Korb Äpfel an, den die Maid ihm hinhielt. »Nimm, was dich 
 ### G · Die Hitze
 *Drache → Ritter · verlangen · „Hitze macht Metall geschmeidig.“*
 
-Der Drache verlangte die Rüstung des Ritters. Der Ritter rührte sich nicht. »Bring in Bewegung, was erstarrt ist«, sagte sich der Drache und hauchte ihn an, bis das Eisen warm wurde. »Bleib beharrlich dran, bis es nachgibt, und gib ihm dann Form.« Der Ritter löste die erste Schnalle und sagte: »Wer zu hitzig drängt, verdirbt, was er formen wollte. Wer zu kühl bleibt, zerbricht es beim ersten Versuch.«
+Der Drache verlangte die verbeulte Rüstung des Ritters. Der Ritter zögerte, dann legte er sie ab. »Bring in Bewegung, was erstarrt ist«, sagte sich der Drache und hauchte das Eisen an, bis es rot glühte. »Bleib beharrlich dran, bis es nachgibt, und gib ihm dann Form.« Der Ritter sah, wie sich die Beulen glätteten, und sagte: »Wer zu hitzig drängt, verdirbt, was er formen wollte. Wer zu kühl bleibt, zerbricht es beim ersten Versuch.«
 
 ### H · Der Schauer
 *Drache → Hexe · sich auflehnen · „Das Feuer zischt im Regen und brennt dennoch weiter.“*
 
-Die Hexe verlangte, dass der Drache seine Fackel lösche, doch er verbarg sie hinter seinem Flügel. Da sprach sie ein kaltes Wort, und es begann zu regnen. »Erlaube der Ernüchterung nicht, deine Leidenschaft zu löschen«, sagte sich der Drache. »Was danach noch brennt, ist echt.« Die Fackel zischte, aber sie brannte. Die Hexe nickte. »Wer beim ersten Zweifel aufgibt, war nie wirklich begeistert.«
+Die Hexe verlangte vom Drachen, nie wieder Feuer zu speien, doch er verweigerte es ihr. Da sprach sie ein kaltes Wort, und es begann zu regnen. »Erlaube der Ernüchterung nicht, deine Leidenschaft zu löschen«, sagte sich der Drache. »Was danach noch brennt, ist echt.« Sein Atem dampfte im Regen, aber er glühte noch. Die Hexe nickte. »Wer beim ersten Zweifel aufgibt, war nie wirklich begeistert.«
 
 ## Einsiedler
 
@@ -56,7 +56,7 @@ Der Einsiedler holte unter dem Bodenbrett ein Kästchen hervor, das er jahrelang
 ### K · Das Gefäß
 *Einsiedler → Drache · nehmen · „Im Feuer wird weicher Ton fest.“*
 
-Der Einsiedler bat den Drachen um sein Feuer, um einen Krug aus Ton zu brennen. »Lass dich von der Glut verwandeln«, sagte der Drache und blies in den Ofen. »Jetzt darfst du dich erwärmen lassen: von Freude, von Nähe, von einer Begeisterung, die nicht deine eigene sein muss.« Als der Krug fertig war, klang er hell. Der Einsiedler sagte: »Wer sich zu schnell mitreißen lässt, hält nicht stand. Wer sich nie berühren lässt, bleibt formlos.«
+Der Einsiedler bat den Drachen um sein Feuer, um draußen im Erdofen seine Krüge zu brennen. Der Drache legte sich neben den Ofen, der kaum größer war als eine seiner Krallen, und hauchte vorsichtig hinein. »Lass dich von der Glut verwandeln«, sagte er. »Jetzt darfst du dich erwärmen lassen: von Freude, von Nähe, von einer Begeisterung, die nicht deine eigene sein muss.« Als die Krüge fertig waren, klangen sie hell. Der Einsiedler sagte: »Wer sich zu schnell mitreißen lässt, hält nicht stand. Wer sich nie berühren lässt, bleibt formlos.«
 
 ### L · Der Wall
 *Einsiedler → Hexe · verlangen · „Der Wall hält das Wasser.“*
@@ -66,14 +66,14 @@ Der Einsiedler verlangte von der Hexe einen Zauberspruch gegen das Hochwasser, d
 ### M · Der feste Grund
 *Einsiedler → Maid · sich auflehnen · „Fester Boden hält die Wurzel.“*
 
-Die Maid bat den Einsiedler um seinen Mantel, um damit weiterzuziehen. Er behielt ihn an. »Gib nicht einfach nach«, sagte er sich. »Gerade indem du festhältst, gibst du dem Neuen den Halt, den es zum Stehen braucht.« Die Maid zog ohne Mantel weiter und rief zurück: »Wer zu fest ist, lässt nichts Neues ein.«
+Die Maid klopfte am Abend an die Hütte des Einsiedlers und bat um ein Nachtlager. Er reichte ihr Brot durch das Fenster, aber die Tür blieb zu. »Lass dich nicht umgraben«, sagte er sich. »Gerade indem du festhältst, gibst du dem Neuen den Halt, den es zum Stehen braucht.« Die Maid zog weiter und rief zurück: »Wer zu fest ist, lässt nichts Neues ein.«
 
 ## Ritter
 
 ### N · Der Vorrat
 *Ritter → Hexe · geben · „Nach der Ernte füllt sich der Speicher für den Winter.“*
 
-Nach der Ernte gab der Ritter der Hexe einen Ring aus seinem Anteil. »Teile die Ernte klug«, hatte sie ihm einst geraten. »Ein Teil wird verbraucht, ein Teil für das Frühjahr bewahrt, und ein Teil gehört nicht dir: als Dank und Gabe an die, ohne die nichts gewachsen wäre.« Nun war er gekommen, um zu danken. Die Hexe drehte den Ring am Finger: »Wer nichts abgibt, dem wird der Vorrat zur Last.«
+Nach der Lese brachte der Ritter der Hexe einen Krug Wein von seinem Hof. »Teile die Ernte klug«, hatte sie ihm einst geraten. »Ein Teil wird verbraucht, ein Teil für das Frühjahr bewahrt, und ein Teil gehört nicht dir: als Dank und Gabe an die, ohne die nichts gewachsen wäre.« Nun brachte er ihr den Teil, der nicht ihm gehörte. Die Hexe schenkte sich ein und sagte: »Wer nichts abgibt, dem wird der Vorrat zur Last.«
 
 ### O · Der Berg
 *Ritter → Einsiedler · nehmen · „Das Erz kommt aus dem Berg.“*
@@ -83,7 +83,7 @@ Der Ritter kehrte in die Hütte des Einsiedlers zurück, der ihn als Kind aufgez
 ### P · Die Klinge
 *Ritter → Maid · verlangen · „Die Klinge schneidet das Holz.“*
 
-Der Ritter verlangte von der Maid den Brief, den sie seit Wochen bei sich trug. »Entscheide klar«, sagte er sich, als sie ihn hergab. »Sieh es und handle: ein Nein, ein Ende, ein Abschied.« Er zerschnitt ihn mit dem Dolch. »Wo etwas Altes fällt, kann Neues wachsen.« Die Maid sah den Fetzen nach: »Wer alles beendet, steht am Ende allein.«
+Der Ritter verlangte von der Maid ihren Wanderstab, der zu lang und zu verzweigt geworden war. Mit dem Dolch schnitt er die Seitentriebe ab und schnitzte den Griff zurecht. »Entscheide klar«, sagte er. »Wo etwas Altes fällt, kann Neues wachsen.« Die Maid wog den Stab in der Hand und sagte: »Wer nie etwas beendet, dem wächst das Leben zu.«
 
 ### Q · Die Tür
 *Ritter → Drache · sich auflehnen · „Die eiserne Tür hält der Glut stand.“*
@@ -95,17 +95,17 @@ Der Drache verlangte vom Ritter einen Eid der Treue, doch der Ritter verweigerte
 ### R · Der Regen
 *Hexe → Maid · geben · „Der Regen tränkt die Wurzeln.“*
 
-Die Hexe flüsterte der Maid einen Zauberspruch ins Ohr, den sie in vielen Wintern gesammelt hatte. »Gib weiter, was du gesammelt hast«, sagte sie sich. »Du musst nicht daran ziehen; es wächst, wenn es genug zu trinken hat.« Die Maid wiederholte ihn so oft, dass die Hexe lachen musste und sie mahnte: »Wer zu viel gibt, erstickt, was er fördern will.«
+Die Hexe flüsterte der Maid eine Weisheit ins Ohr, die sie in vielen Wintern gewonnen hatte. »Gib weiter, was du gesammelt hast«, sagte sie sich. »Du hast lange still gelegen, nachgedacht, gelernt.« Die Maid nickte so eifrig, dass die Hexe lachen musste. »Wer zu viel gibt, erstickt, was er fördern will«, dachte sie.
 
 ### S · Die Quelle
 *Hexe → Ritter · nehmen · „Die Quelle entspringt dem Fels.“*
 
-Die Hexe lieh sich das Siegel des Ritters. »Kehr zu dem zurück, was du klar weißt«, sagte der Ritter, als er es ihr gab. »Grundsätze, Gewissheiten, ein klares Ja und ein klares Nein.« Sie drückte es in das Wachs, so fest, dass es brach. »Wer zu lange an seinen Grundsätzen festhält, wird hart. Wer keine hat, verliert sich.«
+Die Hexe stahl dem Ritter im Schlaf den Ring und steckte ihn an; er war schwer und kalt. Am Morgen nahm der Ritter ihn ihr wieder ab. »Kehr zu dem zurück, was du klar weißt«, sagte er. »Grundsätze, Gewissheiten, ein klares Ja und ein klares Nein.« Die Hexe rieb sich den Finger. »Wer zu lange an seinen Grundsätzen festhält, wird hart. Wer keine hat, verliert sich.«
 
 ### T · Das Löschen
 *Hexe → Drache · verlangen · „Wasser löscht die Glut.“*
 
-Die Hexe verlangte die Fackel des Drachen, denn im Dorf brannte es schon. »Bring Ruhe in die Aufregung«, sagte sie. »Bleib ruhig; deine Ruhe breitet sich aus, und was eben noch loderte, kommt zur Besinnung.« Der Drache gab sie her und knurrte: »Wer jede Leidenschaft löscht, sitzt bald im Kalten.«
+Die Hexe verlangte vom Drachen, das Dorf in Frieden zu lassen; die ersten Dächer brannten schon. »Bring Ruhe in die Aufregung«, sagte sie. »Bleib ruhig; deine Ruhe breitet sich aus, und was eben noch loderte, kommt zur Besinnung.« Der Drache schloss das Maul, und der Rauch verzog sich. Im Gehen knurrte er: »Wer jede Leidenschaft löscht, sitzt bald im Kalten.«
 
 ### U · Die Rinne
 *Hexe → Einsiedler · sich auflehnen · „Wasser gräbt sich eine Rinne.“*

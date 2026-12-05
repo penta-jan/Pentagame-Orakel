@@ -9,14 +9,17 @@ Holz:
     - {wort: Korb Äpfel, g: m}
   geteilt:
     - {wort: Brief, g: m}
+    - {wort: Tagebuch, g: n}
+    - {wort: Tuch, g: n}
     - {wort: Spinnrad, g: n}
 Feuer:
+  # Drachen tragen keine Fackeln: ihr Feuer ist der eigene Atem, und es ist sehr groß.
   eigen:
-    - {wort: Fackel, g: f}
-    - {wort: Schale Glut, g: f}
+    - {wort: Feuer, g: n, abstrakt: true}
     - {wort: Schatz, g: m}
+    - {wort: Schuppe, g: f}
   geteilt:
-    - {wort: Pferd, g: n}
+    - {wort: Ritt auf dem Rücken, g: m, abstrakt: true}
 Erde:
   eigen:
     - {wort: Mantel, g: m}
@@ -25,6 +28,10 @@ Erde:
     - {wort: Krug, g: m}
   geteilt:
     - {wort: Schemel, g: m}
+    - {wort: Nachtlager, g: n, abstrakt: true}
+    - {wort: Mahlzeit, g: f}
+    - {wort: Krug Wein, g: m}
+    - {wort: Garbe, g: f}
     - {wort: Versprechen, g: n, abstrakt: true}
 Metall:
   eigen:
@@ -33,6 +40,7 @@ Metall:
     - {wort: Siegel, g: n}
   geteilt:
     - {wort: Ring, g: m}
+    - {wort: Pferd, g: n}
     - {wort: Schlüssel, g: m}
     - {wort: Eid, g: m, abstrakt: true}
     - {wort: Schwur, g: m, abstrakt: true}
@@ -43,4 +51,5 @@ Wasser:
     - {wort: Glas, g: n}
   geteilt:
     - {wort: Zauberspruch, g: m, abstrakt: true}
+    - {wort: Weisheit, g: f, abstrakt: true}
     - {wort: Geheimnis, g: n, abstrakt: true}

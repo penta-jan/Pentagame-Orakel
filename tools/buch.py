@@ -88,6 +88,8 @@ def tripel(T, Wd):
         out.append('\\tripelbild{%s}' % t['bild'])
         out.append('\\tripelvorgang{%s}' % t['sinn'])
         out.append('\\tripelgemuet{%s}' % t['gemuet'])
+        d, e = [x for x in EL if x not in (a, b, c)]
+        out.append('\\tripelergaenzung{%s}{%s}' % (d, e))
         out.append('\\spruch{%d}{%s}{%s}{%s}{%s %s}{%s}{%s}' % (n, a, b, c, t['wendung'], Wd[t['wendung']]['name'], t['titel'], t['urteil']))
         out.append('  {%s}' % t['licht'])
         out.append('  {%s}' % t['schatten'])
@@ -98,7 +100,7 @@ def tripel(T, Wd):
 
 def mischung(n, t, gross='0.5em'):
     a, b, c = t['elemente']
-    return '\\mbox{\\hyperlink{spruch:%d}{\\mycombination[%s]{%s}{%s}{%s}~%d}}' % (n, gross, a, b, c, n)
+    return '\\mbox{\\hyperlink{spruch:%d}{\\mycombination[%s]{%s}{%s}{%s}\\,%d}}' % (n, gross, a, b, c, n)
 
 
 def paare(P, T, ui):
@@ -116,12 +118,17 @@ def paare(P, T, ui):
             out.append('\\paar{%s}{%s}{%s}{%s}' % (a, b, p['titel'], p['urteil']))
             out.append('  {%s}' % p['licht'])
             out.append('  {%s}' % p['schatten'])
-            vorn = [mischung(n, t) for n, t in sorted(T.items()) if t['elemente'][:2] == [a, b]]
-            hinten = [mischung(n, t) for n, t in sorted(T.items()) if t['elemente'][1:] == [a, b]]
+            vorn = [mischung(n, t, '0.42em') for n, t in sorted(T.items()) if t['elemente'][:2] == [a, b]]
+            hinten = [mischung(n, t, '0.42em') for n, t in sorted(T.items()) if t['elemente'][1:] == [a, b]]
             out.append('  {{\\small %s}\\par\\smallskip' % ui['texte']['AlleSechsTripel'])
-            out.append('   \\begin{tabular*}{\\linewidth}{@{}l@{\\extracolsep{\\fill}}ll@{}}')
-            out.append('   %s \\\\[0.3ex]' % ' & '.join(vorn))
-            out.append('   %s' % ' & '.join(hinten))
+            out.append('   \\begin{tabular*}{\\linewidth}{@{}l@{\\extracolsep{\\fill}}lllll@{}}')
+            out.append('   %s' % ' & '.join(vorn + hinten))
+            out.append('   \\end{tabular*}\\par')
+            rest = [x for x in EL if x not in (a, b)]
+            ergaenzt = [mischung(n, t, '0.42em') for n, t in sorted(T.items()) if sorted(t['elemente']) == sorted(rest)]
+            out.append('  \\smallskip{\\small %s}\\par\\smallskip' % ui['texte']['ErgaenztTripel'])
+            out.append('   \\begin{tabular*}{\\linewidth}{@{}l@{\\extracolsep{\\fill}}lllll@{}}')
+            out.append('   %s' % ' & '.join(ergaenzt))
             out.append('   \\end{tabular*}\\par}')
     return '\n'.join(out) + '\n'
 

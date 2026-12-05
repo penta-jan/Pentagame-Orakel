@@ -14,6 +14,7 @@ SCHRITTE = [1, 4, 2, 3]                      # Reihenfolge im Buch: +1, −1, +2
 BUCHSTABEN = 'ABCDEFGHIKLMNOPQRSTU'          # wie im Orakel-Buch, ohne J
 ENDUNG_AKK = {'m': 'en', 'f': 'e', 'n': ''}  # seinen / seine / sein
 UNBEST_AKK = {'m': 'einen', 'f': 'eine', 'n': 'ein'}
+POSS_NOM = {'m': '', 'f': 'e', 'n': ''}  # sein / seine / sein
 BEST_AKK = {'m': 'den', 'f': 'die', 'n': 'das'}
 
 
@@ -62,7 +63,8 @@ def handlung(a, b, s, F, D, H):
     ding = wahl(pool, a, b, s, 'ding')
     vorlage = wahl(h['vorlagen_abstrakt'] if ding.get('abstrakt') else h['vorlagen'], a, b, s, 'vorlage')
     satz = vorlage.format(
-        A=gross(A['nom']), B_dat=B['dat'], B_akk=B['akk'],
+        A=gross(A['nom']), B_dat=B['dat'], B_akk=B['akk'], B_nom=B['pron']['nom'],
+        ding_A_nom='%s%s %s' % (A['poss'], POSS_NOM[ding['g']], ding['wort']),
         vor_B='vor ' + B['dat'],
         ding_A=ding_mit_possessiv(A, ding), ding_B=ding_von(B, ding), ding_B_kurz=ding_mit_possessiv(B, ding))
     return satz, ding

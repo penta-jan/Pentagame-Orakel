@@ -338,6 +338,8 @@
 % Paare mit Buchstaben A–U ohne J (wie im lateinischen Alphabet) statt Ziffern 1–20 (zum Zurückschalten: \paarbuchstabenfalse)
 \newif\ifpaarbuchstaben \paarbuchstabentrue
 \newcommand{\paarbuchstabe}[1]{\ifcase#1\or A\or B\or C\or D\or E\or F\or G\or H\or I\or K\or L\or M\or N\or O\or P\or Q\or R\or S\or T\or U\fi}
+% \paarzeichenvon{n}: Buchstabe bzw. Ziffer des Paares n (für die Tafeln)
+\newcommand{\paarzeichenvon}[1]{\ifpaarbuchstaben\paarbuchstabe{#1}\else#1\fi}
 \newcommand{\paar}[7]{%
   \expandafter\gdef\csname paartitel#1-#2\endcsname{#3}%
   \pgfmathtruncatemacro{\paarnr}{mod(\csname elnum#2\endcsname-\csname elnum#1\endcsname+5,5)}%

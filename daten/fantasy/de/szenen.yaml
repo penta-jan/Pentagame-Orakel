@@ -23,7 +23,7 @@ Feuer-Holz:
   text: 'Der Drache nahm den Korb Äpfel an, den die Maid ihm hinhielt. »{L1}«, flüsterte sie. »{L4}« Er verschlang alle auf einmal. Die Maid sah in den leeren Korb und sagte: »{S1}«'
 Feuer-Metall:
   ding: Rüstung
-  text: 'Der Drache verlangte die verbeulte Rüstung des Ritters. Der Ritter zögerte, dann legte er sie ab. »{L1}«, sagte sich der Drache und hauchte das Eisen an, bis es rot glühte. »{L4}« Der Ritter sah, wie sich die Beulen glätteten, und sagte: »{S}«'
+  text: 'Der Drache verlangte die verbeulte Rüstung des Ritters. Der Ritter zögerte, dann legte er sie ab. »{L1}«, schnaubte der Drache und hauchte das Eisen an, bis es rot glühte. »{L4}« Der Ritter sah, wie sich die Beulen glätteten, und sagte: »{S}«'
 Feuer-Wasser:
   ding: Feuer
   text: 'Die Hexe verlangte vom Drachen, nie wieder Feuer zu speien, doch er verweigerte es ihr. Da sprach sie ein kaltes Wort, und es begann zu regnen. »{L1}«, sagte sich der Drache. »{L4}« Sein Atem dampfte im Regen, aber er glühte noch. Die Hexe nickte. »{S2}«'
@@ -32,7 +32,7 @@ Erde-Metall:
   text: 'Der Einsiedler holte unter dem Bodenbrett ein Kästchen hervor, das er jahrelang gehütet hatte, und gab dem Ritter den Schatz darin. »{L2}«, sagte der Ritter. »{L3} {L4}« Der Einsiedler schloss das leere Kästchen. »{S1}«'
 Erde-Feuer:
   ding: Feuer
-  text: 'Der Einsiedler bat den Drachen um sein Feuer, um draußen im Erdofen seine Krüge zu brennen. Der Drache legte sich neben den Ofen, der kaum größer war als eine seiner Krallen, und hauchte vorsichtig hinein. »{L1}«, sagte er. »{L3}« Als die Krüge fertig waren, klangen sie hell. Der Einsiedler sagte: »{S}«'
+  text: 'Der Einsiedler bat den Drachen um sein Feuer, um draußen im Erdofen seine Krüge zu brennen. Der Drache legte sich neben den Ofen, der kaum größer war als eine seiner Krallen, und hauchte vorsichtig hinein. »{L1}«, schnaubte er. »{L3}« Als die Krüge fertig waren, klangen sie hell. Der Einsiedler sagte: »{S}«'
 Erde-Wasser:
   ding: Zauberspruch
   text: 'Der Einsiedler verlangte von der Hexe einen Zauberspruch gegen das Hochwasser, das seine Hütte bedrohte. Sie lachte. »{L1}«, sagte sie. »Das kannst du selbst. {L4} {L5}« Der Einsiedler griff zur Schaufel. »{S2}«'

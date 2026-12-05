@@ -39,7 +39,7 @@ Der Drache nahm den Korb Äpfel an, den die Maid ihm hinhielt. »Nimm, was dich 
 ### G · Die Hitze
 *Drache → Ritter · verlangen · „Hitze macht Metall geschmeidig.“*
 
-Der Drache verlangte die verbeulte Rüstung des Ritters. Der Ritter zögerte, dann legte er sie ab. »Bring in Bewegung, was erstarrt ist«, sagte sich der Drache und hauchte das Eisen an, bis es rot glühte. »Bleib beharrlich dran, bis es nachgibt, und gib ihm dann Form.« Der Ritter sah, wie sich die Beulen glätteten, und sagte: »Wer zu hitzig drängt, verdirbt, was er formen wollte. Wer zu kühl bleibt, zerbricht es beim ersten Versuch.«
+Der Drache verlangte die verbeulte Rüstung des Ritters. Der Ritter zögerte, dann legte er sie ab. »Bring in Bewegung, was erstarrt ist«, schnaubte der Drache und hauchte das Eisen an, bis es rot glühte. »Bleib beharrlich dran, bis es nachgibt, und gib ihm dann Form.« Der Ritter sah, wie sich die Beulen glätteten, und sagte: »Wer zu hitzig drängt, verdirbt, was er formen wollte. Wer zu kühl bleibt, zerbricht es beim ersten Versuch.«
 
 ### H · Der Schauer
 *Drache → Hexe · sich auflehnen · „Das Feuer zischt im Regen und brennt dennoch weiter.“*
@@ -56,7 +56,7 @@ Der Einsiedler holte unter dem Bodenbrett ein Kästchen hervor, das er jahrelang
 ### K · Das Gefäß
 *Einsiedler → Drache · nehmen · „Im Feuer wird weicher Ton fest.“*
 
-Der Einsiedler bat den Drachen um sein Feuer, um draußen im Erdofen seine Krüge zu brennen. Der Drache legte sich neben den Ofen, der kaum größer war als eine seiner Krallen, und hauchte vorsichtig hinein. »Lass dich von der Glut verwandeln«, sagte er. »Jetzt darfst du dich erwärmen lassen: von Freude, von Nähe, von einer Begeisterung, die nicht deine eigene sein muss.« Als die Krüge fertig waren, klangen sie hell. Der Einsiedler sagte: »Wer sich zu schnell mitreißen lässt, hält nicht stand. Wer sich nie berühren lässt, bleibt formlos.«
+Der Einsiedler bat den Drachen um sein Feuer, um draußen im Erdofen seine Krüge zu brennen. Der Drache legte sich neben den Ofen, der kaum größer war als eine seiner Krallen, und hauchte vorsichtig hinein. »Lass dich von der Glut verwandeln«, schnaubte er. »Jetzt darfst du dich erwärmen lassen: von Freude, von Nähe, von einer Begeisterung, die nicht deine eigene sein muss.« Als die Krüge fertig waren, klangen sie hell. Der Einsiedler sagte: »Wer sich zu schnell mitreißen lässt, hält nicht stand. Wer sich nie berühren lässt, bleibt formlos.«
 
 ### L · Der Wall
 *Einsiedler → Hexe · verlangen · „Der Wall hält das Wasser.“*

@@ -74,9 +74,13 @@ def saetze(text):
     return re.split(r'(?<=[.!?:;])\s+(?=[A-ZÄÖÜ»])', text.strip())
 
 
-def fuelle(vorlage, p):
-    """Ersetzt {L1}, {L2-3}, {L}, {S}, {S1} … durch Sätze aus Licht und Schatten."""
+def fuelle(vorlage, p, pa=None, pb=None):
+    """Ersetzt {L1}, {L2-3}, {L}, {S}, {S1} … durch Sätze aus Licht und Schatten;
+    {AL…}/{AS…} und {BL…}/{BS…} holen sie aus dem ersten bzw. zweiten Paar eines Tripels."""
     quellen = {'L': saetze(p['licht']), 'S': saetze(p['schatten'])}
+    for vor, q in (('A', pa), ('B', pb)):
+        if q:
+            quellen[vor + 'L'] = saetze(q['licht']); quellen[vor + 'S'] = saetze(q['schatten'])
 
     def ersatz(m):
         q, von, bis = m.group(1), m.group(2), m.group(3)
@@ -84,7 +88,7 @@ def fuelle(vorlage, p):
             return ' '.join(quellen[q])
         a = int(von); b = int(bis) if bis else a
         return ' '.join(quellen[q][a - 1:b])
-    text = re.sub(r'\{([LS])(?:(\d+)(?:-(\d+))?)?\}', ersatz, vorlage)
+    text = re.sub(r'\{((?:[AB])?[LS])(?:(\d+)(?:-(\d+))?)?\}', ersatz, vorlage)
     # Vor dem Begleitsatz fällt der Punkt in der Rede weg: »Komm«, sagte sie.
     return re.sub(r'\.«,', '«,', text)
 
@@ -126,6 +130,21 @@ def main():
     with open(os.path.join(ziel_dir, 'begegnungen.md'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(out) + '\n')
     print('build/fantasy/de/begegnungen.md: %d Begegnungen' % n)
+
+    # Kapitel (Tripel), soweit geschrieben
+    kp = d('fantasy', 'de', 'kapitel.yaml')
+    K = lade(kp) if os.path.exists(kp) else {}
+    T = lade(d('de', 'tripel.yaml'))
+    W = lade(d('fantasy', 'de', 'wendungen.yaml'))
+    out = ['# Die Kapitel', '', '*Entwurf. Handlung aus `daten/fantasy/de/kapitel.yaml`, Sprüche unverändert aus `daten/de`.*', '']
+    for nr in sorted(K):
+        t = T[nr]; a, b, c = t['elemente']
+        out += ['## %d · %s' % (nr, t['titel']),
+                '*%s → %s → %s · %s %s · „%s“*' % (F[a]['name'], F[b]['name'], F[c]['name'], t['wendung'], W[t['wendung']]['name'], t['urteil']), '',
+                fuelle(K[nr]['text'], t, P['%s-%s' % (a, b)], P['%s-%s' % (b, c)]), '']
+    with open(os.path.join(ziel_dir, 'kapitel.md'), 'w', encoding='utf-8') as f:
+        f.write('\n'.join(out) + '\n')
+    print('build/fantasy/de/kapitel.md: %d Kapitel' % len(K))
 
 
 if __name__ == '__main__':

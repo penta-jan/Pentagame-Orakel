@@ -312,8 +312,9 @@
    \noindent #1\par}}
 
 % Ein Block (Beziehung, Muster, Spruch) bleibt immer auf einer Seite
-% Oben ausgerichtet mit festem Abstand zur Kopfzeile; \linkteil schiebt die Links an den Seitenfuß
-\newcommand{\blockoben}{\medskipamount}
+% Oben ausgerichtet; \blockoben hebt die große Nummer bzw. den Buchstaben auf die Höhe der ersten Textzeile normaler Seiten.
+% \linkteil schiebt die Links an den Seitenfuß
+\newcommand{\blockoben}{-9pt}
 \newenvironment{orakelblock}
   {\par\vspace*{\blockoben}\begingroup\centering}
   {\par\endgroup}

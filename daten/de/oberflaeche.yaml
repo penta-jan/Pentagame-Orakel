@@ -10,6 +10,8 @@ texte:
   Richtung: 'Richtung:'
   Wendung: 'Wendung:'
   AlleSechsTripel: 'Die zugehörigen sechs Tripel:'
+  ErgaenztTripel: 'Die sechs Tripel, die dieses Paar ergänzt:'
+  ErgaenzendePaare: 'Die ergänzenden Paare:'
   AlleFuenfTripel: 'Die zugehörigen fünf Tripel:'
   AlleFuenfPaare: 'Die zugehörigen fünf Paare:'
   DieVierPaare: 'Die zugehörigen vier Paare:'

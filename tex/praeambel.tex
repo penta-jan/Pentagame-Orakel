@@ -189,7 +189,7 @@
   \expandafter\renewcommand\csname\csname pfarb#1\endcsname\endcsname{#1}%
   \expandafter\renewcommand\csname\csname pfarb#2\endcsname\endcsname{#2}%
   \pentcolours[100]{green,red,yellow,white,blue}% Farbfolge im Uhrzeigersinn ab Holz oben
-  \begin{pentdiag}[stops=100, radius=0.17\textwidth, background=white]
+  \begin{pentdiag}[stops=100, radius=0.145\textwidth, background=white]
     \renewcommand{\pfeilfarbe}{pfeilaussen}%
     \xdef\musterpos{\csname elpos#1\endcsname}\gdef\mustertyp{c}%
     \musterschritt{#3}{}
@@ -377,7 +377,7 @@
 \newcommand{\paartitellink}[2]{%
   \pgfmathtruncatemacro{\ptnr}{mod(\csname elnum#2\endcsname-\csname elnum#1\endcsname+5,5)}%
   \pgfmathtruncatemacro{\ptnum}{4*\csname elnum#1\endcsname+\csname bzidx\ptnr\endcsname}%
-  \hyperlink{paar:#1-#2}{\textit{\ptnum.~\csname paartitel#1-#2\endcsname}}}
+  \hyperlink{paar:#1-#2}{\textit{\paarzeichenvon{\ptnum}~\csname paartitel#1-#2\endcsname}}}
 \def\musterref#1 #2\endmusterref{{\small \uiWendung}~\hyperlink{muster:#1}{\textit{#1.~\csname mustername #1\endcsname}}}
 
 % Kleine Kreispfeile für die Drehrichtung
@@ -403,6 +403,9 @@
 \newcommand{\paargemuet}[1]{\gdef\dasgemuet{#1}}
 % \gemuetzeile{Text}: die Gemüts-Zeile unter dem Urteil (Richtungen, Wendungen)
 \newcommand{\gemuetzeile}[1]{\vspace{0.3ex}{\justifying\setlength{\parindent}{0pt}\noindent\textit{\uiDasGemuet} #1\par}}
+% \tripelergaenzung{D}{E}: die beiden übrigen Elemente; unter dem Tripel stehen die ergänzenden Paare D–E und E–D
+\newcommand{\dieergaenzung}{}
+\newcommand{\tripelergaenzung}[2]{\gdef\dieergaenzung{\paartitellink{#1}{#2} \& \paartitellink{#2}{#1}}}
 \newcommand{\spruch}[9]{%
   \begin{orakelblock}
    \verz{#1}{#6}{spruch:#1}\hypertarget{spruch:#1}{{\Large\bfseries #1}}\par
@@ -425,7 +428,8 @@
    \textbf{#7}\par
    \smallskip
    \lichtschatten{#8}{#9}
-  \end{orakelblock}\gdef\dasbild{}\gdef\dervorgang{}\gdef\dasgemuet{}
+   \ifx\dieergaenzung\empty\else\smallskip{\small\uiErgaenzendePaare~\dieergaenzung}\par\fi
+  \end{orakelblock}\gdef\dasbild{}\gdef\dervorgang{}\gdef\dasgemuet{}\gdef\dieergaenzung{}
 }
 
 % \wandlungskreis[art]: die fünf Elemente im Kreis, Holz oben, im Uhrzeigersinn.

@@ -344,7 +344,7 @@
   \pgfmathtruncatemacro{\paarnum}{4*\csname elnum#1\endcsname+\csname bzidx\paarnr\endcsname}%
   \ifpaarbuchstaben\edef\paarzeichen{\paarbuchstabe{\paarnum}}\else\let\paarzeichen\paarnum\fi
   \begin{orakelblock}
-   \verz{\paarzeichen}{#3}{paar:#1-#2}\hypertarget{paar:#1-#2}{{\Large\bfseries\color{ueberschriftfarbe}\paarzeichen}}\par
+   \verz{\paarzeichen}{#3}{paar:#1-#2}\hypertarget{paar:#1-#2}{{\Large\bfseries\paarzeichen}}\par
    \smallskip
    \paarbrett{#1}{#2}{\paarnr}\par
    \smallskip

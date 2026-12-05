@@ -2,35 +2,35 @@
 # Kasus: nom, gen, dat, akk (mit bestimmtem Artikel); pron: er/sie im Nominativ, Dativ, Akkusativ;
 # poss: Stamm des Possessivpronomens (sein/ihr).
 Holz:
-  name: Maid
+  name: Bäuerin
   geschlecht: f
-  nom: die Maid
-  gen: der Maid
-  dat: der Maid
-  akk: die Maid
+  nom: die Bäuerin
+  gen: der Bäuerin
+  dat: der Bäuerin
+  akk: die Bäuerin
   pron: {nom: sie, dat: ihr, akk: sie}
   poss: ihr
-  wesen: jung, aufbrechend, voller Pläne
+  wesen: jung, führt ihren Hof selbst, sät und pflanzt, voller Pläne
 Feuer:
-  name: Drache
+  name: Zwerg
   geschlecht: m
-  nom: der Drache
-  gen: des Drachen
-  dat: dem Drachen
-  akk: den Drachen
+  nom: der Zwerg
+  gen: des Zwerges
+  dat: dem Zwerg
+  akk: den Zwerg
   pron: {nom: er, dat: ihm, akk: ihn}
   poss: sein
-  wesen: hitzig, leidenschaftlich, gefährlich
+  wesen: Schmied an seiner Esse am Berghang; hitzköpfig, begeisterungsfähig, liebt Glanz und Feste, flirtet mit der Bäuerin
 Erde:
-  name: Einsiedler
+  name: Mönch
   geschlecht: m
-  nom: der Einsiedler
-  gen: des Einsiedlers
-  dat: dem Einsiedler
-  akk: den Einsiedler
+  nom: der Mönch
+  gen: des Mönchs
+  dat: dem Mönch
+  akk: den Mönch
   pron: {nom: er, dat: ihm, akk: ihn}
   poss: sein
-  wesen: geduldig, verlässlich, zurückgezogen
+  wesen: geduldig, verlässlich, gastfreundlich; Klostergarten, Speicher, Brot und Bücher
 Metall:
   name: Ritter
   geschlecht: m
@@ -40,7 +40,7 @@ Metall:
   akk: den Ritter
   pron: {nom: er, dat: ihm, akk: ihn}
   poss: sein
-  wesen: klar, streng, gerecht
+  wesen: fahrender Ritter ohne Land, Burg und Gefolge; klar, streng, gerecht, hält sein Wort
 Wasser:
   name: Hexe
   geschlecht: f

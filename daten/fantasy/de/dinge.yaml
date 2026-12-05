@@ -13,13 +13,15 @@ Holz:
     - {wort: Tuch, g: n}
     - {wort: Spinnrad, g: n}
 Feuer:
-  # Drachen tragen keine Fackeln: ihr Feuer ist der eigene Atem, und es ist sehr groß.
+  # Der Zwerg ist Schmied (Esse, Blasebalg, Hammer), kein Bergmann; in den Berg geht er nur, wo Feuer hilft.
   eigen:
-    - {wort: Feuer, g: n, abstrakt: true}
+    - {wort: Hammer, g: m}
+    - {wort: Laterne, g: f}
     - {wort: Schatz, g: m}
-    - {wort: Schuppe, g: f}
   geteilt:
-    - {wort: Ritt auf dem Rücken, g: m, abstrakt: true}
+    - {wort: Feuerstein, g: m}
+    - {wort: Goldkette, g: f}
+    - {wort: Kerze, g: f}
 Erde:
   eigen:
     - {wort: Mantel, g: m}

@@ -141,7 +141,7 @@ def main():
         t = T[nr]; a, b, c = t['elemente']
         out += ['## %d · %s' % (nr, t['titel']),
                 '*%s → %s → %s · %s %s · „%s“*' % (F[a]['name'], F[b]['name'], F[c]['name'], t['wendung'], W[t['wendung']]['name'], t['urteil']), '',
-                fuelle(K[nr]['text'], t, P['%s-%s' % (a, b)], P['%s-%s' % (b, c)]), '']
+                fuelle(K[nr]['text'].strip(), t, P['%s-%s' % (a, b)], P['%s-%s' % (b, c)]), '']
     with open(os.path.join(ziel_dir, 'kapitel.md'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(out) + '\n')
     print('build/fantasy/de/kapitel.md: %d Kapitel' % len(K))

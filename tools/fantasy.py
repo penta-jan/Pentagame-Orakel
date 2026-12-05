@@ -1,0 +1,106 @@
+#!/usr/bin/env python3
+"""Fantasy-Ausgabe: erzeugt aus Figuren, Dingen und Handlungen (daten/fantasy/de)
+und den Sprüchen des Orakels (daten/de) die Begegnungen (Paare) als Entwurf.
+
+Aufruf: python3 tools/fantasy.py   → build/fantasy/de/begegnungen.md
+"""
+import hashlib
+import os
+import yaml
+
+EL = ['Holz', 'Feuer', 'Erde', 'Metall', 'Wasser']
+SCHRITTE = [1, 4, 2, 3]                      # Reihenfolge im Buch: +1, −1, +2, −2
+BUCHSTABEN = 'ABCDEFGHIKLMNOPQRSTU'          # wie im Orakel-Buch, ohne J
+ENDUNG_AKK = {'m': 'en', 'f': 'e', 'n': ''}  # seinen / seine / sein
+UNBEST_AKK = {'m': 'einen', 'f': 'eine', 'n': 'ein'}
+BEST_AKK = {'m': 'den', 'f': 'die', 'n': 'das'}
+
+
+def lade(pfad):
+    with open(pfad, encoding='utf-8') as f:
+        return yaml.safe_load(f)
+
+
+def ziel(a, s):
+    return EL[(EL.index(a) + s) % 5]
+
+
+def wahl(liste, *schluessel):
+    """Stabile, aber gestreute Auswahl: dieselbe Begegnung bekommt immer dasselbe."""
+    h = int(hashlib.md5('|'.join(map(str, schluessel)).encode()).hexdigest(), 16)
+    return liste[h % len(liste)]
+
+
+def gross(s):
+    return s[0].upper() + s[1:]
+
+
+def ding_mit_possessiv(figur, ding):
+    if ding.get('abstrakt'):
+        return '%s %s' % (UNBEST_AKK[ding['g']], ding['wort'])
+    return '%s%s %s' % (figur['poss'], ENDUNG_AKK[ding['g']], ding['wort'])
+
+
+def ding_von(figur, ding):
+    """Ding eines anderen, eindeutig: 'das Schwert des Ritters' bzw. 'einen Rat von der Hexe'."""
+    if ding.get('abstrakt'):
+        return '%s %s %s' % (UNBEST_AKK[ding['g']], ding['wort'], von(figur))
+    return '%s %s %s' % (BEST_AKK[ding['g']], ding['wort'], figur['gen'])
+
+
+def von(figur):
+    d = figur['dat']
+    return 'vom ' + d[4:] if d.startswith('dem ') else 'von ' + d
+
+
+def handlung(a, b, s, F, D, H):
+    A, B = F[a], F[b]
+    h = H[s]
+    besitzer = a if h['wessen'] == 'A' else b
+    pool = D[besitzer]['eigen'] + D[besitzer]['geteilt']
+    ding = wahl(pool, a, b, s, 'ding')
+    vorlage = wahl(h['vorlagen_abstrakt'] if ding.get('abstrakt') else h['vorlagen'], a, b, s, 'vorlage')
+    satz = vorlage.format(
+        A=gross(A['nom']), B_dat=B['dat'], B_akk=B['akk'],
+        vor_B='vor ' + B['dat'],
+        ding_A=ding_mit_possessiv(A, ding), ding_B=ding_von(B, ding), ding_B_kurz=ding_mit_possessiv(B, ding))
+    return satz, ding
+
+
+def begegnung(a, b, s, F, D, H, P):
+    p = P['%s-%s' % (a, b)]
+    A, B = F[a], F[b]
+    satz, _ = handlung(a, b, s, F, D, H)
+    sagte = wahl(['und sagte zu %s' % B['pron']['dat'], 'und sprach zu %s' % B['pron']['dat']], a, b, 'sagte')
+    antwort = wahl(['antwortete', 'erwiderte', 'entgegnete'], a, b, 'antwort')
+    return '%s %s: »%s«\n\n%s %s: »%s«' % (satz, sagte, p['licht'], gross(B['nom']), antwort, p['schatten'])
+
+
+def main():
+    basis = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    d = lambda *t: os.path.join(basis, 'daten', *t)
+    F = lade(d('fantasy', 'de', 'figuren.yaml'))
+    D = lade(d('fantasy', 'de', 'dinge.yaml'))
+    H = lade(d('fantasy', 'de', 'handlungen.yaml'))
+    P = lade(d('de', 'paare.yaml'))
+    R = lade(d('de', 'richtungen.yaml'))
+    out = ['# Die zwanzig Begegnungen', '', '*Entwurf, automatisch erzeugt aus `daten/fantasy/de` und den Sprüchen in `daten/de/paare.yaml`.*', '']
+    n = 0
+    for a in EL:
+        out += ['## %s' % F[a]['name'], '']
+        for s in SCHRITTE:
+            b = ziel(a, s)
+            p = P['%s-%s' % (a, b)]
+            out += ['### %s · %s' % (BUCHSTABEN[n], p['titel']),
+                    '*%s → %s · %s · „%s“*' % (F[a]['name'], F[b]['name'], H[s]['name'], p['urteil']), '',
+                    begegnung(a, b, s, F, D, H, P), '']
+            n += 1
+    ziel_dir = os.path.join(basis, 'build', 'fantasy', 'de')
+    os.makedirs(ziel_dir, exist_ok=True)
+    with open(os.path.join(ziel_dir, 'begegnungen.md'), 'w', encoding='utf-8') as f:
+        f.write('\n'.join(out) + '\n')
+    print('build/fantasy/de/begegnungen.md: %d Begegnungen' % n)
+
+
+if __name__ == '__main__':
+    main()

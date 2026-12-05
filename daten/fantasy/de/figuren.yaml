@@ -1,0 +1,53 @@
+# Die fünf Figuren der Fantasy-Ausgabe, je einem Element zugeordnet.
+# Kasus: nom, gen, dat, akk (mit bestimmtem Artikel); pron: er/sie im Nominativ, Dativ, Akkusativ;
+# poss: Stamm des Possessivpronomens (sein/ihr).
+Holz:
+  name: Maid
+  geschlecht: f
+  nom: die Maid
+  gen: der Maid
+  dat: der Maid
+  akk: die Maid
+  pron: {nom: sie, dat: ihr, akk: sie}
+  poss: ihr
+  wesen: jung, aufbrechend, voller Pläne
+Feuer:
+  name: Drache
+  geschlecht: m
+  nom: der Drache
+  gen: des Drachen
+  dat: dem Drachen
+  akk: den Drachen
+  pron: {nom: er, dat: ihm, akk: ihn}
+  poss: sein
+  wesen: hitzig, leidenschaftlich, gefährlich
+Erde:
+  name: Einsiedler
+  geschlecht: m
+  nom: der Einsiedler
+  gen: des Einsiedlers
+  dat: dem Einsiedler
+  akk: den Einsiedler
+  pron: {nom: er, dat: ihm, akk: ihn}
+  poss: sein
+  wesen: geduldig, verlässlich, zurückgezogen
+Metall:
+  name: Ritter
+  geschlecht: m
+  nom: der Ritter
+  gen: des Ritters
+  dat: dem Ritter
+  akk: den Ritter
+  pron: {nom: er, dat: ihm, akk: ihn}
+  poss: sein
+  wesen: klar, streng, gerecht
+Wasser:
+  name: Hexe
+  geschlecht: f
+  nom: die Hexe
+  gen: der Hexe
+  dat: der Hexe
+  akk: die Hexe
+  pron: {nom: sie, dat: ihr, akk: sie}
+  poss: ihr
+  wesen: tief, verschwiegen, weise

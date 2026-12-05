@@ -1,5 +1,9 @@
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{pentpack}[2026/10/30 v2.1 Package to draw Pentagame diagrams]
+\ProvidesPackage{pentpack}[2026/12/05 v2.2 Package to draw Pentagame diagrams]
+% Version history
+%   v2.2 2026/12/05  100-stop board: junction radius 2.02492 stops (was 2.02606,
+%                    a rounding error); corner radius 2.23607 (was 2.23606)
+%   v2.1 2026/10/30
 
 \RequirePackage[dvipsnames]{xcolor}
 \RequirePackage{xkeyval}
@@ -233,7 +237,7 @@
 % Geometry. Along straight lines the stops touch each other and the
 % corners/junctions; all sizes are multiples of the stop radius \svar.
 %   100 stops: 6 stops corner-junction, 3 junction-junction, 3 on each arc
-%              corner = sqrt5 * stop, junction = 2.02606 * stop
+%              corner = sqrt5 * stop, junction = (9/sqrt5 - 2) * stop = 2.02492 * stop
 %   50 stops:  3 stops corner-junction, 1 junction-junction, 1 on each arc
 %              corner = junction = sqrt5 * stop
 \newcommand{\pp@geometry}{%
@@ -247,8 +251,8 @@
     \def\pp@autolw{0.0357441\kvar}% same width as on the 100-stop board
   \else
     \setlength{\svar}{0.0446801\kvar}% ring radius = 22.38133 stops
-    \setlength{\cvar}{2.23606\svar}%
-    \setlength{\jvar}{2.02606\svar}%
+    \setlength{\cvar}{2.23607\svar}%
+    \setlength{\jvar}{2.02492\svar}%
     \def\pp@nline{6}\def\pp@ninner{3}\def\pp@nring{3}%
     \def\pp@step{18}\def\pp@ccorn{3}\def\pp@midring{2}\def\pp@midinner{2}%
     \def\pp@autolw{0.8\svar}%

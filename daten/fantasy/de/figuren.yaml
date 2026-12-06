@@ -12,12 +12,12 @@ Holz:
   poss: ihr
   wesen: jung, führt ihren Hof selbst, sät und pflanzt, voller Pläne
 Feuer:
-  name: Zwerg
+  name: Schmied
   geschlecht: m
-  nom: der Zwerg
-  gen: des Zwerges
-  dat: dem Zwerg
-  akk: den Zwerg
+  nom: der Schmied
+  gen: des Schmieds
+  dat: dem Schmied
+  akk: den Schmied
   pron: {nom: er, dat: ihm, akk: ihn}
   poss: sein
   wesen: Schmied an seiner Esse am Berghang; hitzköpfig, begeisterungsfähig, liebt Glanz und Feste, flirtet mit der Bäuerin
@@ -42,12 +42,12 @@ Metall:
   poss: sein
   wesen: fahrender Ritter ohne Land, Burg und Gefolge; klar, streng, gerecht, hält sein Wort
 Wasser:
-  name: Hexe
+  name: Zauberin
   geschlecht: f
-  nom: die Hexe
-  gen: der Hexe
-  dat: der Hexe
-  akk: die Hexe
+  nom: die Zauberin
+  gen: der Zauberin
+  dat: der Zauberin
+  akk: die Zauberin
   pron: {nom: sie, dat: ihr, akk: sie}
   poss: ihr
   wesen: tief, verschwiegen, weise

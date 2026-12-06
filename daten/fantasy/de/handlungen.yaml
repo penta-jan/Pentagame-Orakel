@@ -1,11 +1,11 @@
 # Die vier Richtungen als Handlungen. Platzhalter:
-#   {A} Nominativ von A; {B_dat}, {B_akk} Dativ und Akkusativ von B; {vor_B} "vor dem Zwerg"
+#   {A} Nominativ von A; {B_dat}, {B_akk} Dativ und Akkusativ von B; {vor_B} "vor dem Schmied"
 #   {ding_A}  eigenes Ding von A: "ihre Landkarte" (abstrakt: "einen Rat")
-#   {ding_B}  Ding von B, eindeutig: "das Schwert des Ritters" (abstrakt: "einen Rat von der Hexe")
+#   {ding_B}  Ding von B, eindeutig: "das Schwert des Ritters" (abstrakt: "einen Rat von der Zauberin")
 #   {ding_B_kurz} nach "bat B um": "ihren Kelch" (abstrakt: "einen Rat")
 # Weitere Spielarten: stehlen (entwenden, entreißen) bei nehmen; drohen bei verlangen; lügen bei sich auflehnen.
 # Redeverben für die Szenen: sagte, warnte, raunte, flüsterte, rief, schrie, drohte, knurrte, log;
-# der Zwerg brummt und poltert gern (auch: knurrte, murrte).
+# der Schmied brummt und poltert gern (auch: knurrte, murrte).
 # wessen: welches Ding im Spiel ist (A = eigenes, B = das des anderen).
 # vorlagen_abstrakt: für Rat, Lied, Geheimnis usw., die man nicht leiht oder versteckt.
 1:

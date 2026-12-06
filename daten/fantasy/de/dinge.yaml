@@ -13,7 +13,7 @@ Holz:
     - {wort: Tuch, g: n}
     - {wort: Spinnrad, g: n}
 Feuer:
-  # Der Zwerg ist Schmied (Esse, Blasebalg, Hammer), kein Bergmann; in den Berg geht er nur, wo Feuer hilft.
+  # Der Schmied ist Schmied (Esse, Blasebalg, Hammer), kein Bergmann; in den Berg geht er nur, wo Feuer hilft.
   eigen:
     - {wort: Hammer, g: m}
     - {wort: Laterne, g: f}

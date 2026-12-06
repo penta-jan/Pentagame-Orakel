@@ -61,7 +61,7 @@ Der Mönch bat den Zwerg um sein Feuer, um die Krüge des Klosters zu brennen. D
 ### L · Der Wall
 *Mönch → Hexe · verlangen · „Der Wall hält das Wasser.“*
 
-Der Mönch verlangte von der Hexe einen Zauberspruch gegen das Hochwasser, das die Mauern des Klosters bedrohte. Sie lachte. »Gib dem Fließenden Halt«, sagte sie. »Das kannst du selbst. Bei dir finden sie eine Grenze, an der sie sich sammeln können. Das ist keine Enge, sondern Schutz.« Der Mönch griff zur Schaufel. »Wer keine zieht, wird von allem überflutet.«
+Der Mönch verlangte von der Hexe einen Zauberspruch gegen das Hochwasser, das die Mauern des Klosters bedrohte. Sie lachte. »Gib dem Fließenden Halt«, sagte sie. »Das kannst du selbst. Bei dir finden sie eine Grenze, an der sie sich sammeln können. Das ist keine Enge, sondern Schutz.« Der Mönch griff zur Schaufel. »Wer keine Grenzen zieht, wird von allem überflutet.«
 
 ### M · Der feste Grund
 *Mönch → Bäuerin · sich auflehnen · „Fester Boden hält die Wurzel.“*

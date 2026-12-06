@@ -81,7 +81,7 @@ def pruefe(sprache):
 
 
 if __name__ == '__main__':
-    sprachen = sys.argv[1:] or sorted(d for d in os.listdir(DATEN) if d != 'de')
+    sprachen = sys.argv[1:] or sorted(d for d in os.listdir(DATEN) if d not in ('de', 'fantasy'))
     gesamt = 0
     # Deutsch selbst: nur Klammern prüfen
     for name in DATEIEN:

@@ -108,7 +108,7 @@
   gemuet: Hoffnung und Geduld heilen jeden Kummer.
   urteil: Alle Wunden heilt die Zeit.
   licht: Kämpfe nicht, wachse. Gegen eine harte Vorschrift oder einen starken Gegner richtest du mit Gewalt nichts aus. Nimm ihn in dein Leben auf, ohne dich ihm zu unterwerfen, und wachse weiter. Mit der Zeit verliert er seine Macht, und der Raum, um den gestritten wurde, gehört dir. Geduld ist hier die klügste List.
-  schatten: Wer jedes Hindernis in sich aufnimmt, trägt am Ende viel Fremdes mit sich herum. Wer sich dagegen sperrt, statt es zu umfassen, schnürt sich selbst die Luft ab.
+  schatten: Wer jedes Hindernis in sich aufnimmt, trägt am Ende viel Fremdes mit sich herum. Wer sich gegen jedes Hindernis sperrt, statt es zu umfassen, schnürt sich selbst die Luft ab.
 12:
   elemente: [Holz, Metall, Feuer]
   wendung: XII
@@ -168,7 +168,7 @@
   gemuet: Ungeduld auf Neues sprengt Verkrustetes und schafft Raum für Zufriedenheit.
   urteil: Loslassen gibt Kraft.
   licht: Sammle dich, bevor du gibst. Nimm auf, was dich nährt, und lass zu, dass es lockert, was in dir hart und fest geworden ist. Erst dann gib weiter. Deine Wärme fällt jetzt auf vorbereiteten Boden und macht ihn fruchtbar.
-  schatten: Wer sein Übriges an den falschen Ort gibt, sieht es verwehen. Wer es zurückhält, lässt nichts wachsen.
+  schatten: Wer seine Wärme verschenkt, wo der Boden nicht bereitet ist, sieht sie verwehen. Wer nichts von sich hergibt, lässt nichts wachsen.
 18:
   elemente: [Feuer, Holz, Metall]
   wendung: VI
@@ -178,7 +178,7 @@
   gemuet: Brennender Trotz hält auch harter Disziplin stand.
   urteil: Widerstand ist Stärke.
   licht: Verlass dich auf die, die hinter dir stehen. Wenn du strauchelst, fangen sie dich auf. So hältst du stand, auch wenn die Schläge hart werden, und an deiner Festigkeit kann vieles Gestalt annehmen.
-  schatten: Wer nur aushält, wird zermürbt. Wer nur zuschlägt, findet bald niemanden mehr, der ihm standhält.
+  schatten: Wer jeden Schlag allein aushalten will, wird zermürbt. Wer bei jedem Schlag nachgibt, an dem kann nichts Gestalt annehmen.
 19:
   elemente: [Feuer, Metall, Wasser]
   wendung: VII
@@ -218,7 +218,7 @@
   gemuet: Glaube schenkt auch in bangen Zeiten neue Hoffnung.
   urteil: Nach der längsten Nacht kehrt das Licht zurück.
   licht: 'Halte das Licht wach, wenn es am dunkelsten ist. Gegen die Kälte richtet ein Feuer wenig aus, aber es zeigt, dass du auf die Wende wartest. Die Stille des Winters ist keine Leere: Was dir jetzt entgegensteht, wird zum Boden für das, was im Frühjahr aufbricht.'
-  schatten: Wer die dunkle Zeit nur bekämpft, findet keine Ruhe in ihr. Wer sich ihr ganz überlässt, verpasst die Wende.
+  schatten: Wer die dunklen Tage nur bekämpft, findet in ihnen keine Ruhe. Wer sich der Dunkelheit ganz überlässt, merkt nicht, wann das Licht zurückkehrt.
 23:
   elemente: [Feuer, Wasser, Metall]
   wendung: XI
@@ -298,7 +298,7 @@
   gemuet: Vertraute Enge ist manchmal unruhig, aber sie schützt vor Einsamkeit.
   urteil: Wer zusammenrückt, übersteht den Winter.
   licht: 'Lass dich wärmen, damit du schützen kannst. Du bietest anderen Obdach, und sie geben dir dafür, was du allein nicht hättest: Wärme, Nähe, Leben im Haus. Gemeinsam haltet ihr aus, was draußen tobt.'
-  schatten: Wer sich ganz abdichtet, erstickt in der eigenen Abluft. Wer die Ritzen offen lässt, friert mit allen, die bei ihm Schutz suchen.
+  schatten: Wer jede Ritze verstopft, dem wird die Luft zu eng. Wer nichts abdichtet, friert mit allen, die bei ihm Schutz suchen.
 31:
   elemente: [Erde, Wasser, Holz]
   wendung: VII
@@ -328,7 +328,7 @@
   gemuet: Sorgsamkeit lässt Gutes entstehen, das lange hält.
   urteil: Was trocknen durfte, besteht das Feuer.
   licht: 'Sorgfalt geht jetzt vor Begeisterung. Formen, trocknen lassen, warten: Schritt für Schritt, und jede Abkürzung würde sich rächen. Das ist mühsam. Doch wenn alles bereit ist, kommt die Wärme zu dir, und du wirst, was du werden sollst.'
-  schatten: Wer sich zu früh der Hitze einer Sache aussetzt, vergeht darin. Wer es nie wagt, bleibt ungeformt.
+  schatten: Wer sich zu früh der Hitze aussetzt, zerspringt. Wer sich nie ins Feuer wagt, bleibt ungeformt.
 34:
   elemente: [Erde, Holz, Feuer]
   wendung: X
@@ -338,7 +338,7 @@
   gemuet: Radikales Ausmisten erregt erst Unmut und macht doch Platz für Begeisterung.
   urteil: Alles hat seine Verwendung.
   licht: Mach aus der Last eine Kraft. Etwas Fremdes drängt in dein Leben, zerrt an deiner Ordnung, nimmt dir die Ruhe. Stell dich ihm. Das, was dich bedrängt hat, kann zum Feuer werden, das dich härtet.
-  schatten: Wer jedes Eindringen fürchtet, bleibt weich und ungeprüft. Wer alles wuchern lässt, verliert sich selbst darunter.
+  schatten: Wer alles Fremde abwehrt, wird nie gehärtet. Wer alles wuchern lässt, verliert sich selbst darunter.
 35:
   elemente: [Erde, Holz, Wasser]
   wendung: XI
@@ -428,7 +428,7 @@
   gemuet: Gründliche Planung weckt Tatendrang und Vorfreude.
   urteil: Wer das Holz bereitet, hält das Feuer.
   licht: Bereite vor, was die Wärme erhält. Was zu grob ist, brennt schlecht; geteilt und zurechtgemacht, nährt es die Glut. Kleine, stetige Mühe hält ein Feuer, das lange gebrannt hat.
-  schatten: Wer alles zerkleinert, hat bald nur noch Bruchstücke. Wer nie teilt, erstickt die Begeisterung unter zu Grobem.
+  schatten: Wer alles zerkleinert, hat bald nur noch Bruchstücke. Wer nichts aufteilt, erstickt das Feuer unter zu großen Brocken.
 44:
   elemente: [Metall, Holz, Wasser]
   wendung: VIII
@@ -438,7 +438,7 @@
   gemuet: Angenommene Kritik verwandelt Unzufriedenheit in Gelassenheit.
   urteil: Was schwierig schien, wird einmal federleicht.
   licht: Geh mitten hindurch. Etwas Sperriges lag dir im Weg. Mit klaren Entscheidungen hast du daraus etwas gemacht, das dich trägt, ans andere Ufer. Der kürzeste Weg führte nicht um das Hindernis herum, sondern durch es hindurch.
-  schatten: Wer zu viel wegnimmt, um schnell ans Ziel zu kommen, verliert, was ihn trägt. Wer eine Sache zu lange liegen lässt, dem trocknet sie aus und reißt.
+  schatten: Wer zu viel wegnimmt, um schnell ans Ziel zu kommen, verliert, was ihn trägt. Was zu lange liegen bleibt, trocknet aus und reißt.
 45:
   elemente: [Metall, Holz, Erde]
   wendung: IX
@@ -488,7 +488,7 @@
   gemuet: Nach langem Warten erwacht neue Hoffnung.
   urteil: Aus dem Schnee wächst die Blüte.
   licht: Vertrau darauf, dass das Stille Frucht trägt. Was den Winter über in dir lag, treibt jetzt aus, und bald blüht es so, dass andere sich daran freuen. Hilf nicht zu sehr nach; es kommt, wenn seine Zeit da ist.
-  schatten: Wer das Gelingen erzwingen will, bringt nur Kümmerliches hervor. Wer den Aufbruch verpasst, wartet noch, wenn alles schon vorbei ist.
+  schatten: Wer das Gelingen erzwingen will, bringt nur Kümmerliches hervor. Wer den rechten Augenblick zum Aufbruch verpasst, wartet noch, wenn alles schon vorbei ist.
 50:
   elemente: [Wasser, Holz, Erde]
   wendung: II
@@ -538,7 +538,7 @@
   gemuet: Innere Ruhe und feste Prinzipien lassen sich von keiner Begeisterung mitreißen.
   urteil: Wer sich selbst genügt, braucht Feinde nicht zu fürchten.
   licht: Lehn dich an das Feste in dir. Du hast Grundsätze, die sich bewährt haben, und Menschen mit klarem Urteil an deiner Seite. Sie halten stand, wo es am heißesten zugeht. In ihrem Schutz behältst du die Ruhe.
-  schatten: Wer sich nur hinter Grundsätzen verschanzt, hilft niemandem. Wer ohne sie in einen Streit geht, verliert sich darin.
+  schatten: Wer sich nur hinter Grundsätzen verschanzt, hilft niemandem. Wer ohne Grundsätze in einen Streit geht, verliert sich darin.
 55:
   elemente: [Wasser, Feuer, Erde]
   wendung: VII
@@ -558,7 +558,7 @@
   gemuet: Gezügelter Übereifer wird zu gesunder Unternehmungslust.
   urteil: Wer Land gewinnen will, muss das Feuer im Zaum halten.
   licht: Nutze die Kraft, die dir zur Verfügung steht, aber setz ihr Grenzen. Was du freilegen willst, braucht ein Feuer, das du nicht ganz beherrschst. Bestimme vorher, wo es enden soll; dann gehört das Gewonnene dir.
-  schatten: Wer die Kraft unkontrolliert entfesselt, zerstört mehr, als er gewinnt. Wer es nie wagt, bleibt im Dickicht.
+  schatten: Wer die Kraft unkontrolliert entfesselt, zerstört mehr, als er gewinnt. Wer nie ein Feuer zu legen wagt, bleibt im Dickicht.
 57:
   elemente: [Wasser, Feuer, Metall]
   wendung: IX
@@ -568,7 +568,7 @@
   gemuet: Gezähmte Leidenschaft wird zu tiefer Erkenntnis.
   urteil: Erkanntes will gefestigt sein.
   licht: 'Bleib dabei, bis das Wahre sichtbar wird. Lange verdeckt eine trübe Schicht, worum es eigentlich geht; Geduld und Hitze lösen sie. Wenn es aufscheint, ist der Augenblick kurz: Halte fest, was du erkannt hast.'
-  schatten: Wer das Läutern zu früh abbricht, behält nur Trübes in der Hand. Wer den Augenblick verpasst, in dem es rein aufscheint, muss von vorn beginnen.
+  schatten: Wer das Läutern zu früh abbricht, behält nur Trübes in der Hand. Wer den kurzen Augenblick verpasst, in dem das Reine aufscheint, muss von vorn beginnen.
 58:
   elemente: [Wasser, Erde, Metall]
   wendung: X
@@ -588,7 +588,7 @@
   gemuet: Geduldig ausgeräumte Bedenken bringen Menschen einander näher.
   urteil: Stetes Wirken legt frei, was vielen dient.
   licht: Arbeite geduldig an dem, was fest scheint. Gegen das Feste kommst du nicht direkt an, aber stetes Wirken legt frei, was darin steckt. Ein anderer gibt ihm Form, und am Ende ist vielen geholfen.
-  schatten: Wer sich immer tragen lässt, vergisst, dass er selbst etwas bewegen kann. Wer das Freigelegte für sich behält, hat umsonst gegraben.
+  schatten: Wer nur auf den großen Durchbruch wartet, übersieht, was das Stete freilegt. Wer das Freigelegte für sich behält, hat umsonst gearbeitet.
 60:
   elemente: [Wasser, Erde, Holz]
   wendung: XII

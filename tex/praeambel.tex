@@ -548,7 +548,15 @@
 \DeclareRobustCommand\verzeile[4]{\par{\leftskip=2.4em \rightskip=1.8em plus 1fil \parfillskip=-\rightskip \parindent=0pt \hskip-2.4em\hyperlink{#3}{\makebox[1.7em][r]{#1}\hspace{0.7em}#2}\nobreak\leaders\hbox to 0.7em{\hss.\hss}\hfill\nobreak\hbox to 1.8em{\hss\hyperlink{#3}{#4}}\par}}
 \DeclareRobustCommand\verzgruppe[1]{\par\addvspace{0.8ex}\noindent #1\par\nobreak\vspace{0.3ex}}
 \DeclareRobustCommand\verzkapitel[1]{\par\addvspace{1.6ex}\noindent\textbf{#1}\par\nobreak\vspace{0.4ex}}
-\newcommand\verz[3]{\edef\verz@tmp{\noexpand\addtocontents{ver}{\noexpand\verzeile{#1}{\unexpanded{#2}}{#3}{\noexpand\thepage}}}\verz@tmp}
+% Feines Inhaltsverzeichnis: jeder Eintrag (Element, Richtung, Paar, Wendung, Tripel) und jede
+% Unterüberschrift erscheint im Inhaltsverzeichnis und in den PDF-Lesezeichen. Für den Druck: \tocfeinfalse
+\newif\iftocfein \tocfeintrue
+\AtBeginDocument{\iftocfein\setcounter{tocdepth}{\subsectiontocdepth}\fi}
+\newcommand\verztoc[2]{\iftocfein\phantomsection\addcontentsline{toc}{section}{\ifx\relax#1\relax\else#1\enspace\fi #2}\fi}
+\newcommand\verz[3]{\edef\verz@tmp{\noexpand\verztoc{#1}{\unexpanded{#2}}\noexpand\addtocontents{ver}{\noexpand\verzeile{#1}{\unexpanded{#2}}{#3}{\noexpand\thepage}}}\verz@tmp}
+% \subsection* landet bei feinem Verzeichnis ebenfalls im Inhaltsverzeichnis
+\NewCommandCopy\subsection@orig\subsection
+\RenewDocumentCommand\subsection{s o m}{\IfBooleanTF{#1}{\subsection@orig*{#3}\iftocfein\addcontentsline{toc}{subsection}{#3}\fi}{\IfValueTF{#2}{\subsection@orig[#2]{#3}}{\subsection@orig{#3}}}}
 \newcommand\verzkap[1]{\addtocontents{ver}{\protect\verzkapitel{#1}}}
 \newcommand\verzgr[1]{\addtocontents{ver}{\protect\verzgruppe{\protect\element{#1}}}}
 \newcommand\spruchverzeichnis{\@starttoc{ver}}

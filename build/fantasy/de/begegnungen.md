@@ -143,7 +143,7 @@ Die Heilerin schenkte zwei Becher ein, reichte ihm einen und sagte: »Wer nichts
 ### O · Der Berg
 *Ritter → Abt · nehmen · „Das Erz kommt aus dem Berg.“*
 
-Nach vielen Jahren auf der Straße kehrte der Ritter in das Kloster zurück, in dem er aufgewachsen war. Er kam am Abend, staubig und wortkarg, und setzte sich im Speisesaal auf denselben Platz wie früher.
+Nach vielen Jahren unterwegs kehrte der Ritter in das Kloster zurück, in dem er aufgewachsen war. Er kam am Abend, staubig und wortkarg, und setzte sich im Speisesaal auf denselben Platz wie früher.
 
 Der Abt brach das Brot und reichte ihm ein Stück. Der Ritter zögerte, dann nahm er es an. »Kehr zurück zu dem, was dich hervorgebracht hat«, sagte der Abt. »Hinter deiner Klarheit und Strenge liegt ein Grund, der dich getragen hat: Menschen, die für dich gesorgt haben, ein Ort, eine lange Geduld. Nimm an, was er dir gibt; deine Härte bekommt dadurch Wärme.« Der Ritter aß schweigend.
 

@@ -1,4 +1,4 @@
-# Dinge je Element, mittelalterlich. g: Genus (m/f/n). abstrakt: Eid, Zauberspruch usw. stehen mit unbestimmtem Artikel.
+# Dinge je Element, mittelalterlich. g: Genus (m/f/n). abstrakt: Eid, Heilmittel usw. stehen mit unbestimmtem Artikel.
 # eigen: Attribute der Figur; geteilt: Dinge, die alle weitergeben können, dem passenden Element zugeordnet.
 # Das Schwert des Ritters gibt er nie her; es kann nur verlangt oder verborgen werden.
 Holz:
@@ -52,6 +52,6 @@ Wasser:
     - {wort: Trank, g: m}
     - {wort: Glas, g: n}
   geteilt:
-    - {wort: Zauberspruch, g: m, abstrakt: true}
+    - {wort: Heilmittel, g: n, abstrakt: true}
     - {wort: Weisheit, g: f, abstrakt: true}
     - {wort: Geheimnis, g: n, abstrakt: true}

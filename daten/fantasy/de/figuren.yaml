@@ -20,17 +20,17 @@ Feuer:
   akk: den Schmied
   pron: {nom: er, dat: ihm, akk: ihn}
   poss: sein
-  wesen: Schmied an seiner Esse am Berghang; hitzköpfig, begeisterungsfähig, liebt Glanz und Feste, flirtet mit der Bäuerin
+  wesen: Handwerker mit Schmiede am Dorfausgang, dem Berg zu; hitzköpfig, begeisterungsfähig, liebt Glanz und Feste, flirtet mit der Bäuerin
 Erde:
-  name: Mönch
+  name: Abt
   geschlecht: m
-  nom: der Mönch
-  gen: des Mönchs
-  dat: dem Mönch
-  akk: den Mönch
+  nom: der Abt
+  gen: des Abts
+  dat: dem Abt
+  akk: den Abt
   pron: {nom: er, dat: ihm, akk: ihn}
   poss: sein
-  wesen: geduldig, verlässlich, gastfreundlich; Klostergarten, Speicher, Brot und Bücher
+  wesen: leitet das Kloster über dem Dorf; geduldig, verlässlich, gastfreundlich; Klostergarten, Speicher, Brot und Bücher
 Metall:
   name: Ritter
   geschlecht: m
@@ -42,12 +42,12 @@ Metall:
   poss: sein
   wesen: fahrender Ritter ohne Land, Burg und Gefolge; klar, streng, gerecht, hält sein Wort
 Wasser:
-  name: Zauberin
+  name: Heilerin
   geschlecht: f
-  nom: die Zauberin
-  gen: der Zauberin
-  dat: der Zauberin
-  akk: die Zauberin
+  nom: die Heilerin
+  gen: der Heilerin
+  dat: der Heilerin
+  akk: die Heilerin
   pron: {nom: sie, dat: ihr, akk: sie}
   poss: ihr
-  wesen: tief, verschwiegen, weise
+  wesen: kennt Kräuter, Wetter und Wasser; weiß Dinge, die anderen wie Zauberei vorkommen; tief, verschwiegen, weise

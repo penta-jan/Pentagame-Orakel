@@ -88,7 +88,7 @@ Erde-Wasser:
   text: |
     Im Frühjahr stieg der Fluss höher als je zuvor, und das Wasser leckte schon an der Mauer des Klostergartens. Der Abt lief zur Heilerin und verlangte, dass sie etwas dagegen tue; man erzähle doch, sie könne zaubern.
 
-    Sie lachte ihn aus. »{L1}«, sagte sie. »Das kannst du selbst. {L4} {L5}«
+    Sie lachte ihn aus. »{L1}«, sagte sie. »Das kannst du selbst. {L2} {L3} {L4} {L5}«
 
     Der Abt ging zurück und griff zur Schaufel. Mit den Brüdern schichtete er Erde und Rasensoden, die ganze Nacht, bis ein Wall um den Garten lag. Am Morgen stand das Wasser davor, still und braun, und kam nicht weiter. Der Abt stützte sich auf die Schaufel und dachte: »{S2}«
 Erde-Holz:
@@ -112,7 +112,7 @@ Metall-Erde:
   text: |
     Nach vielen Jahren auf der Straße kehrte der Ritter in das Kloster zurück, in dem er aufgewachsen war. Er kam am Abend, staubig und wortkarg, und setzte sich im Speisesaal auf denselben Platz wie früher.
 
-    Der Abt brach das Brot und reichte ihm ein Stück. Der Ritter zögerte, dann nahm er es an. »{L1}«, sagte der Abt. »{L4}« Der Ritter aß schweigend.
+    Der Abt brach das Brot und reichte ihm ein Stück. Der Ritter zögerte, dann nahm er es an. »{L1}«, sagte der Abt. »{L2} {L3} {L4}« Der Ritter aß schweigend.
 
     Drei Tage blieb er, half im Garten und schlief in seiner alten Zelle. Am vierten Morgen sattelte er sein Pferd. Beim Abschied sagte er zum Abt: »{S1}«
 Metall-Holz:

@@ -187,7 +187,7 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
             p = P[k]
             out.append('\\begegnung{%s}{%s}{%s}{%s}' % (buchstabe[k], p['titel'], gross(satz_handlung(F[a], F[b], s)), p['urteil']))
             out.append(tex(fuelle(Z[k]['text'], p)) if k in Z else '')
-            out.append('\\par')
+            out.append('\\begegnungsende')
     with open(os.path.join(ziel_dir, 'begegnungen.tex'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(out) + '\n')
     # Geschichten
@@ -199,7 +199,7 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
             out.append('\\geschichtengruppe{%s}' % gross(F[a]['nom']))
             gruppe = a
         d, e = [x for x in EL if x not in (a, b, c)]
-        ergaenzung = '\\begegnungslink{%s}{%s} und \\begegnungslink{%s}{%s}' % (
+        ergaenzung = '\\begegnungslink{%s}{%s} oder \\begegnungslink{%s}{%s}' % (
             buchstabe['%s-%s' % (d, e)], P['%s-%s' % (d, e)]['titel'], buchstabe['%s-%s' % (e, d)], P['%s-%s' % (e, d)]['titel'])
         wer = '%s, %s' % (gross(satz_handlung(F[a], F[b], schritt(a, b))), satz_handlung(F[b], F[c], schritt(b, c)))
         out.append('\\geschichte{%d}{%s}{%s}{%s %s}{%s}' % (nr, t['titel'], wer, t['wendung'], W[t['wendung']]['name'], t['urteil']))

@@ -7,9 +7,9 @@
 ### A · Das Brennen
 *Bäuerin → Schmied · geben · „Holz brennt und wird zu Licht und Wärme.“*
 
-Den ganzen Winter schnitzte die Bäuerin an einer Glocke aus Lindenholz, Abend für Abend am Herd, bis jede Rundung stimmte. Im Frühjahr gab sie sie dem Schmied, damit er sie in Bronze gieße.
+Den ganzen Winter formte die Bäuerin am Herd eine Glocke aus dem Wachs ihrer Bienen, mit den Fingern und einem kleinen Messer, Abend für Abend, bis jede Rundung stimmte. Im Frühjahr gab sie sie dem Schmied, damit er sie in Bronze gieße.
 
-Er bettete das Holz in eine Form aus Lehm und ließ sie trocknen. Als er die Form ins Feuer schieben wollte, hielt die Bäuerin seinen Arm fest, denn beim Guss würde ihr Holz verbrennen. Der Schmied wartete, bis sie losließ. »Lass deinen Plan zünden«, brummte er. »Dass der Plan dabei aufgebraucht wird, ist kein Verlust: Dafür war er da.«
+Er bettete das Wachs in eine Form aus Lehm und ließ sie trocknen. Als er die Form ins Feuer schieben wollte, hielt die Bäuerin seinen Arm fest, denn in der Hitze würde ihr Wachs ausschmelzen und verbrennen, und nichts bliebe davon als der leere Raum für die Bronze. Der Schmied wartete, bis sie losließ. »Lass deinen Plan zünden«, brummte er. »Dass der Plan dabei aufgebraucht wird, ist kein Verlust: Dafür war er da.«
 
 Drei Tage später hing die Glocke im Turm des Klosters. Als sie zum ersten Mal läutete, kamen die Leute aus allen Häusern. Die Bäuerin stand neben dem Schmied und sagte lachend zu ihm: »Wer seine Vorhaben zu schnell verschleudert, hat bald nichts mehr, woran er sich freuen kann. Wer sie nie aus der Hand gibt, begeistert niemanden.«
 

@@ -4,6 +4,15 @@
 \usepackage[ngerman]{babel}
 \usepackage[headsepline]{scrlayer-scrpage}
 \usepackage{needspace}
+\usepackage{epigraph}
+\setlength{\epigraphwidth}{0.62\textwidth}
+\setlength{\epigraphrule}{0pt}
+\setlength{\beforeepigraphskip}{0.2\baselineskip}
+\setlength{\afterepigraphskip}{1.2\baselineskip}
+\renewcommand{\epigraphsize}{\small}
+\renewcommand{\textflush}{flushright}
+% Urteil als Motto rechts oben
+\newcommand{\motto}[1]{\epigraph{„#1“}{}}
 \usepackage{xcolor}
 \usepackage{array}
 \usepackage[hidelinks]{hyperref}
@@ -34,8 +43,11 @@
 \newcommand{\begegnung}[4]{%
   \par\ifgruppenkopf\global\gruppenkopffalse\else\clearpage\fi
   \hypertarget{begegnung:#1}{}\addcontentsline{toc}{subsection}{#1\enspace #2}\markright{#1\enspace #2}%
-  {\noindent\large\bfseries #1\enspace·\enspace #2\par}\nopagebreak\smallskip
-  {\centering\small\itshape #3.\par\medskip\normalfont\small „#4“\par}\nopagebreak\bigskip\noindent\ignorespaces}
+  {\noindent\large\bfseries #1\enspace·\enspace #2\par}\nopagebreak
+  \motto{#4}\gdef\wer{#3}\noindent\ignorespaces}
+% Am Fuß der Begegnung: wer an wem handelt (rein technisch)
+\newcommand{\begegnungsende}{\par\vfill{\centering\footnotesize\itshape\wer.\par}}
+\newcommand{\wer}{}
 \newcommand{\begegnungslink}[2]{\hyperlink{begegnung:#1}{#1\,·\,#2}}
 
 % \geschichtengruppe{Figur}: neue Gruppe von zwölf Geschichten
@@ -50,12 +62,13 @@
   \addsec[#1\enspace #2]{#1\enspace·\enspace #2}%
   \markright{#1\enspace #2}%
   \vspace{-0.8\baselineskip}%
-  {\centering\small\itshape #3.\par\medskip
-   \normalfont\small „#5“\par}%
-  \bigskip\noindent\ignorespaces}
+  \motto{#5}\gdef\wer{#3}\gdef\wendung{#4}%
+  \noindent\ignorespaces}
+\newcommand{\wendung}{}
 \newcommand{\geschichtenlink}[2]{\hyperlink{geschichte:#1}{#1\enspace #2}}
 % Am Ende jeder Geschichte die ergänzenden Begegnungen (die zwei übrigen Figuren)
-\newcommand{\ergaenzend}[1]{\par\vfill{\centering\footnotesize Ergänzende Begegnungen: #1\par}}
+% Darüber, rein technisch: wer an wem handelt, und die Wendung
+\newcommand{\ergaenzend}[1]{\par\vfill{\centering\footnotesize{\itshape\wer.}\enspace\mbox{Wendung \wendung}\par\smallskip Ergänzende Begegnungen: #1\par}}
 
 % Verzeichnis: wer mit wem
 \newcommand{\verzeichnisgruppe}[1]{\par\medskip\needspace{15\baselineskip}\noindent{\scshape #1}\par\smallskip\noindent\begin{tabular}{@{}lll>{\raggedright\arraybackslash}p{0.42\linewidth}@{}}}
@@ -68,6 +81,10 @@
 \mainmatter
 \input{kapitel/fantasy/\sprache/prolog}
 \input{kapitel/fantasy/\sprache/lesen}
+\addchap{Verzeichnis}
+\markboth{Verzeichnis}{}
+Wer zuerst handelt, steht links; dann die zweite und die dritte Figur.
+\input{build/fantasy/\sprache/verzeichnis}
 \markboth{Geschichten}{}
 \input{build/fantasy/\sprache/kapitel}
 \cleardoublepage
@@ -75,8 +92,4 @@
 \addpart{Die zwanzig Begegnungen}
 \markboth{Begegnungen}{}
 \input{build/fantasy/\sprache/begegnungen}
-\addchap{Verzeichnis}
-\markboth{Verzeichnis}{}
-Wer zuerst handelt, steht links; dann die zweite und die dritte Figur.
-\input{build/fantasy/\sprache/verzeichnis}
 \end{document}

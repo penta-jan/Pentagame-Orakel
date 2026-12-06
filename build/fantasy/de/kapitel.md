@@ -286,7 +286,7 @@ Im Herbst kam der Ritter zurück, mit einer Wunde am Arm, die nicht heilen wollt
 
 Die Bäuerin legte ihm die Blätter auf, und nach zwei Wochen schloss sich die Wunde. Der Abt sah es und blätterte schweigend in dem Buch, das er nie gelesen hatte. Der Ritter legte ihm die Hand auf die Schulter. »Prüfe, bevor du urteilst«, sagte er. »Was dir lästig erscheint, kann heilsam sein; was du ausreißen willst, hat vielleicht seinen Platz. Nur wer genau hinsieht, kann entscheiden, was bleibt und was geht.«
 
-Im nächsten Frühjahr ließ der Abt eine Ecke des Gartens wachsen, wie sie wollte. Bald stand dort mehr Distel als Heilkraut, und die Bäuerin sagte lachend zum Abt: »Wer alles stehen lässt, hat bald nur noch Wildwuchs.«
+Im nächsten Frühjahr ließ der Abt eine Ecke des Gartens wachsen, wie sie wollte. Bald stand dort mehr Distel als Heilkraut, und die Bäuerin sagte schmunzelnd zum Abt: »Wer alles stehen lässt, hat bald nur noch Wildwuchs.«
 
 ## 27 · Der Feuerstahl
 *Abt → Ritter → Schmied · III Begleiten · „Ein Funke allein macht noch kein Feuer.“*
@@ -495,7 +495,7 @@ Da ging sie zum Abt und verlangte die Steine aus dem alten Klosterbruch und dazu
 
 Den ganzen Sommer stand der Ritter bei der ersten Glocke auf, mischte Mörtel, setzte Steine und prüfte mit dem Lot. Es war wie damals im Kloster, als er ein Junge war. Abends saß er müde auf der halben Mauer. Der Abt setzte sich zu ihm. »Bau Schicht für Schicht«, sagte er. »Eine Ordnung folgt auf die andere, Tag für Tag, und für Eigenes bleibt wenig Raum. Doch was so entsteht, trägt und schützt dich, und du bist heimgekehrt zu dem, woraus du kommst.«
 
-Einmal wollte der Ritter an einem Tag zwei Lagen setzen. Am Morgen danach war die Ecke abgerutscht. Die Bäuerin stand davor und lachte: »Wer zu viel auf einmal will, baut schief.«
+Einmal wollte der Ritter an einem Tag zwei Lagen setzen. Am Morgen danach war die Ecke abgerutscht. Die Bäuerin stand davor und sagte mit einem Lächeln: »Wer zu viel auf einmal will, baut schief.«
 
 ## 46 · Die Läuterung
 *Ritter → Schmied → Abt · X Umkehren · „Gutes ist noch besser ohne Schlechtes.“*
@@ -561,7 +561,7 @@ Im Herbst kam der Ritter, dem der Wind durch den Mantel fuhr. Er wollte die Woll
 
 Im Mai schor die Bäuerin das Schaf zum ersten Mal, vorsichtig, Strich um Strich. Die Heilerin saß dabei und sah zu, wie es danach, mager und nackt, zurück auf die Weide sprang. »Begleite, was du großziehst, durch das ganze Jahr«, sagte sie. »Erst hilfst du ihm auf die Beine, dann nimmst du ihm etwas ab, und es wächst trotzdem weiter. Wer gut begleitet, nimmt nur, was nachwachsen kann.«
 
-Der Ritter bekam seine Wolle und trug den Umhang den ganzen nächsten Winter. Als er ihn der Bäuerin zeigte, sagte sie lachend: »Wer zu früh nimmt, lässt die Seinen frieren.«
+Der Ritter bekam seine Wolle und trug den Umhang den ganzen nächsten Winter. Als er ihn der Bäuerin zeigte, sagte sie fröhlich: »Wer zu früh nimmt, lässt die Seinen frieren.«
 
 ## 52 · Die Probe
 *Heilerin → Ritter → Abt · IV Ergründen · „Es ist nicht alles Gold, was glänzt.“*

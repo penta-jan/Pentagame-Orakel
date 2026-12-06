@@ -199,7 +199,8 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
             out.append('\\geschichtengruppe{%s}' % gross(F[a]['nom']))
             gruppe = a
         d, e = [x for x in EL if x not in (a, b, c)]
-        ergaenzung = '\\begegnungslink{%s}{%s} oder \\begegnungslink{%s}{%s}' % (
+        ergaenzung = 'Was tun %s und %s dieweil? Lies \\begegnungslink{%s}{%s} oder \\begegnungslink{%s}{%s}.' % (
+            F[d]['name'], F[e]['name'],
             buchstabe['%s-%s' % (d, e)], P['%s-%s' % (d, e)]['titel'], buchstabe['%s-%s' % (e, d)], P['%s-%s' % (e, d)]['titel'])
         wer = '%s, %s' % (gross(satz_handlung(F[a], F[b], schritt(a, b))), satz_handlung(F[b], F[c], schritt(b, c)))
         out.append('\\geschichte{%d}{%s}{%s}{%s %s}{%s}' % (nr, t['titel'], wer, t['wendung'], W[t['wendung']]['name'], t['urteil']))
@@ -214,20 +215,24 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
     out = []
     for a in EL:
         zeilen = []
+        vorher = [None, None]
         for nr in sorted(T):
             t = T[nr]
             if t['elemente'][0] == a:
-                zeilen.append('%s & %s & %s & \\geschichtenlink{%d}{%s}\\\\' % (
-                    *(F[x]['name'] for x in t['elemente']), nr, t['titel']))
+                n1, n2, n3 = (F[x]['name'] for x in t['elemente'])
+                z1 = '\\dito' if n1 == vorher[0] else n1
+                z2 = '\\dito' if (n1, n2) == tuple(vorher) else n2
+                vorher = [n1, n2]
+                zeilen.append('%s & %s & %s & \\geschichtenlink{%d}{%s}\\\\' % (z1, z2, n3, nr, t['titel']))
         out.append('\\verzeichnisgruppe{%s}' % F[a]['name'])
         out += zeilen
         out.append('\\verzeichnisende')
     out.append('\\begegnungsverzeichnis')
     for a in EL:
-        for s in SCHRITTE:
+        for i, s in enumerate(SCHRITTE):
             b = ziel(a, s)
             k = '%s-%s' % (a, b)
-            out.append('%s & %s & \\begegnungslink{%s}{%s}\\\\' % (F[a]['name'], F[b]['name'], buchstabe[k], P[k]['titel']))
+            out.append('%s & %s & \\begegnungslink{%s}{%s}\\\\' % ('\\dito' if i else F[a]['name'], F[b]['name'], buchstabe[k], P[k]['titel']))
     out.append('\\verzeichnisende')
     with open(os.path.join(ziel_dir, 'verzeichnis.tex'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(out) + '\n')

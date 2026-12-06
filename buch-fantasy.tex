@@ -12,7 +12,7 @@
 \renewcommand{\epigraphsize}{\small}
 \renewcommand{\textflush}{flushright}
 % Urteil als Motto rechts oben
-\newcommand{\motto}[1]{\epigraph{„#1“}{}}
+\newcommand{\motto}[1]{\epigraph{\itshape #1}{}}
 \usepackage{xcolor}
 \usepackage{array}
 \usepackage[hidelinks]{hyperref}
@@ -48,7 +48,7 @@
 % Am Fuß der Begegnung: wer an wem handelt (rein technisch)
 \newcommand{\begegnungsende}{\par\vfill{\centering\footnotesize\itshape\wer.\par}}
 \newcommand{\wer}{}
-\newcommand{\begegnungslink}[2]{\hyperlink{begegnung:#1}{#1\,·\,#2}}
+\newcommand{\begegnungslink}[2]{\hyperlink{begegnung:#1}{#1\enspace #2}}
 
 % \geschichtengruppe{Figur}: neue Gruppe von zwölf Geschichten
 \newcommand{\geschichtengruppe}[1]{%
@@ -67,13 +67,15 @@
 \newcommand{\wendung}{}
 \newcommand{\geschichtenlink}[2]{\hyperlink{geschichte:#1}{#1\enspace #2}}
 % Am Ende jeder Geschichte die ergänzenden Begegnungen (die zwei übrigen Figuren)
-% Darüber, rein technisch: wer an wem handelt, und die Wendung
-\newcommand{\ergaenzend}[1]{\par\vfill{\centering\footnotesize{\itshape\wer.}\enspace\mbox{Wendung \wendung}\par\smallskip Ergänzende Begegnungen: #1\par}}
+% Darüber, rein technisch: wer an wem handelt; dann der Hinweis auf die ergänzenden Begegnungen
+\newcommand{\ergaenzend}[1]{\par\vfill{\centering\footnotesize{\itshape\wer.}\par\smallskip #1\par}}
+% Unterführungszeichen im Verzeichnis
+\newcommand{\dito}{\hspace{1.4em}″}
 
 % Verzeichnis: wer mit wem
-\newcommand{\verzeichnisgruppe}[1]{\par\medskip\needspace{15\baselineskip}\noindent{\scshape #1}\par\smallskip\noindent\begin{tabular}{@{}lll>{\raggedright\arraybackslash}p{0.42\linewidth}@{}}}
+\newcommand{\verzeichnisgruppe}[1]{\par\medskip\needspace{15\baselineskip}\noindent{\scshape #1}\par\smallskip\noindent\begin{tabular}{@{}p{0.17\linewidth}p{0.17\linewidth}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.4\linewidth}@{}}}
 \newcommand{\verzeichnisende}{\end{tabular}\par}
-\newcommand{\begegnungsverzeichnis}{\par\bigskip\needspace{23\baselineskip}\noindent{\scshape Die Begegnungen}\par\smallskip\noindent\begin{tabular}{@{}ll>{\raggedright\arraybackslash}p{0.55\linewidth}@{}}}
+\newcommand{\begegnungsverzeichnis}{\par\bigskip\needspace{23\baselineskip}\noindent{\scshape Die Begegnungen}\par\smallskip\noindent\begin{tabular}{@{}p{0.17\linewidth}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.58\linewidth}@{}}}
 
 \begin{document}
 \frontmatter

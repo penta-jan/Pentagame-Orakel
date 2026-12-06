@@ -1,0 +1,11 @@
+% Pentagame-Orakel, Fantasy-Ausgabe: die fünf Figuren erzählen die 20 Paare und 60 Tripel.
+% Erst die Texte aus den YAML-Daten erzeugen:  python3 tools/fantasy.py   (oder make fantasy)
+% Mit XeLaTeX kompilieren:  xelatex main-fantasy.tex
+% Druckfassung zweiseitig: xelatex "\def\druck{1}\input{main-fantasy}"
+\ifdefined\druck
+  \documentclass[11pt,paper=a5,DIV=12,headings=small,twoside=true,open=any]{scrbook}
+\else
+  \documentclass[11pt,paper=a5,DIV=12,headings=small,twoside=false]{scrbook}
+\fi
+\newcommand{\sprache}{de}
+\input{buch-fantasy}

@@ -2,7 +2,8 @@
 """Fantasy-Ausgabe: erzeugt aus Figuren, Dingen und Handlungen (daten/fantasy/de)
 und den Sprüchen des Orakels (daten/de) die Begegnungen (Paare) als Entwurf.
 
-Aufruf: python3 tools/fantasy.py   → build/fantasy/de/begegnungen.md
+Aufruf: python3 tools/fantasy.py   → build/fantasy/de/begegnungen.md, kapitel.md (Entwurf zum Lesen)
+                                   und begegnungen.tex, kapitel.tex, verzeichnis.tex (für main-fantasy.tex)
 """
 import hashlib
 import os
@@ -145,6 +146,92 @@ def main():
     with open(os.path.join(ziel_dir, 'kapitel.md'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(out) + '\n')
     print('build/fantasy/de/kapitel.md: %d Kapitel' % len(K))
+    schreibe_tex(F, H, P, T, K, W, Z, ziel_dir)
+
+
+# ---------------------------------------------------------------- LaTeX
+
+VERB = {1: ('gibt', 'dat'), 4: ('nimmt', 'von'), 2: ('verlangt', 'von'), 3: ('widersetzt sich', 'dat')}
+
+
+def satz_handlung(A, B, s):
+    """'die Bäuerin gibt dem Zwerg', 'der Zwerg nimmt von der Bäuerin' …"""
+    verb, fall = VERB[s]
+    return '%s %s %s' % (A['nom'], verb, B['dat'] if fall == 'dat' else von(B))
+
+
+def tex(text):
+    for a, b in (('\\', r'\textbackslash{}'), ('&', r'\&'), ('%', r'\%'), ('$', r'\$'), ('#', r'\#'), ('_', r'\_')):
+        text = text.replace(a, b)
+    return '\n\n'.join(' '.join(z.split()) for z in text.split('\n\n'))
+
+
+def schritt(a, b):
+    return (EL.index(b) - EL.index(a)) % 5
+
+
+def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
+    buchstabe = {}
+    n = 0
+    for a in EL:
+        for s in SCHRITTE:
+            buchstabe['%s-%s' % (a, ziel(a, s))] = BUCHSTABEN[n]
+            n += 1
+    # Begegnungen
+    out = []
+    for a in EL:
+        out.append('\\figurengruppe{%s}' % gross(F[a]['nom']))
+        for s in SCHRITTE:
+            b = ziel(a, s)
+            k = '%s-%s' % (a, b)
+            p = P[k]
+            out.append('\\begegnung{%s}{%s}{%s}{%s}' % (buchstabe[k], p['titel'], gross(satz_handlung(F[a], F[b], s)), p['urteil']))
+            out.append(tex(fuelle(Z[k]['text'], p)) if k in Z else '')
+            out.append('\\par')
+    with open(os.path.join(ziel_dir, 'begegnungen.tex'), 'w', encoding='utf-8') as f:
+        f.write('\n'.join(out) + '\n')
+    # Geschichten
+    out = []
+    gruppe = None
+    for nr in sorted(T):
+        t = T[nr]; a, b, c = t['elemente']
+        if a != gruppe:
+            out.append('\\geschichtengruppe{%s}' % gross(F[a]['nom']))
+            gruppe = a
+        d, e = [x for x in EL if x not in (a, b, c)]
+        ergaenzung = '\\begegnungslink{%s}{%s} und \\begegnungslink{%s}{%s}' % (
+            buchstabe['%s-%s' % (d, e)], P['%s-%s' % (d, e)]['titel'], buchstabe['%s-%s' % (e, d)], P['%s-%s' % (e, d)]['titel'])
+        wer = '%s, %s' % (gross(satz_handlung(F[a], F[b], schritt(a, b))), satz_handlung(F[b], F[c], schritt(b, c)))
+        out.append('\\geschichte{%d}{%s}{%s}{%s %s}{%s}' % (nr, t['titel'], wer, t['wendung'], W[t['wendung']]['name'], t['urteil']))
+        if nr in K:
+            out.append(tex(fuelle(K[nr]['text'].strip(), t, P['%s-%s' % (a, b)], P['%s-%s' % (b, c)])))
+        else:
+            out.append('\\emph{(noch nicht geschrieben)}')
+        out.append('\\ergaenzend{%s}' % ergaenzung)
+    with open(os.path.join(ziel_dir, 'kapitel.tex'), 'w', encoding='utf-8') as f:
+        f.write('\n'.join(out) + '\n')
+    # Verzeichnis: wer mit wem → Nummer bzw. Buchstabe
+    out = []
+    for a in EL:
+        zeilen = []
+        for nr in sorted(T):
+            t = T[nr]
+            if t['elemente'][0] == a:
+                zeilen.append('%s & %s & %s & \\geschichtenlink{%d}{%s}\\\\' % (
+                    *(F[x]['name'] for x in t['elemente']), nr, t['titel']))
+        out.append('\\verzeichnisgruppe{%s}' % F[a]['name'])
+        out += zeilen
+        out.append('\\verzeichnisende')
+    out.append('\\begegnungsverzeichnis')
+    for a in EL:
+        for s in SCHRITTE:
+            b = ziel(a, s)
+            k = '%s-%s' % (a, b)
+            out.append('%s & %s & \\begegnungslink{%s}{%s}\\\\' % (F[a]['name'], F[b]['name'], buchstabe[k], P[k]['titel']))
+    out.append('\\verzeichnisende')
+    with open(os.path.join(ziel_dir, 'verzeichnis.tex'), 'w', encoding='utf-8') as f:
+        f.write('\n'.join(out) + '\n')
+    print('build/fantasy/de/*.tex: Begegnungen, Geschichten, Verzeichnis')
 
 
 if __name__ == '__main__':

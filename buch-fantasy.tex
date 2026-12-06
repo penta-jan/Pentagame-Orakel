@@ -1,0 +1,78 @@
+% Gerüst der Fantasy-Ausgabe. Aufruf über main-fantasy.tex. Texte: build/fantasy/<sprache>/ und kapitel/fantasy/<sprache>/
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Pagella}
+\usepackage[ngerman]{babel}
+\usepackage[headsepline]{scrlayer-scrpage}
+\usepackage{needspace}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{scrheadings}
+\manualmark
+\clearpairofpagestyles
+\lehead{\leftmark}\rohead{\rightbotmark}
+\lohead{\leftmark}
+\cfoot*{\pagemark}
+\setkomafont{pageheadfoot}{\small\scshape}
+\setkomafont{pagenumber}{\small}
+\setkomafont{disposition}{\normalfont\bfseries}
+\RedeclareSectionCommand[beforeskip=0pt,afterskip=1.5\baselineskip]{chapter}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{2em}
+\clubpenalty=10000 \widowpenalty=10000
+\setcounter{tocdepth}{\sectiontocdepth}
+
+% Zwischenüberschrift für die Figur, mit der eine Gruppe beginnt
+\newif\ifgruppenkopf
+\newcommand{\figurengruppe}[1]{%
+  \par\bigskip\needspace{16\baselineskip}%
+  {\centering\large\scshape #1\par}\nopagebreak\medskip\markright{#1}\gruppenkopftrue}
+
+% \begegnung{Buchstabe}{Titel}{Wer handelt an wem}{Urteil}
+\newcommand{\begegnung}[4]{%
+  \par\ifgruppenkopf\global\gruppenkopffalse\else\bigskip\needspace{10\baselineskip}\fi
+  \hypertarget{begegnung:#1}{}%
+  {\noindent\bfseries #1\enspace #2\par}\nopagebreak
+  {\noindent\small\itshape #3. \enspace\normalfont„#4“\par}\nopagebreak\smallskip\noindent\ignorespaces}
+\newcommand{\begegnungslink}[2]{\hyperlink{begegnung:#1}{#1\,·\,#2}}
+
+% \geschichtengruppe{Figur}: neue Gruppe von zwölf Geschichten
+\newcommand{\geschichtengruppe}[1]{%
+  \cleardoublepage\thispagestyle{empty}%
+  \addpart{#1 beginnt}}
+
+% \geschichte{Nr}{Titel}{Wer handelt an wem}{Wendung}{Urteil}
+\newcommand{\geschichte}[5]{%
+  \clearpage
+  \hypertarget{geschichte:#1}{}%
+  \addsec[#1\enspace #2]{#1\enspace·\enspace #2}%
+  \markright{#1\enspace #2}%
+  \vspace{-0.8\baselineskip}%
+  {\centering\small\itshape #3.\par\medskip
+   \normalfont\small „#5“\par}%
+  \bigskip\noindent\ignorespaces}
+\newcommand{\geschichtenlink}[2]{\hyperlink{geschichte:#1}{#1\enspace #2}}
+% Am Ende jeder Geschichte die ergänzenden Begegnungen (die zwei übrigen Figuren)
+\newcommand{\ergaenzend}[1]{\par\vfill{\centering\footnotesize Ergänzende Begegnungen: #1\par}}
+
+% Verzeichnis: wer mit wem
+\newcommand{\verzeichnisgruppe}[1]{\par\medskip\needspace{15\baselineskip}\noindent{\scshape #1}\par\smallskip\noindent\begin{tabular}{@{}lll>{\raggedright\arraybackslash}p{0.42\linewidth}@{}}}
+\newcommand{\verzeichnisende}{\end{tabular}\par}
+\newcommand{\begegnungsverzeichnis}{\par\bigskip\needspace{23\baselineskip}\noindent{\scshape Die Begegnungen}\par\smallskip\noindent\begin{tabular}{@{}ll>{\raggedright\arraybackslash}p{0.55\linewidth}@{}}}
+
+\begin{document}
+\frontmatter
+\input{kapitel/fantasy/\sprache/titel}
+\mainmatter
+\input{kapitel/fantasy/\sprache/prolog}
+\input{kapitel/fantasy/\sprache/lesen}
+\addchap{Die zwanzig Begegnungen}
+\markboth{Begegnungen}{}
+\input{build/fantasy/\sprache/begegnungen}
+\markboth{Geschichten}{}
+\input{build/fantasy/\sprache/kapitel}
+\addchap{Verzeichnis}
+\markboth{Verzeichnis}{}
+Wer zuerst handelt, steht links; dann die zweite und die dritte Figur.
+\input{build/fantasy/\sprache/verzeichnis}
+\end{document}

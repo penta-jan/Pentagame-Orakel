@@ -40,7 +40,7 @@ Feuer-Erde:
   text: |
     Nach einem Sommer voller Aufträge war die Esse des Schmieds kalt geworden. Er hatte Pflugscharen, Hufeisen und Nägel für das halbe Tal gemacht; jetzt saß er missmutig vor dem Aschenhaufen und wusste nichts mit sich anzufangen.
 
-    Schließlich füllte er drei Säcke mit Asche und schüttete sie dem Abt vor die Pforte, für den Klostergarten. Der Abt arbeitete sie im Herbst unter die Beete, Spaten um Spaten. Im Frühjahr säten die Brüder darauf Kohl und Bohnen, und alles wuchs dichter als sonst.
+    Schließlich füllte er drei Säcke mit Asche und schüttete sie dem Abt vor die Pforte, für den Klostergarten. Der Abt ließ sie im Herbst unter die Beete arbeiten, Spaten um Spaten. Im Frühjahr säten die Brüder darauf Kohl und Bohnen, und alles wuchs dichter als sonst.
 
     Der Schmied kam vorbei und sah es. »{L1}«, sagte der Abt zu ihm. »{L3} {L4}« Der Schmied sah auf die Beete, in denen andere säten, und brummte: »{S1}«
 Feuer-Holz:
@@ -78,7 +78,7 @@ Erde-Metall:
 Erde-Feuer:
   ding: Feuer
   text: |
-    Das Kloster brauchte neue Krüge für Wein und Öl, und der Abt hatte sie den ganzen Sommer über aus Lehm gedreht. Nun standen sie in Reihen im Schuppen, grau und weich. Brennen konnte er sie nicht; also bat er den Schmied um sein Feuer.
+    Das Kloster brauchte neue Krüge für Wein und Öl, und ein Bruder hatte sie den ganzen Sommer über aus Ton gedreht. Nun standen sie in Reihen im Schuppen, grau und weich. Brennen konnte im Kloster niemand; also bat der Abt den Schmied um sein Feuer.
 
     Der Schmied kam mit seinem Blasebalg und heizte den Ofen an, bis er hell glühte. Der Abt stand davor, einen Krug in den Händen, und zögerte, ihn hineinzustellen. »{L1}«, brummte der Schmied. »{L3}«
 
@@ -86,11 +86,11 @@ Erde-Feuer:
 Erde-Wasser:
   ding: Rat
   text: |
-    Im Frühjahr stieg der Fluss höher als je zuvor, und das Wasser leckte schon an der Mauer des Klostergartens. Der Abt lief zur Heilerin und verlangte, dass sie etwas dagegen tue; man erzähle doch, sie könne zaubern.
+    Im Frühjahr stieg der Fluss höher als je zuvor, und das Wasser leckte schon an den Wiesen des Klosters unten in der Aue. Der Abt lief zur Heilerin und verlangte, dass sie etwas dagegen tue; man erzähle doch, sie könne zaubern.
 
     Sie schüttelte lächelnd den Kopf. »{L1}«, sagte sie. »Das kannst du selbst. {L2} {L3} {L4} {L5}«
 
-    Der Abt ging zurück und griff zur Schaufel. Mit den Brüdern schichtete er Erde und Rasensoden, die ganze Nacht, bis ein Wall um den Garten lag. Am Morgen stand das Wasser davor, still und braun, und kam nicht weiter. Der Abt stützte sich auf die Schaufel und dachte: »{S2}«
+    Der Abt ging zurück und griff zur Schaufel. Mit den Brüdern schichtete er Erde und Rasensoden, die ganze Nacht, bis ein Wall um die Wiesen lag. Am Morgen stand das Wasser davor, still und braun, und kam nicht weiter. Der Abt stützte sich auf die Schaufel und dachte: »{S2}«
 Erde-Holz:
   ding: Nachtlager
   text: |
@@ -110,7 +110,7 @@ Metall-Wasser:
 Metall-Erde:
   ding: Laib Brot
   text: |
-    Nach vielen Jahren auf der Straße kehrte der Ritter in das Kloster zurück, in dem er aufgewachsen war. Er kam am Abend, staubig und wortkarg, und setzte sich im Speisesaal auf denselben Platz wie früher.
+    Nach vielen Jahren unterwegs kehrte der Ritter in das Kloster zurück, in dem er aufgewachsen war. Er kam am Abend, staubig und wortkarg, und setzte sich im Speisesaal auf denselben Platz wie früher.
 
     Der Abt brach das Brot und reichte ihm ein Stück. Der Ritter zögerte, dann nahm er es an. »{L1}«, sagte der Abt. »{L2} {L3} {L4}« Der Ritter aß schweigend.
 
@@ -162,4 +162,4 @@ Wasser-Erde:
 
     »{L1}«, raunte sie. »{L3} {L4}« Der Abt wusste nicht recht, ob sie ihn meinte oder den Bach.
 
-    Er ging zurück an seinen Damm und baute weiter, Stein um Stein, Jahr um Jahr. Allmählich grub sich der Bach an der Mauer entlang eine Rinne und lief schließlich dort, wo der Abt ihn haben wollte. Der Abt sah lange auf das Wasser und dachte: »{S2}«
+    Er ging zurück an seinen Damm und ließ weiterbauen, Stein um Stein, Jahr um Jahr. Allmählich grub sich der Bach an der Mauer entlang eine Rinne und lief schließlich dort, wo der Abt ihn haben wollte. Der Abt sah lange auf das Wasser und dachte: »{S2}«

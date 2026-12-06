@@ -7,9 +7,10 @@
 # Figuren: die Bäuerin (jung, eigener Hof), der Schmied (Schmiede am Dorfausgang, dem Berg zu; hitzköpfig, flirtet
 # mit der Bäuerin; er brummt und poltert gern), der Abt (Kloster, Garten, Speicher), der Ritter (fahrend,
 # ohne Land, Burg und Gefolge; im Kloster aufgewachsen), die Heilerin (weiß Dinge, die anderen wie Zauberei vorkommen).
+# Ort und Besitz: siehe welt.md im selben Ordner.
 1:
   text: |
-    Die Bäuerin träumte von einem Haus, in dem alle Platz hätten, die im Winter kein Dach fanden. Den ganzen Herbst stach sie Lehm am Bach und strich ihn in Formen, und als die Reihen der Ziegel trocken waren, karrte sie sie zum Schmied an den Dorfausgang und bat ihn, sie zu brennen.
+    Die Bäuerin träumte von einem Haus, in dem alle Platz hätten, die im Winter kein Dach fanden. Den ganzen Herbst ließ sie ihre Knechte Lehm am Bach stechen und in Formen streichen, und als die Reihen der Ziegel trocken waren, karrte sie sie zum Schmied an den Dorfausgang und bat ihn, sie zu brennen.
 
     Der Schmied betrachtete lange die krummen Ziegel. »{AL1}«, brummte er schließlich, schichtete sie in seinen Ofen und trat drei Tage lang den Blasebalg. Dann fuhr er sie selbst hinunter zum Abt, der wusste, wie man Mauern setzt.
 
@@ -18,52 +19,52 @@
     Die Bäuerin nickte langsam. Am Abend des Richtfests saß der Schmied mit einem Krug am Tisch, mitten unter den Fremden, und rief zu ihr hinüber: »{S1}«
 2:
   text: |
-    Im Frühjahr schenkte die Bäuerin dem Schmied die Rebstöcke am Südhang hinter seiner Schmiede, denn er wünschte sich nichts so sehr wie einen eigenen Wein. Den Sommer über war er jeden Tag bei ihnen, band sie hoch und redete mit ihnen. Doch dann kam eine Hitze, wie sie keiner erlebt hatte, und dagegen half kein Eifer.
+    Im Frühjahr schenkte die Bäuerin dem Schmied die Rebstöcke am Südhang hinter seiner Schmiede, denn er wünschte sich nichts so sehr wie einen eigenen Wein. Den Sommer über war er jeden Tag bei ihnen, schnitt und erzog sie, wie die Bäuerin es ihm gezeigt hatte. Doch dann kam eine Dürre, wie sie keiner erlebt hatte, und dagegen half kein Gießen.
 
-    Als die Zeit der Lese gekommen war, hingen die Trauben schwer, viele süß, manche verbrannt. Der Schmied verlangte das Pferd des Ritters, um die Körbe zur Kelter zu bringen. Der Ritter zögerte lange, denn das Pferd war fast alles, was er besaß, dann gab er ihm die Zügel.
+    Als die Zeit der Lese gekommen war, hingen an den Stöcken kleine Trauben. Manche Beeren waren eingeschrumpft, manche verdorrt, aber die übrigen waren süß wie Honig. Der Schmied verlangte das Pferd des Ritters, um die Körbe zur Kelter zu bringen. Der Ritter zögerte lange, denn das Pferd war fast alles, was er besaß, dann gab er ihm die Zügel.
 
-    Die Bäuerin ging die Reihen ab und sah die verbrannten Beeren an den Stöcken, die einmal ihre gewesen waren. Sie weinte. Der Ritter blieb eine Weile neben ihr stehen, bevor er sprach. »{L1}«, sagte er leise. »{L3} {L4}«
+    Die Bäuerin ging mit dem Schmied die Reihen ab, und beide sahen, wie wenig es war. Der Schmied ließ die Schultern hängen. Der Ritter blieb eine Weile bei ihnen stehen, bevor er sprach. »{L1}«, sagte er. »{L2} {L3} {L4}«
 
-    An der Kelter las der Schmied Traube um Traube aus, sorgfältiger, als man es ihm zugetraut hätte, und brummte dazu: »{S1}«
+    An der Kelter las der Schmied Beere um Beere aus, nur die besten, sorgfältiger, als man es ihm zugetraut hätte. Es wurde nur ein kleines Fass, aber ein Wein, von dem man im Dorf noch Jahre später sprach. Als die Bäuerin ihn zum ersten Mal kostete, dachte sie: »{S1}«
 3:
   text: |
-    An einem Morgen im Frühjahr fand die Bäuerin am Waldrand einen Jungen, der niemandem gehörte. Sie gab ihm zu essen und brachte ihn am Abend zum Schmied, der seit Langem einen Lehrling suchte. Der Schmied polterte, er brauche niemanden; dann zeigte er dem Jungen, wie man den Blasebalg tritt.
+    An einem Morgen im Frühsommer fand die Bäuerin unter der alten Eiche einen jungen Falken, der aus dem Nest gefallen war, noch flaumig und zu schwach zum Fliegen. Sie wickelte ihn in ihr Tuch und brachte ihn zum Schmied, denn in seiner Schmiede war es Tag und Nacht warm. Der Schmied polterte, er habe für so etwas keine Zeit; dann fütterte er den Vogel mit Fleischstückchen von der Spitze seiner Zange.
 
-    Bald darauf kam die Heilerin. Der Junge habe eine Hand für Kräuter und Wasser, raunte sie, sie wolle ihn lehren. Der Schmied verweigerte ihn ihr und warf sie aus der Schmiede. Am selben Abend ging ein Gewitter nieder, wie man es lange nicht gesehen hatte, und im Dorf hieß es, die Heilerin habe es geschickt. Der Schmied hielt den Jungen die ganze Nacht unter dem Dach der Schmiede, bis der Regen vorüber war.
+    Bald darauf kam die Heilerin. Ein Falke gehöre nicht in eine Schmiede, sagte sie; sie wolle ihn zu sich nehmen und ihn lehren, was ein Falke wissen muss. Der Schmied verweigerte ihn ihr und schob sie zur Tür hinaus. Am selben Abend ging ein Gewitter nieder, wie man es lange nicht gesehen hatte, und im Dorf hieß es, die Heilerin habe es geschickt. Der Schmied hielt den Falken die ganze Nacht unter seinem Kittel, bis der Regen vorüber war.
 
-    Jahre gingen hin. Der Junge wurde groß und kräftig, aber er ging nie weiter als bis zum Bach. Eines Tages stand die Heilerin wieder in der Tür. Sie betrachtete die beiden lange, den Schmied und den Jungen, der ihn schon um einen Kopf überragte. »{L1}«, sagte sie zum Schmied. »{L2} {L3}«
+    Der Sommer ging hin. Der Falke wurde groß, und sein Gefieder glänzte, aber er flog nie weiter als bis aufs Dach der Schmiede und kam immer gleich zurück auf den Amboss. Eines Tages stand die Heilerin wieder in der Tür. Sie betrachtete die beiden lange. »{L1}«, sagte sie zum Schmied. »{L2} {L3}«
 
-    Dann ging sie. Die Bäuerin, die alles gehört hatte, sah den großen Jungen neben dem Schmied am Amboss stehen, den er längst überragte, und dachte lächelnd: »{S1}«
+    Die Bäuerin, die dabeistand, dachte: »{S1}« Am nächsten Morgen trug der Schmied den Falken auf den Hügel und warf ihn in den Wind. Der Vogel zog einen Kreis über ihm, dann noch einen, und flog davon. Im Herbst saß er manchmal eine Weile auf dem Dach der Schmiede.
 4:
   text: |
-    Das Fass, in dem die Bäuerin ihren Most aufbewahren wollte, war über den Sommer ausgetrocknet und rann aus allen Fugen. Sie trug es zur Heilerin und bat um Hilfe. Die Heilerin goss Wasser aus ihrem Kelch hinein, doch es lief nur durch. Sie wiegte nachdenklich den Kopf und sagte, sie brauche Eisen.
+    Die Bäuerin wollte ihren Most in einem alten Fass aufbewahren, doch es war über den Sommer ausgetrocknet, und als sie es füllte, rann es aus allen Fugen. Sie trug es zur Heilerin und bat um Hilfe. Die Heilerin goss Wasser hinein, doch es lief nur durch. Sie wiegte nachdenklich den Kopf und sagte, das Fass brauche Eisen.
 
-    In der Nacht entwendete die Heilerin zwei Reifen vom Karren des Ritters, auf dem er Zelt und Rüstung von Ort zu Ort zog, und zog sie um das Fass. Das Holz quoll langsam gegen das Eisen, und am dritten Morgen war das Fass dicht.
+    Sie ging zum Ritter. Er hatte zwei alte Fassreifen im Gepäck, Lohn für einen Winter Wache in einem Weinkeller in der Stadt, und wollte sie dem Schmied verkaufen. Die Heilerin erbat sie sich, und nach langem Hin und Her gab er sie ihr. Sie zog sie um das Fass, und die Bäuerin goss es voll Wasser. Das Holz quoll langsam gegen das Eisen, und am dritten Morgen war das Fass dicht.
 
-    Der Ritter suchte seine Reifen und fand sie schließlich, eng um das Fass der Bäuerin gezogen. Er war zornig, doch als er sah, wie fest das Fass hielt, wurde er still. Er klopfte mit dem Knöchel gegen das Holz und dachte eine Weile nach. »{L1}«, sagte er dann zur Bäuerin. »{L3}«
+    Der Ritter kam, um nach seinen Reifen zu sehen, und fand sie eng um das Fass gezogen. Er klopfte mit dem Knöchel gegen das Holz und dachte eine Weile nach. »{L1}«, sagte er dann zur Bäuerin. »{L3}«
 
-    Die Heilerin stand im Schatten der Scheune und grinste: »{S1}«
+    Die Heilerin nickte und erklärte der Bäuerin noch, warum man ein Fass nicht zu stramm binden darf: »{S}«
 5:
   text: |
-    Die Bäuerin wollte zum Winterfest das ganze Dorf wärmen und schlug im Wald frisches Holz. Doch als sie das erste Feuer entzündete, qualmte es nur, und die Leute husteten. Am nächsten Morgen lief sie zur Heilerin und bat um ein Mittel, das grünes Holz brennen ließe.
+    Die Bäuerin wollte zum Winterfest das ganze Dorf wärmen und ließ im Wald frisches Holz schlagen. Doch als sie das erste Feuer entzündete, qualmte es nur, und die Leute husteten. Am nächsten Morgen lief sie zur Heilerin und bat um ein Mittel, das grünes Holz brennen ließe.
 
     Die Heilerin schüttelte den Kopf, langsam, als habe sie diese Bitte schon oft gehört. »{L1}«, sagte sie. »{L2} {L4}«
 
-    Der Schmied, der von dem Fest gehört hatte, war schon mit seinem Blasebalg gekommen, um das Holz an seiner Esse zu dörren. Die Heilerin hob die Hand und verlangte, dass er sein Feuer bei sich behalte. Er brummte verächtlich, doch er gehorchte. »{S2}«, knurrte er.
+    Der Schmied, der von dem Fest gehört hatte, war schon mit seinem Blasebalg gekommen, um das Holz an seiner Esse zu dörren. Die Heilerin hob die Hand und verlangte, dass er sein Feuer bei sich behalte. Er brummte verächtlich, doch er gehorchte. »{S2}«, erklärte sie ihm.
 
-    Die Bäuerin stapelte das Holz sorgfältig unter das Vordach. Ein Jahr ging hin. Im nächsten Winter brannte es hell, und das Fest wurde das wärmste seit Langem.
+    Die Bäuerin stapelte das Holz sorgfältig unter das Vordach. Ein Jahr ging hin. Im nächsten Winter brannte es hell, und das Fest wurde das längste seit Langem.
 6:
   text: |
-    Der Bach fraß jedes Jahr ein Stück mehr von der Wiese, auf der die Bäuerin aufgewachsen war. Im Spätwinter ging sie zur Heilerin und bat um Weidenruten von ihrem Teich. Die Heilerin schnitt ihr ein Bündel und band es mit einem Halm zusammen.
+    Der Bach fraß jedes Jahr ein Stück mehr von der Wiese, auf der die Bäuerin aufgewachsen war. Im Spätwinter ging sie zur Heilerin und bat um Weidenruten von ihrem Teich. Die Heilerin schnitt ihr ein Bündel und band es mit einer Schnur zusammen.
 
-    Am selben Tag kam der Abt. Er wollte den Bach in ein gerades Bett aus Steinen zwingen, damit er niemandem mehr schade. Die Heilerin hörte ihn an, ohne eine Miene zu verziehen, und log ihm dann vor, der Bach gehöre dem Grafen und dürfe nicht angerührt werden. Er zog murrend ab.
+    Am selben Tag kam der Abt. Er wollte den Bach in ein gerades Bett aus Steinen zwingen, damit er niemandem mehr schade. Die Heilerin hörte ihn an, ohne eine Miene zu verziehen, und erklärte ihm dann, der Bach gehöre dem Grafen und dürfe nicht angerührt werden. Er zog murrend ab.
 
     Die Bäuerin steckte die Ruten eine nach der anderen ins Ufer, umsichtig, mit einer Handbreit Abstand. Die Heilerin sah ihr lange zu. »{L1}«, flüsterte sie ihr zu. »{L3}«
 
-    Jahre gingen ins Land. Die Weiden wurden hoch, und ihre Wurzeln hielten das Ufer. Der Abt kam einmal vorbei, betrachtete den Bach, der noch immer seine Bögen schlug, und brummte: »{S1}«
+    Jahre gingen ins Land. Die Weiden wurden hoch, und ihre Wurzeln hielten das Ufer. Der Abt kam einmal vorbei und betrachtete den Bach, der noch immer seine Bögen schlug, nun aber zwischen festen Ufern. Da sah er ein: {S1}
 7:
   text: |
-    Die Bäuerin brauchte einen Stein für die neue Brücke und verlangte vom Abt, dass er ihr einen aus dem Steinbruch des Klosters breche. Den Hammer hatte sie schon mitgebracht.
+    Die Bäuerin brauchte einen Eckstein für die neue Brücke und verlangte vom Abt, dass er ihr einen aus dem Steinbruch des Klosters breche. Den Hammer hatte sie schon mitgebracht.
 
     Der Abt nahm ihn ihr freundlich ab und legte ihn zur Seite. Er ging lange am Fels entlang, klopfte hier und da, bevor er stehen blieb. »{L1}«, sagte er. »{L2}« Dann trieb er Holzkeile in einen Spalt, goss Wasser darüber und wartete.
 
@@ -72,40 +73,40 @@
     Die Bäuerin war empört. Der Ritter strich lange über den Stein, ohne etwas zu sagen. Dann sah er auf den Hammer, der noch im Gras lag, und sagte ruhig zur Bäuerin: »{S1}« Für die Brücke blieb genug.
 8:
   text: |
-    Hinter der Klostermauer lag ein Feld seit Jahren brach, voller Dornen und alter Wurzelstöcke. Die Bäuerin verlangte, dass der Abt es ihr überlasse, und weil er nicht Nein sagen konnte, hackten sie im Frühjahr gemeinsam das Gestrüpp, bis ihnen die Hände schmerzten.
+    Hinter der Klostermauer lag ein Feld seit Jahren brach, voller Dornen und alter Wurzelstöcke. Die Bäuerin verlangte, dass der Abt es ihr überlasse, und weil er nicht Nein sagen konnte, hackten ihre Knechte und die Brüder im Frühjahr gemeinsam das Gestrüpp, bis ihnen die Hände schmerzten.
 
-    Doch die Stöcke saßen fest, und der Boden blieb kalt. Da ging der Abt zum Schmied und lieh sich seine Glut, einen eisernen Topf voll, den er vorsichtig über das Feld trug. Sie brannten das Gestrüpp und die Wurzelstöcke nieder, Haufen um Haufen, drei Tage lang, und pflügten danach die Asche unter.
+    Doch die Stöcke saßen fest, und der Boden blieb kalt. Da ging der Abt zum Schmied und lieh sich seine Glut, einen eisernen Topf voll, den er vorsichtig über das Feld trug. Sie brannten das Gestrüpp und die Wurzelstöcke nieder, Haufen um Haufen, drei Tage lang, rissen die angekohlten Stöcke mit den Ochsen heraus und pflügten danach die Asche unter.
 
     Die Bäuerin kniete sich hin und nahm eine Handvoll Erde auf. Sie war warm. Sie hielt sie eine Weile in der Hand, bevor sie sprach. »{L1}«, sagte sie. »{L2} {L3}« Danach streute sie die Saat aus.
 
-    Als der Schmied kam, um seinen Topf zu holen, lag in einer der Furchen ein rostiger Helm, den der Pflug aus der Tiefe geholt hatte. Er betrachtete ihn misstrauisch und brummte: »{S1}«
+    Als der Schmied kam, um seinen Topf zu holen, lag in einer der Furchen eine rostige Spange, die der Pflug aus der Tiefe geholt hatte. Er betrachtete sie misstrauisch und brummte: »{S1}«
 9:
   text: |
-    Die Bäuerin wollte einen Teich, in dem Fische für den Winter schwimmen sollten, und verlangte vom Abt, dass er ihr den Damm baue. Er sagte zu, doch nur, wenn sie jeden Abend mitarbeite.
+    Die Bäuerin wollte einen Fischteich und verlangte vom Abt, dass er ihr den Damm baue. Er sagte zu, doch nur, wenn sie jeden Abend mitarbeite.
 
-    Den ganzen Sommer über schichteten sie Äste und Lehm, Nacht für Nacht. Die Heilerin, der der Bach gehörte, öffnete zweimal das Wehr an ihrem Teich, und das Wasser riss die halbe Arbeit fort. Beim zweiten Mal trat der Abt vor ihre Tür und verlangte, dass sie den Bach fließen lasse wie immer. Sie sah ihn lange an und gab schließlich nach.
+    Den ganzen Sommer über schichteten sie Äste und Lehm, Nacht für Nacht. Die Heilerin, deren Teich oberhalb in den Bach abfloss, öffnete zweimal ihr Wehr, und das Wasser riss die halbe Arbeit fort. Beim zweiten Mal trat der Abt vor ihre Tür und verlangte, dass sie ihr Wehr geschlossen halte. Sie sah ihn lange an und gab schließlich nach.
 
     Auf dem Rückweg war die Bäuerin müde und mutlos. Der Abt ging eine Weile schweigend neben ihr her. »{L1}«, sagte er dann. »{L2} {L3} {L4} {L5}«
 
     Als der Herbst kam, stand der Teich, und die ersten Fische schwammen darin. Die Bäuerin maulte trotzdem noch einmal über die vielen Abende. Die Heilerin hörte es vom anderen Ufer und raunte: »{S2}«
 10:
   text: |
-    Die Bäuerin wollte mit dem Fischerboot hinaus aufs Meer. Der Ritter riet ihr ab, denn im Herbst drehten die Winde schnell, und als sie nicht hörte, wollte er es ihr verbieten. Sie verweigerte ihm den Gehorsam und band das Boot los.
+    Die Bäuerin wollte mit ihrem Boot hinaus auf den See. Der Ritter riet ihr ab, denn im Herbst drehten die Winde schnell. Sie schlug seinen Rat in den Wind und machte das Boot los.
 
-    Da ritt er zur Heilerin an die Küste und gab ihr einen alten Anker, den er am Strand gefunden hatte, damit sie ihn für das Boot herrichte. Die Heilerin wog ihn in den Händen, knüpfte eine lange Leine daran, mit einem biegsamen Stück Weidenholz dazwischen, und warf ihn der Bäuerin ins Boot, das gerade ablegte. »Er hält, ohne zu halten«, raunte sie.
+    Da ritt er zur Heilerin und gab ihr das lange Seil, das er für sein Packpferd mitführte. Einen Anker hatte niemand im Dorf. Die Heilerin nahm eine alte Reuse, füllte sie mit Steinen und band das Seil daran, mit einem biegsamen Stück Weidenholz dazwischen. Dann lief sie zum Ufer, wo die Bäuerin gerade ablegte, und warf ihr den Korb ins Boot. »Er hält, ohne zu halten«, raunte sie.
 
-    In der Nacht drehte der Wind. Das Boot drehte sich mit ihm, die Leine spannte sich und gab nach, und der Anker hielt.
+    In der Nacht drehte der Wind. Das Boot drehte sich mit ihm, das Seil spannte sich und gab nach, und der Korb mit den Steinen hielt.
 
     Am Morgen stand der Ritter am Ufer, wo er die ganze Nacht gewartet hatte. Die Bäuerin legte an und stieg aus. Sie sah ihn an, ohne Trotz. »{L1}«, sagte sie. »{L3}« Der Ritter schwieg eine Weile, dann sagte er: »{S1}«
 11:
   text: |
-    Der Ritter spannte eine Kette quer über den Weg, auf dem die Bäuerin jeden Morgen in den Wald ging, denn er hielt den Wald für gefährlich. Sie lehnte sich nicht mit Gewalt dagegen auf. Sie ging einfach daneben her, und nach einigen Wochen fand sie dort einen neuen Pfad, den ihre eigenen Füße ausgetreten hatten.
+    Der Ritter legte einen Schlagbaum quer über den Weg, auf dem die Bäuerin jeden Morgen in den Wald ging, denn er hielt den Wald für gefährlich. Sie lehnte sich nicht mit Gewalt dagegen auf. Sie ging einfach daneben her, und nach einigen Wochen fand sie dort einen neuen Pfad, den ihre eigenen Füße ausgetreten hatten.
 
-    Der Ritter hängte die Kette höher, dann weiter, und jedes Mal fand sich bald ein neuer Pfad. Ein Jahr ging so hin. Schließlich suchte er ratlos den Abt auf und fragte, was er tun solle. Der Abt dachte lange nach und riet ihm, die Kette abzunehmen. Der Ritter nahm den Rat an, wenn auch widerwillig.
+    Der Ritter setzte den Schlagbaum weiter hinaus, dann noch weiter, und jedes Mal fand sich bald ein neuer Pfad. Ein Jahr ging so hin. Schließlich suchte er ratlos den Abt auf und fragte, was er tun solle. Der Abt dachte lange nach und riet ihm, den Schlagbaum abzunehmen. Der Ritter nahm den Rat an, wenn auch widerwillig.
 
     Im Winter brachte die Bäuerin dem Abt Holz. Er stapelte es bedächtig neben die Pforte und sah sie an. »{L1}«, sagte er. »{L2} {L3} {L4}«
 
-    Die Bäuerin lachte. Der Ritter ritt im Frühjahr den Weg entlang und sah die Kette, rostig, halb überwachsen, im Gras liegen. Er hielt an, betrachtete sie lange und brummte: »{S2}«
+    Die Bäuerin lachte. Der Ritter ritt im Frühjahr den Weg entlang und sah den Schlagbaum, morsch und halb überwachsen, im Gras liegen. Er hielt an, betrachtete sie lange und brummte: »{S2}«
 12:
   text: |
     Im heißesten Sommer seit Menschengedenken zogen Plünderer durchs Land. Der Ritter verlangte von der Bäuerin den Schlüssel zu ihrem Keller, um ihn für sie zu verwahren. Sie verriegelte die eisenbeschlagene Tür und gab ihm den Schlüssel nicht. Er drängte, er bat, und schließlich ging er.
@@ -123,55 +124,55 @@
 
     Als die Zeit gekommen war, stand das Korn gelb und schwer. Die Mönche mähten es Tag um Tag, banden die Garben, und der Abt gab einen großen Teil davon dem Ritter, der es in die Bergdörfer brachte, wo der Hagel alles zerschlagen hatte.
 
-    Der Ritter lud die letzte Garbe auf und betrachtete das Stoppelfeld. Dann sagte er zum Schmied, der schon über das Ende des Sommers klagte: »{S1}«
+    Der Ritter lud die letzte Garbe auf und betrachtete das Stoppelfeld, auf dem die Mönche seit Sonnenaufgang gearbeitet hatten. Dann sah er hinüber zum Wirtshaus, vor dem ein paar Burschen in der Sonne saßen, und brummte: »{S1}«
 14:
   text: |
-    Den ganzen Sommer feierte der Schmied, als würde es nie Winter. Was er machte, verschenkte er, und dem Abt brachte er Woche um Woche Holzkohle aus seinem Meiler, mehr, als das Kloster brauchte.
+    Im Frühjahr hatte der Schmied mehr gearbeitet als je zuvor, und den Sommer über lebte er davon, als würde es nie Winter. Er feierte, lud das halbe Dorf ein und verschenkte, was er hatte: den Nachbarn seine Kohle, den Burschen sein Bier und dem Kloster Nägel und Beschläge, mehr, als es brauchte.
 
-    Der Abt aber dachte an den Winter. Als über den Bergen dunkle Wolken aufzogen, das Heu noch auf den Wiesen lag, ging er zur Heilerin und verlangte zu wissen, wann der Regen komme. Die Heilerin sah lange zum Himmel und auf die Schwalben und sagte: in drei Tagen, nicht früher. Also mähten sie und fuhren ein, Tag und Nacht.
+    Der Abt aber dachte an den Winter. Als über den Bergen dunkle Wolken aufzogen und das Heu noch auf den Wiesen lag, ging er zur Heilerin und verlangte zu wissen, wann der Regen komme. Die Heilerin sah lange zum Himmel und auf die Schwalben und sagte: in drei Tagen, nicht früher. Also mähten sie und fuhren ein, Tag und Nacht.
 
-    Am dritten Abend war die Scheune voll bis unters Dach, und daneben lag die Kohle des Schmieds, ein ganzer Berg. Der Schmied lachte darüber; er habe ja noch genug. Der Abt setzte sich zu ihm und schwieg eine Weile. »{L1}«, sagte er dann nachdenklich. »{L2} {L3}«
+    Am dritten Abend war die Scheune voll bis unters Dach. Der Schmied, der den Sommer über nichts beiseitegelegt hatte, lachte: Bis zum Winter sei es noch weit. Der Abt setzte sich zu ihm und schwieg eine Weile. »{L1}«, sagte er dann nachdenklich. »{L2} {L3}«
 
-    Im Winter kam der Schmied frierend ans Kloster, und der Abt gab ihm von seiner eigenen Kohle zurück. Doch er ging auch jede Woche in die Scheune und zählte die Ballen, als längst klar war, dass sie reichten. Die Heilerin sah es und raunte: »{S1}«
+    Im Winter kam der Schmied frierend ans Kloster, ohne Kohle für seine Esse und ohne Mehl, und der Abt gab ihm aus seinen Vorräten. Er selbst aber ging jede Woche in die Scheune und zählte die Ballen, auch als längst klar war, dass sie reichten. Die Heilerin sah es und raunte: »{S1}«
 15:
   text: |
-    Der Abt schichtete im Wald einen Meiler aus Buchenholz und bat den Schmied, ihn zu entzünden. Der Schmied gab ihm sein Feuer, mit so viel Glut und Eifer, als wolle er den halben Wald anzünden. Sofort deckte der Abt den Holzstoß mit Erde und Grassoden ab, bis nur noch ein dünner Rauch aufstieg.
+    Der Abt ließ im Wald einen Meiler aus Buchenholz schichten und bat den Schmied, ihn zu entzünden. Der Schmied feuerte ihn an, so eifrig, als wolle er den halben Wald anzünden. Sofort deckte der Abt den Holzstoß mit Erde und Grassoden ab, bis nur noch ein dünner Rauch aufstieg.
 
     Der Schmied betrachtete enttäuscht den qualmenden Hügel. Der Abt klopfte die letzte Sode fest. »{L1}«, sagte er nach einer Weile, und als der Schmied aufbrauste: »{L2} {L3}«
 
     Tag und Nacht wachte der Abt beim Meiler. Am dritten Tag kam die Bäuerin mit einer schweren Kiepe Reisig vorbei und bat ihn, ihr tragen zu helfen, nur bis zum Waldrand. Er verweigerte es ihr freundlich, aber bestimmt, denn der Meiler durfte keine Stunde unbewacht bleiben, und teilte stattdessen sein Brot mit ihr.
 
-    Nach zwölf Tagen öffnete er den Meiler. Darin lag die Kohle, dicht und schwarz und schwer, genug für die Esse des Schmieds bis zum Frühjahr. Er gab auch der Bäuerin ein Stück davon für ihren Herd und sagte: »{S2}«
+    Nach zwölf Tagen öffnete er den Meiler. Darin lag die Kohle, dicht und schwarz und schwer, genug für die Esse des Schmieds bis zum Frühjahr. Er gab auch der Bäuerin einen Teil davon für ihren Herd und sagte: »{S2}«
 16:
   text: |
-    In einem harten Winter fror selbst der Schmied in seiner Schmiede. Er nahm sich von der Bäuerin ein Scheit nach dem anderen von ihrem Holzstapel, um sein Feuer zu nähren, und sie ließ ihn gewähren.
+    In einem harten Winter fror selbst der Schmied in seiner Stube. Er nahm sich von der Bäuerin ein Scheit nach dem anderen von ihrem Holzstapel, um seinen Ofen zu heizen, und sie ließ ihn gewähren.
 
     Eines Abends betrachtete die Bäuerin ein gespaltenes Scheit und sah die Ringe: breite, schmale, wieder breite. Sie trug es zur Heilerin und bat sie, darin zu lesen. Die Heilerin fuhr mit dem Finger die Ringe entlang, langsam, als lese sie eine Schrift. »Ein nasses Jahr«, murmelte sie, »ein trockenes, ein Jahr mit Feuer.«
 
     Als der Schmied das nächste Mal an den Stapel kam, war die Heilerin mit dabei. Er war alt geworden in seiner Schmiede, und an diesem Abend erzählte er von all den Wintern, die er gesehen hatte, und wurde darüber traurig. Die Heilerin hörte lange zu. »{L1}«, sagte sie dann. »{L2} {L3}«
 
-    Der Schmied legte das Scheit vorsichtig in die Esse. Die Bäuerin sah den Ringen nach, die im Feuer verschwanden, und dachte: »{S2}«
+    Der Schmied legte das Scheit vorsichtig in den Ofen. Die Bäuerin sah den Ringen nach, die im Feuer verschwanden, und dachte: »{S2}«
 17:
   text: |
-    Den ganzen Winter nahm der Schmied von der Bäuerin das Holz, das sie ihm brachte, und machte ihr dafür, was auf dem Hof fehlte. Hinter seiner Schmiede wuchs ein Berg aus Asche, grau und fein.
+    Den ganzen Winter nahm der Schmied von der Bäuerin das Holz für seinen Ofen, und machte ihr dafür, was auf dem Hof fehlte. Hinter seinem Haus wuchs ein Berg aus Asche, grau und fein.
 
-    Im Frühjahr schaufelte die Bäuerin die Asche in Säcke und ging damit zum Abt. Sie verlangte ein Beet im Klostergarten, denn ihr eigener Boden war hart und karg. Der Abt zögerte; er gab den Garten nicht gern her. Dann wies er ihr eine schattige Ecke an der Klostermauer zu.
+    Im Frühjahr schaufelte die Bäuerin die Asche in Säcke und ging damit zum Abt. Sie bat um ein Beet im Klostergarten, denn ihr eigener Boden war hart und karg. Der Abt zögerte; er gab den Garten nicht gern her. Dann wies er ihr eine schattige Ecke an der Klostermauer zu.
 
-    Der Schmied war ihr mit einer Schaufel nachgekommen und wollte die ganze Asche sofort auf das gefrorene Beet werfen. Sie hielt ihn zurück. »{L1} {L3}«, sagte sie ernst. Der Schmied setzte sich murrend auf die Mauer. Zwei Wochen später, als der Boden aufgetaut und gelockert war, holte sie ihn. »{L4}«, sagte sie, und er streute die Asche behutsam über das Beet.
+    Der Schmied war ihr mit einer Schaufel nachgekommen und wollte die ganze Asche sofort auf das gefrorene Beet werfen. Die Bäuerin hielt ihn zurück. »{L1} {L3}«, sagte sie ernst. Der Schmied setzte sich murrend auf die Mauer. Zwei Wochen später, als der Boden aufgetaut und gelockert war, holte die Bäuerin ihn. »{L4}«, sagte sie, und er arbeitete die Asche in das Beet ein.
 
-    Bald brachen die ersten Keime durch die Kruste. Der Abt sah es und brummte, mehr zu sich selbst: »{S2}«
+    Bald brachen die ersten Keime durch die Kruste. Der Abt sah es und sagte etwas altklug: »{S2}«
 18:
   text: |
-    Der Schmied wollte seine Schmiede vom Dorfausgang in die Mitte des Dorfes holen, näher zu den Leuten. Doch der Boden war weich, und jeder Amboss sank unter seinen Schlägen ein. Da nahm er sich den alten Eichenstumpf aus dem Garten der Bäuerin, an dem sie seit Jahren ihr Holz hackte. Sie seufzte, aber sie ließ es zu.
+    In der Erntezeit gingen jeden Tag Sicheln und Sensen zu Bruch, und der Weg zur Schmiede am Dorfausgang war weit. Also schlug der Schmied seine Esse für ein paar Wochen auf dem Hof der Bäuerin auf, mitten zwischen den Feldern. Als Ambossstock nahm er sich den alten Eichenstumpf, an dem sie seit Jahren ihr Holz hackte. Sie seufzte, aber sie ließ es zu.
 
-    Der Stumpf hielt. Funken fielen darauf und versengten ihn, doch er trug den Amboss und fing jeden Schlag ab. Bald kam der Ritter: Die Funken würden die Strohdächer anzünden, und die Schmiede müsse fort. Die Bäuerin stellte sich vor den Stumpf und lehnte sich gegen ihn auf. Sie wich nicht, so lange er auch redete.
+    Der Stumpf hielt. Funken fielen darauf und versengten ihn, doch er trug den Amboss und fing jeden Schlag ab. Bald kam der Ritter: Die Funken flögen bis zu den Scheunen, in denen schon das Korn lag, und die Esse müsse fort. Die Bäuerin stellte sich vor den Stumpf und lehnte sich gegen ihn auf. Solange die Ernte draußen sei, brauche sie den Schmied hier. Sie wich nicht, so lange der Ritter auch redete.
 
     Am Abend, als der Ritter fort war, setzte sie sich zum Schmied. Er war zum ersten Mal verzagt. Sie legte die Hand auf das versengte Holz und sah ihn lange an. »{L1}«, sagte sie. »{L2} {L3}«
 
-    Ein paar Wochen später kam der Ritter zurück, diesmal mit einer schartigen Klinge, die er ausgebessert haben wollte. Er sah zu, wie der Schmied sie sorgfältig schliff, und dachte nach einer Weile: »{S2}«
+    Bis zum Ende der Ernte stellte sie jeden Abend einen Eimer Wasser neben die Esse, und keine Scheune fing Feuer. Nach der Ernte trug der Schmied Amboss und Esse zurück in seine Schmiede am Dorfausgang. Dort kam der Ritter zu ihm, diesmal mit einer schartigen Klinge, die er ausgebessert haben wollte. Er sah zu, wie der Schmied sie sorgfältig schliff, und dachte nach einer Weile: »{S2}«
 19:
   text: |
-    Der Schmied wollte zum Winterfest eine Suppe kochen, die das ganze Dorf satt machte. Er verlangte vom Ritter den großen eisernen Kessel, den dieser auf seinem Karren mitführte. Der Ritter zögerte lange, dann lud er ihn ab.
+    Der Schmied wollte zum Winterfest eine Suppe kochen, die das ganze Dorf satt machte. Er bat den Ritter um den großen eisernen Kessel, den dieser auf seinem Karren mitführte. Der Ritter zögerte lange, dann lud er ihn ab.
 
     Der Schmied füllte ihn mit Wasser und Rüben, hängte ihn über seine Esse und trat den Blasebalg. Sofort kochte er über, und die halbe Suppe zischte in die Glut. Er trat schwächer, und sie wurde kalt; er trat stärker, und sie kochte wieder über. Schließlich warf er fluchend den Löffel hin.
 
@@ -180,47 +181,47 @@
     Bis zum Abend rückte sie den Kessel noch dreimal höher und einmal tiefer, und die Suppe wurde gut. Der Schmied aß drei Schüsseln und brummte zufrieden, aber ein wenig spöttisch: »{S1}«
 20:
   text: |
-    Der Ritter wollte die alte Rüstung seines Vaters im Fluss versenken; sie war verbeult und zu eng, und er mochte sie nicht mehr ansehen. Der Schmied sah es und verlangte sie für sich. Der Ritter zuckte die Schultern und überließ sie ihm.
+    Der Ritter führte die alte Rüstung seines Vaters seit Jahren auf seinem Karren mit, verbeult und zu eng, zu schade zum Wegwerfen und zu schwer zum Mitschleppen. Der Schmied sah sie und verlangte sie: Gutes Eisen sei selten, und hier liege es nutzlos herum. Der Ritter zögerte; es war alles, was ihm vom Vater geblieben war.
 
-    Der Schmied glühte das Eisen in seiner Esse und schlug es zusammen, tagelang, bis eine Pflugschar daraus wurde, breit und scharf. Wem er sie geben sollte, wusste er selbst nicht recht.
+    Er ritt zum Kloster und fragte den Abt um Rat. Der Abt führte ihn in den Schuppen, wo der Pflug des Klosters seit Jahren ohne Schar lag. »{L1}«, sagte er. »{L2} {L3}« Der Ritter nahm den Rat an.
 
-    Der Ritter aber wusste es. Er ritt zum Kloster, dessen Pflug seit Jahren zerbrochen im Schuppen lag, nahm ihn mit und ließ die neue Schar daran passen. Als er ihn zurückbrachte, strich der Abt lange über das blanke Eisen. »{L1}«, sagte er dann. »{L2} {L3}«
+    Der Schmied glühte das Eisen in seiner Esse und schlug es zusammen, tagelang, bis eine Pflugschar daraus wurde, breit und scharf. Der Ritter brachte sie selbst ins Kloster und half, sie an den Pflug zu passen.
 
-    Im Frühjahr zog der Pflug tiefere Furchen als je zuvor. Der Schmied stand am Feldrand neben dem Ritter und brummte: »{S2}«
+    Im Frühjahr zog der Pflug tiefere Furchen als je zuvor, und der Ritter ging eine Weile hinter ihm her. Der Schmied stand am Feldrand und brummte zufrieden: »{S2}«
 21:
   text: |
-    Für das Erntefest brauchte das Dorf einen neuen Wagen, doch es fehlte ein Rad. Der Schmied wollte endlich dazugehören und machte den Reifen, ein breites Band aus Eisen. Aber allein konnte er ihn nicht aufziehen; also verlangte er vom Ritter, dass er mit anpacke. Der Ritter kam, nicht ohne Murren.
+    Kurz vor der Ernte brach am Erntewagen des Dorfes ein Rad, und ein neues war so schnell nicht zu bekommen. Der Schmied, der draußen am Dorfausgang oft nur von ferne zusah, wollte endlich dazugehören und machte einen Reifen, ein breites Band aus Eisen. Aber allein konnte er ihn nicht aufziehen; also verlangte er vom Ritter, dass er mit anpacke. Der Ritter kam, nicht ohne Murren.
 
-    Den Holzteil des Rades aber hatte die Bäuerin gebaut, aus Eschenholz, Speiche um Speiche, den ganzen Sommer lang, eigentlich für ihren eigenen Karren. Der Ritter verlangte es von ihr, denn nur beides zusammen ergab ein Rad, und sie gab es ihm zögernd.
+    Ein Rad dazu hatte die Bäuerin: das alte vom Karren ihres Vaters, das Holz noch gut, nur der Reif war längst fort. Den ganzen Sommer hatte sie die Speichen nachgekeilt, um es für ihren eigenen Karren herzurichten. Der Ritter verlangte es von ihr, denn nur beides zusammen ergab ein Rad, und sie gab es ihm zögernd.
 
     Der Schmied glühte den Reifen in seiner Esse, bis er hell leuchtete; der Ritter zog ihn mit Zangen über das Holz, und die Bäuerin goss Wasser darüber. Das Eisen zischte und schrumpfte fest. Der Schmied betrachtete das Rad, an dem man seine Arbeit kaum noch sah, und wurde still. Die Bäuerin bemerkte es. »{L1}«, sagte sie sanft. »{L2} {L3}«
 
-    Am Erntefest zog der Wagen durchs Dorf, und der Schmied ging nebenher, stolz wie nie. Der Ritter sah ihm eine Weile zu und dachte: »{S2}«
+    Zur Ernte fuhr der Wagen hoch beladen durchs Dorf, und der Schmied ging nebenher, stolz wie nie. Der Ritter sah ihm eine Weile zu und dachte: »{S2}«
 22:
   text: |
     In der längsten Nacht des Jahres verlangte die Heilerin Dunkelheit; nur so, sagte sie, könne sie die Sterne lesen. Der Schmied lehnte sich gegen sie auf. Er stieg auf den Hügel über dem Dorf, schichtete Holz auf und entzündete ein Feuer, das man bis weit ins Land sah.
 
-    Die Leute kamen aus ihren Häusern und stellten sich darum. Gegen die Kälte half es wenig, aber sie blieben bis zum Morgen. Der Schmied hielt das Feuer die ganze Nacht wach, auch als ihm die Arme schwer wurden. Gegen Morgen trat die Heilerin neben ihn und sah eine Weile in die Flammen. »{L1}«, sagte sie dann, leiser als sonst. »{L3} {L4}«
+    Die Leute kamen aus ihren Häusern und stellten sich darum. Es wärmte sie, und sie blieben bis zum Morgen. Der Schmied hielt das Feuer die ganze Nacht wach, auch als ihm die Arme schwer wurden. Gegen Morgen trat die Heilerin neben ihn und sah eine Weile in die Flammen. »{L1}«, sagte sie dann, leiser als sonst. »{L3} {L4}«
 
-    Dann ging sie zur Bäuerin, die bei den anderen stand und fror, und gab ihr einen Beutel mit Samen, den sie den Herbst über gesammelt hatte. Für das Frühjahr, raunte sie; die Sterne seien trotz allem gut gewesen.
+    Dann ging sie zur Bäuerin, die bei den anderen stand, und gab ihr einen Beutel mit Samen, den sie den Herbst über gesammelt hatte. Für das Frühjahr, raunte sie; die Sterne seien trotz allem gut gewesen.
 
-    Von da an wurden die Tage länger. Die Bäuerin trug den Beutel unter dem Mantel bis zur Aussaat, und als sie die ersten Körner in die Erde legte, sagte sie sich: »{S2}«
+    Von da an wurden die Tage länger. Die Bäuerin bewahrte das Saatgut sicher bis zur Aussaat, und als sie die ersten Körner in die Erde legte, sagte sie sich: »{S2}«
 23:
   text: |
-    Im Berg über dem Tal verlief eine Silberader, doch der Fels war so hart, dass jede Hacke daran zerbrach. Der Schmied wollte ihn mit Feuer sprengen, wie es die Bergleute seit alters tun, schichtete Holz davor und heizte, bis der Stein glühte. Der Fels blieb ganz.
+    Im Berg über dem Tal, auf dem Land des Klosters, verlief eine Silberader, doch der Fels war so hart, dass jede Hacke daran zerbrach. Der Schmied wollte ihn mit Feuer sprengen, wie es die Bergleute seit alters tun, schichtete Holz davor und heizte, bis der Stein glühte. Der Fels blieb ganz.
 
     Die Heilerin kam mit einem Eimer kalten Wassers und goss ihn über den glühenden Stein. Der Schmied fuhr wütend auf, sie verderbe ihm die Arbeit, und widersetzte sich ihr; er heizte nur noch stärker. Erst nach Tagen merkte er, dass es dort, wo ihr Wasser getroffen hatte, im Fels knackte.
 
-    Von da an wechselten sie sich ab, Feuer und Wasser, Tag für Tag. Der Ritter brauchte das Silber, um das Siegel seines Vaters auszulösen, das er einst verpfändet hatte. Die Heilerin nahm sich dafür von ihm ihren Lohn, seinen Ring, und zwar im Voraus. Der Ritter murrte, aber er gab ihn. Am siebten Tag sprang der Fels, und die Ader lag offen. Der Ritter strich über das blanke Erz und sagte nachdenklich zum Schmied: »{L1} {L3}«
+    Von da an wechselten sie sich ab, Feuer und Wasser, Tag für Tag. Das Wasser holte die Heilerin vom Bach, in zwei Fässern auf dem Pferd des Ritters, das sie sich jeden Morgen bei ihm lieh. Bald kam der Ritter selbst mit hinauf. Am siebten Tag sprang der Fels, und die Ader lag offen. Der Ritter strich über das blanke Erz und sagte nachdenklich zum Schmied: »{L1} {L3}«
 
     Der Schmied betrachtete die Heilerin, die ihren Eimer ausschüttelte, und brummte: »{S1}«
 24:
   text: |
-    Lange hatten der Schmied und die Heilerin um das Moor unter dem Berg gestritten. Eines Sommers lehnte er sich offen gegen sie auf: Er brauchte Torf für seine Esse, und als sie es ihm verbot, legte er Feuer an den Rand des Moores. Der Torf brannte wochenlang unter der Erde weiter. Die Heilerin öffnete die Wehre an ihrem Teich und ließ das Wasser ins Moor, dazu kam ein nasser Herbst, und das ganze Tal war voller Rauch und Wasser.
+    Lange hatten der Schmied und die Heilerin um das Moor am Fuß des Berges gestritten. Eines Sommers lehnte er sich offen gegen sie auf: Er brauchte Torf für seine Esse, und als sie es ihm verbot, legte er Feuer an den Rand des Moores. Der Torf brannte wochenlang unter der Erde weiter. Die Heilerin öffnete die Wehre an ihrem Teich und ließ das Wasser ins Moor, dazu kam ein nasser Herbst, und das ganze Tal war voller Rauch und Wasser.
 
     Als sie endlich erschöpft voneinander abließen, lag dort, wo das Moor gewesen war, ein Stück Land, schwarz und voller Asche. Der Abt kam und wollte es urbar machen. Doch nun lehnte sich die Heilerin gegen ihn auf: Dieses Land sei ihr Moor gewesen, und es gehöre ihr. Jede Nacht öffnete sie ihr Wehr, und das Wasser lief zurück in seine ersten Furchen.
 
-    Der Abt ließ sich nicht vertreiben. Er zog Gräben und baute Dämme, Jahr um Jahr, und pflanzte dahinter erst Hafer, dann Gerste. Eines Abends saß der Schmied bei ihm und sah lange über die Felder. »{L1}«, sagte der Abt schließlich. »{L3} {L4} {L5}«
+    Der Abt ließ sich nicht vertreiben. Er ließ Gräben ziehen und Dämme bauen, Jahr um Jahr, und pflanzte dahinter erst Hafer, dann Gerste. Eines Abends saß der Schmied bei ihm und sah lange über die Felder. »{L1}«, sagte der Abt schließlich. »{L3} {L4} {L5}«
 
     Der Schmied sah hinüber zu dem, was vom Moor geblieben war, wo es noch immer an manchen Stellen rauchte, und brummte leise: »{S1}«
 25:
@@ -229,45 +230,45 @@
 
     Der Abt ließ den Eimer hinab und zog ihn halb voll Schlamm herauf. Er stand lange am Rand. Die Heilerin trat neben ihn und sah hinunter in das trübe Wasser. »{L1}«, sagte sie. »{L2} {L3}«
 
-    Den ganzen Spätsommer grub der Abt, Elle um Elle, durch Lehm und Kies, bis er auf kaltes, klares Wasser stieß. Den ersten Eimer gab er dem Ritter, der ihn noch in derselben Stunde zur Heilerin brachte. Sie kochte ihren Trank, und das Fieber ging zurück.
+    Den ganzen Spätsommer ließ der Abt graben, Elle um Elle, durch Lehm und Kies, bis die Mönche auf kaltes, klares Wasser stießen. Den ersten Eimer gab er dem Ritter, der ihn noch in derselben Stunde zur Heilerin brachte. Sie bereitete ihren Trank, und das Fieber ging zurück.
 
-    Im Herbst grub der Abt noch immer, obwohl das Wasser längst reichte. Der Ritter sah ihm von oben zu und rief hinunter: »{S2}«
+    Im Herbst gruben die Mönche noch immer, weil der Abt es so wollte, obwohl das Wasser längst reichte. Der Ritter sah den Abt am Brunnenrand stehen und hinunterrufen, wie tief sie noch graben sollten, und sagte zu ihm: »{S2}«
 26:
   text: |
-    Bevor der Ritter wieder auf Fahrt ging, gab ihm der Abt das alte Kräuterbuch des Klosters mit, in dem jedes Kraut gezeichnet war. Er selbst hielt nicht viel davon. Im Klostergarten riss er aus, was nicht in Reihen wuchs.
+    Bevor der Ritter wieder auf Fahrt ging, zeigte ihm der Abt das alte Kräuterbuch des Klosters, in dem jedes Kraut gezeichnet war, damit er sich unterwegs zu helfen wisse. Er selbst hielt nicht viel davon. Im Klostergarten ließ er ausreißen, was nicht in Reihen wuchs.
 
-    Im Herbst kam der Ritter zurück, mit einer Wunde am Arm, die nicht heilen wollte. Er blätterte lange im Buch und fand das Kraut, das er suchte: Beinwell. Es wuchs am Zaun der Bäuerin, die es gerade ausreißen wollte. Er verlangte es von ihr. Sie lachte, das sei Unkraut, und gab es ihm.
+    Im Herbst kam der Ritter zurück, mit einer Wunde am Arm, die nicht heilen wollte. Er bat den Abt, ihm das Buch noch einmal zu zeigen, und fand unter den Bildern das Kraut, das er suchte: Beinwell. Es wuchs am Zaun der Bäuerin, die es gerade ausreißen wollte. Er verlangte es von ihr. Sie lachte, das sei Unkraut, und gab es ihm.
 
-    Die Bäuerin legte ihm die Blätter auf, und nach zwei Wochen schloss sich die Wunde. Der Abt sah es und blätterte schweigend in dem Buch, das er nie gelesen hatte. Der Ritter legte ihm die Hand auf die Schulter. »{L1}«, sagte er. »{L2} {L3}«
+    Die Bäuerin legte ihm die Blätter auf, und nach zwei Wochen schloss sich die Wunde. Der Abt sah es und blätterte schweigend in dem Buch, das er lange nicht mehr aufgeschlagen hatte. Der Ritter legte ihm die Hand auf die Schulter. »{L1}«, sagte er. »{L2} {L3}«
 
     Im nächsten Frühjahr ließ der Abt eine Ecke des Gartens wachsen, wie sie wollte. Bald stand dort mehr Distel als Heilkraut, und die Bäuerin sagte schmunzelnd zum Abt: »{S1}«
 27:
   text: |
-    Bevor der Ritter mit dem Schmied über den Pass zog, gab ihm der Abt eine Dose mit Zunder, den er den ganzen Sommer aus Baumschwämmen gekocht, geklopft und getrocknet hatte. Der Ritter wog sie in der Hand; sie war leicht. »{L1}«, sagte der Abt. »{L2}«
+    Bevor der Ritter mit dem Schmied über den Pass zog, gab ihm der Abt einen Lederbeutel mit Zunder, den er den ganzen Sommer aus Baumschwämmen gekocht, geklopft und getrocknet hatte. Der Ritter wog ihn in der Hand; er war leicht. »{L1}«, sagte der Abt. »{L2}«
 
-    Auf dem Pass fiel Schnee. Am Abend schlug der Schmied mit seinem Feuerstein Funken um Funken ins nasse Reisig, fluchte und schlug weiter. Dann verlangte er den Zunder, alles auf einmal. Der Ritter verweigerte ihn ihm. Er nahm nur eine Prise, fing einen Funken darin und blies hinein, lange und behutsam, bis es glomm.
+    Auf dem Pass fiel Schnee. Am Abend schlug der Schmied mit Stahl und Feuerstein Funken um Funken ins nasse Reisig, fluchte und schlug weiter. Dann verlangte er den Zunder, alles auf einmal. Der Ritter verweigerte ihn ihm. Er nahm nur eine Prise, fing einen Funken darin und blies hinein, lange und behutsam, bis es glomm.
 
     Das Feuer brannte die ganze Nacht. Der Schmied saß davor und schwieg ausnahmsweise. Der Ritter dachte an den Abt, der jetzt im Kloster saß und nichts von diesem Feuer wusste, und an das, was er noch gesagt hatte: »{L3}«
 
-    Im Frühjahr brachte er dem Abt die halb volle Dose zurück. Der Schmied, der dabei war, schlug gleich wieder Funken in die Luft, aus Spaß, und der Ritter sagte trocken: »{S1}«
+    Im Frühjahr brachte er dem Abt den halb vollen Beutel zurück. Der Schmied, der dabei war, schlug gleich wieder Funken in die Luft, aus Spaß, und der Ritter sagte trocken: »{S1}«
 28:
   text: |
-    Den ganzen Winter saß der Abt in der kalten Schreibstube und schrieb die alten Bücher des Klosters ab, Zeile um Zeile. Die Tage waren kurz, und seine Augen wurden schwach. Da lieh er sich vom Schmied dessen Laterne, die heller brannte als jede andere.
+    Den ganzen Winter saß der Abt in der kalten Schreibstube und schrieb die alten Bücher des Klosters ab, Zeile um Zeile. Die Tage waren kurz, und seine Augen wurden schwach. Da lieh er sich vom Schmied einen Kerzenständer mit fünf Armen, kunstvoll geschmiedet, das schönste Stück, das der Schmied je gemacht hatte.
 
-    Der Schmied aber brauchte für sie Kerzen, gute, die nicht rußten. Er ging zur Bäuerin, die Bienen hielt, und nahm sich das Wachs, das sie für den Markt aufgehoben hatte, so viel er tragen konnte. Sie schimpfte ihm nach, aber sie ließ ihn gehen.
+    Nun war es am Schmied, den Abt auch mit Kerzen dafür zu versorgen. Er ging zur Bäuerin, die Bienen hielt, und nahm sich von dem Wachs, das sie für den Markt aufgehoben hatte, einen ganzen Klumpen. Sie schimpfte ihm nach, aber sie ließ ihn gehen.
 
-    Im Frühjahr kam die Bäuerin selbst ans Kloster, um nach ihrem Wachs zu sehen. Sie fand den Abt blass über seinen Blättern, die Laterne neben sich, obwohl draußen die Sonne schien. Sie stieß das Fenster auf und blieb eine Weile stehen. »{L1}«, sagte sie. »{L2} {L3}« Und als er nicht aufstand: »{L4}«
+    Im Frühjahr kam die Bäuerin selbst ans Kloster, um nach ihrem Wachs zu sehen. Sie fand den Abt blass über seinen Blättern, alle fünf Kerzen brennend, obwohl draußen die Sonne schien. Sie stieß das Fenster auf und blieb eine Weile stehen. »{L1}«, sagte sie. »{L2} {L3}« Und als er nicht aufstand: »{L4}«
 
-    Der Abt trug seinen Tisch hinaus in den Kreuzgang und schrieb von da an im Licht. Der Schmied holte seine Laterne zurück, betrachtete die vielen Kerzenstummel und brummte: »{S2}«
+    Der Abt trug seinen Tisch hinaus in den Kreuzgang und schrieb von da an im Licht. Der Schmied holte seinen Kerzenständer zurück, betrachtete die vielen Stummel und brummte: »{S2}«
 29:
   text: |
-    Der Sturm hatte die Fenster der Klosterkirche zerschlagen. Der Abt wollte das Blei für die neuen Fassungen selbst gießen, lieh sich vom Schmied einen Tiegel und stellte ihn, kalt wie er war, mitten in die Glut. Mit einem Knall sprang er entzwei, und das Blei lief in die Asche.
+    Der Sturm hatte das Bleidach der Klosterkirche aufgerissen. Der Abt wollte das Blei für die neuen Platten im Kloster gießen lassen, lieh sich vom Schmied einen Tiegel, und die Brüder stellten ihn, kalt wie er war, mitten in die Glut. Mit einem Knall sprang er entzwei, und das Blei lief in die Asche.
 
     Der Schmied polterte, als er die Scherben sah. Einen neuen Tiegel könne er nur aus dem weißen Ton machen, der drei Tagesreisen entfernt im Tal liege. Er verlangte vom Ritter dessen Pferd, um ihn zu holen. Der Ritter wollte nicht, doch er gab es ihm, und eine Woche später kam der Schmied mit zwei Säcken zurück.
 
-    Den neuen Tiegel ließ er langsam trocknen, erst im Schatten, dann am Rand der Esse, und wärmte ihn an, bevor er ihn in die Glut setzte. Der Abt sah ihm dabei zu, müde von den Nächten, in denen er die Kirche notdürftig mit Tüchern verhängt hatte. »{L1}«, sagte der Schmied, ohne aufzusehen. »{L2} {L3}«
+    Den neuen Tiegel ließ er langsam trocknen, erst im Schatten, dann am Rand der Esse, und wärmte ihn an, bevor er ihn in die Glut setzte. Der Abt sah ihm dabei zu, müde von den Nächten, in denen er mit den Brüdern das Loch im Dach notdürftig mit Brettern und Tüchern abgedeckt hatte. »{L1}«, sagte der Schmied, ohne aufzusehen. »{L2} {L3}«
 
-    Das Blei floss, und bis zum Winter waren die Fenster wieder heil. Der Ritter holte sein Pferd zurück und sah den Abt, der schon wieder für andere die Nacht durchwachte. »{S2}«, dachte er.
+    Das Blei floss, und bis zum Winter war das Dach wieder dicht. Der Ritter holte sein Pferd zurück und sah den Abt, der schon wieder für andere die Nacht durchwachte. »{S2}«, dachte er.
 30:
   text: |
     In dem Winter, in dem der Schnee bis an die Dächer reichte, öffnete der Abt den großen Stall des Klosters für das ganze Dorf. Menschen und Tiere drängten sich darin, und trotzdem war es bitterkalt.
@@ -276,28 +277,28 @@
 
     Bald kam auch die Heilerin, durchgefroren. Als sie den Schmied sah, mit dem sie seit dem Sommer im Streit lag, verlangte sie, dass er gehe. Der Schmied weigerte sich und blieb bei seinem Kessel. Am Ende schlief sie doch dort, in der Ecke bei den Ziegen. Draußen tobte der Sturm drei Tage lang, und am Morgen sagte der Abt zu allen: »{L4}«
 
-    Am vierten Tag war es im Stall so warm, dass die Luft stickig wurde, und der Abt wollte auch noch die letzten Ritzen mit Stroh stopfen. Die Heilerin hielt ihn zurück: »{S1}«
+    Am vierten Tag war es im Stall so warm, dass die Luft stickig wurde, und der Abt wollte auch noch die letzten Ritzen mit Stroh stopfen. Die Heilerin hielt ihn zurück und erklärte ihm: »{S1}«
 31:
   text: |
-    Der Abt legte einen neuen Garten an, mit Wegen und Rändern aus Buchs, Beet neben Beet. Doch im Sommer trocknete alles aus. Er ging zur Heilerin und verlangte, dass sie ihm einen Teil ihrer Quelle überlasse. Die Heilerin ließ sich lange bitten. Dann ging sie mit einer Weidengabel über die Wiese, bis die Gabel in ihren Händen zuckte, und zeigte ihm, wo er den Graben ziehen musste, der das Wasser ihrer Quelle bis an die Gartenmauer führte.
+    Der Abt ließ einen neuen Garten anlegen, mit Wegen und Rändern aus Buchs, Beet neben Beet. Doch im Sommer trocknete alles aus. Er ging zur Heilerin und verlangte, dass sie ihn vom Wasser ihrer Quelle teilhaben lasse. Die Heilerin ließ sich lange bitten. Dann ging sie mit einer Weidengabel über die Wiese, bis die Gabel in ihren Händen zuckte, und zeigte ihm, wo er den Graben ziehen musste, der das Wasser ihrer Quelle bis an die Gartenmauer führte.
 
-    Der Abt leitete es in schmalen Rinnen zwischen den Beeten hindurch und fasste jede Rinne mit Steinen ein. Die Heilerin sah ihm eine Weile zu. »{L1}«, sagte sie. »{L2} {L3}«
+    Der Abt ließ es in schmalen Rinnen zwischen den Beeten hindurchleiten und jede Rinne mit Steinen einfassen. Die Heilerin sah ihm eine Weile zu. »{L1}«, sagte sie. »{L2} {L3}«
 
     Im Herbst gab die Heilerin der Bäuerin Ableger aus ihrem eigenen Garten: Salbei, Raute, Melisse und Kräuter, die sonst niemand hatte. Die Bäuerin pflanzte sie in die Beete des Abts, jedes an seinen Platz, und im nächsten Sommer blühte dort mehr, als das Kloster je gesehen hatte.
 
-    Der Abt aber begann, auch die Wege einzufassen und dann die Ränder der Ränder. Die Bäuerin sah ihm eine Weile zu und dachte: »{S1}«
+    Der Abt aber ließ auch die Wege einfassen und dann die Ränder der Ränder. Die Bäuerin sah ihm eine Weile zu und dachte: »{S1}«
 32:
   text: |
     Der Ritter hatte gehört, im Fluss liege Gold, und stand jeden Tag bis zu den Knien im Wasser, mit einem Sieb so fein, dass er nur Sand herauszog. Der Abt sah es eine Weile mit an.
 
-    Dann ging er zur Heilerin und verlangte zu wissen, wann der Fluss eine Woche lang ruhig fließen werde. Sie wollte wissen, wozu, und er sagte es ihr nicht; sie sagte es ihm trotzdem: nach dem nächsten Vollmond. Der Abt legte eine Reihe Steine quer durch das Wasser, nicht hoch, gerade so, dass die Strömung dahinter langsamer wurde. Dann ging er zurück an seine Arbeit.
+    Dann ging er zur Heilerin und verlangte zu wissen, wann der Fluss eine Woche lang ruhig fließen werde. Sie wollte wissen, wozu, und er sagte es ihr nicht; sie sagte es ihm trotzdem: Ende des Sommers, wenn das Wasser am niedrigsten stehe. Der Abt legte eine Reihe Steine quer durch das Wasser, nicht hoch, gerade so, dass die Strömung dahinter langsamer wurde. Dann ging er zurück an seine Arbeit.
 
-    Am nächsten Morgen nahm die Heilerin dem Ritter das feine Sieb aus der Hand und warf es ans Ufer. »{S2}«, sagte sie. Eine Woche später gingen sie zusammen zu den Steinen. Der leichte Sand war fortgespült, und zwischen den Kieseln glänzte es.
+    Am nächsten Morgen nahm die Heilerin dem Ritter das feine Sieb aus der Hand und warf es ans Ufer. »{S2}«, erklärte sie ihm. Als der Sommer zu Ende ging, gingen sie zusammen zu den Steinen. Der leichte Sand war fortgespült, und zwischen den Kieseln glänzte es.
 
     Der Ritter kniete nieder. Am Abend kam der Abt vorbei, und der Ritter hielt ihm eine Handvoll Körner hin. Der Abt nahm die Steine wieder aus dem Fluss, einen nach dem anderen. »{L1}«, sagte er. »{L2} {L3} {L4}«
 33:
   text: |
-    Das Dach der Klosterkirche brauchte neue Ziegel, Tausende. Der Abt formte sie den ganzen Frühsommer, einen nach dem anderen, und legte sie in Reihen auf die Wiese. Dann verlangte er von der Heilerin zu wissen, ob drei trockene Wochen kämen. Sie murrte, die Felder bräuchten Regen; doch sie sah lange zum Himmel und sagte: Ja, drei Wochen, nicht mehr.
+    Das Dach der Klosterkirche brauchte neue Ziegel, Tausende. Der Abt formte sie mit den Brüdern den ganzen Frühsommer, einen nach dem anderen, und legte sie in Reihen auf die Wiese. Dann verlangte er von der Heilerin zu wissen, ob drei trockene Wochen kämen. Sie murrte, die Felder bräuchten Regen; doch sie sah lange zum Himmel und sagte: Ja, drei Wochen, nicht mehr.
 
     Der Schmied, der die Ziegel brennen sollte, kam jeden zweiten Tag, klopfte daran und wollte den Ofen anheizen. Die Heilerin verlangte, dass er warte, und schickte ihn zurück in seine Schmiede. Er ging polternd.
 
@@ -306,16 +307,16 @@
     Als der Schmied endlich anheizen durfte, sprang kein einziger Ziegel. Er betrachtete die Reihen, rot und hart, klopfte dem Abt auf den Rücken und knurrte, halb anerkennend: »{S2}«
 34:
   text: |
-    Die Brombeeren der Bäuerin wuchsen über die Klostermauer, erst ein paar Ranken, dann ein ganzes Dickicht, das sich über die Beete des Abts legte. Die Bäuerin wollte sie stehen lassen, der Beeren wegen. Der Abt stellte sich dagegen. Woche um Woche schnitt er die Ranken zurück, mit zerkratzten Armen, und warf sie über die Mauer.
+    Die Brombeeren der Bäuerin wuchsen über die Klostermauer, erst ein paar Ranken, dann ein ganzes Dickicht, das sich über die Beete des Abts legte. Die Bäuerin wollte sie stehen lassen, der Beeren wegen. Der Abt stellte sich dagegen. Woche um Woche ließ er die Ranken zurückschneiden und über die Mauer werfen, und Woche um Woche wuchsen sie nach.
 
-    Die Bäuerin sammelte das Reisig auf, ärgerlich, und trug es zum Schmied, denn Dornen brennen heiß. Der Schmied heizte damit seine Esse und machte dem Abt eine neue Hacke, die er im Feuer der Ranken härtete, bis sie blau anlief.
+    Die Bäuerin sammelte das Reisig auf, ärgerlich, und trug es zum Schmied; zum Anfeuern war es gut genug. Der Schmied heizte damit seine Esse an und machte dem Abt eine schwere Rodehacke, mit der man auch tiefe Wurzeln packen konnte.
 
-    Er brachte sie selbst ans Kloster. Der Abt drehte sie lange in den zerkratzten Händen. »{L1}«, sagte der Schmied und grinste. »{L4}«
+    Er brachte sie selbst ans Kloster. Der Abt drehte sie lange in den Händen. »{L1}«, sagte der Schmied und grinste. »{L4}«
 
-    Mit der neuen Hacke hielt der Abt die Mauer frei, und die Bäuerin pflückte ihre Beeren auf ihrer Seite. Als er einmal hinübersah, wo die Ranken inzwischen ihren eigenen Garten überwucherten, dachte er: »{S2}«
+    Mit der Hacke ließ der Abt die Wurzelstöcke an der Mauer ausgraben, einen nach dem anderen, und von da an blieb die Mauer frei. Die Bäuerin pflückte ihre Beeren auf ihrer Seite. Als er einmal hinübersah, wo die Ranken inzwischen ihren eigenen Garten überwucherten, dachte er: »{S2}«
 35:
   text: |
-    Am Bach sollte eine Mühle stehen, doch der Grund war weich wie Brei. Den ganzen Sommer rammte der Abt Pfähle in den Schlamm, einen neben den anderen, und von außen sah man nichts davon. Die Bäuerin, die auf ihr Mehl wartete, verlangte, er solle endlich bauen. Er weigerte sich und rammte weiter.
+    Am Bach sollte eine Mühle stehen, doch der Grund war weich wie Brei. Den ganzen Sommer ließ der Abt Pfähle in den Schlamm rammen, einen neben den anderen, und von außen sah man nichts davon. Die Bäuerin, die mit ihrem Korn auf die Mühle wartete, verlangte, er solle endlich bauen. Er weigerte sich und ließ weiterrammen.
 
     Als ihm das Holz ausging, holte die Bäuerin, halb aus Ungeduld, halb aus Mitleid, Erlenstämme aus dem Bruchwald der Heilerin. Die Heilerin ließ sie gewähren und rief ihr nach, Erle werde unter Wasser hart wie Stein.
 
@@ -324,13 +325,13 @@
     Im Frühjahr drehte sich das Mühlrad. Der Schuppen, den die Bäuerin im selben Sommer ohne Pfähle daneben gesetzt hatte, stand schon schief. Der Abt betrachtete ihn und sagte zur Bäuerin: »{S2}«
 36:
   text: |
-    Seit Jahren brachte die Bäuerin ihr Korn in den Speicher des Klosters, und der Abt trug jeden Sack selbst die Treppe hinauf. In diesem Herbst setzte er den ersten Sack ab und richtete sich auf. »{L1}«, sagte er sich. »{L2}« Dann sagte er der Bäuerin, sie solle ihr Korn diesmal selbst verwahren. Sie war gekränkt, aber er blieb dabei.
+    Seit Jahren lagerte die Bäuerin ihr Korn im Speicher des Klosters, wo es trocken lag und sicher war. Der Abt ließ jeden Sack hinauftragen und im Frühjahr wieder herunter, achtete auf Mäuse und Feuchtigkeit und verlangte nie etwas dafür. In diesem Herbst stand er an der Speichertür und sah ihren Karren den Hang heraufkommen. »{L1}«, sagte er sich. »{L2}« Dann sagte er der Bäuerin, sie solle ihr Korn diesmal selbst verwahren; das Kloster brauche den Platz. Sie war gekränkt, aber er blieb dabei.
 
     Die Bäuerin räumte ihre Kammer leer, flickte das Dach mit Brettern vom alten Wagen und stellte die Säcke auf Böcke gegen die Mäuse. Es war ein Behelf, aber er hielt.
 
-    Im Winter kam der Ritter. Der Graf hatte ihn in Dienst genommen, um die Abgaben einzutreiben, und er verlangte die Hälfte ihrer Säcke. Die Bäuerin stellte sich in die Tür, den Dreschflegel in der Hand, und rührte sich nicht. Der Ritter sah sie lange an, dann den Flegel, und zog ab.
+    Im Winter kam der Ritter, den der Graf für ein paar Wochen in Dienst genommen hatte. Zum Zehnten, den das Kloster bekam, verlangte der Graf in diesem Jahr einen zweiten für sich, und der Ritter sollte ihn eintreiben. Die Bäuerin stellte sich in die Tür, den Dreschflegel in der Hand, und rührte sich nicht. Der Ritter sah sie lange an, dann den Flegel, und zog ab; ganz recht war ihm sein Auftrag ohnehin nicht gewesen.
 
-    Am Abend erzählte sie es dem Abt. Er lachte zum ersten Mal seit Langem. »{L4}«, sagte er. Dann wurde er ernst: »{S1}«
+    Am Abend erzählte sie es dem Abt. Er sah auf den Dreschflegel, den sie noch immer in der Hand hielt, und lachte zum ersten Mal seit Langem. »{L4}«, sagte er. Dann wurde er ernst: »{S1}«
 37:
   text: |
     Für einen Winter Dienst an der Grenze hatte der Ritter drei Säcke Korn bekommen. Er hatte keinen Speicher; also brachte er sie der Heilerin, die unter ihrem Dach einen trockenen, luftigen Boden hatte, und sagte, sie solle davon nehmen, was sie brauche.
@@ -339,28 +340,28 @@
 
     Im Sommer kam der Ritter zurück. Die Heilerin zeigte ihm, was übrig war, und erzählte von der Bäuerin. Er stand eine Weile unter dem niedrigen Dach zwischen den Säcken und sagte nichts. »{L1}«, sagte die Heilerin. »{L2} {L3}«
 
-    Im Herbst stand das Korn der Bäuerin dicht und hoch. Sie brachte der Heilerin einen vollen Sack zurück und einen zweiten für den Ritter. Dann sah sie auf ihre eigene leere Truhe vom letzten Jahr und sagte, mehr zu sich selbst: »{S1}«
+    Im Herbst stand das Korn der Bäuerin dicht und hoch. Sie brachte der Heilerin einen vollen Sack zurück und einen zweiten für den Ritter. Dann sah sie auf ihre eigene leere Truhe vom letzten Jahr und dachte: »{S1}«
 38:
   text: |
-    Der Dolch des Ritters bog sich bei jedem harten Stoß. Er gab ihn der Heilerin, denn man erzählte, das Wasser ihrer Quelle mache Eisen hart. Die Heilerin lachte, das Wasser allein könne gar nichts; sie trug den Dolch zum Schmied und verlangte, dass er ihn in ihrem Wasser härte.
+    Das Schwert des Ritters bog sich bei jedem harten Hieb. Er gab es der Heilerin, denn man erzählte, das Wasser ihrer Quelle mache Eisen hart. Die Heilerin lachte, das Wasser allein könne gar nichts; sie trug das Schwert zum Schmied und verlangte, dass er es in ihrem Wasser härte.
 
     Der Schmied murrte über das kalte Zeug, aber er tat es. Er glühte die Klinge, tauchte sie zischend in den Eimer der Heilerin, wärmte sie wieder an, sah auf die Farbe des Stahls und tauchte sie noch einmal. Den ganzen Tag ging es so, Hitze und Kälte, und jedes Mal musste er den Augenblick genau treffen.
 
-    Am Abend übte der Ritter mit der neuen Klinge auf dem Hof, Stoß um Stoß, bis ihm die Arme schwer wurden, und am nächsten Morgen wieder. Die Heilerin kam vorbei und blieb eine Weile stehen. »{L1}«, sagte sie. »{L3} {L5}«
+    Am Abend übte der Ritter mit der neuen Klinge auf dem Hof, Hieb um Hieb, bis ihm die Arme schwer wurden, und am nächsten Morgen wieder. Die Heilerin kam vorbei und blieb eine Weile stehen. »{L1}«, sagte sie. »{L3} {L5}«
 
     Den Sommer über übte er jeden Tag. Einmal, als er sich in der Mittagshitze noch eine Stunde mehr abverlangte, rief ihm der Schmied aus der Schmiede zu: »{S1}«
 39:
   text: |
     Ein sterbender Pilger hatte dem Ritter ein Kästchen anvertraut: Es solle dorthin, wo der Fluss ins Meer geht, in die Kapelle seiner Heimat. Der Ritter trug es ein Jahr mit sich, kam aber nie bis ans Meer. Schließlich gab er es der Heilerin, die den Fluss kannte wie keiner.
 
-    Der Abt hörte davon. Ein Heiltum, sagte er, gehöre ins Kloster und nicht in einen Fluss, und er verlangte, dass sie es ihm übergebe. Die Heilerin weigerte sich. Sie flocht aus Binsen ein kleines Boot, legte das Kästchen hinein und sprach lange über dem Wasser.
+    Der Abt hörte davon. Eine Opfergabe, sagte er, gehöre ins Kloster und nicht in einen Fluss, und er verlangte, dass sie es ihm übergebe. Die Heilerin weigerte sich. Sie flocht aus Binsen ein kleines Boot, legte das Kästchen hinein und sprach lange über dem Wasser.
 
     Der Ritter stand neben ihr, als sie das Boot losließ. Er sah ihm nach, bis es hinter der Biegung verschwand, und fühlte sich zum ersten Mal seit einem Jahr leicht. Die Heilerin wandte sich zu ihm. »{L1}«, sagte sie. »{L2} {L3}«
 
     Im Frühjahr erzählte ein Schiffer, an der Küste habe man ein Kästchen aus dem Wasser gezogen und in eine Kapelle getragen. Der Abt hörte es und schwieg lange. Dann sagte er zur Heilerin, halb im Ernst: »{S2}«
 40:
   text: |
-    Der Ritter wollte wissen, wie sein Vater gestorben war. Er nahm sich vom Abt die Chronik des Klosters und las darin, Nacht für Nacht. Doch die Jahre, die er suchte, fehlten; sie lagen, sagte der Abt, in der alten Truhe im Keller, deren Schloss seit Langem verrostet war.
+    Der Ritter wollte wissen, wie sein Vater gestorben war. Er nahm sich vom Abt die Chronik des Klosters und las darin, Nacht für Nacht. Doch die Jahre, die er suchte, fehlten; sie lagen, sagte der Abt, in der alten Truhe im Keller, zu der seit Langem der Schlüssel fehlte.
 
     Der Abt lieh sich vom Schmied dessen schwersten Hammer und schlug das Schloss auf. Darin lagen Briefe und Urkunden, und der Ritter las weiter. Er fand den Namen seines Vaters, dann eine Fehde, dann ein niedergebranntes Dorf. Je weiter er las, desto blasser wurde er.
 
@@ -393,28 +394,28 @@
 
     Am nächsten Morgen gab die Bäuerin dem Schmied einen Korb gespaltener Scheite. Die Esse brannte hell, und am Abend war die Rüstung fertig. Der Ritter sah dem Schmied zu, der jede Stunde ein paar Scheite nachlegte. »{L1}«, sagte er zur Bäuerin. »{L2} {L3}«
 
-    Von da an spaltete die Bäuerin jeden Abend. Einmal, im Eifer, spaltete sie so fein, dass nur Späne übrig blieben, die in einem Augenblick verbrannten. Der Schmied hielt ihr eine Handvoll hin und brummte: »{S1}«
+    Von da an ließ die Bäuerin jeden Abend spalten. Einmal, im Eifer, spaltete ihr Knecht so fein, dass nur Späne übrig blieben, die in einem Augenblick verbrannten. Der Schmied hielt der Bäuerin eine Handvoll hin und brummte: »{S1}«
 44:
   text: |
     Der Sturm hatte eine Eiche quer über den Weg zur Fähre geworfen, auf dem Land der Bäuerin. Der Ritter verlangte, dass sie den Weg freimache. Sie stemmte sich mit dem Ochsen dagegen, doch der Stamm rührte sich nicht. Der Ritter ging lange um ihn herum und sagte dann, sie solle ihn nicht wegräumen, sondern aushöhlen.
 
-    Den Herbst über höhlten sie den Stamm aus, mit Beil und Dechsel, Span um Span. Was nicht trug, fiel weg; was blieb, wurde dünn und leicht. Damit das Holz nicht riss, holte die Bäuerin bei der Heilerin Pech und strich es Schicht um Schicht hinein. Die Heilerin gab es ihr nicht gern, aber sie gab es.
+    Den Herbst über höhlten sie den Stamm mit dem Knecht der Bäuerin aus, mit Beil und Dechsel, Span um Span. Was nicht trug, fiel weg; was blieb, wurde dünn und leicht. Damit das Holz nicht riss, holte die Bäuerin bei der Heilerin Pech und strich es Schicht um Schicht hinein. Die Heilerin gab es ihr nicht gern, aber sie gab es.
 
     Im Frühjahr setzten sie das Boot ins Wasser. Es schwamm, und die Bäuerin fuhr damit ans andere Ufer, wohin die Fähre nie kam. Als sie zurückkam, wartete der Ritter am Steg. »{L1}«, sagte er. »{L2} {L3} {L4}«
 
     Das kurze Stück vom Wipfel, das sie nicht gebraucht hatten, ließ die Bäuerin am Ufer liegen. Im Sommer war es gerissen, vom einen Ende zum anderen. Die Heilerin zeigte darauf und sagte zur Bäuerin: »{S2}«
 45:
   text: |
-    Nach vielen Jahren auf der Straße wollte der Ritter nicht mehr weiterziehen. Er verlangte von der Bäuerin ein Stück Land am Rand ihres Hofs, für ein Haus. Sie überließ es ihm, doch Steine hatte sie keine, und bauen konnte er nicht.
+    Nach vielen Jahren unterwegs wollte der Ritter nicht mehr weiterziehen. Er verlangte von der Bäuerin ein Stück Land am Rand ihres Hofs, für ein Haus. Sie überließ es ihm, doch Steine hatte sie keine, und bauen konnte er nicht.
 
     Da ging sie zum Abt und verlangte die Steine aus dem alten Klosterbruch und dazu seine Hilfe. Der Abt kam, aber er legte keinen Stein. Er zeigte dem Ritter, wie man den Grund gräbt, wie man den Mörtel anrührt und wie man jede Lage richtet, bevor die nächste kommt.
 
-    Den ganzen Sommer stand der Ritter bei der ersten Glocke auf, mischte Mörtel, setzte Steine und prüfte mit dem Lot. Es war wie damals im Kloster, als er ein Junge war. Abends saß er müde auf der halben Mauer. Der Abt setzte sich zu ihm. »{L1}«, sagte er. »{L2} {L3}«
+    Den ganzen Sommer stand der Ritter beim ersten Hahnenschrei auf, mischte Mörtel, setzte Steine und prüfte mit dem Lot. Es war wie damals im Kloster, als er ein Junge war. Abends saß er müde auf der halben Mauer. Der Abt setzte sich zu ihm. »{L1}«, sagte er. »{L2} {L3}«
 
     Einmal wollte der Ritter an einem Tag zwei Lagen setzen. Am Morgen danach war die Ecke abgerutscht. Die Bäuerin stand davor und sagte mit einem Lächeln: »{S1}«
 46:
   text: |
-    Der Ritter kam aus einem schlechten Jahr zurück. Er hatte Pferd und Karren verloren, und von seiner Rüstung waren nur Stücke übrig, rostig und verbogen. Der Schmied wollte ihm daraus eine neue machen, mit Gold an den Rändern und einem Helm mit Federbusch. Der Ritter lehnte ab. Nur das Eisen solle er umschmelzen, sonst nichts.
+    Der Ritter kam aus einem schlechten Jahr zurück. Er hatte Pferd und Karren verloren, und von seiner Rüstung waren nur Stücke übrig, schartig und verbeult. Der Schmied wollte ihm daraus eine neue machen, mit Gold an den Rändern und einem Helm mit Federbusch. Der Ritter lehnte ab. Nur das Eisen solle er umschmelzen, sonst nichts.
 
     Der Schmied brummte beleidigt, doch er tat es. Er schmolz die Stücke, und aus der Glut floss die Schlacke ab, schwarz und schwer, bis nur reines Eisen blieb. Die Schlacke schaufelte er auf einen Karren und gab sie dem Abt, der seit Jahren den Weg zum Kloster befestigen wollte.
 
@@ -486,11 +487,11 @@
     Im Herbst trug der Baum der Heilerin zwölf Äpfel, groß und rot wie nie. Auch bei der Bäuerin waren die Äpfel größer als sonst, und kein Ast war gebrochen. Die Bäuerin wog einen in der Hand und sagte zur Heilerin: »{S1}«
 54:
   text: |
-    Als im Sommer die Scheune des Müllers abbrannte, hieß es im Dorf bald, die Heilerin sei schuld. Der Schmied, dem sie im Frühjahr das Bier verhext haben sollte, schrie es am lautesten. Am Abend zogen sie mit Fackeln zu ihrer Hütte.
+    Als im Sommer die Scheune des Müllers abbrannte, hieß es im Dorf bald, die Heilerin sei schuld. Der Schmied, dem sie im Frühjahr das Bier verhext haben sollte, schrie es am lautesten. Im Wirtshaus verabredeten sie sich, am Abend mit Fackeln zu ihrer Hütte zu ziehen.
 
-    Die Heilerin floh nicht. Sie ging zum Ritter, der in jener Nacht bei ihr gewesen war, und nahm ihn beim Wort: Er habe gesehen, wo sie war, als das Feuer ausbrach. Der Ritter stellte sich vor ihre Tür.
+    Die Heilerin bekam Wind davon. Sie ging zum Ritter, der in jener Nacht bei ihr gewesen war, und nahm ihn beim Wort: Er habe gesehen, wo sie war, als das Feuer ausbrach. Der Ritter ging mit ihr zurück und stellte sich vor ihre Tür, noch bevor es dunkel wurde.
 
-    Der Schmied kam an der Spitze der Leute und forderte, dass er beiseitetrete. Der Ritter blieb stehen und sagte ruhig, was er gesehen hatte: eine heiße Nacht und eine umgestoßene Laterne im Heu. Der Schmied tobte, aber der Ritter wich nicht, und einer nach dem anderen gingen die Leute nach Hause. Drinnen hatte die Heilerin die ganze Zeit am Feuer gesessen und ihren Trank gerührt. »{L1}«, sagte sie, als er hereinkam. »{L2} {L3} {L4}«
+    Die Leute kamen mit ihren Fackeln den Weg herauf, der Schmied an ihrer Spitze. Er forderte, dass der Ritter beiseitetrete. Der Ritter blieb stehen und sagte ruhig, was er gesehen hatte: eine heiße Nacht und eine umgestoßene Laterne im Heu. Der Schmied tobte, aber der Ritter wich nicht, und einer nach dem anderen gingen die Leute nach Hause. Drinnen hatte die Heilerin die ganze Zeit still am Fenster gesessen. »{L1}«, sagte sie, als er hereinkam. »{L2} {L3} {L4}«
 
     Am nächsten Morgen kam der Schmied kleinlaut den Hang herauf, mit einem Korb voll Nägel für ihr Dach. Der Ritter sah ihn lange an und sagte: »{S2}«
 55:
@@ -504,16 +505,16 @@
     Im Sommer stand der Hafer am Hang dicht und grün, und im Garten der Heilerin wuchsen neue Kräuter, kräftiger als die alten. Der Schmied dachte an den Rosmarin und sagte zur Heilerin: »{S1}«
 56:
   text: |
-    Hinter der Hütte der Heilerin wucherte ein Dickicht aus Schlehen und Brombeeren, so dicht, dass kein Mensch hindurchkam. Darunter, das wusste sie, lag eine Wiese, auf der früher Arnika geblüht hatte. Sie verlangte vom Schmied sein Feuer, um das Dickicht niederzubrennen, und der Schmied war sofort Feuer und Flamme.
+    Hinter der Hütte der Heilerin wucherte ein Dickicht aus Schlehen und Brombeeren, so dicht, dass kein Mensch hindurchkam. Früher, das wusste sie, war dort eine Wiese gewesen, auf der Arnika blühte. Sie verlangte vom Schmied sein Feuer, um das Dickicht niederzubrennen, und der Schmied war sofort Feuer und Flamme.
 
     Doch bevor er anzünden durfte, schickte die Heilerin ihn zur Bäuerin. Er nahm sich ihre Ochsen und ihren Pflug, ohne viel zu fragen, und zog damit rings um das Dickicht drei Furchen in den Boden, bis nichts Brennbares mehr darüber reichte.
 
     An einem windstillen Morgen zündete der Schmied an. Das Feuer fraß sich durch das Dickicht, laut und hoch, und blieb an den Furchen stehen. Die Heilerin stand mit einem Eimer daneben und sah zu. »{L1}«, sagte sie, mehr zu sich als zum Schmied. »{L2} {L3}«
 
-    Im nächsten Sommer blühte Arnika auf der Wiese. Die Bäuerin, die ihre Ochsen längst zurückhatte, kam vorbei und staunte. Drüben im Nachbartal hatte ein Bauer im selben Jahr Feuer gelegt und dabei seine eigene Scheune verloren. »{S1}«, sagte die Heilerin zur Bäuerin.
+    Danach rodeten der Schmied und seine Gesellen die verkohlten Wurzelstöcke, einen nach dem anderen, und die Ochsen der Bäuerin rissen die letzten heraus. Zwei Sommer später blühte wieder Arnika auf der Wiese. Die Bäuerin, die ihre Ochsen längst zurückhatte, kam vorbei und staunte. Drüben im Nachbartal hatte ein Bauer im selben Jahr Feuer gelegt und dabei seine eigene Scheune verloren. »{S1}«, sagte die Heilerin zur Bäuerin.
 57:
   text: |
-    Die Heilerin brauchte reines Silber für einen Spiegel, der Licht in die dunkle Kammer werfen sollte, in der sie ihre Kranken pflegte. Sie verlangte vom Schmied, dass er es ihr läutere. Der Schmied verlangte das Erz vom Ritter, der noch einen Sack davon aus dem Berg besaß. Der Ritter gab es nur gegen das Versprechen, dabei sein zu dürfen.
+    Die Heilerin brauchte reines Silber für eine kleine Schale, in der sich das Wasser für ihre Kranken länger frisch hielt. Sie verlangte vom Schmied, dass er es ihr läutere. Der Schmied verlangte das Erz vom Ritter, der noch einen Sack davon aus dem Berg besaß. Der Ritter gab es nur gegen das Versprechen, dabei sein zu dürfen.
 
     Der Schmied schmolz das Erz mit Blei in einer flachen Schale aus Asche und blies Luft darüber, Stunde um Stunde. Eine trübe, graue Haut lag auf der Schmelze und wollte nicht weichen. Der Ritter schlief ein, wachte auf und schlief wieder ein. Die Heilerin saß die ganze Zeit dabei und rührte sich nicht.
 
@@ -522,25 +523,25 @@
     Später, als das Silber kühl in ihrer Hand lag, sagte sie leise: »{L1} {L2} {L3}« Der Ritter, der den Augenblick verschlafen hatte, rieb sich die Augen. Der Schmied lachte: »{S2}«
 58:
   text: |
-    Nach dem Hochwasser war die Quelle der Heilerin verschlammt. Wochenlang grub sie allein im zähen Morast, Eimer um Eimer, und das Wasser blieb braun. Der Abt kam und bot ihr an, die Quelle zuzuschütten; sie könne ihr Wasser künftig vom Klosterbrunnen holen. Die Heilerin jagte ihn davon.
+    Nach dem Hochwasser war die Quelle der Heilerin verschlammt. Wochenlang grub sie allein im zähen Morast, Eimer um Eimer, und das Wasser blieb braun. Der Abt kam und bot ihr an, die Quelle zuzuschütten; sie könne ihr Wasser künftig vom Klosterbrunnen holen. Die Heilerin dankte ihm, aber sie lehnte ab: Für ihre Kranken brauche sie frisches Wasser vor der Tür, nicht Eimer, die man den Hang heraufschleppen müsse.
 
-    Der Abt ging, aber nicht weit. Er gab dem Ritter die beste Schaufel des Klosters und einen Laib Brot und schickte ihn hinauf. Die Heilerin wollte auch ihn fortschicken, dann ließ sie ihn graben.
+    Der Abt ging, aber nicht weit. Er gab dem Ritter die beste Schaufel des Klosters und einen Laib Brot und schickte ihn hinauf. Die Heilerin wollte erst keine Hilfe, dann ließ sie ihn graben.
 
     Am zwölften Tag stieß die Schaufel auf Stein, und darunter drang Wasser hervor, kalt und klar. Die Heilerin kniete nieder und trank. Der Ritter stützte sich auf die Schaufel. »{L1}«, sagte er. »{L4} {L5}«
 
-    Am Abend kam der Abt herauf und sah in das klare Becken. Die Heilerin hätte ihm gern etwas Spitzes gesagt, doch sie lächelte nur. »{S2}«, sagte der Abt.
+    Am Abend kam der Abt herauf und sah in das klare Becken. Die Heilerin schöpfte ihm einen Becher und sagte nichts. »{S2}«, sagte der Abt.
 59:
   text: |
     Der Bach nagte am Hang unter dem Kloster, Jahr um Jahr. Der Abt verlangte von der Heilerin, dass sie ihn in ein anderes Bett lenke. Die Heilerin weigerte sich. Der Bach tue, was er tun müsse, sagte sie, und ließ ihn weiter nagen.
 
-    Im dritten Frühjahr lag am Ufer eine Schicht frei, grau und fein wie Butter: Lehm, besser als jeder, den man im Tal kannte. Der Abt grub ihn aus, knetete ihn und drehte Krüge daraus, Schüsseln und Becher. Brennen ließ er sie im Ofen des Schmieds, den er sich dafür lieh, mitsamt dem Schmied und seinem Blasebalg.
+    Im dritten Frühjahr hatte der Bach so viel Lehm vom Hang gewaschen, dass darunter eine Schicht freilag, grau und fein wie Butter: Ton, besser als jeder, den man im Tal kannte. Der Abt ließ ihn ausgraben, und ein Bruder, der das Töpfern verstand, drehte Krüge daraus, Schüsseln und Becher. Brennen ließ der Abt sie im Ofen des Schmieds, den er sich dafür lieh, mitsamt dem Schmied und seinem Blasebalg.
 
     Die Heilerin stand am Ufer und sah zu, wie der Bach weiter am Hang wusch. »{L1}«, sagte sie, zum Bach oder vielleicht zu sich. »{L2} {L3}«
 
-    Im Herbst stand in jedem Haus im Dorf ein Krug aus dem Lehm vom Bach. Der Schmied hatte die schönsten für sich behalten wollen, doch die Heilerin sah ihn an und sagte: »{S2}«
+    Im Herbst stand in jedem Haus im Dorf ein Krug aus dem Ton vom Bach. Der Schmied hatte die schönsten für sich behalten wollen, doch die Heilerin sah ihn an und sagte: »{S2}«
 60:
   text: |
-    Jedes Frühjahr trat der Fluss über die Ufer, und jedes Frühjahr wollte der Abt einen Damm bauen, der die Wiesen des Klosters schützte. Diesmal stellte sich die Heilerin dagegen. Sie riss nachts heraus, was er tagsüber aufschichtete, bis er es aufgab.
+    Jedes Frühjahr trat der Fluss über die Ufer, und jedes Frühjahr wollte der Abt einen Damm bauen, der die Wiesen des Klosters schützte. Diesmal stellte sich die Heilerin dagegen. Sie riss nachts heraus, was die Mönche tagsüber aufschichteten, bis der Abt es aufgab.
 
     Das Wasser kam, stand drei Wochen auf den Wiesen und ging wieder. Zurück blieb eine Schicht Schlamm, fett und dunkel. Der Abt stapfte hindurch und schimpfte. Die Heilerin ging neben ihm her. »{L1}«, sagte sie. »{L2} {L3}«
 

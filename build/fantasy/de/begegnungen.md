@@ -51,7 +51,7 @@ Der Ritter verneigte sich steif und ging. Im Frühjahr kam er wieder, und sie ga
 
 Nach einem Sommer voller Aufträge war die Esse des Schmieds kalt geworden. Er hatte Pflugscharen, Hufeisen und Nägel für das halbe Tal gemacht; jetzt saß er missmutig vor dem Aschenhaufen und wusste nichts mit sich anzufangen.
 
-Schließlich füllte er drei Säcke mit Asche und schüttete sie dem Abt vor die Pforte, für den Klostergarten. Der Abt arbeitete sie im Herbst unter die Beete, Spaten um Spaten. Im Frühjahr säten die Brüder darauf Kohl und Bohnen, und alles wuchs dichter als sonst.
+Schließlich füllte er drei Säcke mit Asche und schüttete sie dem Abt vor die Pforte, für den Klostergarten. Der Abt ließ sie im Herbst unter die Beete arbeiten, Spaten um Spaten. Im Frühjahr säten die Brüder darauf Kohl und Bohnen, und alles wuchs dichter als sonst.
 
 Der Schmied kam vorbei und sah es. »Lass die Begeisterung zur Ruhe kommen«, sagte der Abt zu ihm. »Was du mit Leidenschaft begonnen hast, wird jetzt fruchtbar. Auf diesem Boden können andere säen.« Der Schmied sah auf die Beete, in denen andere säten, und brummte: »Wer nur noch von vergangener Begeisterung lebt, sät nichts Neues.«
 
@@ -101,7 +101,7 @@ Am nächsten Morgen ritt er davon, das Kästchen in der Satteltasche. Der Abt st
 ### K · Das Gefäß
 *Abt → Schmied · nehmen · „Im Feuer wird weicher Ton fest.“*
 
-Das Kloster brauchte neue Krüge für Wein und Öl, und der Abt hatte sie den ganzen Sommer über aus Lehm gedreht. Nun standen sie in Reihen im Schuppen, grau und weich. Brennen konnte er sie nicht; also bat er den Schmied um sein Feuer.
+Das Kloster brauchte neue Krüge für Wein und Öl, und ein Bruder hatte sie den ganzen Sommer über aus Ton gedreht. Nun standen sie in Reihen im Schuppen, grau und weich. Brennen konnte im Kloster niemand; also bat der Abt den Schmied um sein Feuer.
 
 Der Schmied kam mit seinem Blasebalg und heizte den Ofen an, bis er hell glühte. Der Abt stand davor, einen Krug in den Händen, und zögerte, ihn hineinzustellen. »Lass dich von der Glut verwandeln«, brummte der Schmied. »Jetzt darfst du dich erwärmen lassen: von Freude, von Nähe, von einer Begeisterung, die nicht deine eigene sein muss.«
 
@@ -111,11 +111,11 @@ Zwei Tage und zwei Nächte brannte das Feuer, und der Schmied schlief neben dem 
 ### L · Der Wall
 *Abt → Heilerin · verlangen · „Der Wall hält das Wasser.“*
 
-Im Frühjahr stieg der Fluss höher als je zuvor, und das Wasser leckte schon an der Mauer des Klostergartens. Der Abt lief zur Heilerin und verlangte, dass sie etwas dagegen tue; man erzähle doch, sie könne zaubern.
+Im Frühjahr stieg der Fluss höher als je zuvor, und das Wasser leckte schon an den Wiesen des Klosters unten in der Aue. Der Abt lief zur Heilerin und verlangte, dass sie etwas dagegen tue; man erzähle doch, sie könne zaubern.
 
 Sie schüttelte lächelnd den Kopf. »Gib dem Fließenden Halt«, sagte sie. »Das kannst du selbst. Um dich herum ist viel in Bewegung: Gefühle, Ideen, Menschen, die nicht wissen, wohin. Bei dir finden sie eine Grenze, an der sie sich sammeln können. Das ist keine Enge, sondern Schutz.«
 
-Der Abt ging zurück und griff zur Schaufel. Mit den Brüdern schichtete er Erde und Rasensoden, die ganze Nacht, bis ein Wall um den Garten lag. Am Morgen stand das Wasser davor, still und braun, und kam nicht weiter. Der Abt stützte sich auf die Schaufel und dachte: »Wer keine Grenzen zieht, wird von allem überflutet.«
+Der Abt ging zurück und griff zur Schaufel. Mit den Brüdern schichtete er Erde und Rasensoden, die ganze Nacht, bis ein Wall um die Wiesen lag. Am Morgen stand das Wasser davor, still und braun, und kam nicht weiter. Der Abt stützte sich auf die Schaufel und dachte: »Wer keine Grenzen zieht, wird von allem überflutet.«
 
 
 ### M · Der feste Grund
@@ -143,7 +143,7 @@ Die Heilerin schenkte zwei Becher ein, reichte ihm einen und sagte: »Wer nichts
 ### O · Der Berg
 *Ritter → Abt · nehmen · „Das Erz kommt aus dem Berg.“*
 
-Nach vielen Jahren auf der Straße kehrte der Ritter in das Kloster zurück, in dem er aufgewachsen war. Er kam am Abend, staubig und wortkarg, und setzte sich im Speisesaal auf denselben Platz wie früher.
+Nach vielen Jahren unterwegs kehrte der Ritter in das Kloster zurück, in dem er aufgewachsen war. Er kam am Abend, staubig und wortkarg, und setzte sich im Speisesaal auf denselben Platz wie früher.
 
 Der Abt brach das Brot und reichte ihm ein Stück. Der Ritter zögerte, dann nahm er es an. »Kehr zurück zu dem, was dich hervorgebracht hat«, sagte der Abt. »Hinter deiner Klarheit und Strenge liegt ein Grund, der dich getragen hat: Menschen, die für dich gesorgt haben, ein Ort, eine lange Geduld. Nimm an, was er dir gibt; deine Härte bekommt dadurch Wärme.« Der Ritter aß schweigend.
 
@@ -209,6 +209,6 @@ Jedes Frühjahr suchte sich der Bach ein neues Bett und riss ein Stück vom Damm
 
 »Stell dich deinen Grenzen«, raunte sie. »Arbeite dich an ihnen ab, geduldig und beharrlich, Jahr um Jahr. Mit der Zeit formst du selbst das Ufer, das dich führt.« Der Abt wusste nicht recht, ob sie ihn meinte oder den Bach.
 
-Er ging zurück an seinen Damm und baute weiter, Stein um Stein, Jahr um Jahr. Allmählich grub sich der Bach an der Mauer entlang eine Rinne und lief schließlich dort, wo der Abt ihn haben wollte. Der Abt sah lange auf das Wasser und dachte: »Wer jedem Widerstand ausweicht, verliert jede Richtung.«
+Er ging zurück an seinen Damm und ließ weiterbauen, Stein um Stein, Jahr um Jahr. Allmählich grub sich der Bach an der Mauer entlang eine Rinne und lief schließlich dort, wo der Abt ihn haben wollte. Der Abt sah lange auf das Wasser und dachte: »Wer jedem Widerstand ausweicht, verliert jede Richtung.«
 
 

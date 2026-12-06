@@ -27,7 +27,7 @@ Am nächsten Morgen setzte Berta die Reben und sonst nichts. Als sie der Heileri
 ### C · Der Keim
 *Bäuerin → Abt · verlangen · „Der Keim bricht aus der Erde.“*
 
-Seit zwanzig Jahren hatte der Abt das Kloster nicht verlassen, und Berta fand das nicht richtig. Als sie im Herbst mit ihrem Karren zum Markt in die Stadt fahren wollte, stand sie vor der Pforte und verlangte von ihm ein Versprechen: dass er mitkomme, nur dieses eine Mal.
+Seit zwanzig Jahren hatte der Abt das Kloster nicht verlassen, und Berta fand das nicht richtig. Als sie im Herbst mit ihrem Karren zum Markt in die Stadt fahren wollte, stand sie vor der Pforte und forderte von ihm ein Versprechen: dass er mitkomme, nur dieses eine Mal.
 
 Er schüttelte den Kopf. Die Stadt sei laut, und im Garten sei noch so viel zu tun. »Brich auf, was festgefahren ist«, rief sie. »Etwas in dir will wachsen und braucht Raum. Dein Wille ist zart und doch stärker als die Kruste.«
 
@@ -69,7 +69,7 @@ Er setzte sich auf den Amboss und aß, einen Apfel nach dem anderen, bis der Kor
 ### G · Die Hitze
 *Schmied → Ritter · verlangen · „Hitze macht Metall geschmeidig.“*
 
-Der Ritter kam aus einem harten Winter zurück, die Rüstung voller Beulen, und wollte so weiterziehen. Sebald sah sie und verlangte, dass er sie ablege. Der Ritter zögerte, denn ohne sie fühlte er sich nackt; dann schnallte er sie ab.
+Der Ritter kam aus einem harten Winter zurück, die Rüstung voller Beulen, und wollte so weiterziehen. Sebald sah sie und forderte ihn auf, sie abzulegen. Der Ritter zögerte, denn ohne sie fühlte er sich nackt; dann schnallte er sie ab.
 
 »Bring in Bewegung, was erstarrt ist«, polterte Sebald. Er legte das Eisen in die Esse und trat den Blasebalg, bis es rot glühte, nahm es heraus, schlug, legte es zurück. Drei Tage ging das so. »Bleib beharrlich dran, bis es nachgibt, und gib ihm dann Form«, brummte er, als der Ritter fragte, warum es so lange dauere.
 
@@ -111,7 +111,7 @@ Zwei Tage und zwei Nächte brannte das Feuer, und der Schmied schlief neben dem 
 ### L · Der Wall
 *Abt → Heilerin · verlangen · „Der Wall hält das Wasser.“*
 
-Im Frühjahr stieg der Fluss höher als je zuvor, und das Wasser leckte schon an den Wiesen des Klosters unten in der Aue. Agricola lief zur Heilerin und verlangte, dass sie etwas dagegen tue; man erzähle doch, sie könne zaubern.
+Im Frühjahr stieg der Fluss höher als je zuvor, und das Wasser leckte schon an den Wiesen des Klosters unten in der Aue. Agricola lief zur Heilerin und flehte sie an, etwas dagegen zu tun; man erzähle doch, sie könne zaubern.
 
 Sie schüttelte lächelnd den Kopf. »Gib dem Fließenden Halt«, sagte sie. »Das kannst du selbst. Um dich herum ist viel in Bewegung: Gefühle, Ideen, Menschen, die nicht wissen, wohin. Bei dir finden sie eine Grenze, an der sie sich sammeln können. Das ist keine Enge, sondern Schutz.«
 
@@ -163,7 +163,7 @@ Im Frühjahr trieb die Hecke dichter aus als je zuvor, und die Amseln kamen wied
 ### Q · Die Tür
 *Ritter → Schmied · sich auflehnen · „Die eiserne Tür hält der Glut stand.“*
 
-Der Schmied lag seit dem Sommer im Streit mit der Heilerin, weil er glaubte, sie habe ihm eine Woche Regen geschickt. Er verlangte von Rüdiger einen Eid, ihm beizustehen, gegen sie und gegen jeden, der ihr half. Rüdiger verweigerte ihn.
+Der Schmied lag seit dem Sommer im Streit mit der Heilerin, weil er glaubte, sie habe ihm eine Woche Regen geschickt. Er forderte von Rüdiger einen Eid, ihm beizustehen, gegen sie und gegen jeden, der ihr half. Rüdiger verweigerte ihn.
 
 Der Schmied tobte. Er schrie, er drohte, er warf den Hammer in die Ecke, und die Hitze aus der Esse und aus seinem Zorn stieg Rüdiger ins Gesicht. Rüdiger blieb stehen. »Bleib dir treu, wenn es heiß wird«, sagte er sich. »Du darfst die Hitze spüren und behältst doch deine Form.«
 
@@ -197,7 +197,7 @@ Hedwig rieb sich den Finger, auf dem der Ring einen hellen Abdruck hinterlassen 
 
 Beim Erntefest hatte der Schmied zu viel getrunken. Er geriet mit den Burschen aus dem Dorf in Streit, wer die schwerste Garbe heben könne, und bald flogen die Krüge. Die Musik brach ab.
 
-»Bring Ruhe in die Aufregung«, sagte sich Hedwig. Sie ging ohne Eile mitten zwischen die Streitenden und verlangte vom Schmied, dass er sich setze. »Bleib ruhig; deine Ruhe breitet sich aus, und was eben noch loderte, kommt zur Besinnung«, sagte sie leise zu ihm.
+»Bring Ruhe in die Aufregung«, sagte sich Hedwig. Sie ging ohne Eile mitten zwischen die Streitenden und forderte den Schmied auf, sich zu setzen. »Bleib ruhig; deine Ruhe breitet sich aus, und was eben noch loderte, kommt zur Besinnung«, sagte sie leise zu ihm.
 
 Der Schmied setzte sich, und nach und nach wurde es still. Die Burschen gingen zurück an ihre Tische, und die Musik spielte weiter. Erst als Hedwig außer Hörweite war, knurrte der Schmied in seinen Krug: »Wer jede Leidenschaft löscht, sitzt bald im Kalten.«
 

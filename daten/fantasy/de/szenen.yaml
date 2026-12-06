@@ -22,7 +22,7 @@ Holz-Wasser:
 Holz-Erde:
   ding: Versprechen
   text: |
-    Seit zwanzig Jahren hatte der Abt das Kloster nicht verlassen, und die Bäuerin fand das nicht richtig. Als sie im Herbst mit ihrem Karren zum Markt in die Stadt fahren wollte, stand sie vor der Pforte und verlangte von ihm ein Versprechen: dass er mitkomme, nur dieses eine Mal.
+    Seit zwanzig Jahren hatte der Abt das Kloster nicht verlassen, und die Bäuerin fand das nicht richtig. Als sie im Herbst mit ihrem Karren zum Markt in die Stadt fahren wollte, stand sie vor der Pforte und forderte von ihm ein Versprechen: dass er mitkomme, nur dieses eine Mal.
 
     Er schüttelte den Kopf. Die Stadt sei laut, und im Garten sei noch so viel zu tun. »{L1}«, rief sie. »{L3} {L4}«
 
@@ -54,7 +54,7 @@ Feuer-Holz:
 Feuer-Metall:
   ding: Rüstung
   text: |
-    Der Ritter kam aus einem harten Winter zurück, die Rüstung voller Beulen, und wollte so weiterziehen. Der Schmied sah sie und verlangte, dass er sie ablege. Der Ritter zögerte, denn ohne sie fühlte er sich nackt; dann schnallte er sie ab.
+    Der Ritter kam aus einem harten Winter zurück, die Rüstung voller Beulen, und wollte so weiterziehen. Der Schmied sah sie und forderte ihn auf, sie abzulegen. Der Ritter zögerte, denn ohne sie fühlte er sich nackt; dann schnallte er sie ab.
 
     »{L1}«, polterte der Schmied. Er legte das Eisen in die Esse und trat den Blasebalg, bis es rot glühte, nahm es heraus, schlug, legte es zurück. Drei Tage ging das so. »{L4}«, brummte er, als der Ritter fragte, warum es so lange dauere.
 
@@ -86,7 +86,7 @@ Erde-Feuer:
 Erde-Wasser:
   ding: Rat
   text: |
-    Im Frühjahr stieg der Fluss höher als je zuvor, und das Wasser leckte schon an den Wiesen des Klosters unten in der Aue. Der Abt lief zur Heilerin und verlangte, dass sie etwas dagegen tue; man erzähle doch, sie könne zaubern.
+    Im Frühjahr stieg der Fluss höher als je zuvor, und das Wasser leckte schon an den Wiesen des Klosters unten in der Aue. Der Abt lief zur Heilerin und flehte sie an, etwas dagegen zu tun; man erzähle doch, sie könne zaubern.
 
     Sie schüttelte lächelnd den Kopf. »{L1}«, sagte sie. »Das kannst du selbst. {L2} {L3} {L4} {L5}«
 
@@ -126,7 +126,7 @@ Metall-Holz:
 Metall-Feuer:
   ding: Eid
   text: |
-    Der Schmied lag seit dem Sommer im Streit mit der Heilerin, weil er glaubte, sie habe ihm eine Woche Regen geschickt. Er verlangte vom Ritter einen Eid, ihm beizustehen, gegen sie und gegen jeden, der ihr half. Der Ritter verweigerte ihn.
+    Der Schmied lag seit dem Sommer im Streit mit der Heilerin, weil er glaubte, sie habe ihm eine Woche Regen geschickt. Er forderte vom Ritter einen Eid, ihm beizustehen, gegen sie und gegen jeden, der ihr half. Der Ritter verweigerte ihn.
 
     Der Schmied tobte. Er schrie, er drohte, er warf den Hammer in die Ecke, und die Hitze aus der Esse und aus seinem Zorn stieg dem Ritter ins Gesicht. Der Ritter blieb stehen. »{L1}«, sagte er sich. »{L4}«
 
@@ -152,7 +152,7 @@ Wasser-Feuer:
   text: |
     Beim Erntefest hatte der Schmied zu viel getrunken. Er geriet mit den Burschen aus dem Dorf in Streit, wer die schwerste Garbe heben könne, und bald flogen die Krüge. Die Musik brach ab.
 
-    »{L1}«, sagte sich die Heilerin. Sie ging ohne Eile mitten zwischen die Streitenden und verlangte vom Schmied, dass er sich setze. »{L4}«, sagte sie leise zu ihm.
+    »{L1}«, sagte sich die Heilerin. Sie ging ohne Eile mitten zwischen die Streitenden und forderte den Schmied auf, sich zu setzen. »{L4}«, sagte sie leise zu ihm.
 
     Der Schmied setzte sich, und nach und nach wurde es still. Die Burschen gingen zurück an ihre Tische, und die Musik spielte weiter. Erst als die Heilerin außer Hörweite war, knurrte der Schmied in seinen Krug: »{S1}«
 Wasser-Erde:

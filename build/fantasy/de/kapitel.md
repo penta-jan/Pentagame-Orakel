@@ -97,7 +97,7 @@ Die Bäuerin wollte einen Teich, in dem Fische für den Winter schwimmen sollten
 
 Den ganzen Sommer über schichteten sie Äste und Lehm, Nacht für Nacht. Die Hexe, der der Bach gehörte, ließ das Wasser zweimal absichtlich anschwellen und riss die halbe Arbeit fort. Beim zweiten Mal trat der Mönch vor ihre Tür und verlangte, dass sie den Bach fließen lasse wie immer. Sie sah ihn lange an und gab schließlich nach.
 
-Auf dem Rückweg war die Bäuerin müde und mutlos. Der Mönch ging eine Weile schweigend neben ihr her. »Bleib bei der Sache«, sagte er dann. »Gute Arbeit verlangt Genauigkeit, und keine Nachlässigkeit bleibt ohne Folgen. Aber die strenge Ordnung hat einen Sinn:«
+Auf dem Rückweg war die Bäuerin müde und mutlos. Der Mönch ging eine Weile schweigend neben ihr her. »Bleib bei der Sache«, sagte er dann. »Gute Arbeit verlangt Genauigkeit, und keine Nachlässigkeit bleibt ohne Folgen. Aber die strenge Ordnung hat einen Sinn: Am Ende führt sie dir zu, was dich nährt.«
 
 Als der Herbst kam, stand der Teich, und die ersten Fische schwammen darin. Die Bäuerin maulte trotzdem noch einmal über die vielen Abende. Die Hexe hörte es vom anderen Ufer und raunte: »Wer alles laufen lässt, verliert, was er hätte nutzen können.«
 
@@ -238,7 +238,7 @@ Am Erntefest zog der Wagen durchs Dorf, und der Zwerg ging nebenher, stolz wie n
 
 In der längsten Nacht des Jahres verlangte die Hexe Dunkelheit; nur so, sagte sie, könne sie die Sterne lesen. Der Zwerg lehnte sich gegen sie auf. Er stieg auf den Hügel über dem Dorf, schichtete Holz auf und entzündete ein Feuer, das man bis weit ins Land sah.
 
-Die Leute kamen aus ihren Häusern und stellten sich darum. Gegen die Kälte half es wenig, aber sie blieben bis zum Morgen. Der Zwerg hielt das Feuer die ganze Nacht wach, auch als ihm die Arme schwer wurden. Gegen Morgen trat die Hexe neben ihn und sah eine Weile in die Flammen. »Halte das Licht wach, wenn es am dunkelsten ist«, sagte sie dann, leiser als sonst. »Die Stille des Winters ist keine Leere:«
+Die Leute kamen aus ihren Häusern und stellten sich darum. Gegen die Kälte half es wenig, aber sie blieben bis zum Morgen. Der Zwerg hielt das Feuer die ganze Nacht wach, auch als ihm die Arme schwer wurden. Gegen Morgen trat die Hexe neben ihn und sah eine Weile in die Flammen. »Halte das Licht wach, wenn es am dunkelsten ist«, sagte sie dann, leiser als sonst. »Die Stille des Winters ist keine Leere: Was dir jetzt entgegensteht, wird zum Boden für das, was im Frühjahr aufbricht.«
 
 Dann ging sie zur Bäuerin, die bei den anderen stand und fror, und gab ihr einen Beutel mit Samen, den sie den Herbst über gesammelt hatte. Für das Frühjahr, raunte sie; die Sterne seien trotz allem gut gewesen.
 
@@ -397,4 +397,268 @@ Die Bäuerin räumte ihre Kammer leer, flickte das Dach mit Brettern vom alten W
 Im Winter kam der Ritter. Der Graf hatte ihn in Dienst genommen, um die Abgaben einzutreiben, und er verlangte die Hälfte ihrer Säcke. Die Bäuerin stellte sich in die Tür, den Dreschflegel in der Hand, und rührte sich nicht. Der Ritter sah sie lange an, dann den Flegel, und zog ab.
 
 Am Abend erzählte sie es dem Mönch. Er lachte zum ersten Mal seit Langem. »Aus dem, was du immer schon hattest, machst du das Werkzeug deines Aufstands«, sagte er. Dann wurde er ernst: »Wer jedes Werkzeug zur Waffe macht, hat am Ende nichts mehr, womit er ernten kann.«
+
+## 37 · Der Speicher
+*Ritter → Hexe → Bäuerin · I Fortschreiten · „Gute Arbeit trägt mehrfach Frucht.“*
+
+Für einen Winter Dienst an der Grenze hatte der Ritter drei Säcke Korn bekommen. Er hatte keinen Speicher; also brachte er sie der Hexe, die einen trockenen Keller hatte, und sagte, sie solle davon nehmen, was sie brauche.
+
+Die Hexe nahm, was sie brauchte, und keinen Scheffel mehr. Im Frühjahr kam die Bäuerin zu ihr, verzweifelt: Der Hagel hatte im Vorjahr ihre Ernte zerschlagen, und sie hatte alles aufgegessen, auch das Saatkorn. Die Hexe gab ihr einen der Säcke.
+
+Im Sommer kam der Ritter zurück. Die Hexe zeigte ihm, was übrig war, und erzählte von der Bäuerin. Er stand eine Weile im kühlen Keller und sagte nichts. »Gib weiter, was dich genährt hat, aber verbrauche nicht alles«, sagte die Hexe. »Was du heute zurücklegst, trägt die, die nach dir kommen. Maß zu halten ist kein Geiz, sondern Fürsorge.«
+
+Im Herbst stand das Korn der Bäuerin dicht und hoch. Sie brachte der Hexe einen vollen Sack zurück und einen zweiten für den Ritter. Dann sah sie auf ihre eigene leere Truhe vom letzten Jahr und sagte, mehr zu sich selbst: »Wer alles aufbraucht, hat im nächsten Frühjahr nichts zu säen.«
+
+## 38 · Das Härten
+*Ritter → Hexe → Zwerg · II Prüfen · „Abkühlung stählt.“*
+
+Der Dolch des Ritters bog sich bei jedem harten Stoß. Er gab ihn der Hexe, denn man erzählte, das Wasser ihrer Quelle mache Eisen hart. Die Hexe lachte, das Wasser allein könne gar nichts; sie trug den Dolch zum Zwerg und verlangte, dass er ihn in ihrem Wasser härte.
+
+Der Zwerg murrte über das kalte Zeug, aber er tat es. Er glühte die Klinge, tauchte sie zischend in den Eimer der Hexe, wärmte sie wieder an, sah auf die Farbe des Stahls und tauchte sie noch einmal. Den ganzen Tag ging es so, Hitze und Kälte, und jedes Mal musste er den Augenblick genau treffen.
+
+Am Abend übte der Ritter mit der neuen Klinge auf dem Hof, Stoß um Stoß, bis ihm die Arme schwer wurden, und am nächsten Morgen wieder. Die Hexe kam vorbei und blieb eine Weile stehen. »Übe, bis es sitzt«, sagte sie. »Anspannung und Ruhe wechseln, jeder Schritt verlangt Genauigkeit. Doch daraus werden Grundsätze, auf die du dich stützen kannst.«
+
+Den Sommer über übte er jeden Tag. Einmal, als er sich in der Mittagshitze noch eine Stunde mehr abverlangte, rief ihm der Zwerg aus der Schmiede zu: »Wer zu schroff mit sich ist, wird spröde.«
+
+## 39 · Der Strom
+*Ritter → Hexe → Mönch · III Begleiten · „Was fortgetragen wird, ist nicht verloren.“*
+
+Ein sterbender Pilger hatte dem Ritter ein Kästchen anvertraut: Es solle dorthin, wo der Fluss ins Meer geht, in die Kapelle seiner Heimat. Der Ritter trug es ein Jahr mit sich, kam aber nie bis ans Meer. Schließlich gab er es der Hexe, die den Fluss kannte wie keiner.
+
+Der Mönch hörte davon. Ein Heiltum, sagte er, gehöre ins Kloster und nicht in einen Fluss, und er verlangte, dass sie es ihm übergebe. Die Hexe weigerte sich. Sie flocht aus Binsen ein kleines Boot, legte das Kästchen hinein und sprach lange über dem Wasser.
+
+Der Ritter stand neben ihr, als sie das Boot losließ. Er sah ihm nach, bis es hinter der Biegung verschwand, und fühlte sich zum ersten Mal seit einem Jahr leicht. Die Hexe wandte sich zu ihm. »Lass dich tragen und gib weiter, was dir anvertraut ist«, sagte sie. »Manches Wertvolle findet nicht dort Ruhe, wo es entstanden ist, sondern weit davon entfernt. Wer begleitet, muss nicht festhalten.«
+
+Im Frühjahr erzählte ein Schiffer, an der Küste habe man ein Kästchen aus dem Wasser gezogen und in eine Kapelle getragen. Der Mönch hörte es und schwieg lange. Dann sagte er zur Hexe, halb im Ernst: »Wer nichts loslässt, wird nie leicht genug, um sich tragen zu lassen.«
+
+## 40 · Die Suche
+*Ritter → Mönch → Zwerg · IV Ergründen · „Wer zu tief schürft, dem droht Gefahr.“*
+
+Der Ritter wollte wissen, wie sein Vater gestorben war. Er nahm sich vom Mönch die Chronik des Klosters und las darin, Nacht für Nacht. Doch die Jahre, die er suchte, fehlten; sie lagen, sagte der Mönch, in der alten Truhe im Keller, deren Schloss seit Langem verrostet war.
+
+Der Mönch lieh sich vom Zwerg dessen schwersten Hammer und schlug das Schloss auf. Darin lagen Briefe und Urkunden, und der Ritter las weiter. Er fand den Namen seines Vaters, dann eine Fehde, dann ein niedergebranntes Dorf. Je weiter er las, desto blasser wurde er.
+
+In der dritten Nacht saß der Mönch bei ihm und legte die Hand auf das nächste Blatt, bevor der Ritter es umdrehen konnte. »Suche, aber kenne deine Grenze«, sagte er. »Was du suchst, liegt tiefer, als du dachtest, und je weiter du gehst, desto heißer wird es. Nimm mit, was du gefunden hast, und kehr um, bevor es dich verbrennt.«
+
+Der Ritter ließ die Truhe wieder schließen. Ein Jahr später fragte ihn der Zwerg, ob er nicht doch wissen wolle, was auf den letzten Blättern stehe. Der Ritter schüttelte den Kopf, und der Zwerg brummte: »Wer gleich umkehrt, lässt das Wertvolle ungefunden.«
+
+## 41 · Die Mühle
+*Ritter → Mönch → Hexe · V Ausholen · „Klug ist, wer alle Kräfte nutzt.“*
+
+Für die neue Brücke brauchte das Dorf einen Eichenstamm, und der Ritter hatte versprochen, ihn zu bringen. Er nahm ihn sich aus dem Wald des Mönchs, oben am Bach. Doch der Stamm war zu schwer für jedes Gespann und der Bach zu flach, um ihn zu tragen. Tag für Tag stemmte sich der Ritter mit Stangen dagegen und kam keine Elle weiter.
+
+Der Mönch sah es eine Weile mit an. Dann ging er zur Hexe und verlangte, dass sie den Bach oberhalb staue, an der Klause der Mühle. Die Hexe ließ das Wasser sich sammeln, drei Tage und drei Nächte, bis der Teich über die Ufer zu treten drohte.
+
+Der Ritter wurde ungeduldig und wollte schon wieder an den Stamm. Der Mönch hielt ihn am Arm zurück. »Sammle dich, bevor du handelst«, sagte er. »Was in der Ruhe zusammenkommt, entfaltet später eine Kraft, die kein hastiger Anlauf hätte. Halte zurück, bis es genug ist; dann lass es mit einem Mal los.«
+
+Am vierten Morgen zog die Hexe das Brett. Das Wasser schoss herab, hob den Stamm und trug ihn bis vor das Dorf. Der Ritter sah ihm nach. Dann sah er zum Teich, den die Hexe schon wieder füllte, und sagte: »Wer immer nur zurückhält, staut, bis der Damm bricht.«
+
+## 42 · Der Fall
+*Ritter → Mönch → Bäuerin · VI Beistehen · „Auch Fallen will gelernt sein.“*
+
+Die alte Linde am Kloster war innen hohl, und bei jedem Sturm ächzte sie über den Dächern. Der Ritter, der in seinem Leben schon viele Bäume gefällt hatte, nahm sich die Glockenseile und die Axt des Mönchs. Er ging lange um die Linde herum, sah hinauf zu ihrer Krone und hinüber zu den Dächern, und band die Seile hoch oben fest.
+
+Da kam die Bäuerin gelaufen. Unter dieser Linde habe schon ihre Großmutter getanzt, und sie verlangte, dass der Mönch das Fällen verbiete. Der Mönch hörte sie an, doch er ließ sich nicht abbringen; lieber jetzt, sagte er, als im nächsten Sturm auf das Dach der Schule.
+
+Der Ritter schlug die Kerbe auf der Seite zur Wiese hin und keine andere. »Wenn etwas enden muss, bestimme, wie«, sagte er, ohne aufzusehen. Und während die Männer an den Seilen zogen: »Ein Fall lässt sich nicht immer verhindern, wohl aber lenken: dorthin, wo er niemanden verletzt.«
+
+Die Linde fiel genau auf die Wiese, und kein Dach wurde berührt. Die Bäuerin weinte trotzdem. Im Herbst pflanzte sie an derselben Stelle eine junge Linde, und der Mönch half ihr dabei. »Wer jeden Fall verhindern will, wird vom Unvermeidlichen überrollt«, sagte er leise.
+
+## 43 · Die Scheite
+*Ritter → Bäuerin → Zwerg · VII Pflegen · „Wer das Holz bereitet, hält das Feuer.“*
+
+Den ganzen Winter lieferte die Bäuerin dem Zwerg Holz für seine Esse, ganze Rundlinge, so wie sie sie im Wald schlug. Die Esse qualmte, und der Zwerg fluchte jeden Morgen. Der Ritter, der bei ihm seine Rüstung ausbessern lassen wollte und tagelang wartete, sah sich das eine Weile an.
+
+Dann ging er zur Bäuerin und verlangte, dass sie das Holz spalte, bevor sie es bringe. Sie lachte ihn aus, das sei Arbeit für einen ganzen Tag. Er nahm ihr Beil und zeigte es ihr: ein Rundling, vier Scheite, acht Scheite, und dazu Späne zum Anzünden.
+
+Am nächsten Morgen gab die Bäuerin dem Zwerg einen Korb gespaltener Scheite. Die Esse brannte hell, und am Abend war die Rüstung fertig. Der Ritter sah dem Zwerg zu, der jede Stunde ein paar Scheite nachlegte. »Bereite vor, was die Wärme erhält«, sagte er zur Bäuerin. »Was zu grob ist, brennt schlecht; geteilt und zurechtgemacht, nährt es die Glut. Kleine, stetige Mühe hält ein Feuer, das lange gebrannt hat.«
+
+Von da an spaltete die Bäuerin jeden Abend. Einmal, im Eifer, spaltete sie so fein, dass nur Späne übrig blieben, die in einem Augenblick verbrannten. Der Zwerg hielt ihr eine Handvoll hin und brummte: »Wer alles zerkleinert, hat bald nur noch Bruchstücke.«
+
+## 44 · Das Boot
+*Ritter → Bäuerin → Hexe · VIII Erschließen · „Was schwierig schien, wird einmal federleicht.“*
+
+Der Sturm hatte eine Eiche quer über den Weg zur Fähre geworfen, auf dem Land der Bäuerin. Der Ritter verlangte, dass sie den Weg freimache. Sie stemmte sich mit dem Ochsen dagegen, doch der Stamm rührte sich nicht. Der Ritter ging lange um ihn herum und sagte dann, sie solle ihn nicht wegräumen, sondern aushöhlen.
+
+Den Herbst über höhlten sie den Stamm aus, mit Beil und Dechsel, Span um Span. Was nicht trug, fiel weg; was blieb, wurde dünn und leicht. Damit das Holz nicht riss, holte die Bäuerin bei der Hexe Pech und strich es Schicht um Schicht hinein. Die Hexe gab es ihr nicht gern, aber sie gab es.
+
+Im Frühjahr setzten sie das Boot ins Wasser. Es schwamm, und die Bäuerin fuhr damit ans andere Ufer, wohin die Fähre nie kam. Als sie zurückkam, wartete der Ritter am Steg. »Geh mitten hindurch«, sagte er. »Etwas Sperriges lag dir im Weg. Mit klaren Entscheidungen hast du daraus etwas gemacht, das dich trägt, ans andere Ufer. Der kürzeste Weg führte nicht um das Hindernis herum, sondern durch es hindurch.«
+
+Das kurze Stück vom Wipfel, das sie nicht gebraucht hatten, ließ die Bäuerin am Ufer liegen. Im Sommer war es gerissen, vom einen Ende zum anderen. Die Hexe zeigte darauf und sagte: »Wer eine Sache zu lange liegen lässt, dem trocknet sie aus und reißt.«
+
+## 45 · Die Wand
+*Ritter → Bäuerin → Mönch · IX Festigen · „Wo Heimat ist, herrscht Ordnung.“*
+
+Nach vielen Jahren auf der Straße wollte der Ritter nicht mehr weiterziehen. Er verlangte von der Bäuerin ein Stück Land am Rand ihres Hofs, für ein Haus. Sie überließ es ihm, doch Steine hatte sie keine, und bauen konnte er nicht.
+
+Da ging sie zum Mönch und verlangte die Steine aus dem alten Klosterbruch und dazu seine Hilfe. Der Mönch kam, aber er legte keinen Stein. Er zeigte dem Ritter, wie man den Grund gräbt, wie man den Mörtel anrührt und wie man jede Lage richtet, bevor die nächste kommt.
+
+Den ganzen Sommer stand der Ritter bei der ersten Glocke auf, mischte Mörtel, setzte Steine und prüfte mit dem Lot. Es war wie damals im Kloster, als er ein Junge war. Abends saß er müde auf der halben Mauer. Der Mönch setzte sich zu ihm. »Bau Schicht für Schicht«, sagte er. »Eine Ordnung folgt auf die andere, Tag für Tag, und für Eigenes bleibt wenig Raum. Doch was so entsteht, trägt und schützt dich, und du bist heimgekehrt zu dem, woraus du kommst.«
+
+Einmal wollte der Ritter an einem Tag zwei Lagen setzen. Am Morgen danach war die Ecke abgerutscht. Die Bäuerin stand davor und lachte: »Wer zu viel auf einmal will, baut schief.«
+
+## 46 · Die Läuterung
+*Ritter → Zwerg → Mönch · X Umkehren · „Gutes ist noch besser ohne Schlechtes.“*
+
+Der Ritter kam aus einem schlechten Jahr zurück. Er hatte Pferd und Karren verloren, und von seiner Rüstung waren nur Stücke übrig, rostig und verbogen. Der Zwerg wollte ihm daraus eine neue machen, mit Gold an den Rändern und einem Helm mit Federbusch. Der Ritter lehnte ab. Nur das Eisen solle er umschmelzen, sonst nichts.
+
+Der Zwerg brummte beleidigt, doch er tat es. Er schmolz die Stücke, und aus der Glut floss die Schlacke ab, schwarz und schwer, bis nur reines Eisen blieb. Die Schlacke schaufelte er auf einen Karren und gab sie dem Mönch, der seit Jahren den Weg zum Kloster befestigen wollte.
+
+Aus dem Eisen wurde ein Brustpanzer, schlicht und leichter als der alte. Der Ritter legte ihn an und stand eine Weile vor der Esse. »Lass fallen, was nicht zu dir gehört«, sagte er sich. »Du bist durch eine harte Zeit gegangen, in der vieles an dir verbrannt ist. Jetzt merkst du: Was abgefallen ist, war nicht das Wertvolle.«
+
+Im Herbst ging er den neuen Weg zum Kloster hinauf, der auch nach Regen trocken blieb. Der Zwerg ging neben ihm und fragte, ob er dem Federbusch nicht doch nachtrauere. Der Ritter lachte: »Wer jedem Verlust nachtrauert, sieht nicht, wie klar er geworden ist.«
+
+## 47 · Die Obacht
+*Ritter → Zwerg → Bäuerin · XI Standhalten · „Manche Trennung bedarf der Bewachung.“*
+
+Im trockensten Sommer seit Jahren flogen die Funken aus der Esse des Zwerges bis ins Korn der Bäuerin. Der Ritter schlug zwischen der Schmiede und den Feldern einen breiten Streifen frei, riss Büsche und Gras aus, bis nur nackte Erde blieb. Der Zwerg tobte, das sei sein Holzplatz gewesen. Der Ritter ließ sich nicht beirren.
+
+Jede Nacht saß er am Rand des Streifens und wachte. Der Zwerg aber holte sich, wie jedes Jahr, Stroh von der Bäuerin, um sein Dach zu flicken, und stapelte es gleich hinter der Esse. Die Bäuerin gab es ihm gern und dachte nicht weiter darüber nach.
+
+In einer windigen Nacht sprang ein Funke in den Stapel. Der Ritter sah es als Erster, weckte den Zwerg, und gemeinsam schlugen sie die Flammen aus, bevor sie über den Streifen kamen. Am Morgen stand der Ritter auf der schwarzen Erde und sah zum Korn hinüber, das noch stand. »Halte den Raum um dich frei und sei wach«, sagte er zum Zwerg. »Wo nichts Deckung bietet, kann sich nichts unbemerkt nähern. Eine Grenze schützt nur, wenn jemand auf sie achtet.«
+
+Der Zwerg nickte, zum ersten Mal ohne Widerspruch. Doch als der Ritter im Herbst auch noch die Hecken rings um seinen eigenen Lagerplatz kahl schlug, brummte er: »Wer alles um sich kahl schlägt, steht am Ende allein.«
+
+## 48 · Die Brunft
+*Ritter → Zwerg → Hexe · XII Umwälzen · „Wer sich jedem Kampf stellt, zahlt mit seiner Kraft.“*
+
+Beim Herbstfest wollte der Zwerg den ersten Tanz mit der Bäuerin, und der Ritter auch. Der Zwerg plusterte sich auf, prahlte mit seinem Gold und forderte den Ritter heraus, im Armdrücken, im Steinstoßen, im Trinken. Der Ritter wich nicht zurück. Er stellte sich ihm, Runde um Runde, bis tief in die Nacht.
+
+Der Zwerg verlor, und weil er nicht verlieren konnte, legte er sich gleich noch mit der Hexe an, die über ihn lachte. Sie stritten bis zum Morgen, und keiner gab nach. Den ersten Tanz hatte die Bäuerin da längst mit dem Sohn des Müllers getanzt.
+
+Der Ritter saß erschöpft am Brunnen, die Hände wund. Die Hexe setzte sich zu ihm. »Steh für das ein, was dir gehört. Es gibt Zeiten, in denen du dich behaupten musst, laut und sichtbar, gegen jeden, der dir den Platz streitig macht«, sagte sie. Dann, nach einer Weile: »Doch miss deine Kräfte: Auf jeden Kampf folgt ein Winter.«
+
+Den ganzen Winter lag der Zwerg mit Husten in seiner Schmiede, und dem Ritter tat die Schulter weh bis zum Frühjahr. Die Bäuerin brachte beiden Suppe und sagte: »Wer jeden Streit annimmt, hat keine Reserven mehr, wenn es kalt wird.«
+
+## 49 · Die Blüte
+*Hexe → Bäuerin → Zwerg · I Fortschreiten · „Aus dem Schnee wächst die Blüte.“*
+
+Im Spätherbst gab die Hexe der Bäuerin eine Handvoll Zwiebeln, unscheinbar und braun. Sie solle sie in die Erde legen und vergessen, raunte sie. Die Bäuerin legte sie ins Beet vor ihrem Fenster, und bald lag Schnee darüber.
+
+Vergessen konnte sie sie nicht. Im Januar scharrte sie den Schnee beiseite, um nachzusehen, und im Februar wollte sie das Beet mit warmen Steinen aus dem Ofen wärmen. Die Hexe kam vorbei und hielt sie zurück. »Vertrau darauf, dass das Stille Frucht trägt«, sagte sie. »Hilf nicht zu sehr nach; es kommt, wenn seine Zeit da ist.«
+
+Im März stießen grüne Spitzen durch den letzten Schnee, und eines Morgens standen weiße und blaue Blüten im Beet. Die Bäuerin pflückte die erste und brachte sie dem Zwerg, der darüber so rot wurde, dass er den Hammer fallen ließ. Er steckte sie an seine Esse, wo sie am Abend schon welk war.
+
+Die Hexe sah das Beet voller Blüten und lächelte. »Was den Winter über in dir lag, treibt jetzt aus, und bald blüht es so, dass andere sich daran freuen«, sagte sie zur Bäuerin. Dann zeigte sie auf den Topf am Fenster des Müllers, in dem er eine Blume in der warmen Stube getrieben hatte, bleich und dünn. »Wer das Gelingen erzwingen will, bringt nur Kümmerliches hervor.«
+
+## 50 · Der Aufbruch
+*Hexe → Bäuerin → Mönch · II Prüfen · „Wer gehen kann, der findet einen Ort.“*
+
+In einer Frühjahrsnacht riss das Hochwasser die Hütte der Hexe fort, mit allem, was darin war. Am Morgen stand sie am leeren Ufer, nur mit dem Kelch, den sie die ganze Nacht im Arm gehalten hatte. Sie gab ihn der Bäuerin, die herbeigelaufen war: Sie solle ihn verwahren, sie selbst wisse nicht, wohin.
+
+Die Bäuerin ging mit dem Kelch zum Mönch und verlangte, dass das Kloster der Hexe ein Stück Land gebe, oben am Hang, wo kein Wasser hinkam. Der Mönch zögerte, eine Hexe auf Klosterland. Dann gab er ihr die alte Schäferhütte am Waldrand.
+
+Die Hexe zog hinauf. Im ersten Monat stand sie jeden Abend am Hang und sah hinunter zu der Stelle, an der ihre Hütte gestanden hatte. Der Mönch fand sie dort und blieb neben ihr stehen. »Lass dich mitnehmen, wenn es dich losreißt«, sagte er schließlich. »Was dich bisher hielt, ist fort, doch die Kraft, Wurzeln zu schlagen, trägst du in dir. Wo du ankommst, kannst du neu beginnen.«
+
+Im Sommer blühten um die Schäferhütte schon die ersten Kräuter. Die Bäuerin brachte den Kelch zurück, und die Hexe stellte ihn ins Fenster. »Wer überall nur kurz strandet, schlägt nirgends Wurzeln«, sagte sie, als dächte sie an jemand anderen.
+
+## 51 · Die Schur
+*Hexe → Bäuerin → Ritter · III Begleiten · „Was nachwächst, darf man teilen.“*
+
+Im Frühjahr gab die Hexe der Bäuerin ein Lamm, dessen Mutter gestorben war. Die Bäuerin zog es mit der Flasche auf, trug es im Arm durch den letzten Schnee und ließ es neben dem Herd schlafen.
+
+Im Herbst kam der Ritter, dem der Wind durch den Mantel fuhr. Er wollte die Wolle des Schafs, jetzt gleich, für einen neuen Umhang. Die Bäuerin weigerte sich. Das Schaf solle seine Wolle über den Winter behalten; im Frühjahr könne er sie haben. Der Ritter zog fröstelnd weiter.
+
+Im Mai schor die Bäuerin das Schaf zum ersten Mal, vorsichtig, Strich um Strich. Die Hexe saß dabei und sah zu, wie es danach, mager und nackt, zurück auf die Weide sprang. »Begleite, was du großziehst, durch das ganze Jahr«, sagte sie. »Erst hilfst du ihm auf die Beine, dann nimmst du ihm etwas ab, und es wächst trotzdem weiter. Wer gut begleitet, nimmt nur, was nachwachsen kann.«
+
+Der Ritter bekam seine Wolle und trug den Umhang den ganzen nächsten Winter. Als er ihn der Bäuerin zeigte, sagte sie lachend: »Wer zu früh nimmt, lässt die Seinen frieren.«
+
+## 52 · Die Probe
+*Hexe → Ritter → Mönch · IV Ergründen · „Es ist nicht alles Gold, was glänzt.“*
+
+Für das Geleit der Pilger über den Pass nahm der Ritter vom Mönch eine Goldmünze, die das Kloster seit Jahren in der Sakristei verwahrte, das Geschenk eines Fürsten. Er steckte sie ein, ohne sie anzusehen.
+
+Die Hexe sah sie bei ihm glänzen und nahm sie ihm aus der Hand, ehe er es merkte. Sie strich sie über einen schwarzen Stein, gab einen Tropfen aus einem ihrer Fläschchen auf den Strich und sah zu, wie er verschwand. Messing, sagte sie, unter einer Haut aus Gold.
+
+Der Ritter brachte die Münze zum Mönch zurück. Der Mönch drehte sie lange zwischen den Fingern; dreißig Jahre hatte das Kloster sie gehütet. Die Hexe war mitgekommen. »Frag, woher deine Gewissheiten kommen«, sagte sie. »Was man dir als wertvoll übergeben hat, ist nicht schon deshalb echt. Prüf es, bevor du darauf baust, und prüf ebenso, was du selbst weitergibst.«
+
+Seitdem prüfte der Ritter jede Münze, die man ihm gab, mit den Zähnen, mit der Waage und mit dem Stein der Hexe, bis die Leute ihn nicht mehr bezahlen mochten. Der Mönch sah es und sagte: »Wer alles prüft, kann nichts mehr annehmen.«
+
+## 53 · Die Auswahl
+*Hexe → Ritter → Bäuerin · V Ausholen · „Weniger trägt manchmal mehr.“*
+
+Im Mai kam ein später Frost und nahm der Hexe fast alle Blüten ihres alten Apfelbaums. Am Morgen hingen sie braun an den Zweigen. Die Hexe lieh sich vom Ritter sein Messer und schnitt die erfrorenen Triebe aus, einen nach dem anderen, bis nur wenige grüne Knospen blieben.
+
+Der Ritter sah ihr dabei zu. Als sie zögerte, den nächsten Zweig abzuschneiden, sagte er: »Nimm hin, was dir genommen wird.« Und nach einer Weile: »Ein Rückschlag zur Unzeit trifft dich, und manches, das du begonnen hast, geht verloren. Sammle deine Kraft auf das, was bleibt; es wird dafür umso besser gedeihen.«
+
+Im Juni ging der Ritter zur Bäuerin, deren Bäume der Frost verschont hatte; sie hingen so voll, dass die Äste sich bogen. Er verlangte, dass sie die Hälfte der kleinen Früchte abnehme. Sie wehrte sich lange, dann tat sie es, mit Tränen in den Augen.
+
+Im Herbst trug der Baum der Hexe zwölf Äpfel, groß und rot wie nie. Auch bei der Bäuerin waren die Äpfel größer als sonst, und kein Ast war gebrochen. Die Bäuerin wog einen in der Hand und sagte zur Hexe: »Wer dem Verlust nachtrauert, übersieht manchmal, was ihm geblieben ist.«
+
+## 54 · Der Brunnen
+*Hexe → Ritter → Zwerg · VI Beistehen · „Wer sich selbst genügt, braucht Feinde nicht zu fürchten.“*
+
+Als im Sommer die Scheune des Müllers abbrannte, hieß es im Dorf bald, die Hexe sei schuld. Der Zwerg, dem sie im Frühjahr das Bier verhext haben sollte, schrie es am lautesten. Am Abend zogen sie mit Fackeln zu ihrer Hütte.
+
+Die Hexe floh nicht. Sie ging zum Ritter, der in jener Nacht bei ihr gewesen war, und nahm ihn beim Wort: Er habe gesehen, wo sie war, als das Feuer ausbrach. Der Ritter stellte sich vor ihre Tür.
+
+Der Zwerg kam an der Spitze der Leute und forderte, dass er beiseitetrete. Der Ritter blieb stehen und sagte ruhig, was er gesehen hatte: eine heiße Nacht und eine umgestoßene Laterne im Heu. Der Zwerg tobte, aber der Ritter wich nicht, und einer nach dem anderen gingen die Leute nach Hause. Drinnen hatte die Hexe die ganze Zeit am Feuer gesessen und ihren Trank gerührt. »Lehn dich an das Feste in dir«, sagte sie, als er hereinkam. »Du hast Grundsätze, die sich bewährt haben, und Menschen mit klarem Urteil an deiner Seite. Sie halten stand, wo es am heißesten zugeht. In ihrem Schutz behältst du die Ruhe.«
+
+Am nächsten Morgen kam der Zwerg kleinlaut den Hang herauf, mit einem Korb voll Nägel für ihr Dach. Der Ritter sah ihn lange an und sagte: »Wer ohne sie in einen Streit geht, verliert sich darin.«
+
+## 55 · Der Neubeginn
+*Hexe → Zwerg → Mönch · VII Pflegen · „Wer alles verloren hat, hat die Chance auf einen echten Neubeginn.“*
+
+Eine Fäule war in den Garten der Hexe gekommen. Alles, was sie gepflanzt hatte, Salbei, Raute, Wermut, wurde schwarz von den Wurzeln her. Sie verlangte vom Zwerg, dass er den Garten abbrenne, ganz und gar. Der Zwerg tat es gründlich, und der Wind trug das Feuer über die Hecke bis auf den Hang hinter seiner eigenen Schmiede.
+
+Am Morgen lag alles schwarz. Die Hexe kniete im Garten und wollte wenigstens die Wurzeln ihres alten Rosmarins retten. Der Zwerg zog sie hoch. Sie sah ihn an, als wolle sie ihn verfluchen, dann über das verbrannte Land. »Fang dort an, wo es gebrannt hat«, sagte sie schließlich zu sich selbst. »Was verloren ist, lässt sich nicht zurückholen; aber der Boden, der bleibt, ist fruchtbarer, als er scheint.«
+
+Den verbrannten Hang gab der Zwerg dem Mönch, der seit Langem Land für Hafer suchte. Der Mönch wartete bis nach dem ersten Regen und säte dann. Auch die Hexe wartete. »Warte den rechten Augenblick ab, dann säe«, sagte sie, als der Zwerg fragte, warum sie nicht anfange.
+
+Im Sommer stand der Hafer am Hang dicht und grün, und im Garten der Hexe wuchsen neue Kräuter, kräftiger als die alten. Der Zwerg dachte an den Rosmarin und sagte: »Wer festhält, was ohnehin verloren ist, geht mit unter.«
+
+## 56 · Die Rodung
+*Hexe → Zwerg → Bäuerin · VIII Erschließen · „Wer Land gewinnen will, muss das Feuer im Zaum halten.“*
+
+Hinter der Hütte der Hexe wucherte ein Dickicht aus Schlehen und Brombeeren, so dicht, dass kein Mensch hindurchkam. Darunter, das wusste sie, lag eine Wiese, auf der früher Arnika geblüht hatte. Sie verlangte vom Zwerg sein Feuer, um das Dickicht niederzubrennen, und der Zwerg war sofort Feuer und Flamme.
+
+Doch bevor er anzünden durfte, schickte die Hexe ihn zur Bäuerin. Er nahm sich ihre Ochsen und ihren Pflug, ohne viel zu fragen, und zog damit rings um das Dickicht drei Furchen in den Boden, bis nichts Brennbares mehr darüber reichte.
+
+An einem windstillen Morgen zündete der Zwerg an. Das Feuer fraß sich durch das Dickicht, laut und hoch, und blieb an den Furchen stehen. Die Hexe stand mit einem Eimer daneben und sah zu. »Nutze die Kraft, die dir zur Verfügung steht, aber setz ihr Grenzen«, sagte sie, mehr zu sich als zum Zwerg. »Was du freilegen willst, braucht ein Feuer, das du nicht ganz beherrschst. Bestimme vorher, wo es enden soll; dann gehört das Gewonnene dir.«
+
+Im nächsten Sommer blühte Arnika auf der Wiese. Die Bäuerin, die ihre Ochsen längst zurückhatte, kam vorbei und staunte. Drüben im Nachbartal hatte ein Bauer im selben Jahr Feuer gelegt und dabei seine eigene Scheune verloren. »Wer die Kraft unkontrolliert entfesselt, zerstört mehr, als er gewinnt«, sagte die Hexe.
+
+## 57 · Das Aufscheinen
+*Hexe → Zwerg → Ritter · IX Festigen · „Erkanntes will gefestigt sein.“*
+
+Die Hexe brauchte reines Silber für einen Spiegel, in dem man mehr sehen sollte als das eigene Gesicht. Sie verlangte vom Zwerg, dass er es ihr läutere. Der Zwerg verlangte das Erz vom Ritter, der noch einen Sack davon aus dem Berg besaß. Der Ritter gab es nur gegen das Versprechen, dabei sein zu dürfen.
+
+Der Zwerg schmolz das Erz mit Blei in einer flachen Schale aus Asche und blies Luft darüber, Stunde um Stunde. Eine trübe, graue Haut lag auf der Schmelze und wollte nicht weichen. Der Ritter schlief ein, wachte auf und schlief wieder ein. Die Hexe saß die ganze Zeit dabei und rührte sich nicht.
+
+Gegen Morgen riss die Haut auf, und für einen Augenblick lag das Silber blank darunter, hell wie ein Blitz. Die Hexe sprang auf. »Wenn es aufscheint, ist der Augenblick kurz: Halte fest, was du erkannt hast«, rief sie, und der Zwerg zog die Schale aus dem Feuer.
+
+Später, als das Silber kühl in ihrer Hand lag, sagte sie leise: »Bleib dabei, bis das Wahre sichtbar wird. Lange verdeckt eine trübe Schicht, worum es eigentlich geht; Geduld und Hitze lösen sie.« Der Ritter, der den Augenblick verschlafen hatte, rieb sich die Augen. Der Zwerg lachte: »Wer den Augenblick verpasst, in dem es rein aufscheint, muss von vorn beginnen.«
+
+## 58 · Die Klärung
+*Hexe → Mönch → Ritter · X Umkehren · „Mit der Zeit wird trübes Wasser klar.“*
+
+Nach dem Hochwasser war die Quelle der Hexe verschlammt. Wochenlang grub sie allein im zähen Morast, Eimer um Eimer, und das Wasser blieb braun. Der Mönch kam und bot ihr an, die Quelle zuzuschütten; sie könne ihr Wasser künftig vom Klosterbrunnen holen. Die Hexe jagte ihn davon.
+
+Der Mönch ging, aber nicht weit. Er gab dem Ritter die beste Schaufel des Klosters und einen Laib Brot und schickte ihn hinauf. Die Hexe wollte auch ihn fortschicken, dann ließ sie ihn graben.
+
+Am zwölften Tag stieß die Schaufel auf Stein, und darunter drang Wasser hervor, kalt und klar. Die Hexe kniete nieder und trank. Der Ritter stützte sich auf die Schaufel. »Arbeite dich durch das Trübe«, sagte er. »Jetzt stößt du auf festen Grund, auf etwas Klares, das dir niemand mehr nehmen kann. Aus der Mühsal wird Klarheit.«
+
+Am Abend kam der Mönch herauf und sah in das klare Becken. Die Hexe hätte ihm gern etwas Spitzes gesagt, doch sie lächelte nur. »Wer jeder Mühe ausweicht, sieht nie klar«, sagte der Mönch.
+
+## 59 · Der Lehm
+*Hexe → Mönch → Zwerg · XI Standhalten · „Stetes Wirken legt frei, was vielen dient.“*
+
+Der Bach nagte am Hang unter dem Kloster, Jahr um Jahr. Der Mönch verlangte von der Hexe, dass sie ihn in ein anderes Bett lenke. Die Hexe weigerte sich. Der Bach tue, was er tun müsse, sagte sie, und ließ ihn weiter nagen.
+
+Im dritten Frühjahr lag am Ufer eine Schicht frei, grau und fein wie Butter: Lehm, besser als jeder, den man im Tal kannte. Der Mönch grub ihn aus, knetete ihn und drehte Krüge daraus, Schüsseln und Becher. Brennen ließ er sie im Ofen des Zwerges, den er sich dafür lieh, mitsamt dem Zwerg und seinem Blasebalg.
+
+Die Hexe stand am Ufer und sah zu, wie der Bach weiter am Hang wusch. »Arbeite geduldig an dem, was fest scheint«, sagte sie, zum Bach oder vielleicht zu sich. »Gegen das Feste kommst du nicht direkt an, aber stetes Wirken legt frei, was darin steckt. Ein anderer gibt ihm Form, und am Ende ist vielen geholfen.«
+
+Im Herbst stand in jedem Haus im Dorf ein Krug aus dem Lehm vom Bach. Der Zwerg hatte die schönsten für sich behalten wollen, doch die Hexe sah ihn an und sagte: »Wer das Freigelegte für sich behält, hat umsonst gegraben.«
+
+## 60 · Die Schwemme
+*Hexe → Mönch → Bäuerin · XII Umwälzen · „Erneuerung kommt von außen.“*
+
+Jedes Frühjahr trat der Fluss über die Ufer, und jedes Frühjahr wollte der Mönch einen Damm bauen, der die Wiesen des Klosters schützte. Diesmal stellte sich die Hexe dagegen. Sie riss nachts heraus, was er tagsüber aufschichtete, bis er es aufgab.
+
+Das Wasser kam, stand drei Wochen auf den Wiesen und ging wieder. Zurück blieb eine Schicht Schlamm, fett und dunkel. Der Mönch stapfte hindurch und schimpfte. Die Hexe ging neben ihm her. »Lass zu, dass etwas über dich hinweggeht«, sagte sie. »Was dich überschwemmt, scheint zunächst nur Unordnung zu bringen. Doch es lässt etwas zurück, das du allein nicht hättest schaffen können, und daraus wächst Neues.«
+
+Im Sommer stand das Gras auf den Klosterwiesen so hoch wie nie. Im nächsten Frühjahr wollte die Bäuerin um ihre eigenen Felder einen Wall ziehen und verlangte die Steine des Mönchs dafür. Diesmal war es der Mönch, der sich weigerte. Er führte sie auf seine Wiesen und ließ sie das Gras sehen.
+
+Die Bäuerin baute keinen Wall. Als das Wasser im nächsten Jahr kam, stand sie neben dem Mönch und der Hexe am Ufer und sah es über ihre Felder gehen. Ganz wohl war ihr nicht dabei. »Wer sich gegen jeden Einfluss abschottet, bleibt arm«, sagte der Mönch, mehr zu sich als zu ihr.
 

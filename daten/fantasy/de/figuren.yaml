@@ -3,6 +3,7 @@
 # poss: Stamm des Possessivpronomens (sein/ihr).
 Holz:
   name: Bäuerin
+  vorname: Berta
   geschlecht: f
   nom: die Bäuerin
   gen: der Bäuerin
@@ -13,6 +14,7 @@ Holz:
   wesen: jung, führt ihren Hof selbst, sät und pflanzt, voller Pläne
 Feuer:
   name: Schmied
+  vorname: Sebald
   geschlecht: m
   nom: der Schmied
   gen: des Schmieds
@@ -23,6 +25,7 @@ Feuer:
   wesen: Handwerker mit Schmiede am Dorfausgang, dem Berg zu; hitzköpfig, begeisterungsfähig, liebt Glanz und Feste, flirtet mit der Bäuerin
 Erde:
   name: Abt
+  vorname: Agricola
   geschlecht: m
   nom: der Abt
   gen: des Abts
@@ -33,6 +36,7 @@ Erde:
   wesen: leitet das Kloster über dem Dorf; geduldig, verlässlich, gastfreundlich; Klostergarten, Speicher, Brot und Bücher
 Metall:
   name: Ritter
+  vorname: Rüdiger
   geschlecht: m
   nom: der Ritter
   gen: des Ritters
@@ -43,6 +47,7 @@ Metall:
   wesen: fahrender Ritter ohne Land, Burg und Gefolge; klar, streng, gerecht, hält sein Wort
 Wasser:
   name: Heilerin
+  vorname: Hedwig
   geschlecht: f
   nom: die Heilerin
   gen: der Heilerin

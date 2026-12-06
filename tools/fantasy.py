@@ -94,10 +94,38 @@ def fuelle(vorlage, p, pa=None, pb=None):
     return re.sub(r'\.«,', '«,', text)
 
 
+def mit_namen(text, X):
+    """In Geschichten und Begegnungen, die X beginnt, heißt X beim Vornamen statt beim Titel.
+    „der Ritter“ → „Rüdiger“, „das Pferd des Ritters“ → „Rüdigers Pferd“, „zur Hütte der Heilerin“ →
+    „zu Hedwigs Hütte“, „zur Bäuerin“ → „zu Berta“."""
+    n, t = X['vorname'], X['name']
+    gen = n + ('' if n.endswith('s') else 's')
+    g = ('des %ss?' % t) if X['geschlecht'] == 'm' else ('der %s' % t)
+    zus = {'zur': 'zu', 'zum': 'zu', 'vom': 'von', 'beim': 'bei', 'im': 'in', 'am': 'an', 'ins': 'in', 'ans': 'an'}
+    stopp = {'sich', 'über', 'unter', 'oder', 'aber', 'die', 'der', 'das', 'den', 'dem', 'des', 'wieder', 'immer',
+             'sie', 'ihr', 'ihm', 'ihn', 'nur', 'noch', 'schon', 'auch', 'nicht', 'mit', 'auf', 'in', 'an', 'zu'}
+    def gen_ersetzen(m):
+        if any(w in stopp for w in m.group(2).split()):
+            return m.group(0)
+        vor = m.group(1)
+        vor = (zus[vor.lower()] if vor.lower() in zus else '')
+        if vor and m.group(1)[0].isupper():
+            vor = vor.capitalize()
+        return '%s%s %s%s' % (vor + ' ' if vor else '', gen, m.group(2), m.group(3))
+    text = re.sub(r'\b(der|die|das|den|dem|des|Der|Die|Das|Den|Dem|Des|zur|zum|vom|beim|im|am|ins|ans|Zur|Zum|Vom|Beim|Im|Am)\s+((?:[a-zäöüß]+\s+)*?)([A-ZÄÖÜ][\wäöüß]*)\s+' + g + r'\b',
+                  gen_ersetzen, text)
+    text = re.sub(r'\b' + g + r'\b', 'von ' + n, text) if X['geschlecht'] == 'm' else text
+    for a, b in (('vom ' + t, 'von ' + n), ('zum ' + t, 'zu ' + n), ('beim ' + t, 'bei ' + n),
+                 ('zur ' + t, 'zu ' + n), ('von der ' + t, 'von ' + n)):
+        text = re.sub(r'\b%s\b' % a, b, text)
+    text = re.sub(r'\b[Dd](?:er|ie|en|em) %s\b' % t, n, text)
+    return text
+
+
 def begegnung(a, b, s, F, D, H, P, Z=None):
     p = P['%s-%s' % (a, b)]
     if Z and '%s-%s' % (a, b) in Z:
-        return fuelle(Z['%s-%s' % (a, b)]['text'], p)
+        return mit_namen(fuelle(Z['%s-%s' % (a, b)]['text'], p), F[a])
     A, B = F[a], F[b]
     satz, _ = handlung(a, b, s, F, D, H)
     sagte = wahl(['und sagte zu %s' % B['pron']['dat'], 'und sprach zu %s' % B['pron']['dat']], a, b, 'sagte')
@@ -142,7 +170,7 @@ def main():
         t = T[nr]; a, b, c = t['elemente']
         out += ['## %d · %s' % (nr, t['titel']),
                 '*%s → %s → %s · %s %s · „%s“*' % (F[a]['name'], F[b]['name'], F[c]['name'], t['wendung'], W[t['wendung']]['name'], t['urteil']), '',
-                fuelle(K[nr]['text'].strip(), t, P['%s-%s' % (a, b)], P['%s-%s' % (b, c)]), '']
+                mit_namen(fuelle(K[nr]['text'].strip(), t, P['%s-%s' % (a, b)], P['%s-%s' % (b, c)]), F[a]), '']
     with open(os.path.join(ziel_dir, 'kapitel.md'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(out) + '\n')
     print('build/fantasy/de/kapitel.md: %d Kapitel' % len(K))
@@ -180,13 +208,13 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
     # Begegnungen
     out = []
     for a in EL:
-        out.append('\\figurengruppe{%s}' % gross(F[a]['nom']))
+        out.append('\\figurengruppe{%s %s}' % (F[a]['name'], F[a]['vorname']))
         for s in SCHRITTE:
             b = ziel(a, s)
             k = '%s-%s' % (a, b)
             p = P[k]
             out.append('\\begegnung{%s}{%s}{%s}{%s}' % (buchstabe[k], p['titel'], gross(satz_handlung(F[a], F[b], s)), p['urteil']))
-            out.append(tex(fuelle(Z[k]['text'], p)) if k in Z else '')
+            out.append(tex(mit_namen(fuelle(Z[k]['text'], p), F[a])) if k in Z else '')
             rest = [x for x in EL if x not in (a, b)]
             nummern = [n for n in sorted(T) if sorted(T[n]['elemente']) == sorted(rest)]
             links = ['\\geschichtennr{%d}' % n for n in nummern]
@@ -200,7 +228,7 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
     for nr in sorted(T):
         t = T[nr]; a, b, c = t['elemente']
         if a != gruppe:
-            out.append('\\geschichtengruppe{%s}' % gross(F[a]['nom']))
+            out.append('\\geschichtengruppe{%s %s}' % (F[a]['name'], F[a]['vorname']))
             gruppe = a
         d, e = [x for x in EL if x not in (a, b, c)]
         ergaenzung = 'Was tun %s und %s dieweil? Lies \\begegnungsnr{%s} oder \\begegnungsnr{%s}.' % (
@@ -213,7 +241,7 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
         wer = '%s, %s' % (gross(satz_handlung(F[a], F[b], schritt(a, b))), satz_handlung(F[b], F[c], schritt(b, c)))
         out.append('\\geschichte{%d}{%s}{%s}{%s %s}{%s}' % (nr, t['titel'], wer, t['wendung'], W[t['wendung']]['name'], t['urteil']))
         if nr in K:
-            out.append(tex(fuelle(K[nr]['text'].strip(), t, P['%s-%s' % (a, b)], P['%s-%s' % (b, c)])))
+            out.append(tex(mit_namen(fuelle(K[nr]['text'].strip(), t, P['%s-%s' % (a, b)], P['%s-%s' % (b, c)]), F[a])))
         else:
             out.append('\\emph{(noch nicht geschrieben)}')
         out.append('\\ergaenzend{%s}' % ergaenzung)

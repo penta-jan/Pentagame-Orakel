@@ -155,7 +155,7 @@ VERB = {1: ('gibt', 'dat'), 4: ('nimmt', 'von'), 2: ('verlangt', 'von'), 3: ('wi
 
 
 def satz_handlung(A, B, s):
-    """'die Bäuerin gibt dem Zwerg', 'der Zwerg nimmt von der Bäuerin' …"""
+    """'die Bäuerin gibt dem Schmied', 'der Schmied nimmt von der Bäuerin' …"""
     verb, fall = VERB[s]
     return '%s %s %s' % (A['nom'], verb, B['dat'] if fall == 'dat' else von(B))
 

@@ -4,36 +4,36 @@
 # („sie wiegte nachdenklich den Kopf“); Absätze mit Leerzeile.
 # Später: alle Kapitel gemeinsam auf Ton, Zeit und Länge durchsehen und einige Zeitmarker wieder streichen,
 # damit es nicht schematisch wirkt.
-# Figuren: die Bäuerin (jung, eigener Hof), der Zwerg (Schmied an der Esse am Berghang, hitzköpfig, flirtet
+# Figuren: die Bäuerin (jung, eigener Hof), der Schmied (Schmied an der Esse am Berghang, hitzköpfig, flirtet
 # mit der Bäuerin; er brummt und poltert gern), der Mönch (Kloster, Garten, Speicher), der Ritter (fahrend,
 # ohne Land, Burg und Gefolge; im Kloster aufgewachsen), die Hexe (die Einzige, die zaubert).
 1:
   text: |
-    Die Bäuerin träumte von einem Haus, in dem alle Platz hätten, die im Winter kein Dach fanden. Den ganzen Herbst stach sie Lehm am Bach und strich ihn in Formen, und als die Reihen der Ziegel trocken waren, karrte sie sie zum Zwerg an den Berghang und bat ihn, sie zu brennen.
+    Die Bäuerin träumte von einem Haus, in dem alle Platz hätten, die im Winter kein Dach fanden. Den ganzen Herbst stach sie Lehm am Bach und strich ihn in Formen, und als die Reihen der Ziegel trocken waren, karrte sie sie zum Schmied an den Berghang und bat ihn, sie zu brennen.
 
-    Der Zwerg betrachtete lange die krummen Ziegel. »{AL1}«, brummte er schließlich, schichtete sie in seinen Ofen und trat drei Tage lang den Blasebalg. Dann fuhr er sie selbst hinunter zum Mönch, der wusste, wie man Mauern setzt.
+    Der Schmied betrachtete lange die krummen Ziegel. »{AL1}«, brummte er schließlich, schichtete sie in seinen Ofen und trat drei Tage lang den Blasebalg. Dann fuhr er sie selbst hinunter zum Mönch, der wusste, wie man Mauern setzt.
 
     Den Winter über geschah wenig. Doch im Frühjahr kamen die ersten Leute aus dem Dorf, um mitzuhelfen, dann immer mehr. Die Mauern wuchsen, und als der Sommer kam, setzten Fremde die Fenster ein, die die Bäuerin nie gesehen hatte. Sie stand daneben und wurde unruhig. Der Mönch bemerkte es, wischte sich den Lehm von den Händen und setzte sich zu ihr. Er schwieg eine Weile, dann sagte er: »{L1} {L3}« Und nach einer Pause: »{L4}«
 
-    Die Bäuerin nickte langsam. Am Abend des Richtfests saß der Zwerg mit einem Krug am Tisch, mitten unter den Fremden, und rief zu ihr hinüber: »{S1}«
+    Die Bäuerin nickte langsam. Am Abend des Richtfests saß der Schmied mit einem Krug am Tisch, mitten unter den Fremden, und rief zu ihr hinüber: »{S1}«
 2:
   text: |
-    Im Frühjahr schenkte die Bäuerin dem Zwerg die Rebstöcke am Südhang unter seiner Esse, denn er wünschte sich nichts so sehr wie einen eigenen Wein. Den Sommer über war er jeden Tag bei ihnen, band sie hoch und redete mit ihnen. Doch dann kam eine Hitze, wie sie keiner erlebt hatte, und dagegen half kein Eifer.
+    Im Frühjahr schenkte die Bäuerin dem Schmied die Rebstöcke am Südhang unter seiner Esse, denn er wünschte sich nichts so sehr wie einen eigenen Wein. Den Sommer über war er jeden Tag bei ihnen, band sie hoch und redete mit ihnen. Doch dann kam eine Hitze, wie sie keiner erlebt hatte, und dagegen half kein Eifer.
 
-    Als die Zeit der Lese gekommen war, hingen die Trauben schwer, viele süß, manche verbrannt. Der Zwerg verlangte das Pferd des Ritters, um die Körbe zur Kelter zu bringen. Der Ritter zögerte lange, denn das Pferd war fast alles, was er besaß, dann gab er ihm die Zügel.
+    Als die Zeit der Lese gekommen war, hingen die Trauben schwer, viele süß, manche verbrannt. Der Schmied verlangte das Pferd des Ritters, um die Körbe zur Kelter zu bringen. Der Ritter zögerte lange, denn das Pferd war fast alles, was er besaß, dann gab er ihm die Zügel.
 
     Die Bäuerin ging die Reihen ab und sah die verbrannten Beeren an den Stöcken, die einmal ihre gewesen waren. Sie weinte. Der Ritter blieb eine Weile neben ihr stehen, bevor er sprach. »{L1}«, sagte er leise. »{L3} {L4}«
 
-    An der Kelter las der Zwerg Traube um Traube aus, sorgfältiger, als man es ihm zugetraut hätte, und brummte dazu: »{S1}«
+    An der Kelter las der Schmied Traube um Traube aus, sorgfältiger, als man es ihm zugetraut hätte, und brummte dazu: »{S1}«
 3:
   text: |
-    An einem Morgen im Frühjahr fand die Bäuerin am Waldrand einen Jungen, der niemandem gehörte. Sie gab ihm zu essen und brachte ihn am Abend zum Zwerg, der seit Langem einen Lehrling suchte. Der Zwerg polterte, er brauche niemanden; dann zeigte er dem Jungen, wie man den Blasebalg tritt.
+    An einem Morgen im Frühjahr fand die Bäuerin am Waldrand einen Jungen, der niemandem gehörte. Sie gab ihm zu essen und brachte ihn am Abend zum Schmied, der seit Langem einen Lehrling suchte. Der Schmied polterte, er brauche niemanden; dann zeigte er dem Jungen, wie man den Blasebalg tritt.
 
-    Bald darauf kam die Hexe. Der Junge habe eine Hand für Kräuter und Wasser, raunte sie, sie wolle ihn lehren. Der Zwerg verweigerte ihn ihr und warf sie aus der Schmiede. Da ließ die Hexe ein Gewitter niedergehen, wie man es lange nicht gesehen hatte. Der Zwerg hielt den Jungen die ganze Nacht unter dem Dach der Esse, bis der Regen vorüber war.
+    Bald darauf kam die Hexe. Der Junge habe eine Hand für Kräuter und Wasser, raunte sie, sie wolle ihn lehren. Der Schmied verweigerte ihn ihr und warf sie aus der Schmiede. Da ließ die Hexe ein Gewitter niedergehen, wie man es lange nicht gesehen hatte. Der Schmied hielt den Jungen die ganze Nacht unter dem Dach der Esse, bis der Regen vorüber war.
 
-    Jahre gingen hin. Der Junge wurde groß und kräftig, aber er ging nie weiter als bis zum Bach. Eines Tages stand die Hexe wieder in der Tür. Sie betrachtete die beiden lange, den Zwerg und den Jungen, der ihn schon um zwei Köpfe überragte. »{L1}«, sagte sie zum Zwerg. »{L3}«
+    Jahre gingen hin. Der Junge wurde groß und kräftig, aber er ging nie weiter als bis zum Bach. Eines Tages stand die Hexe wieder in der Tür. Sie betrachtete die beiden lange, den Schmied und den Jungen, der ihn schon um einen Kopf überragte. »{L1}«, sagte sie zum Schmied. »{L3}«
 
-    Dann ging sie. Die Bäuerin, die alles gehört hatte, sah den großen Jungen neben dem kleinen Zwerg am Amboss stehen und lachte: »{S1}«
+    Dann ging sie. Die Bäuerin, die alles gehört hatte, sah den großen Jungen neben dem Schmied am Amboss stehen, den er längst überragte, und lachte: »{S1}«
 4:
   text: |
     Das Fass, in dem die Bäuerin ihren Most aufbewahren wollte, war über den Sommer ausgetrocknet und rann aus allen Fugen. Sie trug es zur Hexe und bat um Hilfe. Die Hexe goss Wasser aus ihrem Kelch hinein, doch es lief nur durch. Sie wiegte nachdenklich den Kopf und sagte, sie brauche Eisen.
@@ -49,7 +49,7 @@
 
     Die Hexe schüttelte den Kopf, langsam, als habe sie diese Bitte schon oft gehört. »{L1}«, sagte sie. »{L2} {L4}«
 
-    Der Zwerg, der von dem Fest gehört hatte, war schon mit seinem Blasebalg gekommen, um das Holz an seiner Esse zu dörren. Die Hexe hob die Hand und verlangte, dass er sein Feuer bei sich behalte. Er brummte verächtlich, doch er gehorchte. »{S2}«, knurrte er.
+    Der Schmied, der von dem Fest gehört hatte, war schon mit seinem Blasebalg gekommen, um das Holz an seiner Esse zu dörren. Die Hexe hob die Hand und verlangte, dass er sein Feuer bei sich behalte. Er brummte verächtlich, doch er gehorchte. »{S2}«, knurrte er.
 
     Die Bäuerin stapelte das Holz sorgfältig unter das Vordach. Ein Jahr ging hin. Im nächsten Winter brannte es hell, und das Fest wurde das wärmste seit Langem.
 6:
@@ -74,11 +74,11 @@
   text: |
     Hinter der Klostermauer lag ein Feld seit Jahren brach, voller Dornen und alter Wurzelstöcke. Die Bäuerin verlangte, dass der Mönch es ihr überlasse, und weil er nicht Nein sagen konnte, hackten sie im Frühjahr gemeinsam das Gestrüpp, bis ihnen die Hände schmerzten.
 
-    Doch die Stöcke saßen fest, und der Boden blieb kalt. Da ging der Mönch zum Zwerg und lieh sich seine Glut, einen eisernen Topf voll, den er vorsichtig über das Feld trug. Sie brannten das Gestrüpp und die Wurzelstöcke nieder, Haufen um Haufen, drei Tage lang, und pflügten danach die Asche unter.
+    Doch die Stöcke saßen fest, und der Boden blieb kalt. Da ging der Mönch zum Schmied und lieh sich seine Glut, einen eisernen Topf voll, den er vorsichtig über das Feld trug. Sie brannten das Gestrüpp und die Wurzelstöcke nieder, Haufen um Haufen, drei Tage lang, und pflügten danach die Asche unter.
 
     Die Bäuerin kniete sich hin und nahm eine Handvoll Erde auf. Sie war warm. Sie hielt sie eine Weile in der Hand, bevor sie sprach. »{L1}«, sagte sie. »{L3}« Dann streute sie die Saat aus.
 
-    Als der Zwerg kam, um seinen Topf zu holen, lag in einer der Furchen ein rostiger Helm, den der Pflug aus der Tiefe geholt hatte. Er betrachtete ihn misstrauisch und brummte: »{S1}«
+    Als der Schmied kam, um seinen Topf zu holen, lag in einer der Furchen ein rostiger Helm, den der Pflug aus der Tiefe geholt hatte. Er betrachtete ihn misstrauisch und brummte: »{S1}«
 9:
   text: |
     Die Bäuerin wollte einen Teich, in dem Fische für den Winter schwimmen sollten, und verlangte vom Mönch, dass er ihr den Damm baue. Er sagte zu, doch nur, wenn sie jeden Abend mitarbeite.
@@ -110,119 +110,119 @@
   text: |
     Im heißesten Sommer seit Menschengedenken zogen Plünderer durchs Land. Der Ritter verlangte von der Bäuerin den Schlüssel zu ihrem Keller, um ihn für sie zu verwahren. Sie verriegelte die eisenbeschlagene Tür und gab ihm den Schlüssel nicht. Er drängte, er bat, und schließlich ging er.
 
-    Zwei Tage später kam der Zwerg mit drei Brüdern vom Berg an denselben Keller, erhitzt von der Esse und vom Feiern, denn ihnen war nach kühlem Wein. Da stellte sich der Ritter, der davon gehört hatte, vor die Tür. Er hielt ihrem Poltern und Toben stand und wich nicht, bis die Zwerge schimpfend abzogen.
+    Zwei Tage später kam der Schmied mit drei Gesellen vom Berg an denselben Keller, erhitzt von der Esse und vom Feiern, denn ihnen war nach kühlem Wein. Da stellte sich der Ritter, der davon gehört hatte, vor die Tür. Er hielt ihrem Poltern und Toben stand und wich nicht, bis die vier schimpfend abzogen.
 
     Am Abend öffnete die Bäuerin vorsichtig die Tür. Der Ritter lehnte erschöpft an der Wand. Er sah sie eine Weile an, dann sagte er: »{L1} {L2}«
 
     Drinnen war es kühl, und nichts war verdorben. Die Bäuerin dachte eine Weile nach. Dann holte sie einen Krug Wein für ihn und sagte: »{S2}«
 13:
   text: |
-    Im Frühjahr schmiedete der Zwerg neue Sicheln, so viele, wie das Kloster Hände hatte, und schenkte sie dem Mönch. Er war so begeistert von seiner Arbeit, dass er jeden Tag vorbeikam, um nachzusehen, ob das Korn schon reif sei.
+    Im Frühjahr schmiedete der Schmied neue Sicheln, so viele, wie das Kloster Hände hatte, und schenkte sie dem Mönch. Er war so begeistert von seiner Arbeit, dass er jeden Tag vorbeikam, um nachzusehen, ob das Korn schon reif sei.
 
     Im Hochsommer wurde er ungeduldig. Er wollte die Sicheln endlich schneiden sehen und griff selbst nach einer. Der Mönch hielt ihn zurück, stützte sich auf den Zaun und sah lange über die Ähren. »{L1}«, sagte er. »{L2} {L3}«
 
     Als die Zeit gekommen war, stand das Korn gelb und schwer. Die Mönche mähten es Tag um Tag, banden die Garben, und der Mönch gab einen großen Teil davon dem Ritter, der es in die Bergdörfer brachte, wo der Hagel alles zerschlagen hatte.
 
-    Der Ritter lud die letzte Garbe auf und betrachtete das Stoppelfeld. Dann sagte er zum Zwerg, der schon über das Ende des Sommers klagte: »{S1}«
+    Der Ritter lud die letzte Garbe auf und betrachtete das Stoppelfeld. Dann sagte er zum Schmied, der schon über das Ende des Sommers klagte: »{S1}«
 14:
   text: |
-    Den ganzen Sommer feierte der Zwerg, als würde es nie Winter. Was er schmiedete, verschenkte er, und dem Mönch brachte er Woche um Woche Holzkohle aus seinem Meiler, mehr, als das Kloster brauchte.
+    Den ganzen Sommer feierte der Schmied, als würde es nie Winter. Was er schmiedete, verschenkte er, und dem Mönch brachte er Woche um Woche Holzkohle aus seinem Meiler, mehr, als das Kloster brauchte.
 
     Der Mönch aber dachte an den Winter. Als über den Bergen dunkle Wolken aufzogen, das Heu noch auf den Wiesen lag, ging er zur Hexe und verlangte, dass sie den Regen zurückhalte, bis alles in der Scheune sei. Die Hexe sah lange zum Himmel, dann nickte sie.
 
-    Am Abend war die Scheune voll bis unters Dach, und daneben lag die Kohle des Zwerges, ein ganzer Berg. Der Zwerg lachte darüber; er habe ja noch genug. Der Mönch setzte sich zu ihm und schwieg eine Weile. »{L1}«, sagte er dann nachdenklich. »{L2} {L3}«
+    Am Abend war die Scheune voll bis unters Dach, und daneben lag die Kohle des Schmieds, ein ganzer Berg. Der Schmied lachte darüber; er habe ja noch genug. Der Mönch setzte sich zu ihm und schwieg eine Weile. »{L1}«, sagte er dann nachdenklich. »{L2} {L3}«
 
-    Im Winter kam der Zwerg frierend ans Kloster, und der Mönch gab ihm von seiner eigenen Kohle zurück. Doch er ging auch jede Woche in die Scheune und zählte die Ballen, als längst klar war, dass sie reichten. Die Hexe sah es und raunte: »{S1}«
+    Im Winter kam der Schmied frierend ans Kloster, und der Mönch gab ihm von seiner eigenen Kohle zurück. Doch er ging auch jede Woche in die Scheune und zählte die Ballen, als längst klar war, dass sie reichten. Die Hexe sah es und raunte: »{S1}«
 15:
   text: |
-    Der Mönch schichtete im Wald einen Meiler aus Buchenholz und bat den Zwerg, ihn zu entzünden. Der Zwerg gab ihm sein Feuer, mit so viel Glut und Eifer, als wolle er den halben Wald anzünden. Sofort deckte der Mönch den Holzstoß mit Erde und Grassoden ab, bis nur noch ein dünner Rauch aufstieg.
+    Der Mönch schichtete im Wald einen Meiler aus Buchenholz und bat den Schmied, ihn zu entzünden. Der Schmied gab ihm sein Feuer, mit so viel Glut und Eifer, als wolle er den halben Wald anzünden. Sofort deckte der Mönch den Holzstoß mit Erde und Grassoden ab, bis nur noch ein dünner Rauch aufstieg.
 
-    Der Zwerg betrachtete enttäuscht den qualmenden Hügel. Der Mönch klopfte die letzte Sode fest. »{L1}«, sagte er nach einer Weile, und als der Zwerg aufbrauste: »{L2} {L3}«
+    Der Schmied betrachtete enttäuscht den qualmenden Hügel. Der Mönch klopfte die letzte Sode fest. »{L1}«, sagte er nach einer Weile, und als der Schmied aufbrauste: »{L2} {L3}«
 
     Tag und Nacht wachte der Mönch beim Meiler. Am dritten Tag kam die Bäuerin; sie fror und wollte, dass er die Erde abnehme, damit das Feuer sie wärme. Er verweigerte es ihr freundlich, aber bestimmt, und legte ihr stattdessen seinen Mantel um.
 
-    Nach zwölf Tagen öffnete er den Meiler. Darin lag die Kohle, dicht und schwarz und schwer, genug für die Esse des Zwerges bis zum Frühjahr. Er gab auch der Bäuerin ein Stück davon für ihren Herd und sagte: »{S2}«
+    Nach zwölf Tagen öffnete er den Meiler. Darin lag die Kohle, dicht und schwarz und schwer, genug für die Esse des Schmieds bis zum Frühjahr. Er gab auch der Bäuerin ein Stück davon für ihren Herd und sagte: »{S2}«
 16:
   text: |
-    In einem harten Winter fror selbst der Zwerg an seiner Esse. Er nahm sich von der Bäuerin ein Scheit nach dem anderen von ihrem Holzstapel, um sein Feuer zu nähren, und sie ließ ihn gewähren.
+    In einem harten Winter fror selbst der Schmied an seiner Esse. Er nahm sich von der Bäuerin ein Scheit nach dem anderen von ihrem Holzstapel, um sein Feuer zu nähren, und sie ließ ihn gewähren.
 
     Eines Abends betrachtete die Bäuerin ein gespaltenes Scheit und sah die Ringe: breite, schmale, wieder breite. Sie trug es zur Hexe und bat sie, darin zu lesen. Die Hexe fuhr mit dem Finger die Ringe entlang, langsam, als lese sie eine Schrift. »Ein nasses Jahr«, murmelte sie, »ein trockenes, ein Jahr mit Feuer.«
 
-    Als der Zwerg das nächste Mal an den Stapel kam, war die Hexe mit dabei. Er war alt, wie alle Zwerge, älter als jeder Baum im Wald, und an diesem Abend erzählte er von all den Wintern, die er gesehen hatte, und wurde darüber traurig. Die Hexe hörte lange zu. »{L1}«, sagte sie dann. »{L2} {L3}«
+    Als der Schmied das nächste Mal an den Stapel kam, war die Hexe mit dabei. Er war alt geworden an seiner Esse, und an diesem Abend erzählte er von all den Wintern, die er gesehen hatte, und wurde darüber traurig. Die Hexe hörte lange zu. »{L1}«, sagte sie dann. »{L2} {L3}«
 
-    Der Zwerg legte das Scheit vorsichtig in die Esse. Die Bäuerin sah den Ringen nach, die im Feuer verschwanden, und sagte: »{S2}«
+    Der Schmied legte das Scheit vorsichtig in die Esse. Die Bäuerin sah den Ringen nach, die im Feuer verschwanden, und sagte: »{S2}«
 17:
   text: |
-    Den ganzen Winter nahm der Zwerg von der Bäuerin das Holz, das sie ihm brachte, und schmiedete ihr dafür, was auf dem Hof fehlte. Hinter seiner Esse wuchs ein Berg aus Asche, grau und fein.
+    Den ganzen Winter nahm der Schmied von der Bäuerin das Holz, das sie ihm brachte, und schmiedete ihr dafür, was auf dem Hof fehlte. Hinter seiner Esse wuchs ein Berg aus Asche, grau und fein.
 
     Im Frühjahr schaufelte die Bäuerin die Asche in Säcke und ging damit zum Mönch. Sie verlangte ein Beet im Klostergarten, denn ihr eigener Boden war hart und karg. Der Mönch zögerte; er gab den Garten nicht gern her. Dann wies er ihr eine Ecke nahe dem Brunnen zu.
 
-    Der Zwerg war ihr mit einer Schaufel nachgekommen und wollte die ganze Asche sofort auf das gefrorene Beet werfen. Sie hielt ihn zurück. »{L1} {L3}«, sagte sie ernst. Der Zwerg setzte sich murrend auf den Brunnenrand. Zwei Wochen später, als der Boden aufgetaut und gelockert war, holte sie ihn. »{L4}«, sagte sie, und er streute die Asche behutsam über das Beet.
+    Der Schmied war ihr mit einer Schaufel nachgekommen und wollte die ganze Asche sofort auf das gefrorene Beet werfen. Sie hielt ihn zurück. »{L1} {L3}«, sagte sie ernst. Der Schmied setzte sich murrend auf den Brunnenrand. Zwei Wochen später, als der Boden aufgetaut und gelockert war, holte sie ihn. »{L4}«, sagte sie, und er streute die Asche behutsam über das Beet.
 
     Bald brachen die ersten Keime durch die Kruste. Der Mönch sah es und brummte, mehr zu sich selbst: »{S2}«
 18:
   text: |
-    Der Zwerg wollte seine Esse vom Berg hinunter ins Dorf holen, näher zu den Leuten. Doch der Boden war weich, und jeder Amboss sank unter seinen Schlägen ein. Da nahm er sich den alten Eichenstumpf aus dem Garten der Bäuerin, an dem sie seit Jahren ihr Holz hackte. Sie seufzte, aber sie ließ es zu.
+    Der Schmied wollte seine Esse vom Berg hinunter ins Dorf holen, näher zu den Leuten. Doch der Boden war weich, und jeder Amboss sank unter seinen Schlägen ein. Da nahm er sich den alten Eichenstumpf aus dem Garten der Bäuerin, an dem sie seit Jahren ihr Holz hackte. Sie seufzte, aber sie ließ es zu.
 
     Der Stumpf hielt. Funken fielen darauf und versengten ihn, doch er trug den Amboss und fing jeden Schlag ab. Bald kam der Ritter: Die Funken würden die Strohdächer anzünden, und die Schmiede müsse fort. Die Bäuerin stellte sich vor den Stumpf und lehnte sich gegen ihn auf. Sie wich nicht, so lange er auch redete.
 
-    Am Abend, als der Ritter fort war, setzte sie sich zum Zwerg. Er war zum ersten Mal verzagt. Sie legte die Hand auf das versengte Holz und sah ihn lange an. »{L1}«, sagte sie. »{L2} {L3}«
+    Am Abend, als der Ritter fort war, setzte sie sich zum Schmied. Er war zum ersten Mal verzagt. Sie legte die Hand auf das versengte Holz und sah ihn lange an. »{L1}«, sagte sie. »{L2} {L3}«
 
-    Ein paar Wochen später kam der Ritter zurück, diesmal mit einer schartigen Klinge, die er ausgebessert haben wollte. Er sah zu, wie der Zwerg sie behutsam schliff, und sagte nach einer Weile: »{S2}«
+    Ein paar Wochen später kam der Ritter zurück, diesmal mit einer schartigen Klinge, die er ausgebessert haben wollte. Er sah zu, wie der Schmied sie behutsam schliff, und sagte nach einer Weile: »{S2}«
 19:
   text: |
-    Der Zwerg wollte zum Winterfest eine Suppe kochen, die das ganze Dorf satt machte. Er verlangte vom Ritter den großen eisernen Kessel, den dieser auf seinem Karren mitführte. Der Ritter zögerte lange, dann lud er ihn ab.
+    Der Schmied wollte zum Winterfest eine Suppe kochen, die das ganze Dorf satt machte. Er verlangte vom Ritter den großen eisernen Kessel, den dieser auf seinem Karren mitführte. Der Ritter zögerte lange, dann lud er ihn ab.
 
-    Der Zwerg füllte ihn mit Wasser und Rüben, hängte ihn über seine Esse und trat den Blasebalg. Sofort kochte er über, und die halbe Suppe zischte in die Glut. Er trat schwächer, und sie wurde kalt; er trat stärker, und sie kochte wieder über. Schließlich warf er fluchend den Löffel hin.
+    Der Schmied füllte ihn mit Wasser und Rüben, hängte ihn über seine Esse und trat den Blasebalg. Sofort kochte er über, und die halbe Suppe zischte in die Glut. Er trat schwächer, und sie wurde kalt; er trat stärker, und sie kochte wieder über. Schließlich warf er fluchend den Löffel hin.
 
-    Der Ritter nahm den Kessel und brachte ihn der Hexe, die am Rand des Dorfes ihre Tränke kochte. Sie hängte ihn an eine Kette über ihr Feuer, sah eine Weile hinein und zog ihn ein Glied höher. »{L1}«, sagte sie zum Zwerg, der ihr gefolgt war. »{L2} {L3}«
+    Der Ritter nahm den Kessel und brachte ihn der Hexe, die am Rand des Dorfes ihre Tränke kochte. Sie hängte ihn an eine Kette über ihr Feuer, sah eine Weile hinein und zog ihn ein Glied höher. »{L1}«, sagte sie zum Schmied, der ihr gefolgt war. »{L2} {L3}«
 
-    Bis zum Abend rückte sie den Kessel noch dreimal höher und einmal tiefer, und die Suppe wurde gut. Der Zwerg aß drei Schüsseln und brummte zufrieden, aber ein wenig spöttisch: »{S1}«
+    Bis zum Abend rückte sie den Kessel noch dreimal höher und einmal tiefer, und die Suppe wurde gut. Der Schmied aß drei Schüsseln und brummte zufrieden, aber ein wenig spöttisch: »{S1}«
 20:
   text: |
-    Der Ritter wollte die alte Rüstung seines Vaters im Fluss versenken; sie war verbeult und zu eng, und er mochte sie nicht mehr ansehen. Der Zwerg sah es und verlangte sie für sich. Der Ritter zuckte die Schultern und überließ sie ihm.
+    Der Ritter wollte die alte Rüstung seines Vaters im Fluss versenken; sie war verbeult und zu eng, und er mochte sie nicht mehr ansehen. Der Schmied sah es und verlangte sie für sich. Der Ritter zuckte die Schultern und überließ sie ihm.
 
-    Der Zwerg glühte das Eisen in seiner Esse und schlug es zusammen, tagelang, bis eine Pflugschar daraus wurde, breit und scharf. Wem er sie geben sollte, wusste er selbst nicht recht.
+    Der Schmied glühte das Eisen in seiner Esse und schlug es zusammen, tagelang, bis eine Pflugschar daraus wurde, breit und scharf. Wem er sie geben sollte, wusste er selbst nicht recht.
 
     Der Ritter aber wusste es. Er ritt zum Kloster, dessen Pflug seit Jahren zerbrochen im Schuppen lag, nahm ihn mit und ließ die neue Schar daran passen. Als er ihn zurückbrachte, strich der Mönch lange über das blanke Eisen. »{L1}«, sagte er dann. »{L2} {L3}«
 
-    Im Frühjahr zog der Pflug tiefere Furchen als je zuvor. Der Zwerg stand am Feldrand neben dem Ritter und brummte: »{S2}«
+    Im Frühjahr zog der Pflug tiefere Furchen als je zuvor. Der Schmied stand am Feldrand neben dem Ritter und brummte: »{S2}«
 21:
   text: |
-    Für das Erntefest brauchte das Dorf einen neuen Wagen, doch es fehlte ein Rad. Der Zwerg wollte endlich dazugehören und schmiedete den Reifen, ein breites Band aus Eisen. Aber allein konnte er ihn nicht aufziehen; also verlangte er vom Ritter, dass er mit anpacke. Der Ritter kam, nicht ohne Murren.
+    Für das Erntefest brauchte das Dorf einen neuen Wagen, doch es fehlte ein Rad. Der Schmied wollte endlich dazugehören und machte den Reifen, ein breites Band aus Eisen. Aber allein konnte er ihn nicht aufziehen; also verlangte er vom Ritter, dass er mit anpacke. Der Ritter kam, nicht ohne Murren.
 
     Den Holzteil des Rades aber hatte die Bäuerin gebaut, aus Eschenholz, Speiche um Speiche, den ganzen Sommer lang, eigentlich für ihren eigenen Karren. Der Ritter verlangte es von ihr, denn nur beides zusammen ergab ein Rad, und sie gab es ihm zögernd.
 
-    Der Zwerg glühte den Reifen in seiner Esse, bis er hell leuchtete; der Ritter zog ihn mit Zangen über das Holz, und die Bäuerin goss Wasser darüber. Das Eisen zischte und schrumpfte fest. Der Zwerg betrachtete das Rad, an dem man seine Arbeit kaum noch sah, und wurde still. Die Bäuerin bemerkte es. »{L1}«, sagte sie sanft. »{L2} {L3}«
+    Der Schmied glühte den Reifen in seiner Esse, bis er hell leuchtete; der Ritter zog ihn mit Zangen über das Holz, und die Bäuerin goss Wasser darüber. Das Eisen zischte und schrumpfte fest. Der Schmied betrachtete das Rad, an dem man seine Arbeit kaum noch sah, und wurde still. Die Bäuerin bemerkte es. »{L1}«, sagte sie sanft. »{L2} {L3}«
 
-    Am Erntefest zog der Wagen durchs Dorf, und der Zwerg ging nebenher, stolz wie nie. Der Ritter sah ihm eine Weile zu und sagte dann: »{S2}«
+    Am Erntefest zog der Wagen durchs Dorf, und der Schmied ging nebenher, stolz wie nie. Der Ritter sah ihm eine Weile zu und sagte dann: »{S2}«
 22:
   text: |
-    In der längsten Nacht des Jahres verlangte die Hexe Dunkelheit; nur so, sagte sie, könne sie die Sterne lesen. Der Zwerg lehnte sich gegen sie auf. Er stieg auf den Hügel über dem Dorf, schichtete Holz auf und entzündete ein Feuer, das man bis weit ins Land sah.
+    In der längsten Nacht des Jahres verlangte die Hexe Dunkelheit; nur so, sagte sie, könne sie die Sterne lesen. Der Schmied lehnte sich gegen sie auf. Er stieg auf den Hügel über dem Dorf, schichtete Holz auf und entzündete ein Feuer, das man bis weit ins Land sah.
 
-    Die Leute kamen aus ihren Häusern und stellten sich darum. Gegen die Kälte half es wenig, aber sie blieben bis zum Morgen. Der Zwerg hielt das Feuer die ganze Nacht wach, auch als ihm die Arme schwer wurden. Gegen Morgen trat die Hexe neben ihn und sah eine Weile in die Flammen. »{L1}«, sagte sie dann, leiser als sonst. »{L3} {L4}«
+    Die Leute kamen aus ihren Häusern und stellten sich darum. Gegen die Kälte half es wenig, aber sie blieben bis zum Morgen. Der Schmied hielt das Feuer die ganze Nacht wach, auch als ihm die Arme schwer wurden. Gegen Morgen trat die Hexe neben ihn und sah eine Weile in die Flammen. »{L1}«, sagte sie dann, leiser als sonst. »{L3} {L4}«
 
     Dann ging sie zur Bäuerin, die bei den anderen stand und fror, und gab ihr einen Beutel mit Samen, den sie den Herbst über gesammelt hatte. Für das Frühjahr, raunte sie; die Sterne seien trotz allem gut gewesen.
 
     Von da an wurden die Tage länger. Die Bäuerin trug den Beutel unter dem Mantel bis zur Aussaat, und als sie die ersten Körner in die Erde legte, sagte sie: »{S2}«
 23:
   text: |
-    Im Berg über dem Tal verlief eine Silberader, doch der Fels war so hart, dass jede Hacke daran zerbrach. Der Zwerg wollte ihn mit Feuer sprengen, wie es die Zwerge seit alters tun, schichtete Holz davor und heizte, bis der Stein glühte. Der Fels blieb ganz.
+    Im Berg über dem Tal verlief eine Silberader, doch der Fels war so hart, dass jede Hacke daran zerbrach. Der Schmied wollte ihn mit Feuer sprengen, wie es die Bergleute seit alters tun, schichtete Holz davor und heizte, bis der Stein glühte. Der Fels blieb ganz.
 
-    Die Hexe kam mit einem Eimer kalten Wassers und goss ihn über den glühenden Stein. Der Zwerg fuhr wütend auf, sie verderbe ihm die Arbeit, und widersetzte sich ihr; er heizte nur noch stärker. Erst nach Tagen merkte er, dass es dort, wo ihr Wasser getroffen hatte, im Fels knackte.
+    Die Hexe kam mit einem Eimer kalten Wassers und goss ihn über den glühenden Stein. Der Schmied fuhr wütend auf, sie verderbe ihm die Arbeit, und widersetzte sich ihr; er heizte nur noch stärker. Erst nach Tagen merkte er, dass es dort, wo ihr Wasser getroffen hatte, im Fels knackte.
 
-    Von da an wechselten sie sich ab, Feuer und Wasser, Tag für Tag. Der Ritter brauchte das Silber, um das Siegel seines Vaters auszulösen, das er einst verpfändet hatte. Die Hexe nahm sich dafür von ihm ihren Lohn, seinen Ring, und zwar im Voraus. Der Ritter murrte, aber er gab ihn. Am siebten Tag sprang der Fels, und die Ader lag offen. Der Ritter strich über das blanke Erz und sagte nachdenklich zum Zwerg: »{L1} {L3}«
+    Von da an wechselten sie sich ab, Feuer und Wasser, Tag für Tag. Der Ritter brauchte das Silber, um das Siegel seines Vaters auszulösen, das er einst verpfändet hatte. Die Hexe nahm sich dafür von ihm ihren Lohn, seinen Ring, und zwar im Voraus. Der Ritter murrte, aber er gab ihn. Am siebten Tag sprang der Fels, und die Ader lag offen. Der Ritter strich über das blanke Erz und sagte nachdenklich zum Schmied: »{L1} {L3}«
 
-    Der Zwerg betrachtete die Hexe, die ihren Eimer ausschüttelte, und brummte: »{S1}«
+    Der Schmied betrachtete die Hexe, die ihren Eimer ausschüttelte, und brummte: »{S1}«
 24:
   text: |
-    Lange hatten der Zwerg und die Hexe um das Moor unter dem Berg gestritten. Eines Sommers lehnte er sich offen gegen sie auf: Er brauchte Torf für seine Esse, und als sie es ihm verbot, legte er Feuer an den Rand des Moores. Der Torf brannte wochenlang unter der Erde weiter. Die Hexe antwortete mit Sturm und Regen, und das ganze Tal war voller Rauch und Wasser.
+    Lange hatten der Schmied und die Hexe um das Moor unter dem Berg gestritten. Eines Sommers lehnte er sich offen gegen sie auf: Er brauchte Torf für seine Esse, und als sie es ihm verbot, legte er Feuer an den Rand des Moores. Der Torf brannte wochenlang unter der Erde weiter. Die Hexe antwortete mit Sturm und Regen, und das ganze Tal war voller Rauch und Wasser.
 
     Als sie endlich erschöpft voneinander abließen, lag dort, wo das Moor gewesen war, ein Stück Land, schwarz und voller Asche. Der Mönch kam und wollte es urbar machen. Doch nun lehnte sich die Hexe gegen ihn auf: Dieses Land sei ihr Moor gewesen, und es gehöre ihr. Jede Nacht schickte sie das Wasser zurück in seine ersten Furchen.
 
-    Der Mönch ließ sich nicht vertreiben. Er zog Gräben und baute Dämme, Jahr um Jahr, und pflanzte dahinter erst Hafer, dann Gerste. Eines Abends saß der Zwerg bei ihm und sah lange über die Felder. »{L1}«, sagte der Mönch schließlich. »{L4} {L5}«
+    Der Mönch ließ sich nicht vertreiben. Er zog Gräben und baute Dämme, Jahr um Jahr, und pflanzte dahinter erst Hafer, dann Gerste. Eines Abends saß der Schmied bei ihm und sah lange über die Felder. »{L1}«, sagte der Mönch schließlich. »{L4} {L5}«
 
-    Der Zwerg sah hinüber zu dem, was vom Moor geblieben war, wo es noch immer an manchen Stellen rauchte, und brummte leise: »{S1}«
+    Der Schmied sah hinüber zu dem, was vom Moor geblieben war, wo es noch immer an manchen Stellen rauchte, und brummte leise: »{S1}«
 25:
   text: |
     Im Hochsommer wurde das Wasser im Dorfbrunnen trüb, und die Kinder bekamen Fieber. Die Hexe brauchte für ihren Trank reines Wasser, doch auch der Brunnen des Klosters war flach und schmeckte nach Erde.
@@ -243,38 +243,38 @@
     Im nächsten Frühjahr ließ der Mönch eine Ecke des Gartens wachsen, wie sie wollte. Bald stand dort mehr Distel als Heilkraut, und die Bäuerin sagte lachend: »{S1}«
 27:
   text: |
-    Bevor der Ritter mit dem Zwerg über den Pass zog, gab ihm der Mönch eine Dose mit Zunder, den er den ganzen Sommer aus Baumschwämmen gekocht, geklopft und getrocknet hatte. Der Ritter wog sie in der Hand; sie war leicht. »{L1}«, sagte der Mönch. »{L2}«
+    Bevor der Ritter mit dem Schmied über den Pass zog, gab ihm der Mönch eine Dose mit Zunder, den er den ganzen Sommer aus Baumschwämmen gekocht, geklopft und getrocknet hatte. Der Ritter wog sie in der Hand; sie war leicht. »{L1}«, sagte der Mönch. »{L2}«
 
-    Auf dem Pass fiel Schnee. Am Abend schlug der Zwerg mit seinem Feuerstein Funken um Funken ins nasse Reisig, fluchte und schlug weiter. Dann verlangte er den Zunder, alles auf einmal. Der Ritter verweigerte ihn ihm. Er nahm nur eine Prise, fing einen Funken darin und blies hinein, lange und behutsam, bis es glomm.
+    Auf dem Pass fiel Schnee. Am Abend schlug der Schmied mit seinem Feuerstein Funken um Funken ins nasse Reisig, fluchte und schlug weiter. Dann verlangte er den Zunder, alles auf einmal. Der Ritter verweigerte ihn ihm. Er nahm nur eine Prise, fing einen Funken darin und blies hinein, lange und behutsam, bis es glomm.
 
-    Das Feuer brannte die ganze Nacht. Der Zwerg saß davor und schwieg ausnahmsweise. Der Ritter dachte an den Mönch, der jetzt im Kloster saß und nichts von diesem Feuer wusste, und an das, was er noch gesagt hatte: »{L3}«
+    Das Feuer brannte die ganze Nacht. Der Schmied saß davor und schwieg ausnahmsweise. Der Ritter dachte an den Mönch, der jetzt im Kloster saß und nichts von diesem Feuer wusste, und an das, was er noch gesagt hatte: »{L3}«
 
-    Im Frühjahr brachte er dem Mönch die halb volle Dose zurück. Der Zwerg, der dabei war, schlug gleich wieder Funken in die Luft, aus Spaß, und der Ritter sagte trocken: »{S1}«
+    Im Frühjahr brachte er dem Mönch die halb volle Dose zurück. Der Schmied, der dabei war, schlug gleich wieder Funken in die Luft, aus Spaß, und der Ritter sagte trocken: »{S1}«
 28:
   text: |
-    Den ganzen Winter saß der Mönch in der kalten Schreibstube und schrieb die alten Bücher des Klosters ab, Zeile um Zeile. Die Tage waren kurz, und seine Augen wurden schwach. Da lieh er sich vom Zwerg dessen Laterne, die heller brannte als jede andere.
+    Den ganzen Winter saß der Mönch in der kalten Schreibstube und schrieb die alten Bücher des Klosters ab, Zeile um Zeile. Die Tage waren kurz, und seine Augen wurden schwach. Da lieh er sich vom Schmied dessen Laterne, die heller brannte als jede andere.
 
-    Der Zwerg aber brauchte für sie Kerzen, gute, die nicht rußten. Er ging zur Bäuerin, die Bienen hielt, und nahm sich das Wachs, das sie für den Markt aufgehoben hatte, so viel er tragen konnte. Sie schimpfte ihm nach, aber sie ließ ihn gehen.
+    Der Schmied aber brauchte für sie Kerzen, gute, die nicht rußten. Er ging zur Bäuerin, die Bienen hielt, und nahm sich das Wachs, das sie für den Markt aufgehoben hatte, so viel er tragen konnte. Sie schimpfte ihm nach, aber sie ließ ihn gehen.
 
     Im Frühjahr kam die Bäuerin selbst ans Kloster, um nach ihrem Wachs zu sehen. Sie fand den Mönch blass über seinen Blättern, die Laterne neben sich, obwohl draußen die Sonne schien. Sie stieß das Fenster auf und blieb eine Weile stehen. »{L1}«, sagte sie. »{L2} {L3}« Und als er nicht aufstand: »{L4}«
 
-    Der Mönch trug seinen Tisch hinaus in den Kreuzgang und schrieb von da an im Licht. Der Zwerg holte seine Laterne zurück, betrachtete die vielen Kerzenstummel und brummte: »{S2}«
+    Der Mönch trug seinen Tisch hinaus in den Kreuzgang und schrieb von da an im Licht. Der Schmied holte seine Laterne zurück, betrachtete die vielen Kerzenstummel und brummte: »{S2}«
 29:
   text: |
-    Der Sturm hatte die Fenster der Klosterkirche zerschlagen. Der Mönch wollte das Blei für die neuen Fassungen selbst gießen, lieh sich vom Zwerg einen Tiegel und stellte ihn, kalt wie er war, mitten in die Glut. Mit einem Knall sprang er entzwei, und das Blei lief in die Asche.
+    Der Sturm hatte die Fenster der Klosterkirche zerschlagen. Der Mönch wollte das Blei für die neuen Fassungen selbst gießen, lieh sich vom Schmied einen Tiegel und stellte ihn, kalt wie er war, mitten in die Glut. Mit einem Knall sprang er entzwei, und das Blei lief in die Asche.
 
-    Der Zwerg polterte, als er die Scherben sah. Einen neuen Tiegel könne er nur aus dem weißen Ton machen, der drei Tagesreisen entfernt im Tal liege. Er verlangte vom Ritter dessen Pferd, um ihn zu holen. Der Ritter wollte nicht, doch er gab es ihm, und eine Woche später kam der Zwerg mit zwei Säcken zurück.
+    Der Schmied polterte, als er die Scherben sah. Einen neuen Tiegel könne er nur aus dem weißen Ton machen, der drei Tagesreisen entfernt im Tal liege. Er verlangte vom Ritter dessen Pferd, um ihn zu holen. Der Ritter wollte nicht, doch er gab es ihm, und eine Woche später kam der Schmied mit zwei Säcken zurück.
 
-    Den neuen Tiegel ließ er langsam trocknen, erst im Schatten, dann am Rand der Esse, und wärmte ihn an, bevor er ihn in die Glut setzte. Der Mönch sah ihm dabei zu, müde von den Nächten, in denen er die Kirche notdürftig mit Tüchern verhängt hatte. »{L1}«, sagte der Zwerg, ohne aufzusehen. »{L2} {L3}«
+    Den neuen Tiegel ließ er langsam trocknen, erst im Schatten, dann am Rand der Esse, und wärmte ihn an, bevor er ihn in die Glut setzte. Der Mönch sah ihm dabei zu, müde von den Nächten, in denen er die Kirche notdürftig mit Tüchern verhängt hatte. »{L1}«, sagte der Schmied, ohne aufzusehen. »{L2} {L3}«
 
     Das Blei floss, und bis zum Winter waren die Fenster wieder heil. Der Ritter holte sein Pferd zurück und sah den Mönch, der schon wieder für andere die Nacht durchwachte. »{S2}«, sagte er leise.
 30:
   text: |
     In dem Winter, in dem der Schnee bis an die Dächer reichte, öffnete der Mönch den großen Stall des Klosters für das ganze Dorf. Menschen und Tiere drängten sich darin, und trotzdem war es bitterkalt.
 
-    Am dritten Abend kam der Zwerg mit einem eisernen Kessel voller Glut. Der Mönch zögerte, denn überall lag Stroh. Der Zwerg stellte den Kessel auf einen Stein in der Mitte und setzte sich daneben, um zu wachen. »{L1}«, brummte er. »{L2} {L3}« Da nahm der Mönch die Glut an.
+    Am dritten Abend kam der Schmied mit einem eisernen Kessel voller Glut. Der Mönch zögerte, denn überall lag Stroh. Der Schmied stellte den Kessel auf einen Stein in der Mitte und setzte sich daneben, um zu wachen. »{L1}«, brummte er. »{L2} {L3}« Da nahm der Mönch die Glut an.
 
-    Bald kam auch die Hexe, durchgefroren. Als sie den Zwerg sah, mit dem sie seit dem Sommer im Streit lag, verlangte sie, dass er gehe. Der Zwerg weigerte sich und blieb bei seinem Kessel. Am Ende schlief sie doch dort, in der Ecke bei den Ziegen. Draußen tobte der Sturm drei Tage lang, und am Morgen sagte der Mönch zu allen: »{L4}«
+    Bald kam auch die Hexe, durchgefroren. Als sie den Schmied sah, mit dem sie seit dem Sommer im Streit lag, verlangte sie, dass er gehe. Der Schmied weigerte sich und blieb bei seinem Kessel. Am Ende schlief sie doch dort, in der Ecke bei den Ziegen. Draußen tobte der Sturm drei Tage lang, und am Morgen sagte der Mönch zu allen: »{L4}«
 
     Am vierten Tag war es im Stall so warm, dass die Luft stickig wurde, und der Mönch wollte auch noch die letzten Ritzen mit Stroh stopfen. Die Hexe hielt ihn zurück: »{S1}«
 31:
@@ -299,18 +299,18 @@
   text: |
     Das Dach der Klosterkirche brauchte neue Ziegel, Tausende. Der Mönch formte sie den ganzen Frühsommer, einen nach dem anderen, und legte sie in Reihen auf die Wiese. Dann verlangte er von der Hexe, dass sie den Regen fernhalte, bis sie trocken seien. Die Hexe murrte, die Felder bräuchten Regen; doch sie hielt ihn zurück, drei Wochen lang.
 
-    Der Zwerg, der die Ziegel brennen sollte, kam jeden zweiten Tag, klopfte daran und wollte den Ofen anheizen. Die Hexe verlangte, dass er warte, und schickte ihn zurück an seine Esse. Er ging polternd.
+    Der Schmied, der die Ziegel brennen sollte, kam jeden zweiten Tag, klopfte daran und wollte den Ofen anheizen. Die Hexe verlangte, dass er warte, und schickte ihn zurück an seine Esse. Er ging polternd.
 
     Der Mönch wendete die Ziegel jeden Morgen, damit sie gleichmäßig trockneten. Die Hexe stand am Wiesenrand und sah zu, wie er sich mühsam aufrichtete. »{L1}«, sagte sie. »{L2} {L3} {L4}« Er lächelte und wendete weiter. Nach einer Weile setzte sie hinzu: »{L5}«
 
-    Als der Zwerg endlich anheizen durfte, sprang kein einziger Ziegel. Er betrachtete die Reihen, rot und hart, klopfte dem Mönch auf den Rücken und knurrte, halb anerkennend: »{S2}«
+    Als der Schmied endlich anheizen durfte, sprang kein einziger Ziegel. Er betrachtete die Reihen, rot und hart, klopfte dem Mönch auf den Rücken und knurrte, halb anerkennend: »{S2}«
 34:
   text: |
     Die Brombeeren der Bäuerin wuchsen über die Klostermauer, erst ein paar Ranken, dann ein ganzes Dickicht, das sich über die Beete des Mönchs legte. Die Bäuerin wollte sie stehen lassen, der Beeren wegen. Der Mönch stellte sich dagegen. Woche um Woche schnitt er die Ranken zurück, mit zerkratzten Armen, und warf sie über die Mauer.
 
-    Die Bäuerin sammelte das Reisig auf, ärgerlich, und trug es zum Zwerg, denn Dornen brennen heiß. Der Zwerg heizte damit seine Esse und schmiedete dem Mönch eine neue Hacke, die er im Feuer der Ranken härtete, bis sie blau anlief.
+    Die Bäuerin sammelte das Reisig auf, ärgerlich, und trug es zum Schmied, denn Dornen brennen heiß. Der Schmied heizte damit seine Esse und machte dem Mönch eine neue Hacke, die er im Feuer der Ranken härtete, bis sie blau anlief.
 
-    Er brachte sie selbst ans Kloster. Der Mönch drehte sie lange in den zerkratzten Händen. »{L1}«, sagte der Zwerg und grinste. »{L4}«
+    Er brachte sie selbst ans Kloster. Der Mönch drehte sie lange in den zerkratzten Händen. »{L1}«, sagte der Schmied und grinste. »{L4}«
 
     Mit der neuen Hacke hielt der Mönch die Mauer frei, und die Bäuerin pflückte ihre Beeren auf ihrer Seite. Als er einmal hinübersah, wo die Ranken inzwischen ihren eigenen Garten überwucherten, sagte er: »{S2}«
 35:
@@ -342,13 +342,13 @@
     Im Herbst stand das Korn der Bäuerin dicht und hoch. Sie brachte der Hexe einen vollen Sack zurück und einen zweiten für den Ritter. Dann sah sie auf ihre eigene leere Truhe vom letzten Jahr und sagte, mehr zu sich selbst: »{S1}«
 38:
   text: |
-    Der Dolch des Ritters bog sich bei jedem harten Stoß. Er gab ihn der Hexe, denn man erzählte, das Wasser ihrer Quelle mache Eisen hart. Die Hexe lachte, das Wasser allein könne gar nichts; sie trug den Dolch zum Zwerg und verlangte, dass er ihn in ihrem Wasser härte.
+    Der Dolch des Ritters bog sich bei jedem harten Stoß. Er gab ihn der Hexe, denn man erzählte, das Wasser ihrer Quelle mache Eisen hart. Die Hexe lachte, das Wasser allein könne gar nichts; sie trug den Dolch zum Schmied und verlangte, dass er ihn in ihrem Wasser härte.
 
-    Der Zwerg murrte über das kalte Zeug, aber er tat es. Er glühte die Klinge, tauchte sie zischend in den Eimer der Hexe, wärmte sie wieder an, sah auf die Farbe des Stahls und tauchte sie noch einmal. Den ganzen Tag ging es so, Hitze und Kälte, und jedes Mal musste er den Augenblick genau treffen.
+    Der Schmied murrte über das kalte Zeug, aber er tat es. Er glühte die Klinge, tauchte sie zischend in den Eimer der Hexe, wärmte sie wieder an, sah auf die Farbe des Stahls und tauchte sie noch einmal. Den ganzen Tag ging es so, Hitze und Kälte, und jedes Mal musste er den Augenblick genau treffen.
 
     Am Abend übte der Ritter mit der neuen Klinge auf dem Hof, Stoß um Stoß, bis ihm die Arme schwer wurden, und am nächsten Morgen wieder. Die Hexe kam vorbei und blieb eine Weile stehen. »{L1}«, sagte sie. »{L3} {L5}«
 
-    Den Sommer über übte er jeden Tag. Einmal, als er sich in der Mittagshitze noch eine Stunde mehr abverlangte, rief ihm der Zwerg aus der Schmiede zu: »{S1}«
+    Den Sommer über übte er jeden Tag. Einmal, als er sich in der Mittagshitze noch eine Stunde mehr abverlangte, rief ihm der Schmied aus der Schmiede zu: »{S1}«
 39:
   text: |
     Ein sterbender Pilger hatte dem Ritter ein Kästchen anvertraut: Es solle dorthin, wo der Fluss ins Meer geht, in die Kapelle seiner Heimat. Der Ritter trug es ein Jahr mit sich, kam aber nie bis ans Meer. Schließlich gab er es der Hexe, die den Fluss kannte wie keiner.
@@ -362,11 +362,11 @@
   text: |
     Der Ritter wollte wissen, wie sein Vater gestorben war. Er nahm sich vom Mönch die Chronik des Klosters und las darin, Nacht für Nacht. Doch die Jahre, die er suchte, fehlten; sie lagen, sagte der Mönch, in der alten Truhe im Keller, deren Schloss seit Langem verrostet war.
 
-    Der Mönch lieh sich vom Zwerg dessen schwersten Hammer und schlug das Schloss auf. Darin lagen Briefe und Urkunden, und der Ritter las weiter. Er fand den Namen seines Vaters, dann eine Fehde, dann ein niedergebranntes Dorf. Je weiter er las, desto blasser wurde er.
+    Der Mönch lieh sich vom Schmied dessen schwersten Hammer und schlug das Schloss auf. Darin lagen Briefe und Urkunden, und der Ritter las weiter. Er fand den Namen seines Vaters, dann eine Fehde, dann ein niedergebranntes Dorf. Je weiter er las, desto blasser wurde er.
 
     In der dritten Nacht saß der Mönch bei ihm und legte die Hand auf das nächste Blatt, bevor der Ritter es umdrehen konnte. »{L1}«, sagte er. »{L2} {L3}«
 
-    Der Ritter ließ die Truhe wieder schließen. Ein Jahr später fragte ihn der Zwerg, ob er nicht doch wissen wolle, was auf den letzten Blättern stehe. Der Ritter schüttelte den Kopf, und der Zwerg brummte: »{S2}«
+    Der Ritter ließ die Truhe wieder schließen. Ein Jahr später fragte ihn der Schmied, ob er nicht doch wissen wolle, was auf den letzten Blättern stehe. Der Ritter schüttelte den Kopf, und der Schmied brummte: »{S2}«
 41:
   text: |
     Für die neue Brücke brauchte das Dorf einen Eichenstamm, und der Ritter hatte versprochen, ihn zu bringen. Er nahm ihn sich aus dem Wald des Mönchs, oben am Bach. Doch der Stamm war zu schwer für jedes Gespann und der Bach zu flach, um ihn zu tragen. Tag für Tag stemmte sich der Ritter mit Stangen dagegen und kam keine Elle weiter.
@@ -387,13 +387,13 @@
     Die Linde fiel genau auf die Wiese, und kein Dach wurde berührt. Die Bäuerin weinte trotzdem. Im Herbst pflanzte sie an derselben Stelle eine junge Linde, und der Mönch half ihr dabei. »{S1}«, sagte er leise.
 43:
   text: |
-    Den ganzen Winter lieferte die Bäuerin dem Zwerg Holz für seine Esse, ganze Rundlinge, so wie sie sie im Wald schlug. Die Esse qualmte, und der Zwerg fluchte jeden Morgen. Der Ritter, der bei ihm seine Rüstung ausbessern lassen wollte und tagelang wartete, sah sich das eine Weile an.
+    Den ganzen Winter lieferte die Bäuerin dem Schmied Holz für seine Esse, ganze Rundlinge, so wie sie sie im Wald schlug. Die Esse qualmte, und der Schmied fluchte jeden Morgen. Der Ritter, der bei ihm seine Rüstung ausbessern lassen wollte und tagelang wartete, sah sich das eine Weile an.
 
     Dann ging er zur Bäuerin und verlangte, dass sie das Holz spalte, bevor sie es bringe. Sie lachte ihn aus, das sei Arbeit für einen ganzen Tag. Er nahm ihr Beil und zeigte es ihr: ein Rundling, vier Scheite, acht Scheite, und dazu Späne zum Anzünden.
 
-    Am nächsten Morgen gab die Bäuerin dem Zwerg einen Korb gespaltener Scheite. Die Esse brannte hell, und am Abend war die Rüstung fertig. Der Ritter sah dem Zwerg zu, der jede Stunde ein paar Scheite nachlegte. »{L1}«, sagte er zur Bäuerin. »{L2} {L3}«
+    Am nächsten Morgen gab die Bäuerin dem Schmied einen Korb gespaltener Scheite. Die Esse brannte hell, und am Abend war die Rüstung fertig. Der Ritter sah dem Schmied zu, der jede Stunde ein paar Scheite nachlegte. »{L1}«, sagte er zur Bäuerin. »{L2} {L3}«
 
-    Von da an spaltete die Bäuerin jeden Abend. Einmal, im Eifer, spaltete sie so fein, dass nur Späne übrig blieben, die in einem Augenblick verbrannten. Der Zwerg hielt ihr eine Handvoll hin und brummte: »{S1}«
+    Von da an spaltete die Bäuerin jeden Abend. Einmal, im Eifer, spaltete sie so fein, dass nur Späne übrig blieben, die in einem Augenblick verbrannten. Der Schmied hielt ihr eine Handvoll hin und brummte: »{S1}«
 44:
   text: |
     Der Sturm hatte eine Eiche quer über den Weg zur Fähre geworfen, auf dem Land der Bäuerin. Der Ritter verlangte, dass sie den Weg freimache. Sie stemmte sich mit dem Ochsen dagegen, doch der Stamm rührte sich nicht. Der Ritter ging lange um ihn herum und sagte dann, sie solle ihn nicht wegräumen, sondern aushöhlen.
@@ -414,38 +414,38 @@
     Einmal wollte der Ritter an einem Tag zwei Lagen setzen. Am Morgen danach war die Ecke abgerutscht. Die Bäuerin stand davor und lachte: »{S1}«
 46:
   text: |
-    Der Ritter kam aus einem schlechten Jahr zurück. Er hatte Pferd und Karren verloren, und von seiner Rüstung waren nur Stücke übrig, rostig und verbogen. Der Zwerg wollte ihm daraus eine neue machen, mit Gold an den Rändern und einem Helm mit Federbusch. Der Ritter lehnte ab. Nur das Eisen solle er umschmelzen, sonst nichts.
+    Der Ritter kam aus einem schlechten Jahr zurück. Er hatte Pferd und Karren verloren, und von seiner Rüstung waren nur Stücke übrig, rostig und verbogen. Der Schmied wollte ihm daraus eine neue machen, mit Gold an den Rändern und einem Helm mit Federbusch. Der Ritter lehnte ab. Nur das Eisen solle er umschmelzen, sonst nichts.
 
-    Der Zwerg brummte beleidigt, doch er tat es. Er schmolz die Stücke, und aus der Glut floss die Schlacke ab, schwarz und schwer, bis nur reines Eisen blieb. Die Schlacke schaufelte er auf einen Karren und gab sie dem Mönch, der seit Jahren den Weg zum Kloster befestigen wollte.
+    Der Schmied brummte beleidigt, doch er tat es. Er schmolz die Stücke, und aus der Glut floss die Schlacke ab, schwarz und schwer, bis nur reines Eisen blieb. Die Schlacke schaufelte er auf einen Karren und gab sie dem Mönch, der seit Jahren den Weg zum Kloster befestigen wollte.
 
     Aus dem Eisen wurde ein Brustpanzer, schlicht und leichter als der alte. Der Ritter legte ihn an und stand eine Weile vor der Esse. »{L1}«, sagte er sich. »{L2} {L3} {L4}«
 
-    Im Herbst ging er den neuen Weg zum Kloster hinauf, der auch nach Regen trocken blieb. Der Zwerg ging neben ihm und fragte, ob er dem Federbusch nicht doch nachtrauere. Der Ritter lachte: »{S1}«
+    Im Herbst ging er den neuen Weg zum Kloster hinauf, der auch nach Regen trocken blieb. Der Schmied ging neben ihm und fragte, ob er dem Federbusch nicht doch nachtrauere. Der Ritter lachte: »{S1}«
 47:
   text: |
-    Im trockensten Sommer seit Jahren flogen die Funken aus der Esse des Zwerges bis ins Korn der Bäuerin. Der Ritter schlug zwischen der Schmiede und den Feldern einen breiten Streifen frei, riss Büsche und Gras aus, bis nur nackte Erde blieb. Der Zwerg tobte, das sei sein Holzplatz gewesen. Der Ritter ließ sich nicht beirren.
+    Im trockensten Sommer seit Jahren flogen die Funken aus der Esse des Schmieds bis ins Korn der Bäuerin. Der Ritter schlug zwischen der Schmiede und den Feldern einen breiten Streifen frei, riss Büsche und Gras aus, bis nur nackte Erde blieb. Der Schmied tobte, das sei sein Holzplatz gewesen. Der Ritter ließ sich nicht beirren.
 
-    Jede Nacht saß er am Rand des Streifens und wachte. Der Zwerg aber holte sich, wie jedes Jahr, Stroh von der Bäuerin, um sein Dach zu flicken, und stapelte es gleich hinter der Esse. Die Bäuerin gab es ihm gern und dachte nicht weiter darüber nach.
+    Jede Nacht saß er am Rand des Streifens und wachte. Der Schmied aber holte sich, wie jedes Jahr, Stroh von der Bäuerin, um sein Dach zu flicken, und stapelte es gleich hinter der Esse. Die Bäuerin gab es ihm gern und dachte nicht weiter darüber nach.
 
-    In einer windigen Nacht sprang ein Funke in den Stapel. Der Ritter sah es als Erster, weckte den Zwerg, und gemeinsam schlugen sie die Flammen aus, bevor sie über den Streifen kamen. Am Morgen stand der Ritter auf der schwarzen Erde und sah zum Korn hinüber, das noch stand. »{L1}«, sagte er zum Zwerg. »{L2} {L3}«
+    In einer windigen Nacht sprang ein Funke in den Stapel. Der Ritter sah es als Erster, weckte den Schmied, und gemeinsam schlugen sie die Flammen aus, bevor sie über den Streifen kamen. Am Morgen stand der Ritter auf der schwarzen Erde und sah zum Korn hinüber, das noch stand. »{L1}«, sagte er zum Schmied. »{L2} {L3}«
 
-    Der Zwerg nickte, zum ersten Mal ohne Widerspruch. Doch als der Ritter im Herbst auch noch die Hecken rings um seinen eigenen Lagerplatz kahl schlug, brummte er: »{S1}«
+    Der Schmied nickte, zum ersten Mal ohne Widerspruch. Doch als der Ritter im Herbst auch noch die Hecken rings um seinen eigenen Lagerplatz kahl schlug, brummte er: »{S1}«
 48:
   text: |
-    Beim Herbstfest wollte der Zwerg den ersten Tanz mit der Bäuerin, und der Ritter auch. Der Zwerg plusterte sich auf, prahlte mit seinem Gold und forderte den Ritter heraus, im Armdrücken, im Steinstoßen, im Trinken. Der Ritter wich nicht zurück. Er stellte sich ihm, Runde um Runde, bis tief in die Nacht.
+    Beim Herbstfest wollte der Schmied den ersten Tanz mit der Bäuerin, und der Ritter auch. Der Schmied plusterte sich auf, prahlte mit seinem Gold und forderte den Ritter heraus, im Armdrücken, im Steinstoßen, im Trinken. Der Ritter wich nicht zurück. Er stellte sich ihm, Runde um Runde, bis tief in die Nacht.
 
-    Der Zwerg verlor, und weil er nicht verlieren konnte, legte er sich gleich noch mit der Hexe an, die über ihn lachte. Sie stritten bis zum Morgen, und keiner gab nach. Den ersten Tanz hatte die Bäuerin da längst mit dem Sohn des Müllers getanzt.
+    Der Schmied verlor, und weil er nicht verlieren konnte, legte er sich gleich noch mit der Hexe an, die über ihn lachte. Sie stritten bis zum Morgen, und keiner gab nach. Den ersten Tanz hatte die Bäuerin da längst mit dem Sohn des Müllers getanzt.
 
     Der Ritter saß erschöpft am Brunnen, die Hände wund. Die Hexe setzte sich zu ihm. »{L1} {L2}«, sagte sie. Dann, nach einer Weile: »{L3} {L4}«
 
-    Den ganzen Winter lag der Zwerg mit Husten in seiner Schmiede, und dem Ritter tat die Schulter weh bis zum Frühjahr. Die Bäuerin brachte beiden Suppe und sagte: »{S1}«
+    Den ganzen Winter lag der Schmied mit Husten in seiner Schmiede, und dem Ritter tat die Schulter weh bis zum Frühjahr. Die Bäuerin brachte beiden Suppe und sagte: »{S1}«
 49:
   text: |
     Im Spätherbst gab die Hexe der Bäuerin eine Handvoll Zwiebeln, unscheinbar und braun. Sie solle sie in die Erde legen und vergessen, raunte sie. Die Bäuerin legte sie ins Beet vor ihrem Fenster, und bald lag Schnee darüber.
 
     Vergessen konnte sie sie nicht. Im Januar scharrte sie den Schnee beiseite, um nachzusehen, und im Februar wollte sie das Beet mit warmen Steinen aus dem Ofen wärmen. Die Hexe kam vorbei und hielt sie zurück. »{L1}«, sagte sie. »{L3}«
 
-    Im März stießen grüne Spitzen durch den letzten Schnee, und eines Morgens standen weiße und blaue Blüten im Beet. Die Bäuerin pflückte die erste und brachte sie dem Zwerg, der darüber so rot wurde, dass er den Hammer fallen ließ. Er steckte sie an seine Esse, wo sie am Abend schon welk war.
+    Im März stießen grüne Spitzen durch den letzten Schnee, und eines Morgens standen weiße und blaue Blüten im Beet. Die Bäuerin pflückte die erste und brachte sie dem Schmied, der darüber so rot wurde, dass er den Hammer fallen ließ. Er steckte sie an seine Esse, wo sie am Abend schon welk war.
 
     Die Hexe sah das Beet voller Blüten und lächelte. »{L2}«, sagte sie zur Bäuerin. Dann zeigte sie auf den Topf am Fenster des Müllers, in dem er eine Blume in der warmen Stube getrieben hatte, bleich und dünn. »{S1}«
 50:
@@ -486,40 +486,40 @@
     Im Herbst trug der Baum der Hexe zwölf Äpfel, groß und rot wie nie. Auch bei der Bäuerin waren die Äpfel größer als sonst, und kein Ast war gebrochen. Die Bäuerin wog einen in der Hand und sagte zur Hexe: »{S1}«
 54:
   text: |
-    Als im Sommer die Scheune des Müllers abbrannte, hieß es im Dorf bald, die Hexe sei schuld. Der Zwerg, dem sie im Frühjahr das Bier verhext haben sollte, schrie es am lautesten. Am Abend zogen sie mit Fackeln zu ihrer Hütte.
+    Als im Sommer die Scheune des Müllers abbrannte, hieß es im Dorf bald, die Hexe sei schuld. Der Schmied, dem sie im Frühjahr das Bier verhext haben sollte, schrie es am lautesten. Am Abend zogen sie mit Fackeln zu ihrer Hütte.
 
     Die Hexe floh nicht. Sie ging zum Ritter, der in jener Nacht bei ihr gewesen war, und nahm ihn beim Wort: Er habe gesehen, wo sie war, als das Feuer ausbrach. Der Ritter stellte sich vor ihre Tür.
 
-    Der Zwerg kam an der Spitze der Leute und forderte, dass er beiseitetrete. Der Ritter blieb stehen und sagte ruhig, was er gesehen hatte: eine heiße Nacht und eine umgestoßene Laterne im Heu. Der Zwerg tobte, aber der Ritter wich nicht, und einer nach dem anderen gingen die Leute nach Hause. Drinnen hatte die Hexe die ganze Zeit am Feuer gesessen und ihren Trank gerührt. »{L1}«, sagte sie, als er hereinkam. »{L2} {L3} {L4}«
+    Der Schmied kam an der Spitze der Leute und forderte, dass er beiseitetrete. Der Ritter blieb stehen und sagte ruhig, was er gesehen hatte: eine heiße Nacht und eine umgestoßene Laterne im Heu. Der Schmied tobte, aber der Ritter wich nicht, und einer nach dem anderen gingen die Leute nach Hause. Drinnen hatte die Hexe die ganze Zeit am Feuer gesessen und ihren Trank gerührt. »{L1}«, sagte sie, als er hereinkam. »{L2} {L3} {L4}«
 
-    Am nächsten Morgen kam der Zwerg kleinlaut den Hang herauf, mit einem Korb voll Nägel für ihr Dach. Der Ritter sah ihn lange an und sagte: »{S2}«
+    Am nächsten Morgen kam der Schmied kleinlaut den Hang herauf, mit einem Korb voll Nägel für ihr Dach. Der Ritter sah ihn lange an und sagte: »{S2}«
 55:
   text: |
-    Eine Fäule war in den Garten der Hexe gekommen. Alles, was sie gepflanzt hatte, Salbei, Raute, Wermut, wurde schwarz von den Wurzeln her. Sie verlangte vom Zwerg, dass er den Garten abbrenne, ganz und gar. Der Zwerg tat es gründlich, und der Wind trug das Feuer über die Hecke bis auf den Hang hinter seiner eigenen Schmiede.
+    Eine Fäule war in den Garten der Hexe gekommen. Alles, was sie gepflanzt hatte, Salbei, Raute, Wermut, wurde schwarz von den Wurzeln her. Sie verlangte vom Schmied, dass er den Garten abbrenne, ganz und gar. Der Schmied tat es gründlich, und der Wind trug das Feuer über die Hecke bis auf den Hang hinter seiner eigenen Schmiede.
 
-    Am Morgen lag alles schwarz. Die Hexe kniete im Garten und wollte wenigstens die Wurzeln ihres alten Rosmarins retten. Der Zwerg zog sie hoch. Sie sah ihn an, als wolle sie ihn verfluchen, dann über das verbrannte Land. »{L1}«, sagte sie schließlich zu sich selbst. »{L2}«
+    Am Morgen lag alles schwarz. Die Hexe kniete im Garten und wollte wenigstens die Wurzeln ihres alten Rosmarins retten. Der Schmied zog sie hoch. Sie sah ihn an, als wolle sie ihn verfluchen, dann über das verbrannte Land. »{L1}«, sagte sie schließlich zu sich selbst. »{L2}«
 
-    Den verbrannten Hang gab der Zwerg dem Mönch, der seit Langem Land für Hafer suchte. Der Mönch wartete bis nach dem ersten Regen und säte dann. Auch die Hexe wartete. »{L3}«, sagte sie, als der Zwerg fragte, warum sie nicht anfange.
+    Den verbrannten Hang gab der Schmied dem Mönch, der seit Langem Land für Hafer suchte. Der Mönch wartete bis nach dem ersten Regen und säte dann. Auch die Hexe wartete. »{L3}«, sagte sie, als der Schmied fragte, warum sie nicht anfange.
 
-    Im Sommer stand der Hafer am Hang dicht und grün, und im Garten der Hexe wuchsen neue Kräuter, kräftiger als die alten. Der Zwerg dachte an den Rosmarin und sagte: »{S1}«
+    Im Sommer stand der Hafer am Hang dicht und grün, und im Garten der Hexe wuchsen neue Kräuter, kräftiger als die alten. Der Schmied dachte an den Rosmarin und sagte: »{S1}«
 56:
   text: |
-    Hinter der Hütte der Hexe wucherte ein Dickicht aus Schlehen und Brombeeren, so dicht, dass kein Mensch hindurchkam. Darunter, das wusste sie, lag eine Wiese, auf der früher Arnika geblüht hatte. Sie verlangte vom Zwerg sein Feuer, um das Dickicht niederzubrennen, und der Zwerg war sofort Feuer und Flamme.
+    Hinter der Hütte der Hexe wucherte ein Dickicht aus Schlehen und Brombeeren, so dicht, dass kein Mensch hindurchkam. Darunter, das wusste sie, lag eine Wiese, auf der früher Arnika geblüht hatte. Sie verlangte vom Schmied sein Feuer, um das Dickicht niederzubrennen, und der Schmied war sofort Feuer und Flamme.
 
     Doch bevor er anzünden durfte, schickte die Hexe ihn zur Bäuerin. Er nahm sich ihre Ochsen und ihren Pflug, ohne viel zu fragen, und zog damit rings um das Dickicht drei Furchen in den Boden, bis nichts Brennbares mehr darüber reichte.
 
-    An einem windstillen Morgen zündete der Zwerg an. Das Feuer fraß sich durch das Dickicht, laut und hoch, und blieb an den Furchen stehen. Die Hexe stand mit einem Eimer daneben und sah zu. »{L1}«, sagte sie, mehr zu sich als zum Zwerg. »{L2} {L3}«
+    An einem windstillen Morgen zündete der Schmied an. Das Feuer fraß sich durch das Dickicht, laut und hoch, und blieb an den Furchen stehen. Die Hexe stand mit einem Eimer daneben und sah zu. »{L1}«, sagte sie, mehr zu sich als zum Schmied. »{L2} {L3}«
 
     Im nächsten Sommer blühte Arnika auf der Wiese. Die Bäuerin, die ihre Ochsen längst zurückhatte, kam vorbei und staunte. Drüben im Nachbartal hatte ein Bauer im selben Jahr Feuer gelegt und dabei seine eigene Scheune verloren. »{S1}«, sagte die Hexe.
 57:
   text: |
-    Die Hexe brauchte reines Silber für einen Spiegel, in dem man mehr sehen sollte als das eigene Gesicht. Sie verlangte vom Zwerg, dass er es ihr läutere. Der Zwerg verlangte das Erz vom Ritter, der noch einen Sack davon aus dem Berg besaß. Der Ritter gab es nur gegen das Versprechen, dabei sein zu dürfen.
+    Die Hexe brauchte reines Silber für einen Spiegel, in dem man mehr sehen sollte als das eigene Gesicht. Sie verlangte vom Schmied, dass er es ihr läutere. Der Schmied verlangte das Erz vom Ritter, der noch einen Sack davon aus dem Berg besaß. Der Ritter gab es nur gegen das Versprechen, dabei sein zu dürfen.
 
-    Der Zwerg schmolz das Erz mit Blei in einer flachen Schale aus Asche und blies Luft darüber, Stunde um Stunde. Eine trübe, graue Haut lag auf der Schmelze und wollte nicht weichen. Der Ritter schlief ein, wachte auf und schlief wieder ein. Die Hexe saß die ganze Zeit dabei und rührte sich nicht.
+    Der Schmied schmolz das Erz mit Blei in einer flachen Schale aus Asche und blies Luft darüber, Stunde um Stunde. Eine trübe, graue Haut lag auf der Schmelze und wollte nicht weichen. Der Ritter schlief ein, wachte auf und schlief wieder ein. Die Hexe saß die ganze Zeit dabei und rührte sich nicht.
 
-    Gegen Morgen riss die Haut auf, und für einen Augenblick lag das Silber blank darunter, hell wie ein Blitz. Die Hexe sprang auf. »{L4} {L5}«, rief sie, und der Zwerg zog die Schale aus dem Feuer.
+    Gegen Morgen riss die Haut auf, und für einen Augenblick lag das Silber blank darunter, hell wie ein Blitz. Die Hexe sprang auf. »{L4} {L5}«, rief sie, und der Schmied zog die Schale aus dem Feuer.
 
-    Später, als das Silber kühl in ihrer Hand lag, sagte sie leise: »{L1} {L2} {L3}« Der Ritter, der den Augenblick verschlafen hatte, rieb sich die Augen. Der Zwerg lachte: »{S2}«
+    Später, als das Silber kühl in ihrer Hand lag, sagte sie leise: »{L1} {L2} {L3}« Der Ritter, der den Augenblick verschlafen hatte, rieb sich die Augen. Der Schmied lachte: »{S2}«
 58:
   text: |
     Nach dem Hochwasser war die Quelle der Hexe verschlammt. Wochenlang grub sie allein im zähen Morast, Eimer um Eimer, und das Wasser blieb braun. Der Mönch kam und bot ihr an, die Quelle zuzuschütten; sie könne ihr Wasser künftig vom Klosterbrunnen holen. Die Hexe jagte ihn davon.
@@ -533,11 +533,11 @@
   text: |
     Der Bach nagte am Hang unter dem Kloster, Jahr um Jahr. Der Mönch verlangte von der Hexe, dass sie ihn in ein anderes Bett lenke. Die Hexe weigerte sich. Der Bach tue, was er tun müsse, sagte sie, und ließ ihn weiter nagen.
 
-    Im dritten Frühjahr lag am Ufer eine Schicht frei, grau und fein wie Butter: Lehm, besser als jeder, den man im Tal kannte. Der Mönch grub ihn aus, knetete ihn und drehte Krüge daraus, Schüsseln und Becher. Brennen ließ er sie im Ofen des Zwerges, den er sich dafür lieh, mitsamt dem Zwerg und seinem Blasebalg.
+    Im dritten Frühjahr lag am Ufer eine Schicht frei, grau und fein wie Butter: Lehm, besser als jeder, den man im Tal kannte. Der Mönch grub ihn aus, knetete ihn und drehte Krüge daraus, Schüsseln und Becher. Brennen ließ er sie im Ofen des Schmieds, den er sich dafür lieh, mitsamt dem Schmied und seinem Blasebalg.
 
     Die Hexe stand am Ufer und sah zu, wie der Bach weiter am Hang wusch. »{L1}«, sagte sie, zum Bach oder vielleicht zu sich. »{L2} {L3}«
 
-    Im Herbst stand in jedem Haus im Dorf ein Krug aus dem Lehm vom Bach. Der Zwerg hatte die schönsten für sich behalten wollen, doch die Hexe sah ihn an und sagte: »{S2}«
+    Im Herbst stand in jedem Haus im Dorf ein Krug aus dem Lehm vom Bach. Der Schmied hatte die schönsten für sich behalten wollen, doch die Hexe sah ihn an und sagte: »{S2}«
 60:
   text: |
     Jedes Frühjahr trat der Fluss über die Ufer, und jedes Frühjahr wollte der Mönch einen Damm bauen, der die Wiesen des Klosters schützte. Diesmal stellte sich die Hexe dagegen. Sie riss nachts heraus, was er tagsüber aufschichtete, bis er es aufgab.

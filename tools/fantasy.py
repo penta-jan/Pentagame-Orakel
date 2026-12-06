@@ -45,7 +45,7 @@ def ding_mit_possessiv(figur, ding):
 
 
 def ding_von(figur, ding):
-    """Ding eines anderen, eindeutig: 'das Schwert des Ritters' bzw. 'einen Rat von der Hexe'."""
+    """Ding eines anderen, eindeutig: 'das Schwert des Ritters' bzw. 'einen Rat von der Zauberin'."""
     if ding.get('abstrakt'):
         return '%s %s %s' % (UNBEST_AKK[ding['g']], ding['wort'], von(figur))
     return '%s %s %s' % (BEST_AKK[ding['g']], ding['wort'], figur['gen'])

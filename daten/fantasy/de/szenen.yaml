@@ -5,10 +5,10 @@
 # den Schatten sagt meist der andere als Warnung. Ding: geben und sich auflehnen eigenes, nehmen und verlangen fremdes.
 Holz-Feuer:
   ding: Modell
-  text: 'Die Bäuerin schnitzte den ganzen Winter an einer Glocke aus Lindenholz und gab sie dem Schmied, damit er sie in Bronze gieße. Als er das Holz in die Form aus Lehm drückte, zögerte sie, denn beim Guss würde es verbrennen. »{L1}«, brummte der Schmied. »{L3} {L4}« Da ließ sie los. Als die neue Glocke zum ersten Mal läutete, sagte sie lachend: »{S}«'
+  text: 'Die Bäuerin schnitzte den ganzen Winter an einer Glocke aus Lindenholz und gab sie dem Schmied, damit er sie in Bronze gieße. Als er das Holz in die Form aus Lehm drückte, zögerte sie, denn beim Guss würde es verbrennen. »{L1}«, brummte der Schmied. »{L3} {L4}« Da ließ sie los. Als die neue Glocke zum ersten Mal läutete, sagte sie lachend zum Schmied: »{S}«'
 Holz-Wasser:
   ding: Kelch
-  text: 'Die Bäuerin bat die Hexe um einen Schluck aus ihrem Kelch. Die Hexe reichte ihn ihr, ohne ihn loszulassen. »{L1}«, sagte sie. »{L2}« Die Bäuerin trank, und als sie den Kelch zurückgab, sagte sie: »{S}«'
+  text: 'Die Bäuerin bat die Zauberin um einen Schluck aus ihrem Kelch. Die Zauberin reichte ihn ihr, ohne ihn loszulassen. »{L1}«, sagte sie. »{L2}« Die Bäuerin trank, und als sie den Kelch zurückgab, sagte sie: »{S}«'
 Holz-Erde:
   ding: Versprechen
   text: 'Die Bäuerin stand vor der Klosterpforte und verlangte vom Mönch ein Versprechen: dass er mit ihr in die Stadt ziehe, nur dieses eine Mal. Er schüttelte den Kopf. »{L1}«, rief sie. »{L3} {L4}« Der Mönch sah lange auf seine Hände. »{S}«'
@@ -20,46 +20,46 @@ Feuer-Erde:
   text: 'Nach einem Sommer voller Aufträge war die Esse des Schmieds kalt, und er war missmutig. Er schüttete dem Mönch drei Säcke Asche vor die Pforte, für den Klostergarten. Der Mönch arbeitete sie unter die Beete. »{L1}«, sagte er. »{L3} {L4}« Der Schmied sah auf die Beete, in denen andere säen würden, und brummte: »{S1}«'
 Feuer-Holz:
   ding: Korb Äpfel
-  text: 'Der Schmied nahm den Korb Äpfel an, den die Bäuerin ihm über den Zaun reichte, und wurde rot bis über beide Ohren. »{L1}«, sagte sie lachend. »{L4}« Er aß alle auf einmal. Die Bäuerin sah in den leeren Korb und sagte: »{S1}«'
+  text: 'Der Schmied nahm den Korb Äpfel an, den die Bäuerin ihm über den Zaun reichte, und wurde rot bis über beide Ohren. »{L1}«, sagte sie lachend. »{L4}« Er aß alle auf einmal. Die Bäuerin sah in den leeren Korb und dachte: »{S1}«'
 Feuer-Metall:
   ding: Rüstung
-  text: 'Der Schmied verlangte die verbeulte Rüstung des Ritters. Der Ritter zögerte, dann legte er sie ab. »{L1}«, polterte der Schmied, legte das Eisen in die Esse und trat den Blasebalg, bis es rot glühte. »{L4}« Der Ritter sah, wie sich die Beulen unter dem Hammer glätteten, und sagte: »{S}«'
+  text: 'Der Schmied verlangte die verbeulte Rüstung des Ritters. Der Ritter zögerte, dann legte er sie ab. »{L1}«, polterte der Schmied, legte das Eisen in die Esse und trat den Blasebalg, bis es rot glühte. »{L4}« Der Ritter sah, wie sich die Beulen unter dem Hammer glätteten, und sagte zum Schmied: »{S}«'
 Feuer-Wasser:
   ding: Esse
-  text: 'Die Hexe verlangte vom Schmied, seine Esse zu löschen, weil der Rauch ihre Kräuter verdarb, doch er verweigerte es ihr. Da sprach sie ein kaltes Wort, und es regnete Tag um Tag. »{L1}«, sagte sich der Schmied. »{L4}« Er spannte Häute über die Esse und schmiedete weiter. Die Hexe sah es und nickte. »{S2}«'
+  text: 'Die Zauberin verlangte vom Schmied, seine Esse zu löschen, weil der Rauch ihre Kräuter verdarb, doch er verweigerte es ihr. Da sprach sie ein kaltes Wort, und es regnete Tag um Tag. »{L1}«, sagte sich der Schmied. »{L4}« Er spannte Häute über die Esse und schmiedete weiter. Die Zauberin sah es und nickte. »{S2}«'
 Erde-Metall:
   ding: Schwert
   text: 'Der Mönch holte aus der Truhe der Sakristei ein Schwert, das er gehütet hatte, seit der Ritter als Kind ins Kloster gekommen war. Es war das Schwert seines Vaters. Er gab es ihm. »{L2}«, sagte der Ritter. »{L3} {L4}« Der Mönch schloss die leere Truhe. »{S1}«'
 Erde-Feuer:
   ding: Feuer
-  text: 'Der Mönch bat den Schmied um sein Feuer, um die Krüge des Klosters zu brennen. Der Schmied kam mit seinem Blasebalg und heizte den Ofen an, bis er glühte. Der Mönch zögerte, die weichen Krüge hineinzustellen. »{L1}«, brummte der Schmied. »{L3}« Als die Krüge fertig waren, klangen sie hell. Der Mönch sagte: »{S}«'
+  text: 'Der Mönch bat den Schmied um sein Feuer, um die Krüge des Klosters zu brennen. Der Schmied kam mit seinem Blasebalg und heizte den Ofen an, bis er glühte. Der Mönch zögerte, die weichen Krüge hineinzustellen. »{L1}«, brummte der Schmied. »{L3}« Als die Krüge fertig waren, klangen sie hell. Der Mönch sagte zum Schmied: »{S}«'
 Erde-Wasser:
   ding: Zauberspruch
-  text: 'Der Mönch verlangte von der Hexe einen Zauberspruch gegen das Hochwasser, das die Mauern des Klosters bedrohte. Sie lachte. »{L1}«, sagte sie. »Das kannst du selbst. {L4} {L5}« Der Mönch griff zur Schaufel. »{S2}«'
+  text: 'Der Mönch verlangte von der Zauberin einen Zauberspruch gegen das Hochwasser, das die Mauern des Klosters bedrohte. Sie lachte. »{L1}«, sagte sie. »Das kannst du selbst. {L4} {L5}« Der Mönch griff zur Schaufel. »{S2}«'
 Erde-Holz:
   ding: Nachtlager
   text: 'Die Bäuerin klopfte am Abend an die Klosterpforte und bat um ein Nachtlager. Der Mönch reichte ihr Brot durch das Gitter, aber die Pforte blieb zu. »{L1}«, sagte er sich. »{L4}« Die Bäuerin zog weiter und rief zurück: »{S1}«'
 Metall-Wasser:
   ding: Krug Wein
-  text: 'Nach der Lese, bei der er geholfen hatte, brachte der Ritter der Hexe einen Krug Wein von seinem Lohn. »{L1}«, hatte sie ihm einst geraten. »{L2}« Nun brachte er ihr den Teil, der nicht ihm gehörte. Die Hexe schenkte sich ein und sagte: »{S1}«'
+  text: 'Nach der Lese, bei der er geholfen hatte, brachte der Ritter der Zauberin einen Krug Wein von seinem Lohn. »{L1}«, hatte sie ihm einst geraten. »{L2}« Nun brachte er ihr den Teil, der nicht ihm gehörte. Die Zauberin schenkte sich ein und sagte: »{S1}«'
 Metall-Erde:
   ding: Laib Brot
   text: 'Der Ritter kehrte in das Kloster zurück, in dem er aufgewachsen war, und nahm das Brot an, das der Mönch ihm brach. »{L1}«, sagte der Mönch. »{L4}« Der Ritter aß schweigend. Beim Abschied sagte er: »{S1}«'
 Metall-Holz:
   ding: Hecke
-  text: 'Die Hecke im Garten der Bäuerin war über den Weg gewuchert. Der Ritter verlangte, dass sie geschnitten werde, und als die Bäuerin zögerte, nahm er selbst die Schere und half ihr. »{L1}«, sagte er bei jedem Ast. »{L5}« Die Bäuerin sammelte die Zweige auf und sagte: »{S2}«'
+  text: 'Die Hecke im Garten der Bäuerin war über den Weg gewuchert. Der Ritter verlangte, dass sie geschnitten werde, und als die Bäuerin zögerte, nahm er selbst die Schere und half ihr. »{L1}«, sagte er bei jedem Ast. »{L5}« Die Bäuerin sammelte die Zweige auf und sagte zum Ritter: »{S2}«'
 Metall-Feuer:
   ding: Eid
-  text: 'Der Schmied lag im Streit mit der Hexe und verlangte vom Ritter einen Eid, ihm beizustehen, doch der Ritter verweigerte ihn. Der Schmied tobte, und die Hitze stieg dem Ritter ins Gesicht. »{L1}«, sagte er sich. »{L4}« Der Schmied stampfte davon und polterte: »{S1}«'
+  text: 'Der Schmied lag im Streit mit der Zauberin und verlangte vom Ritter einen Eid, ihm beizustehen, doch der Ritter verweigerte ihn. Der Schmied tobte, und die Hitze stieg dem Ritter ins Gesicht. »{L1}«, sagte er sich. »{L4}« Der Schmied stampfte davon und polterte: »{S1}«'
 Wasser-Holz:
   ding: Weisheit
-  text: 'Die Hexe flüsterte der Bäuerin eine Weisheit ins Ohr, die sie in vielen Wintern gewonnen hatte. »{L1}«, sagte sie sich. »{L2}« Die Bäuerin nickte so eifrig, dass die Hexe lachen musste. »{S1}«, dachte sie.'
+  text: 'Die Zauberin flüsterte der Bäuerin eine Weisheit ins Ohr, die sie in vielen Wintern gewonnen hatte. »{L1}«, sagte sie sich. »{L2}« Die Bäuerin nickte so eifrig, dass die Zauberin lachen musste. »{S1}«, dachte sie.'
 Wasser-Metall:
   ding: Ring
-  text: 'Die Hexe stahl dem Ritter im Schlaf den Ring und steckte ihn an; er war schwer und kalt. Am Morgen nahm der Ritter ihn ihr wieder ab. »{L1}«, warnte er. »{L3}« Die Hexe rieb sich den Finger. »{S}«'
+  text: 'Die Zauberin stahl dem Ritter im Schlaf den Ring und steckte ihn an; er war schwer und kalt. Am Morgen nahm der Ritter ihn ihr wieder ab. »{L1}«, warnte er. »{L3}« Die Zauberin rieb sich den Finger. »{S}«'
 Wasser-Feuer:
   ding: Streit
-  text: 'Beim Erntefest geriet der Schmied mit den Burschen aus dem Dorf in Streit, und bald flogen die Krüge. »{L1}«, sagte sich die Hexe und verlangte vom Schmied, dass er sich setze. »{L4}« Der Schmied setzte sich, und nach und nach wurde es still. Später knurrte er: »{S1}«'
+  text: 'Beim Erntefest geriet der Schmied mit den Burschen aus dem Dorf in Streit, und bald flogen die Krüge. »{L1}«, sagte sich die Zauberin und verlangte vom Schmied, dass er sich setze. »{L4}« Der Schmied setzte sich, und nach und nach wurde es still. Später knurrte er: »{S1}«'
 Wasser-Erde:
   ding: Glas
-  text: 'Der Mönch bat die Hexe, in ihr Glas schauen zu dürfen, um zu sehen, wohin der Bach im Frühjahr laufen würde. Sie verbarg es unter ihrem Tuch. »{L1}«, raunte sie. »{L3} {L4}« Der Mönch ging zurück an seinen Damm. »{S2}«'
+  text: 'Der Mönch bat die Zauberin, in ihr Glas schauen zu dürfen, um zu sehen, wohin der Bach im Frühjahr laufen würde. Sie verbarg es unter ihrem Tuch. »{L1}«, raunte sie. »{L3} {L4}« Der Mönch ging zurück an seinen Damm. »{S2}«'

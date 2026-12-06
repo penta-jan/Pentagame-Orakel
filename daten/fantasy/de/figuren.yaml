@@ -42,12 +42,12 @@ Metall:
   poss: sein
   wesen: fahrender Ritter ohne Land, Burg und Gefolge; klar, streng, gerecht, hält sein Wort
 Wasser:
-  name: Hexe
+  name: Zauberin
   geschlecht: f
-  nom: die Hexe
-  gen: der Hexe
-  dat: der Hexe
-  akk: die Hexe
+  nom: die Zauberin
+  gen: der Zauberin
+  dat: der Zauberin
+  akk: die Zauberin
   pron: {nom: sie, dat: ihr, akk: sie}
   poss: ihr
   wesen: tief, verschwiegen, weise

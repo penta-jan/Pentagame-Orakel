@@ -51,7 +51,7 @@ Der Ritter verneigte sich steif und ging. Im Frühjahr kam er wieder, und sie ga
 
 Nach einem Sommer voller Aufträge war die Esse des Schmieds kalt geworden. Er hatte Pflugscharen, Hufeisen und Nägel für das halbe Tal gemacht; jetzt saß er missmutig vor dem Aschenhaufen und wusste nichts mit sich anzufangen.
 
-Schließlich füllte er drei Säcke mit Asche und schüttete sie dem Abt vor die Pforte, für den Klostergarten. Der Abt arbeitete sie im Herbst unter die Beete, Spaten um Spaten. Im Frühjahr säten die Brüder darauf Kohl und Bohnen, und alles wuchs dichter als sonst.
+Schließlich füllte er drei Säcke mit Asche und schüttete sie dem Abt vor die Pforte, für den Klostergarten. Der Abt ließ sie im Herbst unter die Beete arbeiten, Spaten um Spaten. Im Frühjahr säten die Brüder darauf Kohl und Bohnen, und alles wuchs dichter als sonst.
 
 Der Schmied kam vorbei und sah es. »Lass die Begeisterung zur Ruhe kommen«, sagte der Abt zu ihm. »Was du mit Leidenschaft begonnen hast, wird jetzt fruchtbar. Auf diesem Boden können andere säen.« Der Schmied sah auf die Beete, in denen andere säten, und brummte: »Wer nur noch von vergangener Begeisterung lebt, sät nichts Neues.«
 
@@ -101,7 +101,7 @@ Am nächsten Morgen ritt er davon, das Kästchen in der Satteltasche. Der Abt st
 ### K · Das Gefäß
 *Abt → Schmied · nehmen · „Im Feuer wird weicher Ton fest.“*
 
-Das Kloster brauchte neue Krüge für Wein und Öl, und der Abt hatte sie den ganzen Sommer über aus Lehm gedreht. Nun standen sie in Reihen im Schuppen, grau und weich. Brennen konnte er sie nicht; also bat er den Schmied um sein Feuer.
+Das Kloster brauchte neue Krüge für Wein und Öl, und ein Bruder hatte sie den ganzen Sommer über aus Ton gedreht. Nun standen sie in Reihen im Schuppen, grau und weich. Brennen konnte im Kloster niemand; also bat der Abt den Schmied um sein Feuer.
 
 Der Schmied kam mit seinem Blasebalg und heizte den Ofen an, bis er hell glühte. Der Abt stand davor, einen Krug in den Händen, und zögerte, ihn hineinzustellen. »Lass dich von der Glut verwandeln«, brummte der Schmied. »Jetzt darfst du dich erwärmen lassen: von Freude, von Nähe, von einer Begeisterung, die nicht deine eigene sein muss.«
 
@@ -209,6 +209,6 @@ Jedes Frühjahr suchte sich der Bach ein neues Bett und riss ein Stück vom Damm
 
 »Stell dich deinen Grenzen«, raunte sie. »Arbeite dich an ihnen ab, geduldig und beharrlich, Jahr um Jahr. Mit der Zeit formst du selbst das Ufer, das dich führt.« Der Abt wusste nicht recht, ob sie ihn meinte oder den Bach.
 
-Er ging zurück an seinen Damm und baute weiter, Stein um Stein, Jahr um Jahr. Allmählich grub sich der Bach an der Mauer entlang eine Rinne und lief schließlich dort, wo der Abt ihn haben wollte. Der Abt sah lange auf das Wasser und dachte: »Wer jedem Widerstand ausweicht, verliert jede Richtung.«
+Er ging zurück an seinen Damm und ließ weiterbauen, Stein um Stein, Jahr um Jahr. Allmählich grub sich der Bach an der Mauer entlang eine Rinne und lief schließlich dort, wo der Abt ihn haben wollte. Der Abt sah lange auf das Wasser und dachte: »Wer jedem Widerstand ausweicht, verliert jede Richtung.«
 
 

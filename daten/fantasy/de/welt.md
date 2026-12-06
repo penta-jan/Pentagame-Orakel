@@ -35,6 +35,13 @@ spätere Karte und Illustrationen. Wenn eine Geschichte einen neuen Ort braucht,
 - **Der Ritter** hat keinen festen Ort. Im Dorf wohnt er in einer Kammer beim Wirt; sein Besitz sind Pferd,
   Karren, Rüstung, Schwert, Zelt.
 
+## Wer für wen arbeitet
+
+Schwere Arbeit tun die fünf nicht allein, sondern lassen sie tun: die Bäuerin durch ihre Knechte und Mägde,
+der Abt durch seine Mönche, der Schmied mit Gesellen und einem Lehrling. Der Ritter hat kein Gefolge und
+packt selbst an; die Heilerin arbeitet meist allein. Handwerke wie Radmachen oder Töpfern übt keiner der
+fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
+
 ## Wem was gehört
 
 - **Der Graf** ist Herr des Landes; er erscheint nie selbst. Ihm gehören Bach, See und Fluss (Wasserrecht, 6),

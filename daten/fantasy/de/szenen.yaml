@@ -86,11 +86,11 @@ Erde-Feuer:
 Erde-Wasser:
   ding: Rat
   text: |
-    Im Frühjahr stieg der Fluss höher als je zuvor, und das Wasser leckte schon an der Mauer des Klostergartens. Der Abt lief zur Heilerin und verlangte, dass sie etwas dagegen tue; man erzähle doch, sie könne zaubern.
+    Im Frühjahr stieg der Fluss höher als je zuvor, und das Wasser leckte schon an den Wiesen des Klosters unten in der Aue. Der Abt lief zur Heilerin und verlangte, dass sie etwas dagegen tue; man erzähle doch, sie könne zaubern.
 
     Sie schüttelte lächelnd den Kopf. »{L1}«, sagte sie. »Das kannst du selbst. {L2} {L3} {L4} {L5}«
 
-    Der Abt ging zurück und griff zur Schaufel. Mit den Brüdern schichtete er Erde und Rasensoden, die ganze Nacht, bis ein Wall um den Garten lag. Am Morgen stand das Wasser davor, still und braun, und kam nicht weiter. Der Abt stützte sich auf die Schaufel und dachte: »{S2}«
+    Der Abt ging zurück und griff zur Schaufel. Mit den Brüdern schichtete er Erde und Rasensoden, die ganze Nacht, bis ein Wall um die Wiesen lag. Am Morgen stand das Wasser davor, still und braun, und kam nicht weiter. Der Abt stützte sich auf die Schaufel und dachte: »{S2}«
 Erde-Holz:
   ding: Nachtlager
   text: |

@@ -16,35 +16,35 @@ Die Bäuerin nickte langsam. Am Abend des Richtfests saß der Schmied mit einem 
 ## 2 · Die Auslese
 *Bäuerin → Schmied → Ritter · II Prüfen · „Am Ertrag zeigt sich das Jahr.“*
 
-Im Frühjahr schenkte die Bäuerin dem Schmied die Rebstöcke am Südhang hinter seiner Schmiede, denn er wünschte sich nichts so sehr wie einen eigenen Wein. Den Sommer über war er jeden Tag bei ihnen, band sie hoch und redete mit ihnen. Doch dann kam eine Hitze, wie sie keiner erlebt hatte, und dagegen half kein Eifer.
+Im Frühjahr schenkte die Bäuerin dem Schmied die Rebstöcke am Südhang hinter seiner Schmiede, denn er wünschte sich nichts so sehr wie einen eigenen Wein. Den Sommer über war er jeden Tag bei ihnen, schnitt und erzog sie, wie die Bäuerin es ihm gezeigt hatte. Doch dann kam eine Dürre, wie sie keiner erlebt hatte, und dagegen half kein Gießen.
 
-Als die Zeit der Lese gekommen war, hingen die Trauben schwer, viele süß, manche verbrannt. Der Schmied verlangte das Pferd des Ritters, um die Körbe zur Kelter zu bringen. Der Ritter zögerte lange, denn das Pferd war fast alles, was er besaß, dann gab er ihm die Zügel.
+Als die Zeit der Lese gekommen war, hingen an den Stöcken kleine Trauben. Manche Beeren waren eingeschrumpft, manche verdorrt, aber die übrigen waren süß wie Honig. Der Schmied verlangte das Pferd des Ritters, um die Körbe zur Kelter zu bringen. Der Ritter zögerte lange, denn das Pferd war fast alles, was er besaß, dann gab er ihm die Zügel.
 
-Die Bäuerin ging die Reihen ab und sah die verbrannten Beeren an den Stöcken, die einmal ihre gewesen waren. Sie weinte. Der Ritter blieb eine Weile neben ihr stehen, bevor er sprach. »Steh zu dem, was das Jahr dir bringt«, sagte er leise. »Was jetzt in der Kelter liegt, ist dein Jahrgang, mit seinen Stärken und Schwächen. Lies aus, was taugt.«
+Die Bäuerin ging mit dem Schmied die Reihen ab, und beide sahen, wie wenig es war. Der Schmied ließ die Schultern hängen. Der Ritter blieb eine Weile bei ihnen stehen, bevor er sprach. »Steh zu dem, was das Jahr dir bringt«, sagte er. »Du hast vorbereitet und gepflegt; dann kam die Hitze, die du nicht in der Hand hattest. Was jetzt in der Kelter liegt, ist dein Jahrgang, mit seinen Stärken und Schwächen. Lies aus, was taugt.«
 
-An der Kelter las der Schmied Traube um Traube aus, sorgfältiger, als man es ihm zugetraut hätte, und brummte dazu: »Wer nur gute Jahre gelten lässt, verachtet die Hälfte seiner Arbeit.«
+An der Kelter las der Schmied Beere um Beere aus, nur die besten, sorgfältiger, als man es ihm zugetraut hätte. Es wurde nur ein kleines Fass, aber ein Wein, von dem man im Dorf noch Jahre später sprach. Als die Bäuerin ihn zum ersten Mal kostete, dachte sie: »Wer nur gute Jahre gelten lässt, verachtet die Hälfte seiner Arbeit.«
 
 ## 3 · Das Nest
 *Bäuerin → Schmied → Heilerin · III Begleiten · „Wer behütet, lehrt auch fliegen.“*
 
-An einem Morgen im Frühjahr fand die Bäuerin am Waldrand einen Jungen, der niemandem gehörte. Sie gab ihm zu essen und brachte ihn am Abend zum Schmied, der seit Langem einen Lehrling suchte. Der Schmied polterte, er brauche niemanden; dann zeigte er dem Jungen, wie man den Blasebalg tritt.
+An einem Morgen im Frühsommer fand die Bäuerin unter der alten Eiche einen jungen Falken, der aus dem Nest gefallen war, noch flaumig und zu schwach zum Fliegen. Sie wickelte ihn in ihr Tuch und brachte ihn zum Schmied, denn in seiner Schmiede war es Tag und Nacht warm. Der Schmied polterte, er habe für so etwas keine Zeit; dann fütterte er den Vogel mit Fleischstückchen von der Spitze seiner Zange.
 
-Bald darauf kam die Heilerin. Der Junge habe eine Hand für Kräuter und Wasser, raunte sie, sie wolle ihn lehren. Der Schmied verweigerte ihn ihr und warf sie aus der Schmiede. Am selben Abend ging ein Gewitter nieder, wie man es lange nicht gesehen hatte, und im Dorf hieß es, die Heilerin habe es geschickt. Der Schmied hielt den Jungen die ganze Nacht unter dem Dach der Schmiede, bis der Regen vorüber war.
+Bald darauf kam die Heilerin. Ein Falke gehöre nicht in eine Schmiede, sagte sie; sie wolle ihn zu sich nehmen und ihn lehren, was ein Falke wissen muss. Der Schmied verweigerte ihn ihr und schob sie zur Tür hinaus. Am selben Abend ging ein Gewitter nieder, wie man es lange nicht gesehen hatte, und im Dorf hieß es, die Heilerin habe es geschickt. Der Schmied hielt den Falken die ganze Nacht unter seinem Kittel, bis der Regen vorüber war.
 
-Jahre gingen hin. Der Junge wurde groß und kräftig, aber er ging nie weiter als bis zum Bach. Eines Tages stand die Heilerin wieder in der Tür. Sie betrachtete die beiden lange, den Schmied und den Jungen, der ihn schon um einen Kopf überragte. »Gib Schutz, solange er gebraucht wird, und nicht länger«, sagte sie zum Schmied. »Was du großziehst, muss bald allein durch das Wetter. Bleib in der Nähe, wenn es stürmt; den Flug selbst kannst du ihm nicht abnehmen.«
+Der Sommer ging hin. Der Falke wurde groß, und sein Gefieder glänzte, aber er flog nie weiter als bis aufs Dach der Schmiede und kam immer gleich zurück auf den Amboss. Eines Tages stand die Heilerin wieder in der Tür. Sie betrachtete die beiden lange. »Gib Schutz, solange er gebraucht wird, und nicht länger«, sagte sie zum Schmied. »Was du großziehst, muss bald allein durch das Wetter. Bleib in der Nähe, wenn es stürmt; den Flug selbst kannst du ihm nicht abnehmen.«
 
-Dann ging sie. Die Bäuerin, die alles gehört hatte, sah den großen Jungen neben dem Schmied am Amboss stehen, den er längst überragte, und dachte lächelnd: »Wer nie loslässt, hält die Jungen im Nest fest.«
+Die Bäuerin, die dabeistand, dachte: »Wer nie loslässt, hält die Jungen im Nest fest.« Am nächsten Morgen trug der Schmied den Falken auf den Hügel und warf ihn in den Wind. Der Vogel zog einen Kreis über ihm, dann noch einen, und flog davon. Im Herbst saß er manchmal eine Weile auf dem Dach der Schmiede.
 
 ## 4 · Der Reif
 *Bäuerin → Heilerin → Ritter · IV Ergründen · „Erst die Grenze macht dicht.“*
 
-Das Fass, in dem die Bäuerin ihren Most aufbewahren wollte, war über den Sommer ausgetrocknet und rann aus allen Fugen. Sie trug es zur Heilerin und bat um Hilfe. Die Heilerin goss Wasser aus ihrem Kelch hinein, doch es lief nur durch. Sie wiegte nachdenklich den Kopf und sagte, sie brauche Eisen.
+Die Bäuerin wollte ihren Most in einem alten Fass aufbewahren, doch es war über den Sommer ausgetrocknet, und als sie es füllte, rann es aus allen Fugen. Sie trug es zur Heilerin und bat um Hilfe. Die Heilerin goss Wasser hinein, doch es lief nur durch. Sie wiegte nachdenklich den Kopf und sagte, das Fass brauche Eisen.
 
-In der Nacht entwendete die Heilerin zwei Reifen vom Karren des Ritters, auf dem er Zelt und Rüstung von Ort zu Ort zog, und zog sie um das Fass. Das Holz quoll langsam gegen das Eisen, und am dritten Morgen war das Fass dicht.
+Sie ging zum Ritter. Er hatte zwei alte Fassreifen im Gepäck, Lohn für einen Winter Wache in einem Weinkeller in der Stadt, und wollte sie dem Schmied verkaufen. Die Heilerin erbat sie sich, und nach langem Hin und Her gab er sie ihr. Sie zog sie um das Fass, und die Bäuerin goss es voll Wasser. Das Holz quoll langsam gegen das Eisen, und am dritten Morgen war das Fass dicht.
 
-Der Ritter suchte seine Reifen und fand sie schließlich, eng um das Fass der Bäuerin gezogen. Er war zornig, doch als er sah, wie fest das Fass hielt, wurde er still. Er klopfte mit dem Knöchel gegen das Holz und dachte eine Weile nach. »Lass dich von deinen Grenzen halten«, sagte er dann zur Bäuerin. »Unter seinem Druck wirst du nicht kleiner, sondern fest.«
+Der Ritter kam, um nach seinen Reifen zu sehen, und fand sie eng um das Fass gezogen. Er klopfte mit dem Knöchel gegen das Holz und dachte eine Weile nach. »Lass dich von deinen Grenzen halten«, sagte er dann zur Bäuerin. »Unter seinem Druck wirst du nicht kleiner, sondern fest.«
 
-Die Heilerin stand im Schatten der Scheune und grinste: »Wer jede Grenze sprengt, verliert, was in ihm ist.«
+Die Heilerin nickte und erklärte der Bäuerin noch, warum man ein Fass nicht zu stramm binden darf: »Wer jede Grenze sprengt, verliert, was in ihm ist. Wer sich zu eng fassen lässt, zerbricht daran.«
 
 ## 5 · Die Geduld
 *Bäuerin → Heilerin → Schmied · V Ausholen · „Gut Brennholz muss lagern.“*
@@ -53,25 +53,25 @@ Die Bäuerin wollte zum Winterfest das ganze Dorf wärmen und schlug im Wald fri
 
 Die Heilerin schüttelte den Kopf, langsam, als habe sie diese Bitte schon oft gehört. »Lass dir Zeit, bevor du dich verschenkst«, sagte sie. »Deine Begeisterung drängt nach außen, aber sie ist noch nicht reif. Was du danach gibst, hält länger vor.«
 
-Der Schmied, der von dem Fest gehört hatte, war schon mit seinem Blasebalg gekommen, um das Holz an seiner Esse zu dörren. Die Heilerin hob die Hand und verlangte, dass er sein Feuer bei sich behalte. Er brummte verächtlich, doch er gehorchte. »Wer sich zu früh verschenkt, gibt Rauch statt Wärme«, knurrte er.
+Der Schmied, der von dem Fest gehört hatte, war schon mit seinem Blasebalg gekommen, um das Holz an seiner Esse zu dörren. Die Heilerin hob die Hand und verlangte, dass er sein Feuer bei sich behalte. Er brummte verächtlich, doch er gehorchte. »Wer sich zu früh verschenkt, gibt Rauch statt Wärme«, erklärte sie ihm.
 
-Die Bäuerin stapelte das Holz sorgfältig unter das Vordach. Ein Jahr ging hin. Im nächsten Winter brannte es hell, und das Fest wurde das wärmste seit Langem.
+Die Bäuerin stapelte das Holz sorgfältig unter das Vordach. Ein Jahr ging hin. Im nächsten Winter brannte es hell, und das Fest wurde das längste seit Langem.
 
 ## 6 · Das Ufer
 *Bäuerin → Heilerin → Abt · VI Beistehen · „Was Wurzeln hat, hält auch anderes fest.“*
 
-Der Bach fraß jedes Jahr ein Stück mehr von der Wiese, auf der die Bäuerin aufgewachsen war. Im Spätwinter ging sie zur Heilerin und bat um Weidenruten von ihrem Teich. Die Heilerin schnitt ihr ein Bündel und band es mit einem Halm zusammen.
+Der Bach fraß jedes Jahr ein Stück mehr von der Wiese, auf der die Bäuerin aufgewachsen war. Im Spätwinter ging sie zur Heilerin und bat um Weidenruten von ihrem Teich. Die Heilerin schnitt ihr ein Bündel und band es mit einer Schnur zusammen.
 
-Am selben Tag kam der Abt. Er wollte den Bach in ein gerades Bett aus Steinen zwingen, damit er niemandem mehr schade. Die Heilerin hörte ihn an, ohne eine Miene zu verziehen, und log ihm dann vor, der Bach gehöre dem Grafen und dürfe nicht angerührt werden. Er zog murrend ab.
+Am selben Tag kam der Abt. Er wollte den Bach in ein gerades Bett aus Steinen zwingen, damit er niemandem mehr schade. Die Heilerin hörte ihn an, ohne eine Miene zu verziehen, und erklärte ihm dann, der Bach gehöre dem Grafen und dürfe nicht angerührt werden. Er zog murrend ab.
 
 Die Bäuerin steckte die Ruten eine nach der anderen ins Ufer, umsichtig, mit einer Handbreit Abstand. Die Heilerin sah ihr lange zu. »Halte fest, was dich hält«, flüsterte sie ihr zu. »Gewissheiten gehen verloren, alte Bindungen lösen sich.«
 
-Jahre gingen ins Land. Die Weiden wurden hoch, und ihre Wurzeln hielten das Ufer. Der Abt kam einmal vorbei, betrachtete den Bach, der noch immer seine Bögen schlug, und brummte: »Wer jede Veränderung seiner Heimat abwehrt, erstarrt mit ihr.«
+Jahre gingen ins Land. Die Weiden wurden hoch, und ihre Wurzeln hielten das Ufer. Der Abt kam einmal vorbei und betrachtete den Bach, der noch immer seine Bögen schlug, nun aber zwischen festen Ufern. Da sah er ein: Wer jede Veränderung seiner Heimat abwehrt, erstarrt mit ihr.
 
 ## 7 · Der Quader
 *Bäuerin → Abt → Ritter · VII Pflegen · „Feines wird aus Rohem.“*
 
-Die Bäuerin brauchte einen Stein für die neue Brücke und verlangte vom Abt, dass er ihr einen aus dem Steinbruch des Klosters breche. Den Hammer hatte sie schon mitgebracht.
+Die Bäuerin brauchte einen Eckstein für die neue Brücke und verlangte vom Abt, dass er ihr einen aus dem Steinbruch des Klosters breche. Den Hammer hatte sie schon mitgebracht.
 
 Der Abt nahm ihn ihr freundlich ab und legte ihn zur Seite. Er ging lange am Fels entlang, klopfte hier und da, bevor er stehen blieb. »Setz mit Geduld an der richtigen Stelle an«, sagte er. »Wer Ungeformtes ordnen will, braucht keine Gewalt, sondern Umsicht und Zeit.« Dann trieb er Holzkeile in einen Spalt, goss Wasser darüber und wartete.
 
@@ -88,12 +88,12 @@ Doch die Stöcke saßen fest, und der Boden blieb kalt. Da ging der Abt zum Schm
 
 Die Bäuerin kniete sich hin und nahm eine Handvoll Erde auf. Sie war warm. Sie hielt sie eine Weile in der Hand, bevor sie sprach. »Mach urbar, was brachliegt«, sagte sie. »Ein fester Boden trägt viel, doch erst wenn du ihn aufbrichst, kann er aufnehmen, was ihn belebt. Dann arbeitet die Wärme für dich.« Danach streute sie die Saat aus.
 
-Als der Schmied kam, um seinen Topf zu holen, lag in einer der Furchen ein rostiger Helm, den der Pflug aus der Tiefe geholt hatte. Er betrachtete ihn misstrauisch und brummte: »Wer zu tief aufwühlt, holt Totes nach oben.«
+Als der Schmied kam, um seinen Topf zu holen, lag in einer der Furchen eine rostige Spange, die der Pflug aus der Tiefe geholt hatte. Er betrachtete sie misstrauisch und brummte: »Wer zu tief aufwühlt, holt Totes nach oben.«
 
 ## 9 · Der Damm
 *Bäuerin → Abt → Heilerin · IX Festigen · „Wer beharrlich baut, gewinnt ein Zuhause.“*
 
-Die Bäuerin wollte einen Teich, in dem Fische für den Winter schwimmen sollten, und verlangte vom Abt, dass er ihr den Damm baue. Er sagte zu, doch nur, wenn sie jeden Abend mitarbeite.
+Die Bäuerin wollte einen Fischteich und verlangte vom Abt, dass er ihr den Damm baue. Er sagte zu, doch nur, wenn sie jeden Abend mitarbeite.
 
 Den ganzen Sommer über schichteten sie Äste und Lehm, Nacht für Nacht. Die Heilerin, der der Bach gehörte, öffnete zweimal das Wehr an ihrem Teich, und das Wasser riss die halbe Arbeit fort. Beim zweiten Mal trat der Abt vor ihre Tür und verlangte, dass sie den Bach fließen lasse wie immer. Sie sah ihn lange an und gab schließlich nach.
 
@@ -104,24 +104,24 @@ Als der Herbst kam, stand der Teich, und die ersten Fische schwammen darin. Die 
 ## 10 · Der Anker
 *Bäuerin → Ritter → Heilerin · X Umkehren · „Wer fest verankert ist, kann sich drehen.“*
 
-Die Bäuerin wollte mit dem Fischerboot hinaus aufs Meer. Der Ritter riet ihr ab, denn im Herbst drehten die Winde schnell, und als sie nicht hörte, wollte er es ihr verbieten. Sie verweigerte ihm den Gehorsam und band das Boot los.
+Die Bäuerin wollte mit ihrem Boot hinaus auf den See. Der Ritter riet ihr ab, denn im Herbst drehten die Winde schnell. Sie schlug seinen Rat in den Wind und machte das Boot los.
 
-Da ritt er zur Heilerin an die Küste und gab ihr einen alten Anker, den er am Strand gefunden hatte, damit sie ihn für das Boot herrichte. Die Heilerin wog ihn in den Händen, knüpfte eine lange Leine daran, mit einem biegsamen Stück Weidenholz dazwischen, und warf ihn der Bäuerin ins Boot, das gerade ablegte. »Er hält, ohne zu halten«, raunte sie.
+Da ritt er zur Heilerin und gab ihr das lange Seil, das er für sein Packpferd mitführte. Einen Anker hatte niemand im Dorf. Die Heilerin nahm eine alte Reuse, füllte sie mit Steinen und band das Seil daran, mit einem biegsamen Stück Weidenholz dazwischen. Dann lief sie zum Ufer, wo die Bäuerin gerade ablegte, und warf ihr den Korb ins Boot. »Er hält, ohne zu halten«, raunte sie.
 
-In der Nacht drehte der Wind. Das Boot drehte sich mit ihm, die Leine spannte sich und gab nach, und der Anker hielt.
+In der Nacht drehte der Wind. Das Boot drehte sich mit ihm, das Seil spannte sich und gab nach, und der Korb mit den Steinen hielt.
 
 Am Morgen stand der Ritter am Ufer, wo er die ganze Nacht gewartet hatte. Die Bäuerin legte an und stieg aus. Sie sah ihn an, ohne Trotz. »Lass deinem Halt etwas Spiel«, sagte sie. »Wer Spielraum lässt, kann sich der neuen Richtung zuwenden und bleibt doch, wo er hingehört.« Der Ritter schwieg eine Weile, dann sagte er: »Wer nirgends festmacht, treibt mit jeder Strömung davon.«
 
 ## 11 · Die Überwallung
 *Bäuerin → Ritter → Abt · XI Standhalten · „Alle Wunden heilt die Zeit.“*
 
-Der Ritter spannte eine Kette quer über den Weg, auf dem die Bäuerin jeden Morgen in den Wald ging, denn er hielt den Wald für gefährlich. Sie lehnte sich nicht mit Gewalt dagegen auf. Sie ging einfach daneben her, und nach einigen Wochen fand sie dort einen neuen Pfad, den ihre eigenen Füße ausgetreten hatten.
+Der Ritter legte einen Schlagbaum quer über den Weg, auf dem die Bäuerin jeden Morgen in den Wald ging, denn er hielt den Wald für gefährlich. Sie lehnte sich nicht mit Gewalt dagegen auf. Sie ging einfach daneben her, und nach einigen Wochen fand sie dort einen neuen Pfad, den ihre eigenen Füße ausgetreten hatten.
 
-Der Ritter hängte die Kette höher, dann weiter, und jedes Mal fand sich bald ein neuer Pfad. Ein Jahr ging so hin. Schließlich suchte er ratlos den Abt auf und fragte, was er tun solle. Der Abt dachte lange nach und riet ihm, die Kette abzunehmen. Der Ritter nahm den Rat an, wenn auch widerwillig.
+Der Ritter setzte den Schlagbaum weiter hinaus, dann noch weiter, und jedes Mal fand sich bald ein neuer Pfad. Ein Jahr ging so hin. Schließlich suchte er ratlos den Abt auf und fragte, was er tun solle. Der Abt dachte lange nach und riet ihm, den Schlagbaum abzunehmen. Der Ritter nahm den Rat an, wenn auch widerwillig.
 
 Im Winter brachte die Bäuerin dem Abt Holz. Er stapelte es bedächtig neben die Pforte und sah sie an. »Kämpfe nicht, wachse«, sagte er. »Gegen eine harte Vorschrift oder einen starken Gegner richtest du mit Gewalt nichts aus. Nimm ihn in dein Leben auf, ohne dich ihm zu unterwerfen, und wachse weiter. Mit der Zeit verliert er seine Macht, und der Raum, um den gestritten wurde, gehört dir.«
 
-Die Bäuerin lachte. Der Ritter ritt im Frühjahr den Weg entlang und sah die Kette, rostig, halb überwachsen, im Gras liegen. Er hielt an, betrachtete sie lange und brummte: »Wer sich gegen jedes Hindernis sperrt, statt es zu umfassen, schnürt sich selbst die Luft ab.«
+Die Bäuerin lachte. Der Ritter ritt im Frühjahr den Weg entlang und sah den Schlagbaum, morsch und halb überwachsen, im Gras liegen. Er hielt an, betrachtete sie lange und brummte: »Wer sich gegen jedes Hindernis sperrt, statt es zu umfassen, schnürt sich selbst die Luft ab.«
 
 ## 12 · Der Keller
 *Bäuerin → Ritter → Schmied · XII Umwälzen · „Trennung kann bewahren.“*
@@ -148,13 +148,13 @@ Der Ritter lud die letzte Garbe auf und betrachtete das Stoppelfeld. Dann sagte 
 ## 14 · Die Scheune
 *Schmied → Abt → Heilerin · II Prüfen · „Der Winter prüft den Sommer.“*
 
-Den ganzen Sommer feierte der Schmied, als würde es nie Winter. Was er machte, verschenkte er, und dem Abt brachte er Woche um Woche Holzkohle aus seinem Meiler, mehr, als das Kloster brauchte.
+Den ganzen Sommer feierte der Schmied, als würde es nie Winter. Was er verdiente, gab er aus, und was er machte, verschenkte er; dem Kloster brachte er Woche um Woche Nägel, Beschläge und Haken, mehr, als es brauchte.
 
-Der Abt aber dachte an den Winter. Als über den Bergen dunkle Wolken aufzogen, das Heu noch auf den Wiesen lag, ging er zur Heilerin und verlangte zu wissen, wann der Regen komme. Die Heilerin sah lange zum Himmel und auf die Schwalben und sagte: in drei Tagen, nicht früher. Also mähten sie und fuhren ein, Tag und Nacht.
+Der Abt aber dachte an den Winter. Als über den Bergen dunkle Wolken aufzogen und das Heu noch auf den Wiesen lag, ging er zur Heilerin und verlangte zu wissen, wann der Regen komme. Die Heilerin sah lange zum Himmel und auf die Schwalben und sagte: in drei Tagen, nicht früher. Also mähten sie und fuhren ein, Tag und Nacht.
 
-Am dritten Abend war die Scheune voll bis unters Dach, und daneben lag die Kohle des Schmieds, ein ganzer Berg. Der Schmied lachte darüber; er habe ja noch genug. Der Abt setzte sich zu ihm und schwieg eine Weile. »Sorge vor, solange es warm ist«, sagte er dann nachdenklich. »Was du in guten Tagen zusammenträgst, muss dich durch die kargen tragen. Erst der Winter zeigt, ob du genug gesammelt hast.«
+Am dritten Abend war die Scheune voll bis unters Dach. Der Schmied, der den Sommer über nichts beiseitegelegt hatte, lachte: Bis zum Winter sei es noch weit. Der Abt setzte sich zu ihm und schwieg eine Weile. »Sorge vor, solange es warm ist«, sagte er dann nachdenklich. »Was du in guten Tagen zusammenträgst, muss dich durch die kargen tragen. Erst der Winter zeigt, ob du genug gesammelt hast.«
 
-Im Winter kam der Schmied frierend ans Kloster, und der Abt gab ihm von seiner eigenen Kohle zurück. Doch er ging auch jede Woche in die Scheune und zählte die Ballen, als längst klar war, dass sie reichten. Die Heilerin sah es und raunte: »Wer nie genug zu haben glaubt, kommt nie zur Ruhe.«
+Im Winter kam der Schmied frierend ans Kloster, ohne Kohle für seine Esse und ohne Mehl, und der Abt gab ihm aus seinen Vorräten. Er selbst aber ging jede Woche in die Scheune und zählte die Ballen, auch als längst klar war, dass sie reichten. Die Heilerin sah es und raunte: »Wer nie genug zu haben glaubt, kommt nie zur Ruhe.«
 
 ## 15 · Der Meiler
 *Schmied → Abt → Bäuerin · III Begleiten · „Durch Verminderung gewinnen.“*
@@ -170,18 +170,18 @@ Nach zwölf Tagen öffnete er den Meiler. Darin lag die Kohle, dicht und schwarz
 ## 16 · Die Jahresringe
 *Schmied → Bäuerin → Heilerin · IV Ergründen · „Alles hinterlässt Spuren.“*
 
-In einem harten Winter fror selbst der Schmied in seiner Schmiede. Er nahm sich von der Bäuerin ein Scheit nach dem anderen von ihrem Holzstapel, um sein Feuer zu nähren, und sie ließ ihn gewähren.
+In einem harten Winter fror selbst der Schmied in seiner Stube. Er nahm sich von der Bäuerin ein Scheit nach dem anderen von ihrem Holzstapel, um seinen Ofen zu heizen, und sie ließ ihn gewähren.
 
 Eines Abends betrachtete die Bäuerin ein gespaltenes Scheit und sah die Ringe: breite, schmale, wieder breite. Sie trug es zur Heilerin und bat sie, darin zu lesen. Die Heilerin fuhr mit dem Finger die Ringe entlang, langsam, als lese sie eine Schrift. »Ein nasses Jahr«, murmelte sie, »ein trockenes, ein Jahr mit Feuer.«
 
 Als der Schmied das nächste Mal an den Stapel kam, war die Heilerin mit dabei. Er war alt geworden in seiner Schmiede, und an diesem Abend erzählte er von all den Wintern, die er gesehen hatte, und wurde darüber traurig. Die Heilerin hörte lange zu. »Nimm das Auf und Ab deines Lebens an«, sagte sie dann. »Fette und magere Jahre wechseln sich ab, und beide formen dich. Wer zurückblickt, kann daraus lernen, dass auch das Kommende offen ist.«
 
-Der Schmied legte das Scheit vorsichtig in die Esse. Die Bäuerin sah den Ringen nach, die im Feuer verschwanden, und dachte: »Wer seine Geschichte nicht kennt, wiederholt sie.«
+Der Schmied legte das Scheit vorsichtig in den Ofen. Die Bäuerin sah den Ringen nach, die im Feuer verschwanden, und dachte: »Wer seine Geschichte nicht kennt, wiederholt sie.«
 
 ## 17 · Das Beet
 *Schmied → Bäuerin → Abt · V Ausholen · „Loslassen gibt Kraft.“*
 
-Den ganzen Winter nahm der Schmied von der Bäuerin das Holz, das sie ihm brachte, und machte ihr dafür, was auf dem Hof fehlte. Hinter seiner Schmiede wuchs ein Berg aus Asche, grau und fein.
+Den ganzen Winter nahm der Schmied von der Bäuerin das Holz für seinen Ofen, und machte ihr dafür, was auf dem Hof fehlte. Hinter seinem Haus wuchs ein Berg aus Asche, grau und fein.
 
 Im Frühjahr schaufelte die Bäuerin die Asche in Säcke und ging damit zum Abt. Sie verlangte ein Beet im Klostergarten, denn ihr eigener Boden war hart und karg. Der Abt zögerte; er gab den Garten nicht gern her. Dann wies er ihr eine schattige Ecke an der Klostermauer zu.
 
@@ -192,13 +192,13 @@ Bald brachen die ersten Keime durch die Kruste. Der Abt sah es und brummte, mehr
 ## 18 · Der Amboss
 *Schmied → Bäuerin → Ritter · VI Beistehen · „Widerstand ist Stärke.“*
 
-Der Schmied wollte seine Schmiede vom Dorfausgang in die Mitte des Dorfes holen, näher zu den Leuten. Doch der Boden war weich, und jeder Amboss sank unter seinen Schlägen ein. Da nahm er sich den alten Eichenstumpf aus dem Garten der Bäuerin, an dem sie seit Jahren ihr Holz hackte. Sie seufzte, aber sie ließ es zu.
+In der Erntezeit gingen jeden Tag Sicheln und Sensen zu Bruch, und der Weg zur Schmiede am Dorfausgang war weit. Also schlug der Schmied seine Esse für ein paar Wochen auf dem Hof der Bäuerin auf, mitten zwischen den Feldern. Als Ambossstock nahm er sich den alten Eichenstumpf, an dem sie seit Jahren ihr Holz hackte. Sie seufzte, aber sie ließ es zu.
 
-Der Stumpf hielt. Funken fielen darauf und versengten ihn, doch er trug den Amboss und fing jeden Schlag ab. Bald kam der Ritter: Die Funken würden die Strohdächer anzünden, und die Schmiede müsse fort. Die Bäuerin stellte sich vor den Stumpf und lehnte sich gegen ihn auf. Sie wich nicht, so lange er auch redete.
+Der Stumpf hielt. Funken fielen darauf und versengten ihn, doch er trug den Amboss und fing jeden Schlag ab. Bald kam der Ritter: Die Funken flögen bis zu den Scheunen, in denen schon das Korn lag, und die Esse müsse fort. Die Bäuerin stellte sich vor den Stumpf und lehnte sich gegen ihn auf. Solange die Ernte draußen sei, brauche sie den Schmied hier. Sie wich nicht, so lange der Ritter auch redete.
 
 Am Abend, als der Ritter fort war, setzte sie sich zum Schmied. Er war zum ersten Mal verzagt. Sie legte die Hand auf das versengte Holz und sah ihn lange an. »Verlass dich auf die, die hinter dir stehen«, sagte sie. »Wenn du strauchelst, fangen sie dich auf. So hältst du stand, auch wenn die Schläge hart werden, und an deiner Festigkeit kann vieles Gestalt annehmen.«
 
-Ein paar Wochen später kam der Ritter zurück, diesmal mit einer schartigen Klinge, die er ausgebessert haben wollte. Er sah zu, wie der Schmied sie sorgfältig schliff, und dachte nach einer Weile: »Wer bei jedem Schlag nachgibt, an dem kann nichts Gestalt annehmen.«
+Bis zum Ende der Ernte stellte sie jeden Abend einen Eimer Wasser neben die Esse, und keine Scheune fing Feuer. Dann kam der Ritter noch einmal, diesmal mit einer schartigen Klinge, die er ausgebessert haben wollte. Er sah zu, wie der Schmied sie sorgfältig schliff, und dachte nach einer Weile: »Wer bei jedem Schlag nachgibt, an dem kann nichts Gestalt annehmen.«
 
 ## 19 · Der Kessel
 *Schmied → Ritter → Heilerin · VII Pflegen · „Das rechte Maß findet sich im Tun.“*
@@ -284,20 +284,20 @@ Bevor der Ritter wieder auf Fahrt ging, gab ihm der Abt das alte Kräuterbuch de
 
 Im Herbst kam der Ritter zurück, mit einer Wunde am Arm, die nicht heilen wollte. Er blätterte lange im Buch und fand das Kraut, das er suchte: Beinwell. Es wuchs am Zaun der Bäuerin, die es gerade ausreißen wollte. Er verlangte es von ihr. Sie lachte, das sei Unkraut, und gab es ihm.
 
-Die Bäuerin legte ihm die Blätter auf, und nach zwei Wochen schloss sich die Wunde. Der Abt sah es und blätterte schweigend in dem Buch, das er nie gelesen hatte. Der Ritter legte ihm die Hand auf die Schulter. »Prüfe, bevor du urteilst«, sagte er. »Was dir lästig erscheint, kann heilsam sein; was du ausreißen willst, hat vielleicht seinen Platz. Nur wer genau hinsieht, kann entscheiden, was bleibt und was geht.«
+Die Bäuerin legte ihm die Blätter auf, und nach zwei Wochen schloss sich die Wunde. Der Abt sah es und blätterte schweigend in dem Buch, das er lange nicht mehr aufgeschlagen hatte. Der Ritter legte ihm die Hand auf die Schulter. »Prüfe, bevor du urteilst«, sagte er. »Was dir lästig erscheint, kann heilsam sein; was du ausreißen willst, hat vielleicht seinen Platz. Nur wer genau hinsieht, kann entscheiden, was bleibt und was geht.«
 
 Im nächsten Frühjahr ließ der Abt eine Ecke des Gartens wachsen, wie sie wollte. Bald stand dort mehr Distel als Heilkraut, und die Bäuerin sagte schmunzelnd zum Abt: »Wer alles stehen lässt, hat bald nur noch Wildwuchs.«
 
 ## 27 · Der Feuerstahl
 *Abt → Ritter → Schmied · III Begleiten · „Ein Funke allein macht noch kein Feuer.“*
 
-Bevor der Ritter mit dem Schmied über den Pass zog, gab ihm der Abt eine Dose mit Zunder, den er den ganzen Sommer aus Baumschwämmen gekocht, geklopft und getrocknet hatte. Der Ritter wog sie in der Hand; sie war leicht. »Bereite vor, was zünden soll«, sagte der Abt. »Ein Funke allein entfacht nichts; er braucht etwas, das ihn aufnimmt, und jemanden, der ihn behutsam anbläst.«
+Bevor der Ritter mit dem Schmied über den Pass zog, gab ihm der Abt einen Lederbeutel mit Zunder, den er den ganzen Sommer aus Baumschwämmen gekocht, geklopft und getrocknet hatte. Der Ritter wog ihn in der Hand; er war leicht. »Bereite vor, was zünden soll«, sagte der Abt. »Ein Funke allein entfacht nichts; er braucht etwas, das ihn aufnimmt, und jemanden, der ihn behutsam anbläst.«
 
-Auf dem Pass fiel Schnee. Am Abend schlug der Schmied mit seinem Feuerstein Funken um Funken ins nasse Reisig, fluchte und schlug weiter. Dann verlangte er den Zunder, alles auf einmal. Der Ritter verweigerte ihn ihm. Er nahm nur eine Prise, fing einen Funken darin und blies hinein, lange und behutsam, bis es glomm.
+Auf dem Pass fiel Schnee. Am Abend schlug der Schmied mit Stahl und Feuerstein Funken um Funken ins nasse Reisig, fluchte und schlug weiter. Dann verlangte er den Zunder, alles auf einmal. Der Ritter verweigerte ihn ihm. Er nahm nur eine Prise, fing einen Funken darin und blies hinein, lange und behutsam, bis es glomm.
 
 Das Feuer brannte die ganze Nacht. Der Schmied saß davor und schwieg ausnahmsweise. Der Ritter dachte an den Abt, der jetzt im Kloster saß und nichts von diesem Feuer wusste, und an das, was er noch gesagt hatte: »Wer einen Anfang begleitet, sorgt für den Zunder und für den langen Atem.«
 
-Im Frühjahr brachte er dem Abt die halb volle Dose zurück. Der Schmied, der dabei war, schlug gleich wieder Funken in die Luft, aus Spaß, und der Ritter sagte trocken: »Wer nur Anstöße gibt, sieht sie verpuffen.«
+Im Frühjahr brachte er dem Abt den halb vollen Beutel zurück. Der Schmied, der dabei war, schlug gleich wieder Funken in die Luft, aus Spaß, und der Ritter sagte trocken: »Wer nur Anstöße gibt, sieht sie verpuffen.«
 
 ## 28 · Das Gestirn
 *Abt → Schmied → Bäuerin · IV Ergründen · „Alles Leben strebt zum Licht.“*
@@ -330,7 +330,7 @@ Am dritten Abend kam der Schmied mit einem eisernen Kessel voller Glut. Der Abt 
 
 Bald kam auch die Heilerin, durchgefroren. Als sie den Schmied sah, mit dem sie seit dem Sommer im Streit lag, verlangte sie, dass er gehe. Der Schmied weigerte sich und blieb bei seinem Kessel. Am Ende schlief sie doch dort, in der Ecke bei den Ziegen. Draußen tobte der Sturm drei Tage lang, und am Morgen sagte der Abt zu allen: »Gemeinsam haltet ihr aus, was draußen tobt.«
 
-Am vierten Tag war es im Stall so warm, dass die Luft stickig wurde, und der Abt wollte auch noch die letzten Ritzen mit Stroh stopfen. Die Heilerin hielt ihn zurück: »Wer jede Ritze verstopft, dem wird die Luft zu eng.«
+Am vierten Tag war es im Stall so warm, dass die Luft stickig wurde, und der Abt wollte auch noch die letzten Ritzen mit Stroh stopfen. Die Heilerin hielt ihn zurück und erklärte ihm: »Wer jede Ritze verstopft, dem wird die Luft zu eng.«
 
 ## 31 · Die Beete
 *Abt → Heilerin → Bäuerin · VII Pflegen · „Wo jedes seinen Platz hat, gedeiht vieles.“*
@@ -348,16 +348,16 @@ Der Abt aber begann, auch die Wege einzufassen und dann die Ränder der Ränder.
 
 Der Ritter hatte gehört, im Fluss liege Gold, und stand jeden Tag bis zu den Knien im Wasser, mit einem Sieb so fein, dass er nur Sand herauszog. Der Abt sah es eine Weile mit an.
 
-Dann ging er zur Heilerin und verlangte zu wissen, wann der Fluss eine Woche lang ruhig fließen werde. Sie wollte wissen, wozu, und er sagte es ihr nicht; sie sagte es ihm trotzdem: nach dem nächsten Vollmond. Der Abt legte eine Reihe Steine quer durch das Wasser, nicht hoch, gerade so, dass die Strömung dahinter langsamer wurde. Dann ging er zurück an seine Arbeit.
+Dann ging er zur Heilerin und verlangte zu wissen, wann der Fluss eine Woche lang ruhig fließen werde. Sie wollte wissen, wozu, und er sagte es ihr nicht; sie sagte es ihm trotzdem: Ende des Sommers, wenn das Wasser am niedrigsten stehe. Der Abt legte eine Reihe Steine quer durch das Wasser, nicht hoch, gerade so, dass die Strömung dahinter langsamer wurde. Dann ging er zurück an seine Arbeit.
 
-Am nächsten Morgen nahm die Heilerin dem Ritter das feine Sieb aus der Hand und warf es ans Ufer. »Wer zu fein siebt, behält auch den Sand«, sagte sie. Eine Woche später gingen sie zusammen zu den Steinen. Der leichte Sand war fortgespült, und zwischen den Kieseln glänzte es.
+Am nächsten Morgen nahm die Heilerin dem Ritter das feine Sieb aus der Hand und warf es ans Ufer. »Wer zu fein siebt, behält auch den Sand«, erklärte sie ihm. Als der Sommer zu Ende ging, gingen sie zusammen zu den Steinen. Der leichte Sand war fortgespült, und zwischen den Kieseln glänzte es.
 
 Der Ritter kniete nieder. Am Abend kam der Abt vorbei, und der Ritter hielt ihm eine Handvoll Körner hin. Der Abt nahm die Steine wieder aus dem Fluss, einen nach dem anderen. »Greif ein und lass dann los«, sagte er. »Du bremst das Fließende und lässt es arbeiten: Es trägt fort, was leicht ist, und lässt liegen, was Gewicht hat. Was übrig bleibt, ist das Wertvolle, das immer schon in dir lag.«
 
 ## 33 · Der Ton
 *Abt → Heilerin → Schmied · IX Festigen · „Was trocknen durfte, besteht das Feuer.“*
 
-Das Dach der Klosterkirche brauchte neue Ziegel, Tausende. Der Abt formte sie den ganzen Frühsommer, einen nach dem anderen, und legte sie in Reihen auf die Wiese. Dann verlangte er von der Heilerin zu wissen, ob drei trockene Wochen kämen. Sie murrte, die Felder bräuchten Regen; doch sie sah lange zum Himmel und sagte: Ja, drei Wochen, nicht mehr.
+Das Dach der Klosterkirche brauchte neue Ziegel, Tausende. Der Abt formte sie mit den Brüdern den ganzen Frühsommer, einen nach dem anderen, und legte sie in Reihen auf die Wiese. Dann verlangte er von der Heilerin zu wissen, ob drei trockene Wochen kämen. Sie murrte, die Felder bräuchten Regen; doch sie sah lange zum Himmel und sagte: Ja, drei Wochen, nicht mehr.
 
 Der Schmied, der die Ziegel brennen sollte, kam jeden zweiten Tag, klopfte daran und wollte den Ofen anheizen. Die Heilerin verlangte, dass er warte, und schickte ihn zurück in seine Schmiede. Er ging polternd.
 
@@ -407,7 +407,7 @@ Die Heilerin nahm, was sie brauchte, und keinen Scheffel mehr. Im Frühjahr kam 
 
 Im Sommer kam der Ritter zurück. Die Heilerin zeigte ihm, was übrig war, und erzählte von der Bäuerin. Er stand eine Weile unter dem niedrigen Dach zwischen den Säcken und sagte nichts. »Gib weiter, was dich genährt hat, aber verbrauche nicht alles«, sagte die Heilerin. »Was du heute zurücklegst, trägt die, die nach dir kommen. Maß zu halten ist kein Geiz, sondern Fürsorge.«
 
-Im Herbst stand das Korn der Bäuerin dicht und hoch. Sie brachte der Heilerin einen vollen Sack zurück und einen zweiten für den Ritter. Dann sah sie auf ihre eigene leere Truhe vom letzten Jahr und sagte, mehr zu sich selbst: »Wer alles aufbraucht, hat im nächsten Frühjahr nichts zu säen.«
+Im Herbst stand das Korn der Bäuerin dicht und hoch. Sie brachte der Heilerin einen vollen Sack zurück und einen zweiten für den Ritter. Dann sah sie auf ihre eigene leere Truhe vom letzten Jahr und dachte: »Wer alles aufbraucht, hat im nächsten Frühjahr nichts zu säen.«
 
 ## 38 · Das Härten
 *Ritter → Heilerin → Schmied · II Prüfen · „Abkühlung stählt.“*
@@ -590,9 +590,9 @@ Im Herbst trug der Baum der Heilerin zwölf Äpfel, groß und rot wie nie. Auch 
 
 Als im Sommer die Scheune des Müllers abbrannte, hieß es im Dorf bald, die Heilerin sei schuld. Der Schmied, dem sie im Frühjahr das Bier verhext haben sollte, schrie es am lautesten. Im Wirtshaus verabredeten sie sich, am Abend mit Fackeln zu ihrer Hütte zu ziehen.
 
-Die Heilerin bekam Wind davon. Sie ging zum Ritter, der in jener Nacht bei ihr gewesen war, und nahm ihn beim Wort: Er habe gesehen, wo sie war, als das Feuer ausbrach. Der Ritter nahm sie in seine Kammer über dem Stall und stellte sich vor die Tür.
+Die Heilerin bekam Wind davon. Sie ging zum Ritter, der in jener Nacht bei ihr gewesen war, und nahm ihn beim Wort: Er habe gesehen, wo sie war, als das Feuer ausbrach. Der Ritter ging mit ihr zurück und stellte sich vor ihre Tür, noch bevor es dunkel wurde.
 
-Die Leute fanden die Hütte leer und kamen weiter zum Stall, der Schmied an ihrer Spitze. Er forderte, dass der Ritter beiseitetrete. Der Ritter blieb stehen und sagte ruhig, was er gesehen hatte: eine heiße Nacht und eine umgestoßene Laterne im Heu. Der Schmied tobte, aber der Ritter wich nicht, und einer nach dem anderen gingen die Leute nach Hause. Drinnen hatte die Heilerin die ganze Zeit still am Fenster gesessen. »Lehn dich an das Feste in dir«, sagte sie, als er hereinkam. »Du hast Grundsätze, die sich bewährt haben, und Menschen mit klarem Urteil an deiner Seite. Sie halten stand, wo es am heißesten zugeht. In ihrem Schutz behältst du die Ruhe.«
+Die Leute kamen mit ihren Fackeln den Weg herauf, der Schmied an ihrer Spitze. Er forderte, dass der Ritter beiseitetrete. Der Ritter blieb stehen und sagte ruhig, was er gesehen hatte: eine heiße Nacht und eine umgestoßene Laterne im Heu. Der Schmied tobte, aber der Ritter wich nicht, und einer nach dem anderen gingen die Leute nach Hause. Drinnen hatte die Heilerin die ganze Zeit still am Fenster gesessen. »Lehn dich an das Feste in dir«, sagte sie, als er hereinkam. »Du hast Grundsätze, die sich bewährt haben, und Menschen mit klarem Urteil an deiner Seite. Sie halten stand, wo es am heißesten zugeht. In ihrem Schutz behältst du die Ruhe.«
 
 Am nächsten Morgen kam der Schmied kleinlaut den Hang herauf, mit einem Korb voll Nägel für ihr Dach. Der Ritter sah ihn lange an und sagte: »Wer ohne Grundsätze in einen Streit geht, verliert sich darin.«
 

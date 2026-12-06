@@ -10,7 +10,7 @@ Holz-Feuer:
 
     Er bettete das Wachs in eine Form aus Lehm und ließ sie trocknen. Als er die Form ins Feuer schieben wollte, hielt die Bäuerin seinen Arm fest, denn in der Hitze würde ihr Wachs ausschmelzen und verbrennen, und nichts bliebe davon als der leere Raum für die Bronze. Der Schmied wartete, bis sie losließ. »{L1}«, brummte er. »{L3} {L4}«
 
-    Drei Tage später hing die Glocke im Turm des Klosters. Als sie zum ersten Mal läutete, kamen die Leute aus allen Häusern. Die Bäuerin stand neben dem Schmied und sagte lachend zu ihm: »{S}«
+    Drei Tage später hing die Glocke im Turm des Klosters. Als sie zum ersten Mal läutete, kamen die Leute aus allen Häusern. Die Bäuerin stand neben dem Schmied und sagte freundlich zu ihm: »{S}«
 Holz-Wasser:
   ding: Kelch
   text: |
@@ -46,9 +46,9 @@ Feuer-Erde:
 Feuer-Holz:
   ding: Korb Äpfel
   text: |
-    Der Schmied hatte die ganze Woche an einem Gitter für das Kloster gearbeitet und darüber das Essen vergessen. Am Samstag kam die Bäuerin an seiner Esse vorbei, einen Korb Äpfel vom ersten eigenen Baum auf dem Arm.
+    Der Schmied hatte seit dem frühen Morgen an einem Gitter für das Kloster gearbeitet und darüber das Essen vergessen. Am Nachmittag kam die Bäuerin an seiner Esse vorbei, einen Korb Äpfel vom ersten eigenen Baum auf dem Arm.
 
-    Sie reichte ihm den Korb über den Zaun. Der Schmied wollte ihn erst nicht nehmen, dann wurde er rot bis über beide Ohren. »{L1}«, sagte sie lachend. »{L4}«
+    Sie reichte ihm den Korb über den Zaun. Der Schmied wollte ihn erst nicht nehmen, dann wurde er rot bis über beide Ohren. »{L1}«, sagte sie fröhlich. »{L4}«
 
     Er setzte sich auf den Amboss und aß, einen Apfel nach dem anderen, bis der Korb leer war. Danach arbeitete er bis in die Nacht. Als die Bäuerin am nächsten Morgen ihren Korb holte und hineinsah, dachte sie: »{S1}«
 Feuer-Metall:
@@ -68,13 +68,13 @@ Feuer-Wasser:
 
     Am achten Tag hörte der Regen auf. Die Heilerin kam herüber und sah das Feuer, das noch immer brannte. Sie nickte und dachte: »{S2}« Den Rauch leitete der Schmied von da an durch ein Rohr nach Osten, fort von ihrem Garten.
 Erde-Metall:
-  ding: Schwert
+  ding: Silber
   text: |
-    Als der Ritter dreißig wurde, holte der Abt aus der Truhe der Sakristei ein Schwert, eingewickelt in ein geöltes Tuch. Er hatte es gehütet, seit der Ritter als kleiner Junge ins Kloster gekommen war; jedes Frühjahr hatte er es ausgewickelt, gereinigt und wieder eingeölt. Es war das Schwert seines Vaters.
+    Als der Ritter dreißig wurde, stieg der Abt in die Krypta hinab und holte ein Kästchen hervor, schwer und mit Wachs versiegelt. Darin lag Silber, das der Vater des Ritters dem Kloster für seinen Sohn anvertraut hatte, als er ihn als kleinen Jungen brachte. Der Abt hatte es all die Jahre gehütet und nie angerührt, auch nicht in den Hungerwintern.
 
     Er gab es ihm. Der Ritter wog es lange in der Hand. »{L2}«, sagte er schließlich zum Abt. »{L3} {L4}«
 
-    Am nächsten Morgen ritt er mit dem Schwert am Gürtel davon. Der Abt stand am Tor, bis er hinter der Biegung verschwunden war. Dann ging er in die Sakristei, schloss die leere Truhe und dachte: »{S1}«
+    Am nächsten Morgen ritt er davon, das Kästchen in der Satteltasche. Der Abt stand am Tor, bis er hinter der Biegung verschwunden war. Dann stieg er in die Krypta hinab, sah lange auf den leeren Platz und dachte: »{S1}«
 Erde-Feuer:
   ding: Feuer
   text: |
@@ -88,7 +88,7 @@ Erde-Wasser:
   text: |
     Im Frühjahr stieg der Fluss höher als je zuvor, und das Wasser leckte schon an der Mauer des Klostergartens. Der Abt lief zur Heilerin und verlangte, dass sie etwas dagegen tue; man erzähle doch, sie könne zaubern.
 
-    Sie lachte ihn aus. »{L1}«, sagte sie. »Das kannst du selbst. {L2} {L3} {L4} {L5}«
+    Sie schüttelte lächelnd den Kopf. »{L1}«, sagte sie. »Das kannst du selbst. {L2} {L3} {L4} {L5}«
 
     Der Abt ging zurück und griff zur Schaufel. Mit den Brüdern schichtete er Erde und Rasensoden, die ganze Nacht, bis ein Wall um den Garten lag. Am Morgen stand das Wasser davor, still und braun, und kam nicht weiter. Der Abt stützte sich auf die Schaufel und dachte: »{S2}«
 Erde-Holz:

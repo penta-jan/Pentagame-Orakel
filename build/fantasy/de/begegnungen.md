@@ -11,7 +11,7 @@ Den ganzen Winter formte die Bäuerin am Herd eine Glocke aus dem Wachs ihrer Bi
 
 Er bettete das Wachs in eine Form aus Lehm und ließ sie trocknen. Als er die Form ins Feuer schieben wollte, hielt die Bäuerin seinen Arm fest, denn in der Hitze würde ihr Wachs ausschmelzen und verbrennen, und nichts bliebe davon als der leere Raum für die Bronze. Der Schmied wartete, bis sie losließ. »Lass deinen Plan zünden«, brummte er. »Dass der Plan dabei aufgebraucht wird, ist kein Verlust: Dafür war er da.«
 
-Drei Tage später hing die Glocke im Turm des Klosters. Als sie zum ersten Mal läutete, kamen die Leute aus allen Häusern. Die Bäuerin stand neben dem Schmied und sagte lachend zu ihm: »Wer seine Vorhaben zu schnell verschleudert, hat bald nichts mehr, woran er sich freuen kann. Wer sie nie aus der Hand gibt, begeistert niemanden.«
+Drei Tage später hing die Glocke im Turm des Klosters. Als sie zum ersten Mal läutete, kamen die Leute aus allen Häusern. Die Bäuerin stand neben dem Schmied und sagte freundlich zu ihm: »Wer seine Vorhaben zu schnell verschleudert, hat bald nichts mehr, woran er sich freuen kann. Wer sie nie aus der Hand gibt, begeistert niemanden.«
 
 
 ### B · Die Wurzel
@@ -59,9 +59,9 @@ Der Schmied kam vorbei und sah es. »Lass die Begeisterung zur Ruhe kommen«, sa
 ### F · Die Flamme
 *Schmied → Bäuerin · nehmen · „Die Flamme greift nach dem Holz.“*
 
-Der Schmied hatte die ganze Woche an einem Gitter für das Kloster gearbeitet und darüber das Essen vergessen. Am Samstag kam die Bäuerin an seiner Esse vorbei, einen Korb Äpfel vom ersten eigenen Baum auf dem Arm.
+Der Schmied hatte seit dem frühen Morgen an einem Gitter für das Kloster gearbeitet und darüber das Essen vergessen. Am Nachmittag kam die Bäuerin an seiner Esse vorbei, einen Korb Äpfel vom ersten eigenen Baum auf dem Arm.
 
-Sie reichte ihm den Korb über den Zaun. Der Schmied wollte ihn erst nicht nehmen, dann wurde er rot bis über beide Ohren. »Nimm, was dich nährt«, sagte sie lachend. »Greif zu, ohne dich zu schämen.«
+Sie reichte ihm den Korb über den Zaun. Der Schmied wollte ihn erst nicht nehmen, dann wurde er rot bis über beide Ohren. »Nimm, was dich nährt«, sagte sie fröhlich. »Greif zu, ohne dich zu schämen.«
 
 Er setzte sich auf den Amboss und aß, einen Apfel nach dem anderen, bis der Korb leer war. Danach arbeitete er bis in die Nacht. Als die Bäuerin am nächsten Morgen ihren Korb holte und hineinsah, dachte sie: »Wer alles verschlingt, was ihm begegnet, steht bald im Leeren.«
 
@@ -91,11 +91,11 @@ Am achten Tag hörte der Regen auf. Die Heilerin kam herüber und sah das Feuer,
 ### I · Das Gold
 *Abt → Ritter · geben · „Im Gestein wächst das Gold heran.“*
 
-Als der Ritter dreißig wurde, holte der Abt aus der Truhe der Sakristei ein Schwert, eingewickelt in ein geöltes Tuch. Er hatte es gehütet, seit der Ritter als kleiner Junge ins Kloster gekommen war; jedes Frühjahr hatte er es ausgewickelt, gereinigt und wieder eingeölt. Es war das Schwert seines Vaters.
+Als der Ritter dreißig wurde, stieg der Abt in die Krypta hinab und holte ein Kästchen hervor, schwer und mit Wachs versiegelt. Darin lag Silber, das der Vater des Ritters dem Kloster für seinen Sohn anvertraut hatte, als er ihn als kleinen Jungen brachte. Der Abt hatte es all die Jahre gehütet und nie angerührt, auch nicht in den Hungerwintern.
 
 Er gab es ihm. Der Ritter wog es lange in der Hand. »Du hast gepflegt, gehütet, durchgetragen, oft ohne zu sehen, wozu«, sagte er schließlich zum Abt. »Jetzt zeigt sich, was darin herangereift ist: etwas Klares und Wertvolles. Lass es ans Licht.«
 
-Am nächsten Morgen ritt er mit dem Schwert am Gürtel davon. Der Abt stand am Tor, bis er hinter der Biegung verschwunden war. Dann ging er in die Sakristei, schloss die leere Truhe und dachte: »Wer das Gereifte zu schnell verbraucht, steht bald mit leeren Händen da.«
+Am nächsten Morgen ritt er davon, das Kästchen in der Satteltasche. Der Abt stand am Tor, bis er hinter der Biegung verschwunden war. Dann stieg er in die Krypta hinab, sah lange auf den leeren Platz und dachte: »Wer das Gereifte zu schnell verbraucht, steht bald mit leeren Händen da.«
 
 
 ### K · Das Gefäß
@@ -113,7 +113,7 @@ Zwei Tage und zwei Nächte brannte das Feuer, und der Schmied schlief neben dem 
 
 Im Frühjahr stieg der Fluss höher als je zuvor, und das Wasser leckte schon an der Mauer des Klostergartens. Der Abt lief zur Heilerin und verlangte, dass sie etwas dagegen tue; man erzähle doch, sie könne zaubern.
 
-Sie lachte ihn aus. »Gib dem Fließenden Halt«, sagte sie. »Das kannst du selbst. Um dich herum ist viel in Bewegung: Gefühle, Ideen, Menschen, die nicht wissen, wohin. Bei dir finden sie eine Grenze, an der sie sich sammeln können. Das ist keine Enge, sondern Schutz.«
+Sie schüttelte lächelnd den Kopf. »Gib dem Fließenden Halt«, sagte sie. »Das kannst du selbst. Um dich herum ist viel in Bewegung: Gefühle, Ideen, Menschen, die nicht wissen, wohin. Bei dir finden sie eine Grenze, an der sie sich sammeln können. Das ist keine Enge, sondern Schutz.«
 
 Der Abt ging zurück und griff zur Schaufel. Mit den Brüdern schichtete er Erde und Rasensoden, die ganze Nacht, bis ein Wall um den Garten lag. Am Morgen stand das Wasser davor, still und braun, und kam nicht weiter. Der Abt stützte sich auf die Schaufel und dachte: »Wer keine Grenzen zieht, wird von allem überflutet.«
 

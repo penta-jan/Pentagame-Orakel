@@ -46,7 +46,7 @@
   {\noindent\large\bfseries #1\enspace·\enspace #2\par}\nopagebreak
   \motto{#4}\gdef\wer{#3}\noindent\ignorespaces}
 % Am Fuß der Begegnung: wer an wem handelt (rein technisch)
-\newcommand{\begegnungsende}{\par\vfill{\centering\footnotesize\itshape\wer.\par}}
+\newcommand{\begegnungsende}[1]{\par\vfill{\centering\footnotesize{\itshape\wer.}\par\smallskip #1\par}}
 \newcommand{\wer}{}
 \newcommand{\begegnungslink}[2]{\hyperlink{begegnung:#1}{#1\enspace #2}}
 
@@ -66,6 +66,9 @@
   \noindent\ignorespaces}
 \newcommand{\wendung}{}
 \newcommand{\geschichtenlink}[2]{\hyperlink{geschichte:#1}{#1\enspace #2}}
+% Verweise zum Weiterlesen: nur Nummer bzw. Buchstabe
+\newcommand{\geschichtennr}[1]{\hyperlink{geschichte:#1}{#1}}
+\newcommand{\begegnungsnr}[1]{\hyperlink{begegnung:#1}{#1}}
 % Am Ende jeder Geschichte die ergänzenden Begegnungen (die zwei übrigen Figuren)
 % Darüber, rein technisch: wer an wem handelt; dann der Hinweis auf die ergänzenden Begegnungen
 \newcommand{\ergaenzend}[1]{\par\vfill{\centering\footnotesize{\itshape\wer.}\par\smallskip #1\par}}

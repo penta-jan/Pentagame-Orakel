@@ -45,7 +45,7 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 ## Wem was gehört
 
 - **Der Graf** ist Herr des Landes; er erscheint nie selbst. Ihm gehören Bach, See und Fluss (Wasserrecht, 6),
-  und er erhebt Abgaben (36). Seine Burg liegt weiter unten im Tal.
+  und er erhebt Grundzins und Abgaben; den Zehnten bekommt das Kloster. Eine zusätzliche Abgabe des Grafen ist unrecht und wird abgewehrt (36). Seine Burg liegt weiter unten im Tal.
 - **Das Kloster** besitzt den Hang über dem Dorf mit Wald und Steinbruch, die Silberader im Berg, Wiesen und
   Felder in der Aue, ein Brachfeld hinter der Klostermauer (8) und die Mühle am Bach. Es kann Land vergeben
   (die Schäferhütte am Waldrand für die Heilerin, 50).

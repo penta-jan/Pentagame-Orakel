@@ -84,7 +84,7 @@ Die Bäuerin war empört. Der Ritter strich lange über den Stein, ohne etwas zu
 
 Hinter der Klostermauer lag ein Feld seit Jahren brach, voller Dornen und alter Wurzelstöcke. Die Bäuerin verlangte, dass der Abt es ihr überlasse, und weil er nicht Nein sagen konnte, hackten ihre Knechte und die Brüder im Frühjahr gemeinsam das Gestrüpp, bis ihnen die Hände schmerzten.
 
-Doch die Stöcke saßen fest, und der Boden blieb kalt. Da ging der Abt zum Schmied und lieh sich seine Glut, einen eisernen Topf voll, den er vorsichtig über das Feld trug. Sie brannten das Gestrüpp und die Wurzelstöcke nieder, Haufen um Haufen, drei Tage lang, und pflügten danach die Asche unter.
+Doch die Stöcke saßen fest, und der Boden blieb kalt. Da ging der Abt zum Schmied und lieh sich seine Glut, einen eisernen Topf voll, den er vorsichtig über das Feld trug. Sie brannten das Gestrüpp und die Wurzelstöcke nieder, Haufen um Haufen, drei Tage lang, rissen die angekohlten Stöcke mit den Ochsen heraus und pflügten danach die Asche unter.
 
 Die Bäuerin kniete sich hin und nahm eine Handvoll Erde auf. Sie war warm. Sie hielt sie eine Weile in der Hand, bevor sie sprach. »Mach urbar, was brachliegt«, sagte sie. »Ein fester Boden trägt viel, doch erst wenn du ihn aufbrichst, kann er aufnehmen, was ihn belebt. Dann arbeitet die Wärme für dich.« Danach streute sie die Saat aus.
 
@@ -335,7 +335,7 @@ Am vierten Tag war es im Stall so warm, dass die Luft stickig wurde, und der Abt
 ## 31 · Die Beete
 *Abt → Heilerin → Bäuerin · VII Pflegen · „Wo jedes seinen Platz hat, gedeiht vieles.“*
 
-Der Abt ließ einen neuen Garten anlegen, mit Wegen und Rändern aus Buchs, Beet neben Beet. Doch im Sommer trocknete alles aus. Er ging zur Heilerin und verlangte, dass sie ihm einen Teil ihrer Quelle überlasse. Die Heilerin ließ sich lange bitten. Dann ging sie mit einer Weidengabel über die Wiese, bis die Gabel in ihren Händen zuckte, und zeigte ihm, wo er den Graben ziehen musste, der das Wasser ihrer Quelle bis an die Gartenmauer führte.
+Der Abt ließ einen neuen Garten anlegen, mit Wegen und Rändern aus Buchs, Beet neben Beet. Doch im Sommer trocknete alles aus. Er ging zur Heilerin und verlangte, dass sie ihn vom Wasser ihrer Quelle teilhaben lasse. Die Heilerin ließ sich lange bitten. Dann ging sie mit einer Weidengabel über die Wiese, bis die Gabel in ihren Händen zuckte, und zeigte ihm, wo er den Graben ziehen musste, der das Wasser ihrer Quelle bis an die Gartenmauer führte.
 
 Der Abt ließ es in schmalen Rinnen zwischen den Beeten hindurchleiten und jede Rinne mit Steinen einfassen. Die Heilerin sah ihm eine Weile zu. »Gib dem Lebendigen einen Rahmen«, sagte sie. »Wo du Grenzen ziehst, bleibt, was nährt, an seinem Ort. Dann bekommt jedes, was es braucht, und vieles Verschiedene kann nebeneinander gedeihen.«
 
@@ -368,13 +368,13 @@ Als der Schmied endlich anheizen durfte, sprang kein einziger Ziegel. Er betrach
 ## 34 · Das Reisig
 *Abt → Bäuerin → Schmied · X Umkehren · „Alles hat seine Verwendung.“*
 
-Die Brombeeren der Bäuerin wuchsen über die Klostermauer, erst ein paar Ranken, dann ein ganzes Dickicht, das sich über die Beete des Abts legte. Die Bäuerin wollte sie stehen lassen, der Beeren wegen. Der Abt stellte sich dagegen. Woche um Woche schnitt er die Ranken zurück, mit zerkratzten Armen, und warf sie über die Mauer.
+Die Brombeeren der Bäuerin wuchsen über die Klostermauer, erst ein paar Ranken, dann ein ganzes Dickicht, das sich über die Beete des Abts legte. Die Bäuerin wollte sie stehen lassen, der Beeren wegen. Der Abt stellte sich dagegen. Woche um Woche ließ er die Ranken zurückschneiden und über die Mauer werfen, und Woche um Woche wuchsen sie nach.
 
-Die Bäuerin sammelte das Reisig auf, ärgerlich, und trug es zum Schmied, denn Dornen brennen heiß. Der Schmied heizte damit seine Esse und machte dem Abt eine neue Hacke, die er im Feuer der Ranken härtete, bis sie blau anlief.
+Die Bäuerin sammelte das Reisig auf, ärgerlich, und trug es zum Schmied; zum Anfeuern war es gut genug. Der Schmied heizte damit seine Esse an und machte dem Abt eine schwere Rodehacke, mit der man auch tiefe Wurzeln packen konnte.
 
-Er brachte sie selbst ans Kloster. Der Abt drehte sie lange in den zerkratzten Händen. »Mach aus der Last eine Kraft«, sagte der Schmied und grinste. »Das, was dich bedrängt hat, kann zum Feuer werden, das dich härtet.«
+Er brachte sie selbst ans Kloster. Der Abt drehte sie lange in den Händen. »Mach aus der Last eine Kraft«, sagte der Schmied und grinste. »Das, was dich bedrängt hat, kann zum Feuer werden, das dich härtet.«
 
-Mit der neuen Hacke hielt der Abt die Mauer frei, und die Bäuerin pflückte ihre Beeren auf ihrer Seite. Als er einmal hinübersah, wo die Ranken inzwischen ihren eigenen Garten überwucherten, dachte er: »Wer alles wuchern lässt, verliert sich selbst darunter.«
+Mit der Hacke ließ der Abt die Wurzelstöcke an der Mauer ausgraben, einen nach dem anderen, und von da an blieb die Mauer frei. Die Bäuerin pflückte ihre Beeren auf ihrer Seite. Als er einmal hinübersah, wo die Ranken inzwischen ihren eigenen Garten überwucherten, dachte er: »Wer alles wuchern lässt, verliert sich selbst darunter.«
 
 ## 35 · Die Pfahlgründung
 *Abt → Bäuerin → Heilerin · XI Standhalten · „Was im Verborgenen ausharrt, trägt am längsten.“*
@@ -616,7 +616,7 @@ Doch bevor er anzünden durfte, schickte die Heilerin ihn zur Bäuerin. Er nahm 
 
 An einem windstillen Morgen zündete der Schmied an. Das Feuer fraß sich durch das Dickicht, laut und hoch, und blieb an den Furchen stehen. Die Heilerin stand mit einem Eimer daneben und sah zu. »Nutze die Kraft, die dir zur Verfügung steht, aber setz ihr Grenzen«, sagte sie, mehr zu sich als zum Schmied. »Was du freilegen willst, braucht ein Feuer, das du nicht ganz beherrschst. Bestimme vorher, wo es enden soll; dann gehört das Gewonnene dir.«
 
-Im nächsten Sommer blühte Arnika auf der Wiese. Die Bäuerin, die ihre Ochsen längst zurückhatte, kam vorbei und staunte. Drüben im Nachbartal hatte ein Bauer im selben Jahr Feuer gelegt und dabei seine eigene Scheune verloren. »Wer die Kraft unkontrolliert entfesselt, zerstört mehr, als er gewinnt«, sagte die Heilerin zur Bäuerin.
+Danach rodeten der Schmied und seine Gesellen die verkohlten Wurzelstöcke, einen nach dem anderen, und die Ochsen der Bäuerin rissen die letzten heraus. Zwei Sommer später blühte wieder Arnika auf der Wiese. Die Bäuerin, die ihre Ochsen längst zurückhatte, kam vorbei und staunte. Drüben im Nachbartal hatte ein Bauer im selben Jahr Feuer gelegt und dabei seine eigene Scheune verloren. »Wer die Kraft unkontrolliert entfesselt, zerstört mehr, als er gewinnt«, sagte die Heilerin zur Bäuerin.
 
 ## 57 · Das Aufscheinen
 *Heilerin → Schmied → Ritter · IX Festigen · „Erkanntes will gefestigt sein.“*

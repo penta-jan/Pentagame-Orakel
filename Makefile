@@ -5,6 +5,7 @@
 #                   cards-justieren.pdf (Justierbogen für den Versatz der Rückseiten)
 #   make en         englische Fassung main-en.pdf
 #   make klang      Klang-App neu (de + en)
+#   make fantasy    Fantasy-Ausgabe main-fantasy.pdf
 #   make pruefen    vergleicht die Sprachfassungen der Daten (fehlende Übersetzungen)
 # Voraussetzungen: xelatex (TeX Live), Python 3 mit pyyaml und pypdf (pip install pyyaml pypdf)
 
@@ -16,7 +17,7 @@ EINTRAEGE = build/de/oberflaeche.tex
 DATEN_EN = $(wildcard daten/en/*.yaml)
 EINTRAEGE_EN = build/en/oberflaeche.tex
 
-.PHONY: all buch en karten schachtel klang pruefen clean
+.PHONY: all buch en fantasy karten schachtel klang pruefen clean
 
 all: buch en karten schachtel klang
 
@@ -29,6 +30,14 @@ $(EINTRAEGE_EN): $(DATEN_EN) tools/buch.py
 en: main-en.pdf
 main-en.pdf: main-en.tex buch.tex tex/praeambel.tex tex/sprache-en.tex $(wildcard kapitel/en/*.tex) pentpack.sty $(EINTRAEGE_EN)
 	$(XELATEX) main-en.tex >/dev/null && $(XELATEX) main-en.tex >/dev/null
+
+FANTASY = build/fantasy/de/kapitel.tex
+$(FANTASY): $(DATEN) $(wildcard daten/fantasy/de/*.yaml) tools/fantasy.py
+	python3 tools/fantasy.py
+
+fantasy: main-fantasy.pdf
+main-fantasy.pdf: main-fantasy.tex buch-fantasy.tex $(wildcard kapitel/fantasy/de/*.tex) $(FANTASY)
+	$(XELATEX) main-fantasy.tex >/dev/null && $(XELATEX) main-fantasy.tex >/dev/null
 
 buch: main.pdf
 main.pdf: main.tex buch.tex tex/praeambel.tex $(wildcard kapitel/de/*.tex) pentpack.sty $(EINTRAEGE)

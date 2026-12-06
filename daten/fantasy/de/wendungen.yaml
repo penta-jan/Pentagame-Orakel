@@ -1,0 +1,14 @@
+# Die zwölf Wendungen als lockere Handlungsmuster für die Kapitel. Schritt 1 geht von A zu B, Schritt 2 von B zu C.
+# Sie leiten das Schreiben, binden es aber nicht streng; ob sie gedruckt werden, ist offen.
+I:   {name: Fortschreiten, schritte: [geben, geben], muster: 'Eine Gabe wandert weiter: Was A dem B gibt, trägt B zu C.'}
+II:  {name: Prüfen, schritte: [geben, verlangen], muster: 'Gestärkt durch eine Gabe muss B etwas meistern und fordert dafür etwas von C.'}
+III: {name: Begleiten, schritte: [geben, sich auflehnen], muster: 'A vertraut B etwas an; B verteidigt es gegen C.'}
+IV:  {name: Ergründen, schritte: [nehmen, nehmen], muster: 'Eine Kette des Nehmens: A holt sich etwas bei B, B seinerseits bei C, bis zur Quelle.'}
+V:   {name: Ausholen, schritte: [nehmen, verlangen], muster: 'A holt sich Rückhalt bei B; daraus schöpft B die Kraft, von C etwas zu fordern.'}
+VI:  {name: Beistehen, schritte: [nehmen, sich auflehnen], muster: 'A sucht Hilfe bei B, und B stellt sich für A gegen C.'}
+VII: {name: Pflegen, schritte: [verlangen, geben], muster: 'A fordert B heraus; B leistet es und gibt das Ergebnis an C weiter.'}
+VIII: {name: Erschließen, schritte: [verlangen, nehmen], muster: 'A fordert von B etwas, das B erst bei C holen muss.'}
+IX:  {name: Festigen, schritte: [verlangen, verlangen], muster: 'Druck wird weitergegeben: A fordert von B, B von C; am Ende steht Ordnung.'}
+X:   {name: Umkehren, schritte: [sich auflehnen, geben], muster: 'A widersetzt sich B; B wendet sich ab und gibt C etwas, das am Ende doch A hilft.'}
+XI:  {name: Standhalten, schritte: [sich auflehnen, nehmen], muster: 'A hält B stand; B muss sich bei C Rat oder Kraft holen.'}
+XII: {name: Umwälzen, schritte: [sich auflehnen, sich auflehnen], muster: 'Widerstand pflanzt sich fort: A lehnt sich gegen B auf, B gegen C.'}

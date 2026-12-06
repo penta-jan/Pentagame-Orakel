@@ -1,0 +1,50 @@
+# Die vier Richtungen als Handlungen. Platzhalter:
+#   {A} Nominativ von A; {B_dat}, {B_akk} Dativ und Akkusativ von B; {vor_B} "vor dem Zwerg"
+#   {ding_A}  eigenes Ding von A: "ihre Landkarte" (abstrakt: "einen Rat")
+#   {ding_B}  Ding von B, eindeutig: "das Schwert des Ritters" (abstrakt: "einen Rat von der Hexe")
+#   {ding_B_kurz} nach "bat B um": "ihren Kelch" (abstrakt: "einen Rat")
+# Weitere Spielarten: stehlen (entwenden, entreißen) bei nehmen; drohen bei verlangen; lügen bei sich auflehnen.
+# Redeverben für die Szenen: sagte, warnte, raunte, flüsterte, rief, schrie, drohte, knurrte, log;
+# der Zwerg brummt und poltert gern (auch: knurrte, murrte).
+# wessen: welches Ding im Spiel ist (A = eigenes, B = das des anderen).
+# vorlagen_abstrakt: für Rat, Lied, Geheimnis usw., die man nicht leiht oder versteckt.
+1:
+  name: geben
+  wessen: A
+  vorlagen:
+    - '{A} gab {B_dat} {ding_A}'
+    - '{A} schenkte {B_dat} {ding_A}'
+    - '{A} brachte {B_dat} {ding_A}'
+  vorlagen_abstrakt:
+    - '{A} schenkte {B_dat} {ding_A}'
+    - '{A} vertraute {B_dat} {ding_A} an'
+4:
+  name: nehmen
+  wessen: B
+  vorlagen:
+    - '{A} lieh sich {ding_B}'
+    - '{A} bat {B_akk} um {ding_B_kurz}'
+    - '{A} nahm {ding_B} an'
+    - '{A} entwendete {ding_B}'
+    - '{A} entriss {B_dat} {ding_B_kurz}'
+  vorlagen_abstrakt:
+    - '{A} bat {B_akk} um {ding_B_kurz}'
+2:
+  name: verlangen
+  wessen: B
+  vorlagen:
+    - '{A} verlangte {ding_B}'
+    - '{A} forderte {ding_B}'
+    - '{A} drohte {B_dat}, bis {B_nom} {ding_B_kurz} herausgab'
+  vorlagen_abstrakt:
+    - '{A} verlangte {ding_B}'
+3:
+  name: sich auflehnen
+  wessen: A
+  vorlagen:
+    - '{A} verbarg {ding_A} {vor_B}'
+    - '{A} verweigerte {B_dat} {ding_A}'
+    - '{A} hielt {ding_A} {vor_B} versteckt'
+    - '{A} log {B_dat} vor, {ding_A_nom} sei verloren'
+  vorlagen_abstrakt:
+    - '{A} verweigerte {B_dat} {ding_A}'

@@ -1,0 +1,53 @@
+# Die fünf Figuren der Fantasy-Ausgabe, je einem Element zugeordnet.
+# Kasus: nom, gen, dat, akk (mit bestimmtem Artikel); pron: er/sie im Nominativ, Dativ, Akkusativ;
+# poss: Stamm des Possessivpronomens (sein/ihr).
+Holz:
+  name: Bäuerin
+  geschlecht: f
+  nom: die Bäuerin
+  gen: der Bäuerin
+  dat: der Bäuerin
+  akk: die Bäuerin
+  pron: {nom: sie, dat: ihr, akk: sie}
+  poss: ihr
+  wesen: jung, führt ihren Hof selbst, sät und pflanzt, voller Pläne
+Feuer:
+  name: Zwerg
+  geschlecht: m
+  nom: der Zwerg
+  gen: des Zwerges
+  dat: dem Zwerg
+  akk: den Zwerg
+  pron: {nom: er, dat: ihm, akk: ihn}
+  poss: sein
+  wesen: Schmied an seiner Esse am Berghang; hitzköpfig, begeisterungsfähig, liebt Glanz und Feste, flirtet mit der Bäuerin
+Erde:
+  name: Mönch
+  geschlecht: m
+  nom: der Mönch
+  gen: des Mönchs
+  dat: dem Mönch
+  akk: den Mönch
+  pron: {nom: er, dat: ihm, akk: ihn}
+  poss: sein
+  wesen: geduldig, verlässlich, gastfreundlich; Klostergarten, Speicher, Brot und Bücher
+Metall:
+  name: Ritter
+  geschlecht: m
+  nom: der Ritter
+  gen: des Ritters
+  dat: dem Ritter
+  akk: den Ritter
+  pron: {nom: er, dat: ihm, akk: ihn}
+  poss: sein
+  wesen: fahrender Ritter ohne Land, Burg und Gefolge; klar, streng, gerecht, hält sein Wort
+Wasser:
+  name: Hexe
+  geschlecht: f
+  nom: die Hexe
+  gen: der Hexe
+  dat: der Hexe
+  akk: die Hexe
+  pron: {nom: sie, dat: ihr, akk: sie}
+  poss: ihr
+  wesen: tief, verschwiegen, weise

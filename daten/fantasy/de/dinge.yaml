@@ -1,0 +1,57 @@
+# Dinge je Element, mittelalterlich. g: Genus (m/f/n). abstrakt: Eid, Zauberspruch usw. stehen mit unbestimmtem Artikel.
+# eigen: Attribute der Figur; geteilt: Dinge, die alle weitergeben können, dem passenden Element zugeordnet.
+# Das Schwert des Ritters gibt er nie her; es kann nur verlangt oder verborgen werden.
+Holz:
+  eigen:
+    - {wort: Locke, g: f}
+    - {wort: Zweig, g: m}
+    - {wort: Stab, g: m}
+    - {wort: Korb Äpfel, g: m}
+  geteilt:
+    - {wort: Brief, g: m}
+    - {wort: Tagebuch, g: n}
+    - {wort: Tuch, g: n}
+    - {wort: Spinnrad, g: n}
+Feuer:
+  # Der Zwerg ist Schmied (Esse, Blasebalg, Hammer), kein Bergmann; in den Berg geht er nur, wo Feuer hilft.
+  eigen:
+    - {wort: Hammer, g: m}
+    - {wort: Laterne, g: f}
+    - {wort: Schatz, g: m}
+  geteilt:
+    - {wort: Feuerstein, g: m}
+    - {wort: Goldkette, g: f}
+    - {wort: Kerze, g: f}
+Erde:
+  eigen:
+    - {wort: Mantel, g: m}
+    - {wort: Laib Brot, g: m}
+    - {wort: Buch, g: n}
+    - {wort: Krug, g: m}
+  geteilt:
+    - {wort: Schemel, g: m}
+    - {wort: Nachtlager, g: n, abstrakt: true}
+    - {wort: Mahlzeit, g: f}
+    - {wort: Krug Wein, g: m}
+    - {wort: Garbe, g: f}
+    - {wort: Versprechen, g: n, abstrakt: true}
+Metall:
+  eigen:
+    - {wort: Rüstung, g: f}
+    - {wort: Dolch, g: m}
+    - {wort: Siegel, g: n}
+  geteilt:
+    - {wort: Ring, g: m}
+    - {wort: Pferd, g: n}
+    - {wort: Schlüssel, g: m}
+    - {wort: Eid, g: m, abstrakt: true}
+    - {wort: Schwur, g: m, abstrakt: true}
+Wasser:
+  eigen:
+    - {wort: Kelch, g: m}
+    - {wort: Trank, g: m}
+    - {wort: Glas, g: n}
+  geteilt:
+    - {wort: Zauberspruch, g: m, abstrakt: true}
+    - {wort: Weisheit, g: f, abstrakt: true}
+    - {wort: Geheimnis, g: n, abstrakt: true}

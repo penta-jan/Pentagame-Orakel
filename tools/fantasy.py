@@ -205,6 +205,11 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
         d, e = [x for x in EL if x not in (a, b, c)]
         ergaenzung = 'Was tun %s und %s dieweil? Lies \\begegnungsnr{%s} oder \\begegnungsnr{%s}.' % (
             F[d]['name'], F[e]['name'], buchstabe['%s-%s' % (d, e)], buchstabe['%s-%s' % (e, d)])
+        # Fortsetzung: Wer zuletzt an der Reihe war, beginnt die nächste Geschichte mit den beiden,
+        # die bisher zugesehen haben (die volle Ziehung a b c d e um zwei Stellen weitergedreht).
+        # Reihenfolge wie bei den Begegnungen: c-d-e gehört zu d-e, c-e-d zu e-d.
+        nach = {tuple(T[m]['elemente']): m for m in T}
+        ergaenzung += '\\\\ Wie geht es weiter? Lies \\geschichtennr{%d} oder \\geschichtennr{%d}.' % (nach[(c, d, e)], nach[(c, e, d)])
         wer = '%s, %s' % (gross(satz_handlung(F[a], F[b], schritt(a, b))), satz_handlung(F[b], F[c], schritt(b, c)))
         out.append('\\geschichte{%d}{%s}{%s}{%s %s}{%s}' % (nr, t['titel'], wer, t['wendung'], W[t['wendung']]['name'], t['urteil']))
         if nr in K:

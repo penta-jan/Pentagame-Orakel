@@ -126,7 +126,7 @@ Jahre später war er kaum noch zu sehen. Der Baum war über das Eisen gewachsen,
 ## 12 · Der Keller
 *Bäuerin → Ritter → Schmied · XII Umwälzen · „Trennung kann bewahren.“*
 
-Im heißesten Sommer seit Menschengedenken zogen Plünderer durchs Land. Der Ritter forderte von Berta den Schlüssel zu ihrem Keller, um ihn für sie zu verwahren. Sie verriegelte die eisenbeschlagene Tür und gab ihm den Schlüssel nicht. Er drängte, er bat, und schließlich ging er.
+Im heißesten Sommer seit Menschengedenken zogen Plünderer durchs Land. Der Ritter forderte von Berta den Schlüssel zu ihrem Keller, um ihn für sie zu verwahren. Sie verriegelte die eisenbeschlagene Tür, doch gab sie ihm den Schlüssel nicht. Er drängte, er bat, und schließlich ging er.
 
 Zwei Tage später kam der Schmied mit drei Gesellen an denselben Keller, erhitzt von der Esse und vom Feiern, denn ihnen war nach kühlem Wein. Da stellte sich der Ritter, der davon gehört hatte, vor die Tür. Er hielt ihrem Poltern und Toben stand und wich nicht, bis die vier schimpfend abzogen.
 

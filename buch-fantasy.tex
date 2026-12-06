@@ -20,20 +20,22 @@
 \setlength{\parindent}{1.2em}
 \setlength{\emergencystretch}{2em}
 \clubpenalty=10000 \widowpenalty=10000
-\setcounter{tocdepth}{\sectiontocdepth}
+% Feines Inhaltsverzeichnis (auch Begegnungen und Unterüberschriften); für den Druck ggf. \sectiontocdepth
+\setcounter{tocdepth}{\subsectiontocdepth}
 
 % Zwischenüberschrift für die Figur, mit der eine Gruppe beginnt
+% Jede Begegnung auf einer eigenen Seite; die Figur steht als Gruppe im Inhaltsverzeichnis
 \newif\ifgruppenkopf
 \newcommand{\figurengruppe}[1]{%
-  \par\bigskip\needspace{16\baselineskip}%
-  {\centering\large\scshape #1\par}\nopagebreak\medskip\markright{#1}\gruppenkopftrue}
+  \clearpage\phantomsection\addcontentsline{toc}{section}{#1}%
+  {\centering\large\scshape #1\par}\medskip\gruppenkopftrue}
 
 % \begegnung{Buchstabe}{Titel}{Wer handelt an wem}{Urteil}
 \newcommand{\begegnung}[4]{%
-  \par\ifgruppenkopf\global\gruppenkopffalse\else\bigskip\needspace{10\baselineskip}\fi
-  \hypertarget{begegnung:#1}{}%
-  {\noindent\bfseries #1\enspace #2\par}\nopagebreak
-  {\noindent\small\itshape #3. \enspace\normalfont„#4“\par}\nopagebreak\smallskip\noindent\ignorespaces}
+  \par\ifgruppenkopf\global\gruppenkopffalse\else\clearpage\fi
+  \hypertarget{begegnung:#1}{}\addcontentsline{toc}{subsection}{#1\enspace #2}\markright{#1\enspace #2}%
+  {\noindent\large\bfseries #1\enspace·\enspace #2\par}\nopagebreak\smallskip
+  {\centering\small\itshape #3.\par\medskip\normalfont\small „#4“\par}\nopagebreak\bigskip\noindent\ignorespaces}
 \newcommand{\begegnungslink}[2]{\hyperlink{begegnung:#1}{#1\,·\,#2}}
 
 % \geschichtengruppe{Figur}: neue Gruppe von zwölf Geschichten
@@ -66,11 +68,13 @@
 \mainmatter
 \input{kapitel/fantasy/\sprache/prolog}
 \input{kapitel/fantasy/\sprache/lesen}
-\addchap{Die zwanzig Begegnungen}
-\markboth{Begegnungen}{}
-\input{build/fantasy/\sprache/begegnungen}
 \markboth{Geschichten}{}
 \input{build/fantasy/\sprache/kapitel}
+\cleardoublepage
+\setpartpreamble{\vspace{2\baselineskip}{\centering\itshape Was die beiden anderen tun,\\ während die Geschichte geschieht\par}}
+\addpart{Die zwanzig Begegnungen}
+\markboth{Begegnungen}{}
+\input{build/fantasy/\sprache/begegnungen}
 \addchap{Verzeichnis}
 \markboth{Verzeichnis}{}
 Wer zuerst handelt, steht links; dann die zweite und die dritte Figur.

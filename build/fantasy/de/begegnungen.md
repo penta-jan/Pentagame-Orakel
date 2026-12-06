@@ -7,108 +7,208 @@
 ### A · Das Brennen
 *Bäuerin → Schmied · geben · „Holz brennt und wird zu Licht und Wärme.“*
 
-Die Bäuerin schnitzte den ganzen Winter an einer Glocke aus Lindenholz und gab sie dem Schmied, damit er sie in Bronze gieße. Als er das Holz in die Form aus Lehm drückte, zögerte sie, denn beim Guss würde es verbrennen. »Lass deinen Plan zünden«, brummte der Schmied. »Dass der Plan dabei aufgebraucht wird, ist kein Verlust: Dafür war er da.« Da ließ sie los. Als die neue Glocke zum ersten Mal läutete, sagte sie lachend zum Schmied: »Wer seine Vorhaben zu schnell verschleudert, hat bald nichts mehr, woran er sich freuen kann. Wer sie nie aus der Hand gibt, begeistert niemanden.«
+Den ganzen Winter schnitzte die Bäuerin an einer Glocke aus Lindenholz, Abend für Abend am Herd, bis jede Rundung stimmte. Im Frühjahr gab sie sie dem Schmied, damit er sie in Bronze gieße.
+
+Er bettete das Holz in eine Form aus Lehm und ließ sie trocknen. Als er die Form ins Feuer schieben wollte, hielt die Bäuerin seinen Arm fest, denn beim Guss würde ihr Holz verbrennen. Der Schmied wartete, bis sie losließ. »Lass deinen Plan zünden«, brummte er. »Dass der Plan dabei aufgebraucht wird, ist kein Verlust: Dafür war er da.«
+
+Drei Tage später hing die Glocke im Turm des Klosters. Als sie zum ersten Mal läutete, kamen die Leute aus allen Häusern. Die Bäuerin stand neben dem Schmied und sagte lachend zu ihm: »Wer seine Vorhaben zu schnell verschleudert, hat bald nichts mehr, woran er sich freuen kann. Wer sie nie aus der Hand gibt, begeistert niemanden.«
+
 
 ### B · Die Wurzel
 *Bäuerin → Zauberin · nehmen · „Die Wurzel zieht Wasser aus der Tiefe.“*
 
-Die Bäuerin bat die Zauberin um einen Schluck aus ihrem Kelch. Die Zauberin reichte ihn ihr, ohne ihn loszulassen. »Trink, bevor du weiterwächst«, sagte sie. »Wende dich dem zu, was dich nährt: der Stille, dem Wissen, deiner Herkunft.« Die Bäuerin trank, und als sie den Kelch zurückgab, sagte sie: »Wer nur nach außen wächst, hat in der ersten Dürre nichts, woraus er schöpfen kann. Wer sich nur in die Tiefe zurückzieht, kommt nie ans Licht.«
+Im Frühjahr wollte die Bäuerin alles zugleich: neue Reben setzen, die Wiese umbrechen, einen zweiten Stall bauen. Sie lief von früh bis spät, und eines Abends saß sie erschöpft am Bach, nicht weit von der Hütte der Zauberin.
+
+Die Zauberin kam mit ihrem Kelch heraus und reichte ihn ihr, ohne ihn loszulassen. »Trink, bevor du weiterwächst«, sagte sie. »Wende dich dem zu, was dich nährt: der Stille, dem Wissen, deiner Herkunft.« Die Bäuerin trank langsam, Schluck für Schluck. Dann blieb sie sitzen, bis es dunkel wurde, und die Zauberin erzählte ihr von ihrer Mutter, die sie kaum gekannt hatte.
+
+Am nächsten Morgen setzte die Bäuerin die Reben und sonst nichts. Als sie der Zauberin den Kelch zurückbrachte, sagte sie nachdenklich: »Wer nur nach außen wächst, hat in der ersten Dürre nichts, woraus er schöpfen kann. Wer sich nur in die Tiefe zurückzieht, kommt nie ans Licht.«
+
 
 ### C · Der Keim
 *Bäuerin → Mönch · verlangen · „Der Keim bricht aus der Erde.“*
 
-Die Bäuerin stand vor der Klosterpforte und verlangte vom Mönch ein Versprechen: dass er mit ihr in die Stadt ziehe, nur dieses eine Mal. Er schüttelte den Kopf. »Brich auf, was festgefahren ist«, rief sie. »Etwas in dir will wachsen und braucht Raum. Dein Wille ist zart und doch stärker als die Kruste.« Der Mönch sah lange auf seine Hände. »Wer zu weit unten ansetzt, verbraucht seine Kraft, bevor er ans Licht kommt. Wer vor jedem Widerstand zurückweicht, kommt nie heraus.«
+Seit zwanzig Jahren hatte der Mönch das Kloster nicht verlassen, und die Bäuerin fand das nicht richtig. Als sie im Herbst mit ihrem Karren zum Markt in die Stadt fahren wollte, stand sie vor der Pforte und verlangte von ihm ein Versprechen: dass er mitkomme, nur dieses eine Mal.
+
+Er schüttelte den Kopf. Die Stadt sei laut, und im Garten sei noch so viel zu tun. »Brich auf, was festgefahren ist«, rief sie. »Etwas in dir will wachsen und braucht Raum. Dein Wille ist zart und doch stärker als die Kruste.«
+
+Am nächsten Morgen saß er neben ihr auf dem Karren, steif und schweigsam, die Hände im Schoß. Erst am Abend, auf dem Heimweg, als die Türme der Stadt hinter ihnen lagen, sagte er leise: »Wer vor jedem Widerstand zurückweicht, kommt nie heraus.«
+
 
 ### D · Der Wurzelstock
 *Bäuerin → Ritter · sich auflehnen · „Zähe Wurzelstöcke machen die Sense stumpf.“*
 
-Der Ritter bat die Bäuerin um eine Locke als Zeichen ihrer Gunst. Sie verbarg ihr Haar unter dem Tuch. »Gib nicht jedem Anspruch nach«, sagte sie, mehr zu sich selbst als zu ihm. »Halte dagegen, nicht mit Gewalt, sondern mit deiner eigenen Spannung, mit dem, was in dir gewachsen ist.« Der Ritter verneigte sich steif. »Wer jeden Anspruch abweist, wird am Ende mit Gewalt gebrochen. Wer jedem nachgibt, wird nach fremdem Maß zurechtgestutzt.«
+Der Ritter war den ganzen Sommer im Dorf geblieben und hatte der Bäuerin bei der Ernte geholfen. Am letzten Abend, bevor er weiterzog, bat er sie um eine Locke als Zeichen ihrer Gunst, wie es die Ritter in den Liedern tun.
+
+Die Bäuerin zögerte. Sie mochte ihn, aber sie wollte nicht das Pfand eines Mannes sein, der morgen fort war. Sie band ihr Tuch fester um das Haar. »Gib nicht jedem Anspruch nach«, sagte sie, mehr zu sich selbst als zu ihm. »Halte dagegen, nicht mit Gewalt, sondern mit deiner eigenen Spannung, mit dem, was in dir gewachsen ist.«
+
+Der Ritter verneigte sich steif und ging. Im Frühjahr kam er wieder, und sie gab ihm Brot und Bier wie jedem anderen. Er nahm es und dachte an jenen Abend: »Wer jeden Anspruch abweist, wird am Ende mit Gewalt gebrochen. Wer jedem nachgibt, wird nach fremdem Maß zurechtgestutzt.«
+
 
 ## Schmied
 
 ### E · Die Asche
 *Schmied → Mönch · geben · „Das Feuer erlischt, und seine Asche düngt den Boden.“*
 
-Nach einem Sommer voller Aufträge war die Esse des Schmieds kalt, und er war missmutig. Er schüttete dem Mönch drei Säcke Asche vor die Pforte, für den Klostergarten. Der Mönch arbeitete sie unter die Beete. »Lass die Begeisterung zur Ruhe kommen«, sagte er. »Was du mit Leidenschaft begonnen hast, wird jetzt fruchtbar. Auf diesem Boden können andere säen.« Der Schmied sah auf die Beete, in denen andere säen würden, und brummte: »Wer nur noch von vergangener Begeisterung lebt, sät nichts Neues.«
+Nach einem Sommer voller Aufträge war die Esse des Schmieds kalt geworden. Er hatte Pflugscharen, Hufeisen und Nägel für das halbe Tal gemacht; jetzt saß er missmutig vor dem Aschenhaufen und wusste nichts mit sich anzufangen.
+
+Schließlich füllte er drei Säcke mit Asche und schüttete sie dem Mönch vor die Pforte, für den Klostergarten. Der Mönch arbeitete sie im Herbst unter die Beete, Spaten um Spaten. Im Frühjahr säten die Brüder darauf Kohl und Bohnen, und alles wuchs dichter als sonst.
+
+Der Schmied kam vorbei und sah es. »Lass die Begeisterung zur Ruhe kommen«, sagte der Mönch zu ihm. »Was du mit Leidenschaft begonnen hast, wird jetzt fruchtbar. Auf diesem Boden können andere säen.« Der Schmied sah auf die Beete, in denen andere säten, und brummte: »Wer nur noch von vergangener Begeisterung lebt, sät nichts Neues.«
+
 
 ### F · Die Flamme
 *Schmied → Bäuerin · nehmen · „Die Flamme greift nach dem Holz.“*
 
-Der Schmied nahm den Korb Äpfel an, den die Bäuerin ihm über den Zaun reichte, und wurde rot bis über beide Ohren. »Nimm, was dich nährt«, sagte sie lachend. »Greif zu, ohne dich zu schämen.« Er aß alle auf einmal. Die Bäuerin sah in den leeren Korb und dachte: »Wer alles verschlingt, was ihm begegnet, steht bald im Leeren.«
+Der Schmied hatte die ganze Woche an einem Gitter für das Kloster gearbeitet und darüber das Essen vergessen. Am Samstag kam die Bäuerin an seiner Esse vorbei, einen Korb Äpfel vom ersten eigenen Baum auf dem Arm.
+
+Sie reichte ihm den Korb über den Zaun. Der Schmied wollte ihn erst nicht nehmen, dann wurde er rot bis über beide Ohren. »Nimm, was dich nährt«, sagte sie lachend. »Greif zu, ohne dich zu schämen.«
+
+Er setzte sich auf den Amboss und aß, einen Apfel nach dem anderen, bis der Korb leer war. Danach arbeitete er bis in die Nacht. Als die Bäuerin am nächsten Morgen ihren Korb holte und hineinsah, dachte sie: »Wer alles verschlingt, was ihm begegnet, steht bald im Leeren.«
+
 
 ### G · Die Hitze
 *Schmied → Ritter · verlangen · „Hitze macht Metall geschmeidig.“*
 
-Der Schmied verlangte die verbeulte Rüstung des Ritters. Der Ritter zögerte, dann legte er sie ab. »Bring in Bewegung, was erstarrt ist«, polterte der Schmied, legte das Eisen in die Esse und trat den Blasebalg, bis es rot glühte. »Bleib beharrlich dran, bis es nachgibt, und gib ihm dann Form.« Der Ritter sah, wie sich die Beulen unter dem Hammer glätteten, und sagte zum Schmied: »Wer zu hitzig drängt, verdirbt, was er formen wollte. Wer zu kühl bleibt, zerbricht es beim ersten Versuch.«
+Der Ritter kam aus einem harten Winter zurück, die Rüstung voller Beulen, und wollte so weiterziehen. Der Schmied sah sie und verlangte, dass er sie ablege. Der Ritter zögerte, denn ohne sie fühlte er sich nackt; dann schnallte er sie ab.
+
+»Bring in Bewegung, was erstarrt ist«, polterte der Schmied. Er legte das Eisen in die Esse und trat den Blasebalg, bis es rot glühte, nahm es heraus, schlug, legte es zurück. Drei Tage ging das so. »Bleib beharrlich dran, bis es nachgibt, und gib ihm dann Form«, brummte er, als der Ritter fragte, warum es so lange dauere.
+
+Am vierten Tag lag die Rüstung glatt und blank auf der Bank. Der Ritter strich über das Eisen und sagte zum Schmied: »Wer zu hitzig drängt, verdirbt, was er formen wollte. Wer zu kühl bleibt, zerbricht es beim ersten Versuch.«
+
 
 ### H · Der Schauer
 *Schmied → Zauberin · sich auflehnen · „Das Feuer zischt im Regen und brennt dennoch weiter.“*
 
-Die Zauberin verlangte vom Schmied, seine Esse zu löschen, weil der Rauch ihre Kräuter verdarb, doch er verweigerte es ihr. Da sprach sie ein kaltes Wort, und es regnete Tag um Tag. »Erlaube der Ernüchterung nicht, deine Leidenschaft zu löschen«, sagte sich der Schmied. »Was danach noch brennt, ist echt.« Er spannte Häute über die Esse und schmiedete weiter. Die Zauberin sah es und nickte. »Wer beim ersten Zweifel aufgibt, war nie wirklich begeistert.«
+Der Rauch aus der Esse zog jeden Abend über den Garten der Zauberin, und ihre Kräuter schmeckten bald nach Ruß. Sie verlangte vom Schmied, das Feuer zu löschen, doch er dachte nicht daran.
+
+Da sprach sie ein kaltes Wort, und es begann zu regnen, Tag um Tag, eine ganze Woche lang. Die Glut zischte, die Kohle wurde nass. »Erlaube der Ernüchterung nicht, deine Leidenschaft zu löschen«, sagte sich der Schmied. Er spannte Häute über die Esse und arbeitete weiter. »Was danach noch brennt, ist echt.«
+
+Am achten Tag hörte der Regen auf. Die Zauberin kam den Hang herauf und sah das Feuer, das noch immer brannte. Sie nickte und dachte: »Wer beim ersten Zweifel aufgibt, war nie wirklich begeistert.« Den Rauch leitete der Schmied von da an durch ein Rohr nach Osten, fort von ihrem Garten.
+
 
 ## Mönch
 
 ### I · Das Gold
 *Mönch → Ritter · geben · „Im Gestein wächst das Gold heran.“*
 
-Der Mönch holte aus der Truhe der Sakristei ein Schwert, das er gehütet hatte, seit der Ritter als Kind ins Kloster gekommen war. Es war das Schwert seines Vaters. Er gab es ihm. »Du hast gepflegt, gehütet, durchgetragen, oft ohne zu sehen, wozu«, sagte der Ritter. »Jetzt zeigt sich, was darin herangereift ist: etwas Klares und Wertvolles. Lass es ans Licht.« Der Mönch schloss die leere Truhe. »Wer das Gereifte zu schnell verbraucht, steht bald mit leeren Händen da.«
+Als der Ritter dreißig wurde, holte der Mönch aus der Truhe der Sakristei ein Schwert, eingewickelt in ein geöltes Tuch. Er hatte es gehütet, seit der Ritter als kleiner Junge ins Kloster gekommen war; jedes Frühjahr hatte er es ausgewickelt, gereinigt und wieder eingeölt. Es war das Schwert seines Vaters.
+
+Er gab es ihm. Der Ritter wog es lange in der Hand. »Du hast gepflegt, gehütet, durchgetragen, oft ohne zu sehen, wozu«, sagte er schließlich zum Mönch. »Jetzt zeigt sich, was darin herangereift ist: etwas Klares und Wertvolles. Lass es ans Licht.«
+
+Am nächsten Morgen ritt er mit dem Schwert am Gürtel davon. Der Mönch stand am Tor, bis er hinter der Biegung verschwunden war. Dann ging er in die Sakristei, schloss die leere Truhe und dachte: »Wer das Gereifte zu schnell verbraucht, steht bald mit leeren Händen da.«
+
 
 ### K · Das Gefäß
 *Mönch → Schmied · nehmen · „Im Feuer wird weicher Ton fest.“*
 
-Der Mönch bat den Schmied um sein Feuer, um die Krüge des Klosters zu brennen. Der Schmied kam mit seinem Blasebalg und heizte den Ofen an, bis er glühte. Der Mönch zögerte, die weichen Krüge hineinzustellen. »Lass dich von der Glut verwandeln«, brummte der Schmied. »Jetzt darfst du dich erwärmen lassen: von Freude, von Nähe, von einer Begeisterung, die nicht deine eigene sein muss.« Als die Krüge fertig waren, klangen sie hell. Der Mönch sagte zum Schmied: »Wer sich zu schnell mitreißen lässt, hält nicht stand. Wer sich nie berühren lässt, bleibt formlos.«
+Das Kloster brauchte neue Krüge für Wein und Öl, und der Mönch hatte sie den ganzen Sommer über aus Lehm gedreht. Nun standen sie in Reihen im Schuppen, grau und weich. Brennen konnte er sie nicht; also bat er den Schmied um sein Feuer.
+
+Der Schmied kam mit seinem Blasebalg und heizte den Ofen an, bis er hell glühte. Der Mönch stand davor, einen Krug in den Händen, und zögerte, ihn hineinzustellen. »Lass dich von der Glut verwandeln«, brummte der Schmied. »Jetzt darfst du dich erwärmen lassen: von Freude, von Nähe, von einer Begeisterung, die nicht deine eigene sein muss.«
+
+Zwei Tage und zwei Nächte brannte das Feuer, und der Schmied schlief neben dem Ofen. Als die Krüge abgekühlt waren, klopfte der Mönch mit dem Knöchel daran, und sie klangen hell. Er sagte zum Schmied: »Wer sich zu schnell mitreißen lässt, hält nicht stand. Wer sich nie berühren lässt, bleibt formlos.«
+
 
 ### L · Der Wall
 *Mönch → Zauberin · verlangen · „Der Wall hält das Wasser.“*
 
-Der Mönch verlangte von der Zauberin einen Zauberspruch gegen das Hochwasser, das die Mauern des Klosters bedrohte. Sie lachte. »Gib dem Fließenden Halt«, sagte sie. »Das kannst du selbst. Bei dir finden sie eine Grenze, an der sie sich sammeln können. Das ist keine Enge, sondern Schutz.« Der Mönch griff zur Schaufel. »Wer keine Grenzen zieht, wird von allem überflutet.«
+Im Frühjahr stieg der Fluss höher als je zuvor, und das Wasser leckte schon an der Mauer des Klostergartens. Der Mönch lief zur Zauberin und verlangte einen Zauberspruch, der es zurückhalte.
+
+Sie lachte ihn aus. »Gib dem Fließenden Halt«, sagte sie. »Das kannst du selbst. Bei dir finden sie eine Grenze, an der sie sich sammeln können. Das ist keine Enge, sondern Schutz.«
+
+Der Mönch ging zurück und griff zur Schaufel. Mit den Brüdern schichtete er Erde und Rasensoden, die ganze Nacht, bis ein Wall um den Garten lag. Am Morgen stand das Wasser davor, still und braun, und kam nicht weiter. Der Mönch stützte sich auf die Schaufel und dachte: »Wer keine Grenzen zieht, wird von allem überflutet.«
+
 
 ### M · Der feste Grund
 *Mönch → Bäuerin · sich auflehnen · „Fester Boden hält die Wurzel.“*
 
-Die Bäuerin klopfte am Abend an die Klosterpforte und bat um ein Nachtlager. Der Mönch reichte ihr Brot durch das Gitter, aber die Pforte blieb zu. »Lass dich nicht umgraben«, sagte er sich. »Gerade indem du festhältst, gibst du dem Neuen den Halt, den es zum Stehen braucht.« Die Bäuerin zog weiter und rief zurück: »Wer zu fest ist, lässt nichts Neues ein.«
+Auf dem Heimweg vom Markt geriet die Bäuerin in die Dunkelheit. Spät am Abend klopfte sie an die Klosterpforte und bat um ein Nachtlager. Doch nach dem Abendgebet blieb die Pforte geschlossen; so wollte es die Regel, für jeden, der kam.
+
+Der Mönch reichte ihr Brot und eine Laterne durch das Gitter. Es fiel ihm schwer. »Lass dich nicht umgraben«, sagte er sich. »Gerade indem du festhältst, gibst du dem Neuen den Halt, den es zum Stehen braucht.«
+
+Die Bäuerin zog weiter, zu Fuß durch die Nacht, und schimpfte auf jeden Stein. Als sie im Morgengrauen ihren Hof erreichte, war sie müde, aber nichts war ihr geschehen. Am nächsten Sonntag brachte sie dem Mönch die Laterne zurück und sagte: »Wer zu fest ist, lässt nichts Neues ein.«
+
 
 ## Ritter
 
 ### N · Der Vorrat
 *Ritter → Zauberin · geben · „Nach der Ernte füllt sich der Speicher für den Winter.“*
 
-Nach der Lese, bei der er geholfen hatte, brachte der Ritter der Zauberin einen Krug Wein von seinem Lohn. »Teile die Ernte klug«, hatte sie ihm einst geraten. »Ein Teil wird verbraucht, ein Teil für das Frühjahr bewahrt, und ein Teil gehört nicht dir: als Dank und Gabe an die, ohne die nichts gewachsen wäre.« Nun brachte er ihr den Teil, der nicht ihm gehörte. Die Zauberin schenkte sich ein und sagte: »Wer nichts abgibt, dem wird der Vorrat zur Last.«
+Im Herbst half der Ritter bei der Weinlese am Südhang. Die Arbeit war schwer, und als Lohn bekam er vier Krüge vom neuen Wein. Er hätte sie verkaufen können oder trinken.
+
+Doch er erinnerte sich, was die Zauberin ihm geraten hatte, als er zum ersten Mal Lohn bekam. »Teile die Ernte klug«, hatte sie gesagt. »Ein Teil wird verbraucht, ein Teil für das Frühjahr bewahrt, und ein Teil gehört nicht dir: als Dank und Gabe an die, ohne die nichts gewachsen wäre.« Also verkaufte er einen Krug, behielt einen für sich und einen für den Winter, und den vierten brachte er ihr. Sie hatte den Reben im Frühjahr gegen den Frost geholfen; ohne sie wäre nichts zu lesen gewesen.
+
+Die Zauberin schenkte zwei Becher ein, reichte ihm einen und sagte: »Wer nichts abgibt, dem wird der Vorrat zur Last.«
+
 
 ### O · Der Berg
 *Ritter → Mönch · nehmen · „Das Erz kommt aus dem Berg.“*
 
-Der Ritter kehrte in das Kloster zurück, in dem er aufgewachsen war, und nahm das Brot an, das der Mönch ihm brach. »Kehr zurück zu dem, was dich hervorgebracht hat«, sagte der Mönch. »Nimm an, was er dir gibt; deine Härte bekommt dadurch Wärme.« Der Ritter aß schweigend. Beim Abschied sagte er: »Wer nie von seiner Herkunft loskommt, wird nie er selbst.«
+Nach vielen Jahren auf der Straße kehrte der Ritter in das Kloster zurück, in dem er aufgewachsen war. Er kam am Abend, staubig und wortkarg, und setzte sich im Speisesaal auf denselben Platz wie früher.
+
+Der Mönch brach das Brot und reichte ihm ein Stück. Der Ritter zögerte, dann nahm er es an. »Kehr zurück zu dem, was dich hervorgebracht hat«, sagte der Mönch. »Nimm an, was er dir gibt; deine Härte bekommt dadurch Wärme.« Der Ritter aß schweigend.
+
+Drei Tage blieb er, half im Garten und schlief in seiner alten Zelle. Am vierten Morgen sattelte er sein Pferd. Beim Abschied sagte er zum Mönch: »Wer nie von seiner Herkunft loskommt, wird nie er selbst.«
+
 
 ### P · Die Klinge
 *Ritter → Bäuerin · verlangen · „Die Klinge schneidet das Holz.“*
 
-Die Hecke im Garten der Bäuerin war über den Weg gewuchert. Der Ritter verlangte, dass sie geschnitten werde, und als die Bäuerin zögerte, nahm er selbst die Schere und half ihr. »Entscheide klar«, sagte er bei jedem Ast. »Wo etwas Altes fällt, kann Neues wachsen.« Die Bäuerin sammelte die Zweige auf und sagte zum Ritter: »Wer nie etwas beendet, dem wächst das Leben zu.«
+Die Hecke im Garten der Bäuerin war über den Weg gewuchert, so dicht, dass kein Karren mehr vorbeikam. Der Ritter verlangte, dass sie geschnitten werde. Die Bäuerin zögerte; ihr Vater hatte die Hecke gepflanzt, und im Frühjahr nisteten darin die Amseln.
+
+Als sie nach einer Woche noch immer nichts getan hatte, nahm der Ritter selbst die Schere und half ihr. Er schnitt, was über den Weg ragte, und keinen Zweig mehr. »Entscheide klar«, sagte er bei jedem Ast. Und als sie seufzte: »Wo etwas Altes fällt, kann Neues wachsen.«
+
+Im Frühjahr trieb die Hecke dichter aus als je zuvor, und die Amseln kamen wieder. Die Bäuerin sah es und sagte zum Ritter: »Wer nie etwas beendet, dem wächst das Leben zu.«
+
 
 ### Q · Die Tür
 *Ritter → Schmied · sich auflehnen · „Die eiserne Tür hält der Glut stand.“*
 
-Der Schmied lag im Streit mit der Zauberin und verlangte vom Ritter einen Eid, ihm beizustehen, doch der Ritter verweigerte ihn. Der Schmied tobte, und die Hitze stieg dem Ritter ins Gesicht. »Bleib dir treu, wenn es heiß wird«, sagte er sich. »Du darfst die Hitze spüren und behältst doch deine Form.« Der Schmied stampfte davon und polterte: »Wer jeder Hitze standhalten will, wird spröde.«
+Der Schmied lag seit dem Sommer im Streit mit der Zauberin, weil sie seine Esse verregnet hatte. Er verlangte vom Ritter einen Eid, ihm beizustehen, gegen sie und gegen jeden, der ihr half. Der Ritter verweigerte ihn.
+
+Der Schmied tobte. Er schrie, er drohte, er warf den Hammer in die Ecke, und die Hitze aus der Esse und aus seinem Zorn stieg dem Ritter ins Gesicht. Der Ritter blieb stehen. »Bleib dir treu, wenn es heiß wird«, sagte er sich. »Du darfst die Hitze spüren und behältst doch deine Form.«
+
+Am Ende stampfte der Schmied davon und polterte über die Schulter: »Wer jeder Hitze standhalten will, wird spröde.« Eine Woche später kam er zurück und bat den Ritter, ihm beim Beschlagen eines Pferdes zu helfen, als sei nichts gewesen.
+
 
 ## Zauberin
 
 ### R · Der Regen
 *Zauberin → Bäuerin · geben · „Der Regen tränkt die Wurzeln.“*
 
-Die Zauberin flüsterte der Bäuerin eine Weisheit ins Ohr, die sie in vielen Wintern gewonnen hatte. »Gib weiter, was du gesammelt hast«, sagte sie sich. »Du hast lange still gelegen, nachgedacht, gelernt.« Die Bäuerin nickte so eifrig, dass die Zauberin lachen musste. »Wer zu viel gibt, erstickt, was er fördern will«, dachte sie.
+Die Bäuerin wollte einen Obstgarten anlegen und wusste nicht, wie man Bäume veredelt. Also ging sie zur Zauberin. Die führte sie zu ihrem ältesten Apfelbaum, zeigte ihr den Schnitt, das Reis und den Bast und flüsterte ihr ein paar Worte ins Ohr, die sie in vielen Wintern gelernt hatte.
+
+»Gib weiter, was du gesammelt hast«, sagte sie sich, während die Bäuerin den ersten Schnitt versuchte. »Du hast lange still gelegen, nachgedacht, gelernt.« Die Bäuerin nickte so eifrig, dass die Zauberin lachen musste.
+
+Den ganzen Frühling kam die Zauberin jeden Tag an den Zaun und gab neue Ratschläge, ob die Bäuerin fragte oder nicht. Im Mai blühten die ersten Bäume, und eines Morgens sah die Zauberin, wie die Bäuerin sich beim Gießen vor ihr hinter der Scheune versteckte. Sie musste lächeln und dachte: »Wer zu viel gibt, erstickt, was er fördern will.« Von da an kam sie nur noch, wenn man sie rief.
+
 
 ### S · Die Quelle
 *Zauberin → Ritter · nehmen · „Die Quelle entspringt dem Fels.“*
 
-Die Zauberin stahl dem Ritter im Schlaf den Ring und steckte ihn an; er war schwer und kalt. Am Morgen nahm der Ritter ihn ihr wieder ab. »Kehr zu dem zurück, was du klar weißt«, warnte er. »Grundsätze, Gewissheiten, ein klares Ja und ein klares Nein.« Die Zauberin rieb sich den Finger. »Wer zu lange an seinen Grundsätzen festhält, wird hart. Wer keine hat, verliert sich.«
+Der Ritter trug am Finger einen schweren Ring mit dem Wappen seines Vaters. Die Zauberin hatte sich oft gefragt, was ein Mensch an so etwas festhält. Als der Ritter eines Nachts bei ihr am Feuer eingeschlafen war, zog sie ihm den Ring vom Finger und steckte ihn sich an. Er war schwer und kalt.
+
+Am Morgen bemerkte der Ritter es sofort. Er nahm ihn ihr wieder ab, nicht grob, aber bestimmt. »Kehr zu dem zurück, was du klar weißt«, warnte er. »Grundsätze, Gewissheiten, ein klares Ja und ein klares Nein.«
+
+Die Zauberin rieb sich den Finger, auf dem der Ring einen hellen Abdruck hinterlassen hatte. Sie sah dem Ritter nach, wie er davonritt, und dachte: »Wer zu lange an seinen Grundsätzen festhält, wird hart. Wer keine hat, verliert sich.«
+
 
 ### T · Das Löschen
 *Zauberin → Schmied · verlangen · „Wasser löscht die Glut.“*
 
-Beim Erntefest geriet der Schmied mit den Burschen aus dem Dorf in Streit, und bald flogen die Krüge. »Bring Ruhe in die Aufregung«, sagte sich die Zauberin und verlangte vom Schmied, dass er sich setze. »Bleib ruhig; deine Ruhe breitet sich aus, und was eben noch loderte, kommt zur Besinnung.« Der Schmied setzte sich, und nach und nach wurde es still. Später knurrte er: »Wer jede Leidenschaft löscht, sitzt bald im Kalten.«
+Beim Erntefest hatte der Schmied zu viel getrunken. Er geriet mit den Burschen aus dem Dorf in Streit, wer die schwerste Garbe heben könne, und bald flogen die Krüge. Die Musik brach ab.
+
+»Bring Ruhe in die Aufregung«, sagte sich die Zauberin. Sie ging ohne Eile mitten zwischen die Streitenden und verlangte vom Schmied, dass er sich setze. »Bleib ruhig; deine Ruhe breitet sich aus, und was eben noch loderte, kommt zur Besinnung«, sagte sie leise zu ihm.
+
+Der Schmied setzte sich, und nach und nach wurde es still. Die Burschen gingen zurück an ihre Tische, und die Musik spielte weiter. Erst als die Zauberin außer Hörweite war, knurrte der Schmied in seinen Krug: »Wer jede Leidenschaft löscht, sitzt bald im Kalten.«
+
 
 ### U · Die Rinne
 *Zauberin → Mönch · sich auflehnen · „Wasser gräbt sich eine Rinne.“*
 
-Der Mönch bat die Zauberin, in ihr Glas schauen zu dürfen, um zu sehen, wohin der Bach im Frühjahr laufen würde. Sie verbarg es unter ihrem Tuch. »Stell dich deinen Grenzen«, raunte sie. »Arbeite dich an ihnen ab, geduldig und beharrlich, Jahr um Jahr. Mit der Zeit formst du selbst das Ufer, das dich führt.« Der Mönch ging zurück an seinen Damm. »Wer jedem Widerstand ausweicht, verliert jede Richtung.«
+Jedes Frühjahr suchte sich der Bach ein neues Bett und riss ein Stück vom Damm des Mönchs mit. Der Mönch bat die Zauberin, in ihr Glas schauen zu dürfen, um zu sehen, wohin der Bach diesmal laufen würde. Sie verbarg es unter ihrem Tuch.
+
+»Stell dich deinen Grenzen«, raunte sie. »Arbeite dich an ihnen ab, geduldig und beharrlich, Jahr um Jahr. Mit der Zeit formst du selbst das Ufer, das dich führt.« Der Mönch wusste nicht recht, ob sie ihn meinte oder den Bach.
+
+Er ging zurück an seinen Damm und baute weiter, Stein um Stein, Jahr um Jahr. Allmählich grub sich der Bach an der Mauer entlang eine Rinne und lief schließlich dort, wo der Mönch ihn haben wollte. Der Mönch sah lange auf das Wasser und dachte: »Wer jedem Widerstand ausweicht, verliert jede Richtung.«
+
 

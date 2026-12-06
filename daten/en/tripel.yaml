@@ -109,7 +109,7 @@
   gemuet: Hope and patience heal every sorrow.
   urteil: Time heals all wounds.
   licht: Do not fight; grow. Against a harsh rule or a strong opponent, force achieves nothing. Take it into your life without submitting, and keep growing. In time it loses its power, and the contested space is yours. Here patience is the wisest stratagem.
-  schatten: Whoever absorbs every obstacle ends up carrying a lot that is not their own. Whoever resists instead of enclosing it chokes themselves.
+  schatten: Whoever absorbs every obstacle ends up carrying a lot that is not their own. Whoever resists every obstacle instead of enclosing it chokes themselves.
 12:
   elemente: [Holz, Metall, Feuer]
   wendung: XII
@@ -169,7 +169,7 @@
   gemuet: Impatience for the new breaks up what has hardened and makes room for contentment.
   urteil: Letting go gives strength.
   licht: Gather yourself before you give. Take in what nourishes you, and let it loosen what has become hard and fixed in you. Only then pass it on. Your warmth now falls on prepared ground and makes it fertile.
-  schatten: Whoever gives their surplus to the wrong place sees it blown away. Whoever holds it back lets nothing grow.
+  schatten: Whoever gives their warmth where the ground is not prepared sees it blown away. Whoever gives nothing of themselves lets nothing grow.
 18:
   elemente: [Feuer, Holz, Metall]
   wendung: VI
@@ -179,7 +179,7 @@
   gemuet: Burning defiance withstands even harsh discipline.
   urteil: Resistance is strength.
   licht: Rely on those who stand behind you. When you stumble, they catch you. So you hold firm even when the blows grow hard, and much can take shape on your steadiness.
-  schatten: Whoever only endures is worn down. Whoever only strikes soon finds no one left who stands up to them.
+  schatten: Whoever tries to bear every blow alone is worn down. Whoever yields to every blow can give shape to nothing.
 19:
   elemente: [Feuer, Metall, Wasser]
   wendung: VII
@@ -219,7 +219,7 @@
   gemuet: Faith brings new hope even in anxious times.
   urteil: After the longest night the light returns.
   licht: 'Keep the light awake when it is darkest. Against the cold a fire does little, but it shows that you are waiting for the turn. The stillness of winter is not emptiness: what stands against you now becomes the ground for what breaks forth in spring.'
-  schatten: Whoever only fights the dark time finds no rest in it. Whoever gives in to it entirely misses the turn.
+  schatten: Whoever only fights the dark days finds no rest in them. Whoever gives in to the darkness entirely does not notice when the light returns.
 23:
   elemente: [Feuer, Wasser, Metall]
   wendung: XI
@@ -299,7 +299,7 @@
   gemuet: Familiar intimacy is sometimes restless, but it protects against loneliness.
   urteil: Whoever moves closer together survives the winter.
   licht: 'Let yourself be warmed so that you can protect. You offer others shelter, and in return they give you what you would not have alone: warmth, closeness, life in the house. Together you endure what rages outside.'
-  schatten: Whoever seals themselves in completely suffocates in their own stale air. Whoever leaves the cracks open freezes along with all who seek shelter with them.
+  schatten: Whoever stops up every crack runs short of air. Whoever seals nothing freezes along with all who seek shelter with them.
 31:
   elemente: [Erde, Wasser, Holz]
   wendung: VII
@@ -329,7 +329,7 @@
   gemuet: Carefulness lets good things come about that last long.
   urteil: What was allowed to dry withstands the fire.
   licht: 'Now care comes before enthusiasm. Shaping, letting dry, waiting: step by step, and every shortcut would take its revenge. It is laborious. But when everything is ready, the warmth comes to you, and you become what you are meant to be.'
-  schatten: Whoever exposes themselves too early to the heat of a matter perishes in it. Whoever never dares remains unformed.
+  schatten: Whoever meets the heat too early cracks. Whoever never ventures into the fire remains unformed.
 34:
   elemente: [Erde, Holz, Feuer]
   wendung: X
@@ -339,7 +339,7 @@
   gemuet: Clearing out radically stirs displeasure at first, yet makes way for enthusiasm.
   urteil: Everything has its use.
   licht: Turn the burden into strength. Something foreign pushes into your life, tugs at your order, takes away your peace. Face it. What has pressed upon you can become the fire that tempers you.
-  schatten: Whoever fears every intrusion stays soft and untested. Whoever lets everything run wild loses themselves beneath it.
+  schatten: Whoever fends off everything foreign is never tempered. Whoever lets everything run wild loses themselves beneath it.
 35:
   elemente: [Erde, Holz, Wasser]
   wendung: XI
@@ -429,7 +429,7 @@
   gemuet: Thorough planning awakens drive and anticipation.
   urteil: Whoever readies the wood keeps the fire.
   licht: Prepare what keeps the warmth alive. What is too coarse burns badly; split and made ready, it feeds the embers. Small, steady effort keeps a fire that has burned for a long time.
-  schatten: Whoever chops everything up soon has nothing but fragments. Whoever never splits smothers enthusiasm under what is too coarse.
+  schatten: Whoever chops everything up soon has nothing but fragments. Whoever splits nothing smothers the fire under chunks too large.
 44:
   elemente: [Metall, Holz, Wasser]
   wendung: VIII
@@ -439,7 +439,7 @@
   gemuet: Criticism accepted turns dissatisfaction into calm.
   urteil: What seemed difficult will one day be light as a feather.
   licht: Go straight through. Something unwieldy lay in your way. With clear decisions you have made of it something that carries you, to the other shore. The shortest way did not lead around the obstacle but through it.
-  schatten: Whoever takes away too much to reach the goal quickly loses what carries them. Whoever leaves a matter lying too long finds it dried out and cracked.
+  schatten: Whoever takes away too much to reach the goal quickly loses what carries them. What lies about too long dries out and cracks.
 45:
   elemente: [Metall, Holz, Erde]
   wendung: IX
@@ -489,7 +489,7 @@
   gemuet: After long waiting, new hope awakens.
   urteil: From the snow grows the blossom.
   licht: Trust that what is still bears fruit. What lay in you over the winter now puts out shoots, and soon it blooms so that others delight in it. Do not push too hard; it comes when its time has come.
-  schatten: Whoever tries to force success brings forth only stunted things. Whoever misses the awakening is still waiting when it is all over.
+  schatten: Whoever tries to force success brings forth only stunted things. Whoever misses the right moment to set out is still waiting when it is all over.
 50:
   elemente: [Wasser, Holz, Erde]
   wendung: II
@@ -539,7 +539,7 @@
   gemuet: Inner calm and firm principles are not carried away by any enthusiasm.
   urteil: Whoever is self-sufficient need not fear enemies.
   licht: Lean on what is firm in you. You have principles that have proven themselves, and people of clear judgment at your side. They hold firm where it gets hottest. Under their protection you keep calm.
-  schatten: Whoever only entrenches themselves behind principles helps no one. Whoever goes into a quarrel without them gets lost in it.
+  schatten: Whoever only entrenches themselves behind principles helps no one. Whoever goes into a quarrel without principles gets lost in it.
 55:
   elemente: [Wasser, Feuer, Erde]
   wendung: VII
@@ -559,7 +559,7 @@
   gemuet: Reined-in overzealousness becomes healthy initiative.
   urteil: Whoever wants to win land must keep the fire in check.
   licht: Use the force at your disposal, but set it limits. What you want to lay open needs a fire you cannot fully control. Decide beforehand where it should end; then what you gain belongs to you.
-  schatten: Whoever unleashes the force unchecked destroys more than they gain. Whoever never dares stays in the thicket.
+  schatten: Whoever unleashes the force unchecked destroys more than they gain. Whoever never dares to light a fire stays in the thicket.
 57:
   elemente: [Wasser, Feuer, Metall]
   wendung: IX
@@ -569,7 +569,7 @@
   gemuet: Tamed passion becomes deep understanding.
   urteil: What has been recognised wants to be made fast.
   licht: 'Stay with it until the truth becomes visible. For a long time a cloudy layer covers what really matters; patience and heat dissolve it. When it gleams, the moment is brief: hold on to what you have recognised.'
-  schatten: Whoever breaks off the refining too early holds only cloudy things. Whoever misses the moment when it gleams pure must start over.
+  schatten: Whoever breaks off the refining too early holds only cloudy things. Whoever misses the brief moment when the pure metal gleams must start over.
 58:
   elemente: [Wasser, Erde, Metall]
   wendung: X
@@ -589,7 +589,7 @@
   gemuet: Misgivings patiently cleared away bring people closer together.
   urteil: Steady work uncovers what serves many.
   licht: Work patiently on what seems firm. You cannot get at what is firm directly, but steady work uncovers what lies within it. Someone else gives it form, and in the end many are helped.
-  schatten: Whoever always lets themselves be carried forgets that they themselves can move something. Whoever keeps what has been uncovered for themselves has dug in vain.
+  schatten: Whoever only waits for the great breakthrough overlooks what steady work uncovers. Whoever keeps what has been uncovered for themselves has worked in vain.
 60:
   elemente: [Wasser, Erde, Holz]
   wendung: XII

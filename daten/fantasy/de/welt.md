@@ -46,14 +46,14 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 - **Der Bach** entspringt am Talschluss im Fels, gleich oberhalb der Mühle, fließt durch ihren Teich (die Klause)
   und über das Mühlrad, durch den Wald des Abts (41), hinüber ans Ostufer durch den Weiher der Bäuerin und
   am Dorf vorbei, schwingt zurück an den Hang unter dem Kloster (59) und wird unterhalb zum **Fluss**.
-  Im Frühjahr führt er Hochwasser, das bis an das Haus der Müllerin reichen kann (50, 58).
+  Im Frühjahr führt er Hochwasser, das bis an die Mühle reichen kann (50, 58).
 - **Das Moor** liegt am Fuß des Berges im Talschluss, unterhalb des Teichs der Müllerin, der es speist (24).
   Es ist ein **Niedermoor** (vom Grund- und Quellwasser gespeist), kein Hochmoor. Man sticht dort Torf.
 - **Der Weiher der Bäuerin** liegt in der Talmitte am Ostufer, neben ihrem Hof: ein großer, von ihren
   Vorfahren aufgestauter Weiher mit altem Damm (9), auf dem sie ein Boot hat (10). Er ist ihr Eigentum;
   einen natürlichen See gibt es im Tal nicht.
-- **Die Aue** liegt im unteren Tal am Fluss: Wiesen des Klosters, Felder der Bäuerin, der Weg zur Fähre
-  (44). Im Frühjahr tritt der Fluss über die Ufer (60, Begegnungen L und Erde–Wasser). Der Fluss
+- **Die Aue** liegt im unteren Tal am Fluss: Wiesen des Klosters, Felder der Bäuerin.
+  Im Frühjahr tritt der Fluss über die Ufer (60, Begegnungen L und Erde–Wasser). Der Fluss
   fließt aus dem Tal zur Burg des Grafen, zur Stadt und bis ans Meer (39).
 - **Der Hügel** am Osthang über dem Dorf mit dem Feuerplatz für die Sonnenwende (3, 22).
 - **Die Straße** kommt von der Stadt talaufwärts, an der Schmiede vorbei durchs Dorf, am Gut des Ritters
@@ -62,13 +62,16 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 ## Die fünf Orte der Figuren
 
 - **Die Mühle der Müllerin** ganz oben im Tal, wo der Bach aus dem Berg kommt. Sie führt die Mühle des
-  Klosters (Bannmühle; das ganze Tal mahlt dort) und wohnt im Haus daneben. Zugleich ist sie die Heilerin
-  des Tals: Sie kennt Kräuter, Wetter und Wasser, und die Kranken kommen zu ihr. Dazu ein Brunnen am Haus, ihr Teich mit Wehr, der als **Klause** den Bach staut und das Mühlrad treibt
-  (41), ihr Kräutergarten mit Hecke (55), ein alter Apfelbaum und ein Erlenbruch (35). Die Mühle steht auf
-  weichem Grund, auf Erlenpfählen, die das Kloster schlagen ließ, als es die alte, morsche Mühle ersetzte
-  (35). Nach dem Hochwasser, das ihr Wohnhaus fortreißt, bekommt sie Klosterland oben am Hang über ihrer
-  Mühle (50). Nach dem Hochwasser ist auch die Klause verschlammt (58). Auf dem Weg zu ihr geht es überall „den Hang herauf“ (54, 58). Mühlen lagen abseits, das Rad
-  ging bei Nacht, und man redete über die, die dort wohnten; das nährt das Gerede über die Müllerin.
+  Klosters (Bannmühle; das ganze Tal mahlt dort) und wohnt im Haus daneben. In der Stube schenkt sie Bier aus
+  (Mühlschänke; die Gäste warten dort auf ihr Mehl), und im Backofen bäckt sie Brot. Sie kennt Kräuter,
+  Wetter und Wasser, und wer Rat braucht, kommt zu ihr. Dazu ein Brunnen am Haus, ihr Teich mit Wehr, der
+  als **Klause** den Bach staut und das Mühlrad treibt (41), ihr Kräutergarten mit Hecke (55), ein alter
+  Apfelbaum und ein Erlenbruch (35), ein Schafstall; die Schafe fressen die Kleie (51). Das Hochwasser reißt
+  den Stall neben der Mühle fort, und sie baut einen neuen oben im alten Schafpferch des Klosters am
+  Waldrand (50); nach dem Hochwasser ist auch die Klause verschlammt (58). Die Mühle steht auf weichem
+  Grund, auf Erlenpfählen, die das Kloster schlagen ließ, als es die alte, morsche Mühle ersetzte (35).
+  Auf dem Weg zu ihr geht es überall „den Hang herauf“ (54, 58). Mühlen lagen abseits, das Rad ging bei
+  Nacht, und man redete über die, die dort wohnten; das nährt das Gerede über die Müllerin.
 - **Das Gut des Ritters** an der Westflanke im oberen Tal: ein festes Haus mit einem alten Wehrturm, der
   das obere Tal und den Weg zum Pass schützt (45), Stall und Scheune, Weiden für die Pferde, etwas Acker und
   ein Weinhang (Begegnung N). Im Bach unterhalb wäscht er Gold (32). Ein Lehen des Grafen; der Ritter
@@ -91,7 +94,8 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 
 Schwere Arbeit tun die fünf nicht allein, sondern lassen sie tun: die Bäuerin durch ihre Knechte und Mägde,
 der Abt durch seine Mönche, der Schmied mit Gesellen und einem Lehrling. Der Ritter hat einige Knechte auf seinem Gut,
-packt aber oft selbst mit an; die Müllerin hat für die Mühle einen Mühlknecht, ihre Kranken versorgt sie allein. Handwerke wie Radmachen oder Töpfern übt keiner der
+packt aber oft selbst mit an; die Müllerin hat für die Mühle einen Mühlknecht. Die Mühle braucht ständig
+eiserne Teile vom Schmied (Mühleisen, Zapfen, Bänder, Reifen); das gibt Stoff für weitere Geschichten. Handwerke wie Radmachen oder Töpfern übt keiner der
 fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 
 ## Wem was gehört
@@ -102,13 +106,27 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 - **Der Graf** ist Herr des Landes; er erscheint nie selbst. Ihm gehören Bach und Fluss (Wasserrecht, 6),
   und er erhebt Grundzins und Abgaben; den Zehnten bekommt das Kloster. Eine zusätzliche Abgabe des Grafen ist
   unrecht und wird abgewehrt (36). Seine Burg liegt unterhalb des Tals am Fluss.
-- **Das Kloster** besitzt den Westhang mit Wald und Steinbruch, Land oben am Hang (Schäferhütte, 50), die
-  Silberader im Berg, Wiesen und Felder in der Aue, ein Brachfeld hinter der Klostermauer (8), einen
-  verwilderten Hang über dem Garten der Müllerin (55) und die Mühle, die die Müllerin führt.
+- **Das Kloster** besitzt den Westhang mit Wald und Steinbruch, den alten Schafpferch am Waldrand (der Müllerin überlassen, 50), die
+  Silberader im Berg, Wiesen und Felder in der Aue, ein Brachfeld hinter der Klostermauer (8), den
+  Hang über dem Garten der Müllerin, den ihm der Schmied gab (55), und die Mühle, die die Müllerin führt.
 - **Die Bäuerin** besitzt ihren freien Hof mit Garten, Feldern, der Wiese am Bach und dem Weiher.
-- **Der Schmied** besitzt Schmiede, Haus und den Südhang mit den Reben.
-- **Die Müllerin** besitzt Haus, Brunnen, Teich mit Klause, Kräutergarten und den Erlenbruch; die Mühle führt sie für das Kloster.
+- **Der Schmied** besitzt Schmiede, Haus und den Südhang mit den Reben; ein ererbter, verwilderter Hang weit oben
+  über dem Garten der Müllerin geht an das Kloster (55).
+- **Die Müllerin** besitzt Haus mit Stube und Backofen, Schafe, Brunnen, Teich mit Klause, Kräutergarten und den Erlenbruch; die Mühle führt sie für das Kloster.
 - **Das Dorf gemeinsam**: Dorfbrunnen (25), Erntewagen (21), Feuerplatz auf dem Hügel, Weide; das Moor ist
   strittig (24).
 - **Weitere Leute im Dorf**: der Wirt und sein Sohn (48, 49, 54), der Mühlknecht der Müllerin, Burschen, Kinder, Pilger auf dem
   Weg über den Pass (52).
+
+## Tiere
+
+In einem Dorf dieser Zeit gibt es überall Tiere; sie sollen in den Geschichten vorkommen.
+
+- **Bäuerin**: Kühe (6), Ochsen (44), Schweine, Gänse (18), Hühner, Bienen (28), Hofkatzen, ein Hofhund;
+  das Waisenlamm aus 51 wird ihr Schaf.
+- **Müllerin**: Schafe, die die Kleie fressen (50, 51); Katzen gegen die Mäuse im Mehl.
+- **Ritter**: Pferde (2, 23); Jagdhunde möglich.
+- **Kloster**: Kühe, Schweine, Bienen für das Wachs.
+- **Schmied**: beschlägt Pferde und Ochsen (18); ein Hund am Haus.
+- **Wild**: Hasen, Igel, Füchse, Rehe im Wald, Forellen im Bach, Raben. Im Spiel kommen Hasen, Igel, Gänse
+  und Katzen vor; die sollen auch im Buch auftauchen.

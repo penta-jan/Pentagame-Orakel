@@ -62,11 +62,11 @@ Feuer-Metall:
 Feuer-Wasser:
   ding: Esse
   text: |
-    Der Rauch aus der Esse zog jeden Abend über den Garten der Müllerin, und ihre Kräuter schmeckten bald nach Ruß. Sie verlangte vom Schmied, das Feuer zu löschen, doch er dachte nicht daran.
+    Den Sommer über brannte der Schmied oben im Klosterwald, nicht weit von der Mühle, Holzkohle für den Winter. Der Rauch des Meilers zog jeden Abend über den Garten der Müllerin, und ihre Kräuter schmeckten bald nach Ruß. Sie verlangte vom Schmied, das Feuer zu löschen, doch er dachte nicht daran.
 
-    Sie sah zum Himmel und sagte nur, er werde schon sehen. Am nächsten Tag begann es zu regnen, Tag um Tag, eine ganze Woche lang, und der Schmied war sicher, dass sie es geschickt hatte. Die Glut zischte, die Kohle wurde nass. »{L1}«, sagte sich der Schmied. Er spannte Häute über die Esse und arbeitete weiter. »{L4}«
+    Sie sah zum Himmel und sagte nur, er werde schon sehen. Am nächsten Tag begann es zu regnen, Tag um Tag, eine ganze Woche lang, und der Schmied war sicher, dass sie es geschickt hatte. Der Meiler zischte und dampfte. »{L1}«, sagte sich der Schmied. Er deckte ihn mit frischen Soden nach und wachte Tag und Nacht dabei. »{L4}«
 
-    Am achten Tag hörte der Regen auf. Die Müllerin kam herüber und sah das Feuer, das noch immer brannte. Sie nickte und dachte: »{S2}« Den Rauch leitete der Schmied von da an durch ein Rohr nach Osten, fort von ihrem Garten.
+    Am achten Tag hörte der Regen auf. Die Müllerin kam herüber und sah den Meiler, der noch immer glühte. Sie nickte und dachte: »{S2}« Den nächsten Meiler setzte der Schmied weiter unten im Wald, fort von ihrem Garten.
 Erde-Metall:
   ding: Silber
   text: |
@@ -102,11 +102,11 @@ Erde-Holz:
 Metall-Wasser:
   ding: Krug Wein
   text: |
-    Im Herbst wurde auf dem Gut des Ritters zum ersten Mal seit Jahren wieder Wein gelesen, an dem Hang, den sein Großvater bepflanzt hatte. Es gab vier Krüge mehr, als er brauchte. Er hätte sie verkaufen können oder trinken.
+    Im Herbst wurde auf dem Gut des Ritters zum ersten Mal seit Jahren wieder Wein gelesen, an dem Hang, den sein Großvater bepflanzt hatte. Es gab vier Fässer mehr, als er brauchte. Er hätte sie verkaufen können oder trinken.
 
-    Doch er erinnerte sich, was die Müllerin ihm geraten hatte, als er das Gut übernahm. »{L1}«, hatte sie gesagt. »{L2}« Also verkaufte er einen Krug, behielt einen für sich und einen für den Winter, und den vierten brachte er ihr. Sie hatte den Reben im Frühjahr gegen den Frost geholfen; ohne sie wäre nichts zu lesen gewesen.
+    Doch er erinnerte sich, was die Müllerin ihm geraten hatte, als er das Gut übernahm. »{L1}«, hatte sie gesagt. »{L2}« Also verkaufte er ein Fass, behielt eins für sich und eins für den Winter, und das vierte brachte er ihr in die Mühlschänke. Sie hatte den Reben im Frühjahr gegen den Frost geholfen; ohne sie wäre nichts zu lesen gewesen.
 
-    Die Müllerin schenkte zwei Becher ein, reichte ihm einen und sagte: »{S1}«
+    Die Müllerin zapfte zwei Becher, reichte ihm einen und sagte: »{S1}«
 Metall-Erde:
   ding: Laib Brot
   text: |
@@ -134,7 +134,7 @@ Metall-Feuer:
 Wasser-Holz:
   ding: Weisheit
   text: |
-    Die Bäuerin wollte einen Obstgarten anlegen und wusste nicht, wie man Bäume veredelt. Also ging sie zur Müllerin. Die führte sie zu ihrem ältesten Apfelbaum, zeigte ihr den Schnitt, das Reis und den Bast und flüsterte ihr ein paar Worte ins Ohr, die sie in vielen Wintern gelernt hatte.
+    Die Bäuerin wollte einen Obstgarten anlegen und wusste nicht recht, wie man Bäume veredelt. Also ging sie zur Müllerin. Die führte sie zu ihrem ältesten Apfelbaum, zeigte ihr den Schnitt, das Reis und den Bast und flüsterte ihr ein paar Worte ins Ohr, die sie in vielen Wintern gelernt hatte.
 
     »{L1}«, sagte sie sich, während die Bäuerin den ersten Schnitt versuchte. »{L2}« Die Bäuerin nickte so eifrig, dass die Müllerin lachen musste.
 
@@ -142,9 +142,9 @@ Wasser-Holz:
 Wasser-Metall:
   ding: Ring
   text: |
-    Der Ritter trug am Finger einen schweren Ring mit dem Wappen seines Vaters. Die Müllerin hatte sich oft gefragt, was ein Mensch an so etwas festhält. Als der Ritter eines Nachts bei ihr am Feuer eingeschlafen war, zog sie ihm den Ring vom Finger und steckte ihn sich an. Er war schwer und kalt.
+    Der Ritter trug am Finger den schweren Siegelring seines Vaters. Die Müllerin hatte sich oft gefragt, was ein Mensch an so etwas festhält. Als der Ritter eines Nachts bei ihr am Feuer eingeschlafen war, zog sie ihm den Ring vom Finger und steckte ihn sich an. Er war schwer und kalt.
 
-    Am Morgen bemerkte der Ritter es sofort. Er nahm ihn ihr wieder ab, nicht grob, aber bestimmt. »{L1}«, warnte er. »{L3}«
+    Am Morgen merkte der Ritter es natürlich sofort. Er nahm ihn ihr wieder ab, nicht grob, aber bestimmt. »{L1}«, warnte er. »{L3}«
 
     Die Müllerin rieb sich den Finger, auf dem der Ring einen hellen Abdruck hinterlassen hatte. Sie sah dem Ritter nach, wie er davonritt, und dachte: »{S}«
 Wasser-Feuer:

@@ -15,6 +15,15 @@
 % Urteil als Motto rechts oben
 \newcommand{\motto}[1]{\epigraph{\itshape #1}{}}
 \usepackage{xcolor}
+\usepackage{tikz}
+\newfontfamily\cjk{Noto Serif CJK TC}
+\input{tex/kreise}
+% Im Kopf statt „Geschichten“ / „Begegnungen“: die Elemente als Kreise
+\newcommand{\kopfradius}{0.6em}
+\DeclareRobustCommand{\kopfkreise}[3]{\normalfont\raisebox{2pt}{\mycombination[\kopfradius]{#1}{#2}{#3}}}
+\DeclareRobustCommand{\kopfpaar}[2]{\normalfont\raisebox{2pt}{\tikz[baseline=-0.6ex]{\elementkreis{\kopfradius}{0}{#1}\elementkreis{\kopfradius}{2.3*\kopfradius}{#2}}}}
+\newcommand{\elemente}[3]{\gdef\elA{#1}\gdef\elB{#2}\gdef\elC{#3}}
+\newcommand{\elA}{}\newcommand{\elB}{}\newcommand{\elC}{}
 \usepackage{array}
 \usepackage[hidelinks]{hyperref}
 \pagestyle{scrheadings}
@@ -43,7 +52,7 @@
 % \begegnung{Buchstabe}{Titel}{Wer handelt an wem}{Urteil}
 \newcommand{\begegnung}[4]{%
   \par\ifgruppenkopf\global\gruppenkopffalse\else\clearpage\fi
-  \hypertarget{begegnung:#1}{}\addcontentsline{toc}{subsection}{#1\texorpdfstring{\enspace}{ }#2}\markright{#1\enspace #2}%
+  \hypertarget{begegnung:#1}{}\addcontentsline{toc}{subsection}{#1\texorpdfstring{\enspace}{ }#2}\markboth{\kopfpaar{\elA}{\elB}}{#1\enspace #2}%
   {\noindent\large\bfseries #1\enspace·\enspace #2\par}\nopagebreak
   \motto{#4}\gdef\wer{#3}\noindent\ignorespaces}
 % Am Fuß der Begegnung: wer an wem handelt (rein technisch)
@@ -61,7 +70,7 @@
   \clearpage
   \hypertarget{geschichte:#1}{}%
   \addsec[#1\texorpdfstring{\enspace}{ }#2]{#1\enspace·\enspace #2}%
-  \markright{#1\enspace #2}%
+  \markboth{\kopfkreise{\elA}{\elB}{\elC}}{#1\enspace #2}%
   \vspace{-0.8\baselineskip}%
   \motto{#5}\gdef\wer{#3}\gdef\wendung{#4}%
   \noindent\ignorespaces}

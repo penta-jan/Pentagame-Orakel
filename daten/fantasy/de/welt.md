@@ -52,8 +52,8 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 - **Der Weiher der Bäuerin** liegt in der Talmitte am Ostufer, neben ihrem Hof: ein großer, von ihren
   Vorfahren aufgestauter Weiher mit altem Damm (9), auf dem sie ein Boot hat (10). Er ist ihr Eigentum;
   einen natürlichen See gibt es im Tal nicht.
-- **Die Aue** liegt im unteren Tal am Fluss: Wiesen des Klosters, Felder der Bäuerin, der Weg zur Fähre
-  (44). Im Frühjahr tritt der Fluss über die Ufer (60, Begegnungen L und Erde–Wasser). Der Fluss
+- **Die Aue** liegt im unteren Tal am Fluss: Wiesen des Klosters, Felder der Bäuerin.
+  Im Frühjahr tritt der Fluss über die Ufer (60, Begegnungen L und Erde–Wasser). Der Fluss
   fließt aus dem Tal zur Burg des Grafen, zur Stadt und bis ans Meer (39).
 - **Der Hügel** am Osthang über dem Dorf mit dem Feuerplatz für die Sonnenwende (3, 22).
 - **Die Straße** kommt von der Stadt talaufwärts, an der Schmiede vorbei durchs Dorf, am Gut des Ritters

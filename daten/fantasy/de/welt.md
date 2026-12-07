@@ -3,38 +3,84 @@
 Verbindliche Angaben für alle Geschichten und Begegnungen der Fantasy-Ausgabe und Grundlage für eine
 spätere Karte und Illustrationen. Wenn eine Geschichte einen neuen Ort braucht, wird er hier eingetragen.
 
+## Grundregel: Wasser fließt bergab
+
+Was am Bach liegt, liegt umso höher, je weiter oben am Bach es liegt. Die Heilerin muss zuoberst wohnen,
+denn sie hält mit ihrer Klause den Bach in der Hand (9, 24, 41) und ihre Quelle liegt über dem Kloster
+(31, 58). Ein Ort an einer Talflanke kann höher liegen als einer, der weiter bachaufwärts auf dem Talboden
+liegt (das Kloster liegt über dem Dorf, obwohl es bachabwärts davon steht).
+
+## Anordnung nach den Wandlungsphasen
+
+Die fünf Orte liegen wie der Kreis der Wandlungsphasen auf einem Kompass mit Norden oben:
+
+```
+                    Heilerin (Wasser)
+                    Talschluss, Norden
+                           |
+   Ritter (Metall)         |  Bach
+   Westflanke, oben         \
+                             \____
+                                  \    Bäuerin (Holz)
+                                  /    Ostufer, Talmitte, Weiher
+                                 /
+   Abt (Erde)                   /
+   Westflanke, unten            \
+                                 \
+                          Schmied (Feuer)
+                          Talausgang, Süden
+```
+
+Im Uhrzeigersinn von oben: Wasser → Holz → Feuer → Erde → Metall → Wasser, der nährende Kreis.
+Der Bach schwingt von der Heilerin hinüber zur Bäuerin, zurück unter das Kloster und hinaus am Schmied vorbei.
+
 ## Landschaft
 
-- **Der Berg** im Norden. An seinem Südhang Wald (Buchen, weiter oben Fichten), darin der Steinbruch
-  des Klosters und, im Fels über dem Tal, eine Silberader (Geschichte 23).
-- **Pentadorf** liegt am Fuß des Berges, wo das Tal sich zu den Auen öffnet.
-- **Der Bach** kommt vom Berg, fließt durch die Auen und mitten durchs Dorf und mündet unterhalb des Dorfes
-  in **den See**. Am Bach: die Mühle des Klosters (35), der Fischteich der Bäuerin (9), die Wiese der
-  Bäuerin mit den Weiden am Ufer (6).
-- **Der See** liegt unterhalb des Dorfes; die Bäuerin hat dort ein Boot (10).
-- **Der Fluss** fließt aus dem See weiter ins Tal. Am Fluss: die Fähre (44), Gold im Kies (32). Er tritt im
-  Frühjahr über die Ufer und überschwemmt die Wiesen in der Aue (60, Begegnung L).
-- **Das Moor** liegt am Fuß des Berges im Talgrund, wo Hangwasser und Quellen zusammenlaufen. Es ist ein
-  **Niedermoor** (vom Grundwasser gespeist), kein Hochmoor, das nur vom Regen lebt und meist auf Hochflächen
-  liegt. Man sticht dort Torf (24).
-- **Der Hügel** über dem Dorf mit dem Feuerplatz für die Sonnenwende (22).
-- **Die Straße** führt talabwärts am Fluss entlang zur Stadt mit dem Markt (Begegnung C, M).
+- **Das Tal** läuft von Norden nach Süden und hat Berge an drei Seiten. Im Norden **der Berg** mit dem
+  **Pass** (27, 52) und den **Bergdörfern** (13); dort zieht das Wetter auf (14). An den Hängen Wald
+  (Buchen, weiter oben Fichten), der Steinbruch des Klosters und, im Fels über dem Tal, eine Silberader (23).
+- **Der Bach** entspringt am Talschluss bei der Quelle der Heilerin, fließt durch ihren Teich (die Klause),
+  an der Mühle vorbei, durch den Wald des Abts (41), hinüber ans Ostufer durch den Weiher der Bäuerin und
+  am Dorf vorbei, schwingt zurück an den Hang unter dem Kloster (59) und wird unterhalb zum **Fluss**.
+  Im Frühjahr führt er Hochwasser, das bis an die Hütte der Heilerin reichen kann (50, 58).
+- **Das Moor** liegt am Fuß des Berges im Talschluss, unterhalb des Teichs der Heilerin, der es speist (24).
+  Es ist ein **Niedermoor** (vom Grund- und Quellwasser gespeist), kein Hochmoor. Man sticht dort Torf.
+- **Der Weiher der Bäuerin** liegt in der Talmitte am Ostufer, neben ihrem Hof: ein großer, von ihren
+  Vorfahren aufgestauter Weiher mit altem Damm (9), auf dem sie ein Boot hat (10). Er ist ihr Eigentum;
+  einen natürlichen See gibt es im Tal nicht.
+- **Die Aue** liegt im unteren Tal am Fluss: Wiesen des Klosters, Felder der Bäuerin, der Weg zur Fähre
+  (44). Im Frühjahr tritt der Fluss über die Ufer (60, Begegnungen L und Erde–Wasser). Der Fluss
+  fließt aus dem Tal zur Burg des Grafen, zur Stadt und bis ans Meer (39).
+- **Der Hügel** am Osthang über dem Dorf mit dem Feuerplatz für die Sonnenwende (3, 22).
+- **Die Straße** kommt von der Stadt talaufwärts, an der Schmiede vorbei durchs Dorf, am Gut des Ritters
+  vorüber und über den Pass.
 
 ## Die fünf Orte der Figuren
 
-- **Der Hof der Bäuerin** im Dorf, nahe am Bach: Haus, Scheune, Keller (12), Garten mit Hecke (Begegnung P)
-  und dem alten Eichenstumpf, Bienen (28, Begegnung A), Obstbäume (53, Begegnung R), Felder in der Aue.
+- **Die Hütte der Heilerin** ganz oben im Tal, wo der Bach aus dem Berg kommt: ihre Quelle, ihr Teich mit
+  Wehr, der als **Klause** den Bach staut und die Mühle speist (41), ihr Kräutergarten mit Hecke (55),
+  ein alter Apfelbaum und ein Erlenbruch (35). Nach dem Hochwasser bekommt sie Klosterland oben am Hang
+  über ihrer Quelle (50). Auf dem Weg zu ihr geht es überall „den Hang herauf“ (54, 58).
+- **Die Mühle** gehört dem Kloster und steht gleich unter der Klause auf weichem Grund, auf Erlenpfählen
+  aus dem Bruch der Heilerin (35). Sie wird vom **Müller** betrieben (48, 49, 54), nicht von der Heilerin;
+  das Wasser aber hält sie.
+- **Das Gut des Ritters** an der Westflanke im oberen Tal: ein festes Haus mit einem alten Wehrturm, der
+  das obere Tal und den Weg zum Pass schützt (45), Stall und Scheune, Weiden für die Pferde, etwas Acker und
+  ein Weinhang (Begegnung N). Im Bach unterhalb wäscht er Gold (32). Ein Lehen des Grafen; der Ritter
+  schuldet ihm dafür Dienst und ist deshalb oft im Feld oder im Auftrag des Grafen unterwegs.
+- **Der Hof der Bäuerin** in der Talmitte am Ostufer, im Dorf, am Bach und an ihrem Weiher: Haus, Scheune,
+  Keller (12), Garten mit Hecke (Begegnung P) und dem alten Eichenstumpf, Bienen (28, Begegnung A),
+  Obstbäume (53, Begegnung R), die Wiese am Bach mit den Weiden (6), Felder bis hinunter in die Aue.
   Ihr Land grenzt an die Klostermauer (Brombeeren, 34).
-- **Die Schmiede** am Dorfausgang, dem Berg zu, mit Abstand zu den Häusern (Rauch, Funken, Lärm). Daneben
-  das Haus des Schmieds mit Stube und Ofen. Dahinter ein Südhang mit Reben, die die Bäuerin ihm geschenkt
-  hat (2).
-- **Das Kloster** am Hang über dem Dorf: Kirche, Kreuzgang, Schreibstube, Speicher, Stall, Scheune,
-  Klostergarten an der Klostermauer, Krypta, Brunnen, die Kelter für das ganze Dorf (2). Der Abt leitet es; es gibt weitere Mönche.
-- **Die Hütte der Heilerin** am Dorfrand, bei der Quelle und ihrem Teich. Der Teich hat ein Wehr und fließt
-  in den Bach ab (9, 24). Daneben ihr Kräutergarten, ein alter Apfelbaum und ein Erlenbruch (35).
-- **Das Gut des Ritters** am Fluss, unterhalb des Sees: ein festes Haus mit einem alten Wehrturm (45),
-  Stall und Scheune, Weiden für die Pferde, etwas Acker und ein Weinhang (Begegnung N). Ein Lehen des Grafen;
-  der Ritter schuldet ihm dafür Dienst und ist deshalb oft im Feld oder im Auftrag des Grafen unterwegs.
+- **Das Kloster** an der Westflanke im unteren Tal, auf einer Terrasse über dem Bach, der den Hang darunter
+  annagt (59), gegenüber dem Dorf; man geht vom Dorf „den Hang herauf“ (36, 46). Kirche, Kreuzgang,
+  Schreibstube, Speicher, Stall, Scheune, Klostergarten an der Klostermauer, gewässert über einen Graben von
+  der Quelle der Heilerin (31), Krypta, flacher Brunnen (25), die Kelter für das ganze Dorf (2).
+  Der Abt leitet es; es gibt weitere Mönche.
+- **Die Schmiede** am unteren Dorfausgang am Talausgang, wo die Straße zur Stadt hinausführt, mit Abstand zu
+  den Häusern (Rauch, Funken, Lärm); der Weg dorthin ist für die Bäuerin weit (18). Zum Kloster geht es von
+  dort hinauf (1, 46). Daneben das Haus des Schmieds mit Stube und Ofen. Dahinter ein Südhang mit Reben, die
+  die Bäuerin ihm überlassen hat (2).
 
 ## Wer für wen arbeitet
 
@@ -47,15 +93,16 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 
 - **Der Ritter** hat sein Gut vom Grafen zu Lehen. Sein Vater forderte einst Frondienst von den Höfen am
   Bach; der Hof der Bäuerin ist aber frei (11). Zum Burgwerk, der Arbeit am Wehrturm, ist jeder Hof
-  verpflichtet, auch ein freier (45). Der Wald am Berg gehört dem Kloster und dem Rittergut, nicht den Bauern.
-- **Der Graf** ist Herr des Landes; er erscheint nie selbst. Ihm gehören Bach, See und Fluss (Wasserrecht, 6),
-  und er erhebt Grundzins und Abgaben; den Zehnten bekommt das Kloster. Eine zusätzliche Abgabe des Grafen ist unrecht und wird abgewehrt (36). Seine Burg liegt weiter unten im Tal.
-- **Das Kloster** besitzt den Hang über dem Dorf mit Wald und Steinbruch, die Silberader im Berg, Wiesen und
-  Felder in der Aue, ein Brachfeld hinter der Klostermauer (8) und die Mühle am Bach. Es kann Land vergeben
-  (die Schäferhütte am Waldrand für die Heilerin, 50).
-- **Die Bäuerin** besitzt ihren Hof mit Garten, Feldern, der Wiese am Bach und dem Fischteich.
+  verpflichtet, auch ein freier (45). Der Wald an den Hängen gehört dem Kloster und dem Rittergut, nicht den Bauern.
+- **Der Graf** ist Herr des Landes; er erscheint nie selbst. Ihm gehören Bach und Fluss (Wasserrecht, 6),
+  und er erhebt Grundzins und Abgaben; den Zehnten bekommt das Kloster. Eine zusätzliche Abgabe des Grafen ist
+  unrecht und wird abgewehrt (36). Seine Burg liegt unterhalb des Tals am Fluss.
+- **Das Kloster** besitzt den Westhang mit Wald und Steinbruch, Land oben am Hang (Schäferhütte, 50), die
+  Silberader im Berg, Wiesen und Felder in der Aue, ein Brachfeld hinter der Klostermauer (8), einen
+  verwilderten Hang über dem Garten der Heilerin (55) und die Mühle.
+- **Die Bäuerin** besitzt ihren freien Hof mit Garten, Feldern, der Wiese am Bach und dem Weiher.
 - **Der Schmied** besitzt Schmiede, Haus und den Südhang mit den Reben.
-- **Die Heilerin** besitzt Hütte, Teich, Quelle, Kräutergarten und den Erlenbruch.
+- **Die Heilerin** besitzt Hütte, Quelle, Teich mit Klause, Kräutergarten und den Erlenbruch.
 - **Das Dorf gemeinsam**: Dorfbrunnen (25), Erntewagen (21), Feuerplatz auf dem Hügel, Weide; das Moor ist
   strittig (24).
 - **Weitere Leute im Dorf**: der Wirt, der Müller und sein Sohn (48, 49, 54), Burschen, Kinder, Pilger auf dem

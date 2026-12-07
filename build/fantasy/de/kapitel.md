@@ -115,13 +115,13 @@ Am Morgen stand der Ritter am Ufer, wo er genächtigt hatte. Berta legte an und 
 ## 11 · Die Narbe
 *Bäuerin → Ritter → Abt · XI Standhalten · „Alle Wunden heilt die Zeit.“*
 
-Schon der Urgroßvater des Ritters hatte von allen Höfen am Bach Frondienst gefordert: zur Heuernte drei Tage in der Woche, mit Knechten und Gespann. Seither hatten die Bauern gedient, auch der Großvater und Bertas Vater, ohne zu fragen, warum. Als der Ritter das Gut übernahm, kam er im ersten Sommer selbst auf ihren Hof und forderte die Knechte, wie früher.
+Schon der Urgroßvater des Ritters hatte von allen Höfen am Bach Frondienst gefordert: zur Heuernte, mit Knechten und Gespann. Seither hatten die Bauern gedient, auch der Großvater und Bertas Vater. Als der Ritter das Gut übernahm, forderte er im ersten Sommer ihre Knechte, wie früher.
 
-Berta war außer sich und lief zum Abt. Der hörte sie an und schwieg lange. »Kämpfe nicht, wachse«, sagte er dann. »Gegen eine harte Vorschrift oder einen starken Gegner richtest du mit Gewalt nichts aus. Nimm ihn in dein Leben auf, ohne dich ihm zu unterwerfen, und wachse weiter. Mit der Zeit verliert er seine Macht, und der Raum, um den gestritten wurde, gehört dir.«
+Berta war außer sich und lief zum Abt. Der hörte sie an. »Kämpfe nicht, wachse«, sagte er. »Gegen eine harte Vorschrift oder einen starken Gegner richtest du mit Gewalt nichts aus. Nimm ihn in dein Leben auf, ohne dich ihm zu unterwerfen, und wachse weiter. Mit der Zeit verliert er seine Macht, und der Raum, um den gestritten wurde, gehört dir.«
 
-Also stritt sie nicht. Sie schickte ihre Knechte, aber erst, wenn ihr eigenes Heu in der Scheune war, und keinen Tag länger als nötig. Sie bat nicht und klagte nicht; sie wuchs. In einem Jahr brach sie einen neuen Acker um, im nächsten baute sie einen zweiten Stall. Im dritten Sommer fragte der Ritter den Abt, wie er Berta zwingen könne. Der Abt holte eine alte Urkunde aus dem Archiv und las sie ihm vor: Bertas Hof war frei; einer ihrer Vorfahren hatte ihn vor langer Zeit vom Kloster gekauft, und niemand schuldete dort Fron. Der Ritter hörte lange zu und nahm hin, was darin stand.
+Also stritt sie nicht. Sie schickte ihre Knechte, aber erst, wenn ihr eigenes Heu in der Scheune war, und keinen Tag länger als nötig. Sie klagte nicht; sie wuchs, ein Jahr um einen neuen Acker, das nächste um einen zweiten Stall. Im dritten Sommer fragte der Ritter den Abt, wie er Berta zwingen könne. Der Abt las ihm eine alte Urkunde vor: Bertas Hof war frei, ihre Vorfahren hatten ihn einst vom Kloster gekauft. Der Ritter nahm hin, was darin stand.
 
-So hatte ihre Familie über drei Geschlechter einen Dienst geleistet, den sie nicht schuldig war. Das tat Berta weh wie eine alte Wunde. Mit der Zeit verheilte es, aber eine Narbe blieb. Im Herbst ging sie über die Wiese, auf der ihr Vater für den alten Ritter Heu gemacht hatte, und dachte: »Wer jedes Hindernis in sich aufnimmt, trägt am Ende viel Fremdes mit sich herum.«
+So hatte ihre Familie über drei Geschlechter einen Dienst geleistet, den sie nicht schuldig war. Das tat Berta weh wie eine alte Wunde. Mit der Zeit verheilte es, aber eine Narbe blieb. Auf der Wiese, auf der ihr Vater für den alten Ritter Heu gemacht hatte, dachte sie: »Wer jedes Hindernis in sich aufnimmt, trägt am Ende viel Fremdes mit sich herum.«
 
 ## 12 · Der Keller
 *Bäuerin → Ritter → Schmied · XII Umwälzen · „Trennung kann bewahren.“*

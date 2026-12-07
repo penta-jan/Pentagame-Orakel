@@ -25,46 +25,46 @@ Der Schmied las Beere um Beere aus, nur die besten, sorgfältiger, als man es ih
 Es wurde nur ein kleines Fass, aber ein Wein, von dem man im Dorf noch Jahre später sprach. Als Berta ihn zum ersten Mal kostete, dachte sie: »Wer nur gute Jahre gelten lässt, verachtet die Hälfte seiner Arbeit.«
 
 ## 3 · Das Nest
-*Bäuerin → Schmied → Heilerin · III Begleiten · „Wer behütet, lehrt auch fliegen.“*
+*Bäuerin → Schmied → Müllerin · III Begleiten · „Wer behütet, lehrt auch fliegen.“*
 
 An einem Morgen im Frühsommer fand Berta unter der alten Eiche einen jungen Falken, der aus dem Nest gefallen war, noch flaumig und zu schwach zum Fliegen. Sie brachte ihn zum Schmied, denn in seiner Schmiede war es Tag und Nacht warm. Der Schmied polterte, er habe für so etwas keine Zeit; dann baute er einen Vogelbauer und fütterte den Falken mit Fleischstückchen von der Spitze seiner Zange.
 
-Bald darauf kam die Heilerin. Ein Falke gehöre nicht in eine Schmiede, sagte sie; sie wolle ihn zu sich nehmen. Der Schmied verweigerte ihn ihr und schob sie zur Tür hinaus. Am selben Abend ging ein Gewitter nieder, und im Dorf hieß es, die Heilerin habe es geschickt. Der Schmied hielt den Falken die ganze Nacht unter seinem Kittel.
+Bald darauf kam die Müllerin. Ein Falke gehöre nicht in eine Schmiede, sagte sie; sie wolle ihn zu sich nehmen. Der Schmied verweigerte ihn ihr und schob sie zur Tür hinaus. Am selben Abend ging ein Gewitter nieder, und im Dorf hieß es, die Müllerin habe es geschickt. Der Schmied hielt den Falken die ganze Nacht unter seinem Kittel.
 
-Der Sommer ging hin. Der Falke wurde groß, und sein Gefieder glänzte, aber er flog nie weiter als bis aufs Dach der Schmiede und kam immer gleich zurück in seinen Vogelbauer. Eines Tages stand die Heilerin wieder in der Tür. Sie betrachtete die beiden lange. »Gib Schutz, solange er gebraucht wird, und nicht länger«, sagte sie zum Schmied. »Was du großziehst, muss bald allein durch das Wetter. Bleib in der Nähe, wenn es stürmt; den Flug selbst kannst du ihm nicht abnehmen.«
+Der Sommer ging hin. Der Falke wurde groß, und sein Gefieder glänzte, aber er flog nie weiter als bis aufs Dach der Schmiede und kam immer gleich zurück in seinen Vogelbauer. Eines Tages stand die Müllerin wieder in der Tür. Sie betrachtete die beiden lange. »Gib Schutz, solange er gebraucht wird, und nicht länger«, sagte sie zum Schmied. »Was du großziehst, muss bald allein durch das Wetter. Bleib in der Nähe, wenn es stürmt; den Flug selbst kannst du ihm nicht abnehmen.«
 
 Berta, die dabeistand, dachte: »Wer nie loslässt, hält die Jungen im Nest fest.« Am nächsten Morgen trug der Schmied den Falken auf den Hügel und warf ihn in den Wind. Der Vogel zog einen Kreis über ihm und flog davon.
 
 ## 4 · Der Reif
-*Bäuerin → Heilerin → Ritter · IV Ergründen · „Erst die Grenze macht dicht.“*
+*Bäuerin → Müllerin → Ritter · IV Ergründen · „Erst die Grenze macht dicht.“*
 
-Berta wollte ihren Most in einem alten Fass aufbewahren, doch es war über den Sommer ausgetrocknet, und als sie es füllte, rann es aus allen Fugen. Sie trug es zur Heilerin und bat um Hilfe. Die Heilerin goss Wasser hinein, doch es lief nur durch. Sie wiegte nachdenklich den Kopf und sagte, das Fass brauche Eisen.
+Berta wollte ihren Most in einem alten Fass aufbewahren, doch es war über den Sommer ausgetrocknet, und als sie es füllte, rann es aus allen Fugen. Sie trug es zur Müllerin und bat um Hilfe. Die Müllerin goss Wasser hinein, doch es lief nur durch. Sie wiegte nachdenklich den Kopf und sagte, das Fass brauche Eisen.
 
-Sie ging zum Ritter. Auf seinem Gut lagen zwei alte Fassreifen in der Scheune, die er dem Schmied verkaufen wollte. Die Heilerin erbat sie sich, und nach langem Hin und Her gab er sie ihr. Sie zog sie um das Fass, und Berta goss es voll Wasser. Das Holz quoll langsam gegen das Eisen, und am dritten Morgen war das Fass dicht.
+Sie ging zum Ritter. Auf seinem Gut lagen zwei alte Fassreifen in der Scheune, die er dem Schmied verkaufen wollte. Die Müllerin erbat sie sich, und nach langem Hin und Her gab er sie ihr. Sie zog sie um das Fass, und Berta goss es voll Wasser. Das Holz quoll langsam gegen das Eisen, und am dritten Morgen war das Fass dicht.
 
 Der Ritter kam, um nach seinen Reifen zu sehen, und fand sie eng um das Fass gezogen. Er klopfte mit dem Knöchel gegen das Holz und dachte eine Weile nach. »Lass dich von deinen Grenzen halten«, sagte er dann zu Berta. »Unter seinem Druck wirst du nicht kleiner, sondern fest.«
 
-Die Heilerin nickte und erklärte Berta noch, warum man ein Fass nicht zu stramm binden darf: »Wer jede Grenze sprengt, verliert, was in ihm ist. Wer sich zu eng fassen lässt, zerbricht daran.«
+Die Müllerin nickte und erklärte Berta noch, warum man ein Fass nicht zu stramm binden darf: »Wer jede Grenze sprengt, verliert, was in ihm ist. Wer sich zu eng fassen lässt, zerbricht daran.«
 
 ## 5 · Die Geduld
-*Bäuerin → Heilerin → Schmied · V Ausholen · „Gut Brennholz muss lagern.“*
+*Bäuerin → Müllerin → Schmied · V Ausholen · „Gut Brennholz muss lagern.“*
 
-Berta wollte zum Winterfest das ganze Dorf wärmen und ließ im Wald frisches Holz schlagen. Doch als sie das erste Feuer entzündete, qualmte es nur, und die Leute husteten. Am nächsten Morgen lief sie zur Heilerin und bat um ein Mittel, das grünes Holz brennen ließe.
+Berta wollte zum Winterfest das ganze Dorf wärmen und ließ im Wald frisches Holz schlagen. Doch als sie das erste Feuer entzündete, qualmte es nur, und die Leute husteten. Am nächsten Morgen lief sie zur Müllerin und bat um ein Mittel, das grünes Holz brennen ließe.
 
-Die Heilerin schüttelte den Kopf, langsam, als habe sie diese Bitte schon oft gehört. »Lass dir Zeit, bevor du dich verschenkst«, sagte sie. »Deine Begeisterung drängt nach außen, aber sie ist noch nicht reif. Was du danach gibst, hält länger vor.«
+Die Müllerin schüttelte den Kopf, langsam, als habe sie diese Bitte schon oft gehört. »Lass dir Zeit, bevor du dich verschenkst«, sagte sie. »Deine Begeisterung drängt nach außen, aber sie ist noch nicht reif. Was du danach gibst, hält länger vor.«
 
-Der Schmied, der von dem Fest gehört hatte, war schon mit seinem Blasebalg gekommen, um das Holz an seiner Esse zu dörren. Die Heilerin hob die Hand und forderte ihn auf, sein Feuer bei sich zu behalten. Er brummte verächtlich, doch er gehorchte. »Wer sich zu früh verschenkt, gibt Rauch statt Wärme«, erklärte sie ihm.
+Der Schmied, der von dem Fest gehört hatte, war schon mit seinem Blasebalg gekommen, um das Holz an seiner Esse zu dörren. Die Müllerin hob die Hand und forderte ihn auf, sein Feuer bei sich zu behalten. Er brummte verächtlich, doch er gehorchte. »Wer sich zu früh verschenkt, gibt Rauch statt Wärme«, erklärte sie ihm.
 
 Berta stapelte das Holz sorgfältig unter das Vordach. Ein Jahr ging hin. Im nächsten Winter brannte es hell, und das Fest wurde das längste seit Langem.
 
 ## 6 · Das Ufer
-*Bäuerin → Heilerin → Abt · VI Beistehen · „Was Wurzeln hat, hält auch anderes fest.“*
+*Bäuerin → Müllerin → Abt · VI Beistehen · „Was Wurzeln hat, hält auch anderes fest.“*
 
-Der Bach fraß jedes Jahr ein Stück mehr von der Wiese, auf der Berta aufgewachsen war. Im Spätwinter ging sie zur Heilerin und bat um Weidenruten von ihrem Teich. Die Heilerin schnitt ihr ein Bündel und band es mit einer Schnur zusammen.
+Der Bach fraß jedes Jahr ein Stück mehr von der Wiese, auf der Berta aufgewachsen war. Im Spätwinter ging sie zur Müllerin und bat um Weidenruten von ihrem Teich. Die Müllerin schnitt ihr ein Bündel und band es mit einer Schnur zusammen.
 
-Am selben Tag kam der Abt. Er wollte den Bach in ein gerades Bett aus Steinen zwingen, damit er niemandem mehr schade. Die Heilerin hörte ihn an, ohne eine Miene zu verziehen, und erklärte ihm dann, der Bach gehöre dem Grafen und dürfe nicht angerührt werden. Er zog murrend ab.
+Am selben Tag kam der Abt. Er wollte den Bach in ein gerades Bett aus Steinen zwingen, damit er niemandem mehr schade. Die Müllerin hörte ihn an, ohne eine Miene zu verziehen, und erklärte ihm dann, der Bach gehöre dem Grafen und dürfe nicht angerührt werden. Er zog murrend ab.
 
-Berta steckte die Ruten eine nach der anderen ins Ufer, umsichtig, mit einer Handbreit Abstand. Die Heilerin sah ihr lange zu. »Halte fest, was dich hält«, flüsterte sie ihr zu. »Gewissheiten gehen verloren, alte Bindungen lösen sich.«
+Berta steckte die Ruten eine nach der anderen ins Ufer, umsichtig, mit einer Handbreit Abstand. Die Müllerin sah ihr lange zu. »Halte fest, was dich hält«, flüsterte sie ihr zu. »Gewissheiten gehen verloren, alte Bindungen lösen sich.«
 
 Jahre gingen ins Land. Die Weiden wurden hoch, und ihre Wurzeln hielten das Ufer. Der Abt kam einmal vorbei und betrachtete den Bach, der noch immer seine Bögen schlug, nun aber zwischen festen Ufern. Da sah er ein: Wer jede Veränderung seiner Heimat abwehrt, erstarrt mit ihr.
 
@@ -91,22 +91,22 @@ Berta kniete sich hin und nahm eine Handvoll Erde auf. Sie war warm. Sie hielt s
 Als der Schmied kam, um seinen Topf zu holen, lag in einer der Furchen eine rostige Spange, die der Pflug aus der Tiefe geholt hatte. Er betrachtete sie misstrauisch und brummte: »Wer zu tief aufwühlt, holt Totes nach oben.«
 
 ## 9 · Der Damm
-*Bäuerin → Abt → Heilerin · IX Festigen · „Wer beharrlich baut, gewinnt ein Zuhause.“*
+*Bäuerin → Abt → Müllerin · IX Festigen · „Wer beharrlich baut, gewinnt ein Zuhause.“*
 
 Der Damm an Bertas Weiher war alt und undicht geworden, und jeden Sommer sank das Wasser ein Stück tiefer. Sie verlangte vom Abt, dass er ihn ihr neu baue. Er sagte zu, doch nur, wenn sie jeden Abend mitarbeite.
 
-Den ganzen Sommer über schichteten sie Äste und Lehm, Nacht für Nacht. Die Heilerin, deren Teich oben am Bach lag, öffnete zweimal ihr Wehr, und das Wasser riss die halbe Arbeit fort. Beim zweiten Mal trat der Abt vor ihre Tür und verlangte, dass sie ihr Wehr geschlossen halte. Sie sah ihn lange an und gab schließlich nach.
+Den ganzen Sommer über schichteten sie Äste und Lehm, Nacht für Nacht. Die Müllerin, deren Teich oben am Bach lag, öffnete zweimal ihr Wehr, und das Wasser riss die halbe Arbeit fort. Beim zweiten Mal trat der Abt vor ihre Tür und verlangte, dass sie ihr Wehr geschlossen halte. Sie sah ihn lange an und gab schließlich nach.
 
 Auf dem Rückweg war Berta müde und mutlos. Der Abt ging eine Weile schweigend neben ihr her. »Bleib bei der Sache«, sagte er dann. »Gute Arbeit verlangt Genauigkeit, und keine Nachlässigkeit bleibt ohne Folgen. Das fühlt sich vielleicht eng an. Aber die strenge Ordnung hat einen Sinn: Am Ende führt sie dir zu, was dich nährt.«
 
-Als der Herbst kam, hielt der Damm, und der Weiher stieg wieder bis an die alte Uferlinie. Berta maulte trotzdem noch einmal über die vielen Abende. Die Heilerin hörte es vom anderen Ufer und raunte: »Wer alles laufen lässt, verliert, was er hätte nutzen können.«
+Als der Herbst kam, hielt der Damm, und der Weiher stieg wieder bis an die alte Uferlinie. Berta maulte trotzdem noch einmal über die vielen Abende. Die Müllerin hörte es vom anderen Ufer und raunte: »Wer alles laufen lässt, verliert, was er hätte nutzen können.«
 
 ## 10 · Der Anker
-*Bäuerin → Ritter → Heilerin · X Umkehren · „Wer fest verankert ist, kann sich drehen.“*
+*Bäuerin → Ritter → Müllerin · X Umkehren · „Wer fest verankert ist, kann sich drehen.“*
 
 Berta wollte mit ihrem Boot hinaus auf ihren Weiher. Der Ritter riet ihr ab, denn im Herbst drehten die Winde schnell. Sie schlug seinen Rat in den Wind und machte das Boot los.
 
-Da ritt er zur Heilerin und gab ihr ein langes Seil aus seinem Stall. Einen Anker hatte niemand im Dorf. Die Heilerin nahm eine alte Reuse, füllte sie mit Steinen und band das Seil daran. Dann lief sie zum Ufer, wo Berta gerade ablegte, und warf ihr den Korb ins Boot. »Er hält, wenn auch nicht auf Dauer«, raunte sie.
+Da ritt er zur Müllerin und gab ihr ein langes Seil aus seinem Stall. Einen Anker hatte niemand im Dorf. Die Müllerin nahm eine alte Reuse, füllte sie mit Steinen und band das Seil daran. Dann lief sie zum Ufer, wo Berta gerade ablegte, und warf ihr den Korb ins Boot. »Er hält, wenn auch nicht auf Dauer«, raunte sie.
 
 In der Nacht drehte der Wind. Das Boot drehte sich mit ihm, das Seil spannte sich und gab nach, und der Korb mit den Steinen hielt.
 
@@ -146,15 +146,15 @@ Als die Zeit gekommen war, stand das Korn gelb und schwer. Die Mönche mähten e
 Der Ritter lud die letzte Garbe auf und betrachtete das Stoppelfeld, auf dem die Mönche seit Sonnenaufgang gearbeitet hatten. Dann sah er hinüber zum Wirtshaus, vor dem ein paar Burschen in der Sonne saßen, und brummte: »Wer die heißen Tage nur mit Müßiggang verbringt, versäumt die Ernte.«
 
 ## 14 · Die Scheune
-*Schmied → Abt → Heilerin · II Prüfen · „Der Winter prüft den Sommer.“*
+*Schmied → Abt → Müllerin · II Prüfen · „Der Winter prüft den Sommer.“*
 
 Im Frühjahr hatte Sebald mehr gearbeitet als je zuvor, und den Sommer über lebte er davon, als würde es nie Winter. Er feierte, lud das halbe Dorf ein und verschenkte, was er hatte: den Nachbarn seine Kohle, den Burschen sein Bier und dem Kloster Nägel und Beschläge, mehr, als es brauchte.
 
-Der Abt aber dachte an den Winter. Als über den Bergen dunkle Wolken aufzogen und das Heu noch auf den Wiesen lag, ging er zur Heilerin und wollte von ihr wissen, wann der Regen komme. Die Heilerin sah lange zum Himmel und auf die Schwalben und sagte: in drei Tagen, nicht später. Also mähten sie und fuhren ein, Tag und Nacht.
+Der Abt aber dachte an den Winter. Als über den Bergen dunkle Wolken aufzogen und das Heu noch auf den Wiesen lag, ging er zur Müllerin und wollte von ihr wissen, wann der Regen komme. Die Müllerin sah lange zum Himmel und auf die Schwalben und sagte: in drei Tagen, nicht später. Also mähten sie und fuhren ein, Tag und Nacht.
 
 Am dritten Abend war die Scheune voll bis unters Dach. Sebald, der den Sommer über nichts beiseitegelegt hatte, lachte: Bis zum Winter sei es noch weit. Der Abt setzte sich zu ihm und schwieg eine Weile. »Sorge vor, solange es warm ist«, sagte er dann nachdenklich. »Was du in guten Tagen zusammenträgst, muss dich durch die kargen tragen. Erst der Winter zeigt, ob du genug gesammelt hast.«
 
-Im Winter kam Sebald frierend ans Kloster, ohne Kohle für seine Esse und ohne Mehl, und der Abt gab ihm aus seinen Vorräten. Er selbst aber ging jede Woche in die Scheune und zählte die Ballen, auch als längst klar war, dass sie reichten. Die Heilerin sah es und raunte: »Wer nie genug zu haben glaubt, kommt nie zur Ruhe.«
+Im Winter kam Sebald frierend ans Kloster, ohne Kohle für seine Esse und ohne Mehl, und der Abt gab ihm aus seinen Vorräten. Er selbst aber ging jede Woche in die Scheune und zählte die Ballen, auch als längst klar war, dass sie reichten. Die Müllerin sah es und raunte: »Wer nie genug zu haben glaubt, kommt nie zur Ruhe.«
 
 ## 15 · Der Meiler
 *Schmied → Abt → Bäuerin · III Begleiten · „Durch Verminderung gewinnen.“*
@@ -168,13 +168,13 @@ Tag und Nacht wachte der Abt beim Meiler. Am dritten Tag kam die Bäuerin mit ei
 Nach zwölf Tagen öffnete er den Meiler. Darin lag die Kohle, dicht und schwarz und schwer, genug für Sebalds Esse bis zum Frühjahr. Er gab auch der Bäuerin einen Teil davon für ihren Herd und sagte: »Wer nichts zurückhält, sieht alles in einem Strohfeuer vergehen.«
 
 ## 16 · Die Jahresringe
-*Schmied → Bäuerin → Heilerin · IV Ergründen · „Alles hinterlässt Spuren.“*
+*Schmied → Bäuerin → Müllerin · IV Ergründen · „Alles hinterlässt Spuren.“*
 
 In einem harten Winter fror selbst Sebald in seiner Stube. Er nahm sich von der Bäuerin ein Scheit nach dem anderen von ihrem Holzstapel, um seinen Ofen zu heizen, und sie ließ ihn gewähren.
 
-Eines Abends betrachtete die Bäuerin ein gespaltenes Scheit und sah die Ringe: breite, schmale, wieder breite. Sie trug es zur Heilerin und bat sie, darin zu lesen. Die Heilerin fuhr mit dem Finger die Ringe entlang, langsam, als lese sie eine Schrift. »Ein nasses Jahr«, murmelte sie, »ein trockenes, ein Jahr mit Feuer.«
+Eines Abends betrachtete die Bäuerin ein gespaltenes Scheit und sah die Ringe: breite, schmale, wieder breite. Sie trug es zur Müllerin und bat sie, darin zu lesen. Die Müllerin fuhr mit dem Finger die Ringe entlang, langsam, als lese sie eine Schrift. »Ein nasses Jahr«, murmelte sie, »ein trockenes, ein Jahr mit Feuer.«
 
-Als Sebald das nächste Mal an den Stapel kam, war die Heilerin mit dabei. Er war alt geworden in seiner Schmiede, und an diesem Abend erzählte er von all den Wintern, die er gesehen hatte, und wurde darüber traurig. Die Heilerin hörte lange zu. »Nimm das Auf und Ab deines Lebens an«, sagte sie dann. »Fette und magere Jahre wechseln sich ab, und beide formen dich. Wer zurückblickt, kann daraus lernen, dass die Zukunft offen ist.«
+Als Sebald das nächste Mal an den Stapel kam, war die Müllerin mit dabei. Er war alt geworden in seiner Schmiede, und an diesem Abend erzählte er von all den Wintern, die er gesehen hatte, und wurde darüber traurig. Die Müllerin hörte lange zu. »Nimm das Auf und Ab deines Lebens an«, sagte sie dann. »Fette und magere Jahre wechseln sich ab, und beide formen dich. Wer zurückblickt, kann daraus lernen, dass die Zukunft offen ist.«
 
 Sebald legte das Scheit vorsichtig in den Ofen. Die Bäuerin sah den Ringen nach, die im Feuer verschwanden, und dachte: »Wer seine Geschichte nicht kennt, wiederholt sie.«
 
@@ -201,13 +201,13 @@ Am Abend, als der Ritter fort war, setzte sie sich zu Sebald. Er war zum ersten 
 Bis zum Ende der Ernte stellte sie jeden Abend einen Eimer Wasser neben die Esse, und keine Scheune fing Feuer. Nach der Ernte trug Sebald Amboss und Esse zurück in seine Schmiede am Dorfausgang. Dort kam der Ritter zu ihm, diesmal mit einer schartigen Klinge, die er ausgebessert haben wollte. Er sah zu, wie Sebald sie sorgfältig schliff, und dachte nach einer Weile: »Wer bei jedem Schlag nachgibt, an dem kann nichts Gestalt annehmen.«
 
 ## 19 · Der Kessel
-*Schmied → Ritter → Heilerin · VII Pflegen · „Das rechte Maß findet sich im Tun.“*
+*Schmied → Ritter → Müllerin · VII Pflegen · „Das rechte Maß findet sich im Tun.“*
 
 Sebald wollte zum Winterfest eine Suppe kochen, die das ganze Dorf satt machte. Er bat den Ritter um den großen eisernen Kessel aus der Küche seines Guts. Der Ritter zögerte erst, dann lud er ihn ab.
 
 Sebald füllte ihn mit Rüben und Brühe, hängte ihn über seine Esse und trat den Blasebalg. Sofort kochte er über, und die halbe Suppe zischte in die Glut. Er trat schwächer, und sie wurde kalt; er trat stärker, und sie kochte wieder über. Schließlich warf er fluchend den Löffel hin.
 
-Der Ritter nahm den Kessel und brachte ihn hinauf zur Heilerin, die dort ihre Tränke kochte. Sie hängte ihn an eine Kette über ihr Feuer, sah eine Weile hinein und zog ihn ein Glied höher. »Finde das rechte Maß, indem du hinsiehst«, sagte sie zu Sebald, der ihr gefolgt war. »Was zu heftig wird, zwingst du nicht mit Gewalt nieder; gib ihm etwas mehr Abstand. Kleine Korrekturen zur rechten Zeit erhalten, was sonst überliefe.«
+Der Ritter nahm den Kessel und brachte ihn hinauf zur Müllerin, die dort ihre Tränke kochte. Sie hängte ihn an eine Kette über ihr Feuer, sah eine Weile hinein und zog ihn ein Glied höher. »Finde das rechte Maß, indem du hinsiehst«, sagte sie zu Sebald, der ihr gefolgt war. »Was zu heftig wird, zwingst du nicht mit Gewalt nieder; gib ihm etwas mehr Abstand. Kleine Korrekturen zur rechten Zeit erhalten, was sonst überliefe.«
 
 Bis zum Abend rückte sie den Kessel noch dreimal höher und einmal tiefer, und die Suppe wurde gut. Sebald aß drei Schüsseln und brummte zufrieden, aber ein wenig spöttisch: »Wer ständig nachregelt, kommt nie zur Ruhe.«
 
@@ -234,46 +234,46 @@ Sebald glühte den Reifen in seiner Esse, bis er hell leuchtete; der Ritter zog 
 Zur Ernte fuhr der Wagen hoch beladen durchs Dorf, und Sebald ging nebenher, stolz wie nie. Der Ritter sah ihm eine Weile zu und dachte: »Wer jede feste Form scheut, fällt bei der ersten Last auseinander.«
 
 ## 22 · Die Sonnenwende
-*Schmied → Heilerin → Bäuerin · X Umkehren · „Nach der längsten Nacht kehrt das Licht zurück.“*
+*Schmied → Müllerin → Bäuerin · X Umkehren · „Nach der längsten Nacht kehrt das Licht zurück.“*
 
-In der längsten Nacht des Jahres bat die Heilerin um Dunkelheit; nur so, sagte sie, könne sie die Sterne lesen. Sebald lehnte sich gegen sie auf. Er stieg auf den Hügel über dem Dorf, schichtete Holz auf und entzündete ein Feuer, das man bis weit ins Land sah.
+In der längsten Nacht des Jahres bat die Müllerin um Dunkelheit; nur so, sagte sie, könne sie die Sterne lesen. Sebald lehnte sich gegen sie auf. Er stieg auf den Hügel über dem Dorf, schichtete Holz auf und entzündete ein Feuer, das man bis weit ins Land sah.
 
-Die Leute kamen aus ihren Häusern und stellten sich darum. Es wärmte sie, und sie blieben bis zum Morgen. Sebald hielt das Feuer die ganze Nacht wach, auch als ihm die Arme schwer wurden. Gegen Morgen trat die Heilerin neben ihn und sah eine Weile in die Flammen. »Halte das Licht wach, wenn es am dunkelsten ist«, sagte sie dann, leiser als sonst. »Die Stille des Winters ist keine Leere: Was dir jetzt entgegensteht, wird zum Boden für das, was im Frühjahr aufbricht.«
+Die Leute kamen aus ihren Häusern und stellten sich darum. Es wärmte sie, und sie blieben bis zum Morgen. Sebald hielt das Feuer die ganze Nacht wach, auch als ihm die Arme schwer wurden. Gegen Morgen trat die Müllerin neben ihn und sah eine Weile in die Flammen. »Halte das Licht wach, wenn es am dunkelsten ist«, sagte sie dann, leiser als sonst. »Die Stille des Winters ist keine Leere: Was dir jetzt entgegensteht, wird zum Boden für das, was im Frühjahr aufbricht.«
 
 Dann ging sie zur Bäuerin, die bei den anderen stand, und gab ihr einen Beutel mit Samen, den sie den Herbst über gesammelt hatte. Für das Frühjahr, raunte sie; die Sterne seien trotz allem gut gewesen.
 
 Von da an wurden die Tage länger. Die Bäuerin bewahrte das Saatgut sicher bis zur Aussaat, und als sie die ersten Körner in die Erde legte, sagte sie sich: »Wer sich der Dunkelheit ganz überlässt, merkt nicht, wann das Licht zurückkehrt.«
 
 ## 23 · Der Bruch
-*Schmied → Heilerin → Ritter · XI Standhalten · „Beharrlichkeit bricht den Fels.“*
+*Schmied → Müllerin → Ritter · XI Standhalten · „Beharrlichkeit bricht den Fels.“*
 
 Im Berg über dem Tal, auf dem Land des Klosters, verlief eine Silberader, doch der Fels war so hart, dass jede Hacke daran zerbrach. Sebald wollte ihn mit Feuer sprengen, wie es die Bergleute seit alters tun, schichtete Holz davor und heizte, bis der Stein glühte. Der Fels blieb ganz.
 
-Die Heilerin kam mit einem Eimer kalten Wassers und goss ihn über den glühenden Stein. Sebald fuhr wütend auf, sie verderbe ihm die Arbeit, und widersetzte sich ihr; er heizte nur noch stärker. Erst nach Tagen merkte er, dass es dort, wo ihr Wasser getroffen hatte, im Fels knackte.
+Die Müllerin kam mit einem Eimer kalten Wassers und goss ihn über den glühenden Stein. Sebald fuhr wütend auf, sie verderbe ihm die Arbeit, und widersetzte sich ihr; er heizte nur noch stärker. Erst nach Tagen merkte er, dass es dort, wo ihr Wasser getroffen hatte, im Fels knackte.
 
-Von da an wechselten sie sich ab, Feuer und Wasser, Tag für Tag. Das Wasser holte die Heilerin vom Bach, in zwei Fässern auf dem Pferd des Ritters, das sie sich jeden Morgen bei ihm lieh. Bald kam der Ritter selbst mit hinauf. Am siebten Tag sprang der Fels, und die Ader lag offen. Der Ritter strich über das blanke Erz und sagte nachdenklich zu Sebald: »Bleib dran, auch wenn der Widerstand groß ist. Wo Eifer und Nüchternheit einander abwechseln, Tag für Tag, bekommt selbst das Starrste Risse.«
+Von da an wechselten sie sich ab, Feuer und Wasser, Tag für Tag. Das Wasser holte die Müllerin vom Bach, in zwei Fässern auf dem Pferd des Ritters, das sie sich jeden Morgen bei ihm lieh. Bald kam der Ritter selbst mit hinauf. Am siebten Tag sprang der Fels, und die Ader lag offen. Der Ritter strich über das blanke Erz und sagte nachdenklich zu Sebald: »Bleib dran, auch wenn der Widerstand groß ist. Wo Eifer und Nüchternheit einander abwechseln, Tag für Tag, bekommt selbst das Starrste Risse.«
 
-Sebald betrachtete die Heilerin, die ihren Eimer ausschüttelte, und brummte: »Wer nur Druck macht und nie innehält, erreicht nichts.«
+Sebald betrachtete die Müllerin, die ihren Eimer ausschüttelte, und brummte: »Wer nur Druck macht und nie innehält, erreicht nichts.«
 
 ## 24 · Das Land
-*Schmied → Heilerin → Abt · XII Umwälzen · „Wo nichts war, kann vieles werden.“*
+*Schmied → Müllerin → Abt · XII Umwälzen · „Wo nichts war, kann vieles werden.“*
 
-Sebald brauchte Torf für seine Esse. Die Heilerin aber verbot ihm, im Moor am Fuß des Berges zu stechen: Es lebte von ihrem Wasser, und dort wuchsen Sonnentau und Fieberklee für ihre Kranken. Da lehnte er sich offen gegen sie auf: Er zog einen Graben, um den Rand trockenzulegen, und brannte das Schilf ab. Das Feuer fraß sich in den trockenen Torf und schwelte wochenlang unter der Erde. Die Heilerin öffnete alle Wehre an ihrem Teich und setzte das Moor unter Wasser, dazu kam ein nasser Herbst, und das ganze Tal war voller Rauch und Wasser.
+Sebald brauchte Torf für seine Esse. Die Müllerin aber verbot ihm, im Moor am Fuß des Berges zu stechen: Es lebte von ihrem Wasser, und dort wuchsen Sonnentau und Fieberklee für ihre Kranken. Da lehnte er sich offen gegen sie auf: Er zog einen Graben, um den Rand trockenzulegen, und brannte das Schilf ab. Das Feuer fraß sich in den trockenen Torf und schwelte wochenlang unter der Erde. Die Müllerin öffnete alle Wehre an ihrem Teich und setzte das Moor unter Wasser, dazu kam ein nasser Herbst, und das ganze Tal war voller Rauch und Wasser.
 
-Schließlich erlosch das Feuer. Wo der Rand des Moores gewesen war, lag ein Stück Land, schwarz von Asche. Der Abt wollte es urbar machen, doch nun lehnte sich die Heilerin gegen ihn auf: Das Land sei ihr Moor gewesen. Jede Nacht öffnete sie ihr Wehr, und das Wasser lief zurück in seine alten Rinnen.
+Schließlich erlosch das Feuer. Wo der Rand des Moores gewesen war, lag ein Stück Land, schwarz von Asche. Der Abt wollte es urbar machen, doch nun lehnte sich die Müllerin gegen ihn auf: Das Land sei ihr Moor gewesen. Jede Nacht öffnete sie ihr Wehr, und das Wasser lief zurück in seine alten Rinnen.
 
 Der Abt ließ sich nicht vertreiben. Er ließ Gräben ziehen und Dämme bauen und säte erst Hafer, dann Gerste, und auf der Asche wuchs das Korn besser als irgendwo sonst im Tal. Eines Abends saß Sebald bei ihm. »Lass das Alte bersten, wenn es sein muss«, sagte der Abt nach einer Weile. »Es wird laut, und nichts bleibt, wie es war. Doch aus diesem Aufruhr kann Neues entstehen. Wer danach Geduld hat, erntet reicher als zuvor.«
 
-Die Heilerin aber öffnete noch immer manche Nacht ihr Wehr, und am Morgen ließ der Abt die Gräben wieder ausheben. Torf hatte Sebald nie bekommen. Er sah hinüber zum Teich und dachte: »Ein Aufruhr ohne Ende begräbt alles unter sich, auch die eigenen Leute.«
+Die Müllerin aber öffnete noch immer manche Nacht ihr Wehr, und am Morgen ließ der Abt die Gräben wieder ausheben. Torf hatte Sebald nie bekommen. Er sah hinüber zum Teich und dachte: »Ein Aufruhr ohne Ende begräbt alles unter sich, auch die eigenen Leute.«
 
 ## 25 · Der Schacht
-*Abt → Ritter → Heilerin · I Fortschreiten · „In der Tiefe ist Klarheit.“*
+*Abt → Ritter → Müllerin · I Fortschreiten · „In der Tiefe ist Klarheit.“*
 
-Im Hochsommer wurde das Wasser im Dorfbrunnen trüb, und die Kinder bekamen Fieber. Die Heilerin brauchte für ihren Trank reines Wasser, doch auch der Brunnen des Klosters war flach und schmeckte nach Erde.
+Im Hochsommer wurde das Wasser im Dorfbrunnen trüb, und die Kinder bekamen Fieber. Die Müllerin brauchte für ihren Trank reines Wasser, doch auch der Brunnen des Klosters war flach und schmeckte nach Erde.
 
-Agricola ließ den Eimer hinab und zog ihn halb voll Schlamm herauf. Er stand lange am Rand. Die Heilerin trat neben ihn und sah hinunter in das trübe Wasser. »Geh in die Tiefe, wenn du Klarheit suchst«, sagte sie. »Was nah an der Oberfläche liegt, ist vermischt mit allem, was von oben hineinsickert. Weiter unten ist es durch viele Schichten gegangen und rein geworden; daraus kannst du schöpfen.«
+Agricola ließ den Eimer hinab und zog ihn halb voll Schlamm herauf. Er stand lange am Rand. Die Müllerin trat neben ihn und sah hinunter in das trübe Wasser. »Geh in die Tiefe, wenn du Klarheit suchst«, sagte sie. »Was nah an der Oberfläche liegt, ist vermischt mit allem, was von oben hineinsickert. Weiter unten ist es durch viele Schichten gegangen und rein geworden; daraus kannst du schöpfen.«
 
-Den ganzen Spätsommer ließ Agricola graben, Elle um Elle, durch Lehm und Kies, bis die Mönche auf kaltes, klares Wasser stießen. Den ersten Eimer gab er dem Ritter, der ihn noch in derselben Stunde zur Heilerin brachte. Sie bereitete ihren Trank, und das Fieber ging zurück.
+Den ganzen Spätsommer ließ Agricola graben, Elle um Elle, durch Lehm und Kies, bis die Mönche auf kaltes, klares Wasser stießen. Den ersten Eimer gab er dem Ritter, der ihn noch in derselben Stunde zur Müllerin brachte. Sie bereitete ihren Trank, und das Fieber ging zurück.
 
 Im Herbst gruben die Mönche noch immer, weil Agricola es so wollte, obwohl das Wasser längst reichte. Der Ritter sah Agricola am Brunnenrand stehen und hinunterrufen, wie tief sie noch graben sollten, und sagte zu ihm: »Wer immer tiefer gräbt, kommt nicht mehr herauf.«
 
@@ -322,46 +322,46 @@ Den neuen Tiegel ließ er langsam trocknen, erst im Schatten, dann am Rand der E
 Das Blei floss, und bis zum Winter war das Dach wieder dicht. Der Ritter holte sein Pferd zurück und sah Agricola, der schon wieder für andere die Nacht durchwachte. »Wer zu oft für andere die Hitze aushält, wird mürbe«, dachte er.
 
 ## 30 · Der Stall
-*Abt → Schmied → Heilerin · VI Beistehen · „Wer zusammenrückt, übersteht den Winter.“*
+*Abt → Schmied → Müllerin · VI Beistehen · „Wer zusammenrückt, übersteht den Winter.“*
 
 In dem Winter, in dem der Schnee bis an die Dächer reichte, öffnete Agricola den großen Stall des Klosters für das ganze Dorf. Menschen und Tiere drängten sich darin, und trotzdem war es bitterkalt.
 
 Am dritten Abend kam der Schmied mit einem eisernen Kessel voller Glut. Agricola zögerte, denn überall lag Stroh. Der Schmied stellte den Kessel auf einen Stein in der Mitte und setzte sich daneben, um zu wachen. »Lass dich wärmen, damit du schützen kannst«, brummte er. »Du bietest anderen Obdach, und sie geben dir dafür, was du allein nicht hättest: Wärme, Nähe, Leben im Haus.« Da nahm Agricola die Glut an.
 
-Bald kam auch die Heilerin, durchgefroren. Als sie den Schmied sah, mit dem sie seit dem Sommer im Streit lag, forderte sie, dass er gehe. Der Schmied weigerte sich und blieb bei seinem Kessel. Am Ende schlief sie doch dort, in der Ecke bei den Ziegen. Draußen tobte der Sturm drei Tage lang, und am Morgen sagte Agricola zu allen: »Gemeinsam haltet ihr aus, was draußen tobt.«
+Bald kam auch die Müllerin, durchgefroren. Als sie den Schmied sah, mit dem sie seit dem Sommer im Streit lag, forderte sie, dass er gehe. Der Schmied weigerte sich und blieb bei seinem Kessel. Am Ende schlief sie doch dort, in der Ecke bei den Ziegen. Draußen tobte der Sturm drei Tage lang, und am Morgen sagte Agricola zu allen: »Gemeinsam haltet ihr aus, was draußen tobt.«
 
-Am vierten Tag war es im Stall so warm, dass die Luft stickig wurde, und Agricola wollte auch noch die letzten Ritzen mit Stroh stopfen. Die Heilerin hielt ihn zurück und erklärte ihm: »Wer jede Ritze verstopft, dem wird die Luft zu eng.«
+Am vierten Tag war es im Stall so warm, dass die Luft stickig wurde, und Agricola wollte auch noch die letzten Ritzen mit Stroh stopfen. Die Müllerin hielt ihn zurück und erklärte ihm: »Wer jede Ritze verstopft, dem wird die Luft zu eng.«
 
 ## 31 · Die Beete
-*Abt → Heilerin → Bäuerin · VII Pflegen · „Wo jedes seinen Platz hat, gedeiht vieles.“*
+*Abt → Müllerin → Bäuerin · VII Pflegen · „Wo jedes seinen Platz hat, gedeiht vieles.“*
 
-Agricola ließ einen neuen Garten anlegen, mit Wegen und Rändern aus Buchs, Beet neben Beet. Doch im Sommer trocknete alles aus. Er ging zur Heilerin und bat sie, ihn vom Wasser ihrer Quelle teilhaben zu lassen. Die Heilerin ließ sich lange bitten. Dann ging sie mit einer Weidengabel über die Wiese, bis die Gabel in ihren Händen zuckte, und zeigte ihm, wo er den Graben ziehen musste, der das Wasser ihrer Quelle den Hang entlang bis an die Gartenmauer führte.
+Agricola ließ einen neuen Garten anlegen, mit Wegen und Rändern aus Buchs, Beet neben Beet. Doch im Sommer trocknete alles aus. Er ging zur Müllerin und bat sie, ihn vom Wasser ihrer Quelle teilhaben zu lassen. Die Müllerin ließ sich lange bitten. Dann ging sie mit einer Weidengabel über die Wiese, bis die Gabel in ihren Händen zuckte, und zeigte ihm, wo er den Graben ziehen musste, der das Wasser ihrer Quelle den Hang entlang bis an die Gartenmauer führte.
 
-Agricola ließ es in schmalen Rinnen zwischen den Beeten hindurchleiten und jede Rinne mit Steinen einfassen. Die Heilerin sah ihm eine Weile zu. »Gib dem Lebendigen einen Rahmen«, sagte sie. »Wo du Grenzen ziehst, bleibt, was nährt, an seinem Ort. Dann bekommt jedes, was es braucht, und vieles Verschiedene kann nebeneinander gedeihen.«
+Agricola ließ es in schmalen Rinnen zwischen den Beeten hindurchleiten und jede Rinne mit Steinen einfassen. Die Müllerin sah ihm eine Weile zu. »Gib dem Lebendigen einen Rahmen«, sagte sie. »Wo du Grenzen ziehst, bleibt, was nährt, an seinem Ort. Dann bekommt jedes, was es braucht, und vieles Verschiedene kann nebeneinander gedeihen.«
 
-Im Herbst gab die Heilerin der Bäuerin Ableger aus ihrem eigenen Garten: Salbei, Raute, Melisse und Kräuter, die sonst niemand hatte. Die Bäuerin pflanzte sie in Agricolas Beete, jedes an seinen Platz, und im nächsten Sommer blühte dort mehr, als das Kloster je gesehen hatte.
+Im Herbst gab die Müllerin der Bäuerin Ableger aus ihrem eigenen Garten: Salbei, Raute, Melisse und Kräuter, die sonst niemand hatte. Die Bäuerin pflanzte sie in Agricolas Beete, jedes an seinen Platz, und im nächsten Sommer blühte dort mehr, als das Kloster je gesehen hatte.
 
 Agricola aber ließ auch die Wege einfassen und dann die Ränder der Ränder. Die Bäuerin sah ihm eine Weile zu und dachte: »Wer alles einfasst, hat bald mehr Grenzen als Inhalt.«
 
 ## 32 · Der Fund
-*Abt → Heilerin → Ritter · VIII Erschließen · „Am Grunde liegt das Gold.“*
+*Abt → Müllerin → Ritter · VIII Erschließen · „Am Grunde liegt das Gold.“*
 
 Der Ritter hatte gehört, im Bach liege Gold, und stand jeden Tag bis zu den Knien im Wasser, mit einem Sieb so fein, dass er nur Sand herauszog. Agricola sah es eine Weile mit an.
 
-Dann ging er zur Heilerin und wollte von ihr wissen, wann der Bach eine Woche lang ruhig fließen werde. Sie wollte wissen, wozu, und er sagte es ihr nicht; sie sagte es ihm trotzdem: Ende des Sommers, wenn das Wasser am niedrigsten stehe. Agricola legte eine Reihe Steine quer durch das Wasser, nicht hoch, gerade so, dass die Strömung dahinter langsamer wurde. Dann ging er zurück an seine Arbeit.
+Dann ging er zur Müllerin und wollte von ihr wissen, wann der Bach eine Woche lang ruhig fließen werde. Sie wollte wissen, wozu, und er sagte es ihr nicht; sie sagte es ihm trotzdem: Ende des Sommers, wenn das Wasser am niedrigsten stehe. Agricola legte eine Reihe Steine quer durch das Wasser, nicht hoch, gerade so, dass die Strömung dahinter langsamer wurde. Dann ging er zurück an seine Arbeit.
 
-Am nächsten Morgen nahm die Heilerin dem Ritter das feine Sieb aus der Hand und warf es ans Ufer. »Wer zu fein siebt, behält auch den Sand«, erklärte sie ihm. Als der Sommer zu Ende ging, gingen sie zusammen zu den Steinen. Der leichte Sand war fortgespült, und zwischen den Kieseln glänzte es.
+Am nächsten Morgen nahm die Müllerin dem Ritter das feine Sieb aus der Hand und warf es ans Ufer. »Wer zu fein siebt, behält auch den Sand«, erklärte sie ihm. Als der Sommer zu Ende ging, gingen sie zusammen zu den Steinen. Der leichte Sand war fortgespült, und zwischen den Kieseln glänzte es.
 
 Der Ritter kniete nieder. Am Abend kam Agricola vorbei, und der Ritter hielt ihm eine Handvoll Körner hin. Agricola nahm die Steine wieder aus dem Bach, einen nach dem anderen. »Greif ein und lass dann los«, sagte er. »Du bremst das Fließende und lässt es arbeiten: Es trägt fort, was leicht ist, und lässt liegen, was Gewicht hat. Was übrig bleibt, ist das Wertvolle, das immer schon in dir lag.«
 
 ## 33 · Der Ton
-*Abt → Heilerin → Schmied · IX Festigen · „Was trocknen durfte, besteht das Feuer.“*
+*Abt → Müllerin → Schmied · IX Festigen · „Was trocknen durfte, besteht das Feuer.“*
 
-Das Dach der Klosterkirche brauchte neue Ziegel, Tausende. Agricola formte sie mit den Brüdern den ganzen Frühsommer, einen nach dem anderen, und legte sie in Reihen auf die Wiese. Dann wollte er von der Heilerin wissen, ob drei trockene Wochen kämen. Sie murrte, die Felder bräuchten Regen; doch sie sah lange zum Himmel und sagte: Ja, drei Wochen, nicht mehr.
+Das Dach der Klosterkirche brauchte neue Ziegel, Tausende. Agricola formte sie mit den Brüdern den ganzen Frühsommer, einen nach dem anderen, und legte sie in Reihen auf die Wiese. Dann wollte er von der Müllerin wissen, ob drei trockene Wochen kämen. Sie murrte, die Felder bräuchten Regen; doch sie sah lange zum Himmel und sagte: Ja, drei Wochen, nicht mehr.
 
-Der Schmied, der die Ziegel brennen sollte, kam jeden zweiten Tag, klopfte daran und wollte den Ofen anheizen. Die Heilerin bestand darauf, dass er warte, und schickte ihn zurück in seine Schmiede. Er ging polternd.
+Der Schmied, der die Ziegel brennen sollte, kam jeden zweiten Tag, klopfte daran und wollte den Ofen anheizen. Die Müllerin bestand darauf, dass er warte, und schickte ihn zurück in seine Schmiede. Er ging polternd.
 
-Agricola wendete die Ziegel jeden Morgen, damit sie gleichmäßig trockneten. Die Heilerin stand am Wiesenrand und sah zu, wie er sich mühsam aufrichtete. »Sorgfalt geht jetzt vor Begeisterung«, sagte sie. »Formen, trocknen lassen, warten: Schritt für Schritt, und jede Abkürzung würde sich rächen. Das ist mühsam.« Er lächelte und wendete weiter. Nach einer Weile setzte sie hinzu: »Doch wenn alles bereit ist, kommt die Wärme zu dir, und du wirst, was du werden sollst.«
+Agricola wendete die Ziegel jeden Morgen, damit sie gleichmäßig trockneten. Die Müllerin stand am Wiesenrand und sah zu, wie er sich mühsam aufrichtete. »Sorgfalt geht jetzt vor Begeisterung«, sagte sie. »Formen, trocknen lassen, warten: Schritt für Schritt, und jede Abkürzung würde sich rächen. Das ist mühsam.« Er lächelte und wendete weiter. Nach einer Weile setzte sie hinzu: »Doch wenn alles bereit ist, kommt die Wärme zu dir, und du wirst, was du werden sollst.«
 
 Als der Schmied endlich anheizen durfte, sprang kein einziger Ziegel. Er betrachtete die Reihen, rot und hart, klopfte Agricola auf den Rücken und knurrte, halb anerkennend: »Wer sich nie ins Feuer wagt, bleibt ungeformt.«
 
@@ -377,11 +377,11 @@ Er brachte sie selbst ans Kloster. Agricola drehte sie lange in den Händen. »M
 Mit der Hacke ließ Agricola die Wurzelstöcke an der Mauer ausgraben, einen nach dem anderen, und von da an blieb die Mauer frei. Die Bäuerin pflückte ihre Beeren auf ihrer Seite. Als er einmal hinübersah, wo die Ranken inzwischen ihren eigenen Garten überwucherten, dachte er: »Wer alles wuchern lässt, verliert sich selbst darunter.«
 
 ## 35 · Die Gründung
-*Abt → Bäuerin → Heilerin · XI Standhalten · „Was im Verborgenen ausharrt, trägt am längsten.“*
+*Abt → Bäuerin → Müllerin · XI Standhalten · „Was im Verborgenen ausharrt, trägt am längsten.“*
 
-Am Bach sollte eine Mühle stehen, doch der Grund war weich wie Brei. Den ganzen Sommer ließ Agricola Pfähle in den Schlamm rammen, einen neben den anderen, und von außen sah man nichts davon. Die Bäuerin, die mit ihrem Korn auf die Mühle wartete, drängte, er solle endlich bauen. Er weigerte sich und ließ weiterrammen.
+Die alte Mühle unter dem Teich der Müllerin war morsch, und das Kloster sollte eine neue bekommen, doch der Grund war weich wie Brei. Den ganzen Sommer ließ Agricola Pfähle in den Schlamm rammen, einen neben den anderen, und von außen sah man nichts davon. Die Bäuerin, die mit ihrem Korn auf die Mühle wartete, drängte, er solle endlich bauen. Er weigerte sich und ließ weiterrammen.
 
-Als ihm das Holz ausging, holte die Bäuerin, halb aus Ungeduld, halb aus Mitleid, Erlenstämme aus dem Bruchwald der Heilerin. Die Heilerin ließ sie gewähren und rief ihr nach, Erle werde unter Wasser hart wie Stein.
+Als ihm das Holz ausging, holte die Bäuerin, halb aus Ungeduld, halb aus Mitleid, Erlenstämme aus dem Bruchwald der Müllerin. Die Müllerin ließ sie gewähren und rief ihr nach, Erle werde unter Wasser hart wie Stein.
 
 Im Herbst stand Agricola auf dem fertigen Boden der Mühle und stampfte mit dem Fuß darauf. Nichts wankte. Er sah hinunter ins dunkle Wasser, wo die Pfähle verborgen standen, und sagte, mehr zu sich als zu jemandem: »Halte aus, auch wo es niemand sieht. Was dich trägt, steckt oft tief im schweren Grund, umgeben von Nässe und Druck. Gerade dort bewahrt es seine Kraft und trägt, was über ihm gebaut wird.«
 
@@ -399,37 +399,37 @@ Im Winter kam der Ritter im Auftrag des Grafen. Zum Zehnten, den das Kloster bek
 Am Abend erzählte sie es Agricola. Er sah auf den Dreschflegel, den sie noch immer in der Hand hielt, und lachte zum ersten Mal seit Langem. »Aus dem, was du immer schon hattest, machst du das Werkzeug deines Aufstands«, sagte er. Dann wurde er ernst: »Wer jedes Werkzeug zur Waffe macht, hat am Ende nichts mehr, womit er ernten kann.«
 
 ## 37 · Der Speicher
-*Ritter → Heilerin → Bäuerin · I Fortschreiten · „Gute Arbeit trägt mehrfach Frucht.“*
+*Ritter → Müllerin → Bäuerin · I Fortschreiten · „Gute Arbeit trägt mehrfach Frucht.“*
 
-Nach einer reichen Ernte hatte Rüdiger mehr Korn, als der Speicher seines Guts fasste. Drei Säcke brachte er der Heilerin, die unter ihrem Dach einen trockenen, luftigen Boden hatte, und sagte, sie solle davon nehmen, was sie brauche. Dann zog er für den Grafen an die Grenze.
+Nach einer reichen Ernte hatte Rüdiger mehr Korn, als der Speicher seines Guts fasste. Drei Säcke brachte er der Müllerin, die unter ihrem Dach einen trockenen, luftigen Boden hatte, und sagte, sie solle davon nehmen, was sie brauche. Dann zog er für den Grafen an die Grenze.
 
-Die Heilerin nahm, was sie brauchte, und keinen Scheffel mehr. Im Frühjahr kam die Bäuerin zu ihr, verzweifelt: Der Hagel hatte im Vorjahr ihre Ernte zerschlagen, und sie hatte alles aufgegessen, auch das Saatkorn. Die Heilerin gab ihr einen der Säcke.
+Die Müllerin nahm, was sie brauchte, und keinen Scheffel mehr. Im Frühjahr kam die Bäuerin zu ihr, verzweifelt: Der Hagel hatte im Vorjahr ihre Ernte zerschlagen, und sie hatte alles aufgegessen, auch das Saatkorn. Die Müllerin gab ihr einen der Säcke.
 
-Im Sommer kam Rüdiger zurück. Die Heilerin zeigte ihm, was übrig war, und erzählte von der Bäuerin. Er stand eine Weile unter dem niedrigen Dach zwischen den Säcken und sagte nichts. »Gib weiter, was dich genährt hat, aber verbrauche nicht alles«, sagte die Heilerin. »Was du heute zurücklegst, trägt die, die nach dir kommen. Maß zu halten ist kein Geiz, sondern Fürsorge.«
+Im Sommer kam Rüdiger zurück. Die Müllerin zeigte ihm, was übrig war, und erzählte von der Bäuerin. Er stand eine Weile unter dem niedrigen Dach zwischen den Säcken und sagte nichts. »Gib weiter, was dich genährt hat, aber verbrauche nicht alles«, sagte die Müllerin. »Was du heute zurücklegst, trägt die, die nach dir kommen. Maß zu halten ist kein Geiz, sondern Fürsorge.«
 
-Im Herbst stand das Korn der Bäuerin dicht und hoch. Sie brachte der Heilerin einen vollen Sack zurück und einen zweiten für Rüdiger. Dann sah sie auf ihre eigene leere Truhe vom letzten Jahr und dachte: »Wer alles aufbraucht, hat im nächsten Frühjahr nichts zu säen.«
+Im Herbst stand das Korn der Bäuerin dicht und hoch. Sie brachte der Müllerin einen vollen Sack zurück und einen zweiten für Rüdiger. Dann sah sie auf ihre eigene leere Truhe vom letzten Jahr und dachte: »Wer alles aufbraucht, hat im nächsten Frühjahr nichts zu säen.«
 
 ## 38 · Das Härten
-*Ritter → Heilerin → Schmied · II Prüfen · „Abkühlung stählt.“*
+*Ritter → Müllerin → Schmied · II Prüfen · „Abkühlung stählt.“*
 
-Rüdigers Schwert bog sich bei jedem harten Hieb. Er gab es der Heilerin, denn man erzählte, das Wasser ihrer Quelle mache Eisen hart. Die Heilerin lachte, das Wasser allein könne gar nichts; sie trug das Schwert zum Schmied und bat ihn, es in ihrem Wasser zu härten.
+Rüdigers Schwert bog sich bei jedem harten Hieb. Er gab es der Müllerin, denn man erzählte, das Wasser ihrer Quelle mache Eisen hart. Die Müllerin lachte, das Wasser allein könne gar nichts; sie trug das Schwert zum Schmied und bat ihn, es in ihrem Wasser zu härten.
 
-Der Schmied murrte über das kalte Zeug, aber er tat es. Er glühte die Klinge, tauchte sie zischend in den Eimer der Heilerin, wärmte sie wieder an, sah auf die Farbe des Stahls und tauchte sie noch einmal. Den ganzen Tag ging es so, Hitze und Kälte, und jedes Mal musste er den Augenblick genau treffen.
+Der Schmied murrte über das kalte Zeug, aber er tat es. Er glühte die Klinge, tauchte sie zischend in den Eimer der Müllerin, wärmte sie wieder an, sah auf die Farbe des Stahls und tauchte sie noch einmal. Den ganzen Tag ging es so, Hitze und Kälte, und jedes Mal musste er den Augenblick genau treffen.
 
-Am Abend übte Rüdiger mit der neuen Klinge auf dem Hof, Hieb um Hieb, bis ihm die Arme schwer wurden, und am nächsten Morgen wieder. Die Heilerin kam vorbei und blieb eine Weile stehen. »Übe, bis es sitzt«, sagte sie. »Anspannung und Ruhe wechseln, jeder Schritt verlangt Genauigkeit. Doch daraus werden Grundsätze, auf die du dich stützen kannst.«
+Am Abend übte Rüdiger mit der neuen Klinge auf dem Hof, Hieb um Hieb, bis ihm die Arme schwer wurden, und am nächsten Morgen wieder. Die Müllerin kam vorbei und blieb eine Weile stehen. »Übe, bis es sitzt«, sagte sie. »Anspannung und Ruhe wechseln, jeder Schritt verlangt Genauigkeit. Doch daraus werden Grundsätze, auf die du dich stützen kannst.«
 
 Den Sommer über übte er jeden Tag. Einmal, als er sich in der Mittagshitze noch eine Stunde mehr abverlangte, rief ihm der Schmied aus der Schmiede zu: »Eine Klinge, die man zu oft erprobt, wird stumpf.«
 
 ## 39 · Der Strom
-*Ritter → Heilerin → Abt · III Begleiten · „Was fortgetragen wird, ist nicht verloren.“*
+*Ritter → Müllerin → Abt · III Begleiten · „Was fortgetragen wird, ist nicht verloren.“*
 
-Ein sterbender Pilger hatte Rüdiger ein Kästchen anvertraut: Es solle dorthin, wo der Fluss ins Meer geht, in die Kapelle seiner Heimat. Rüdiger trug es ein Jahr mit sich, kam aber nie bis ans Meer. Schließlich gab er es der Heilerin, die den Fluss kannte wie keiner.
+Ein sterbender Pilger hatte Rüdiger ein Kästchen anvertraut: Es solle dorthin, wo der Fluss ins Meer geht, in die Kapelle seiner Heimat. Rüdiger trug es ein Jahr mit sich, kam aber nie bis ans Meer. Schließlich gab er es der Müllerin, die den Fluss kannte wie keiner.
 
-Der Abt hörte davon. Eine Opfergabe, sagte er, gehöre ins Kloster und nicht in einen Fluss, und er forderte, dass sie es ihm übergebe. Die Heilerin weigerte sich. Sie flocht aus Binsen ein kleines Boot, legte das Kästchen hinein und sprach lange über dem Wasser.
+Der Abt hörte davon. Eine Opfergabe, sagte er, gehöre ins Kloster und nicht in einen Fluss, und er forderte, dass sie es ihm übergebe. Die Müllerin weigerte sich. Sie flocht aus Binsen ein kleines Boot, legte das Kästchen hinein und sprach lange über dem Wasser.
 
-Rüdiger stand neben ihr, als sie das Boot losließ. Er sah ihm nach, bis es hinter der Biegung verschwand, und fühlte sich zum ersten Mal seit einem Jahr leicht. Die Heilerin wandte sich zu ihm. »Lass dich tragen und gib weiter, was dir anvertraut ist«, sagte sie. »Manches Wertvolle findet nicht dort Ruhe, wo es entstanden ist, sondern weit davon entfernt. Wer begleitet, muss nicht festhalten.«
+Rüdiger stand neben ihr, als sie das Boot losließ. Er sah ihm nach, bis es hinter der Biegung verschwand, und fühlte sich zum ersten Mal seit einem Jahr leicht. Die Müllerin wandte sich zu ihm. »Lass dich tragen und gib weiter, was dir anvertraut ist«, sagte sie. »Manches Wertvolle findet nicht dort Ruhe, wo es entstanden ist, sondern weit davon entfernt. Wer begleitet, muss nicht festhalten.«
 
-Im Frühjahr erzählte ein Schiffer, an der Küste habe man ein Kästchen aus dem Wasser gezogen und in eine Kapelle getragen. Der Abt hörte es und schwieg lange. Dann sagte er zur Heilerin, halb im Ernst: »Wer nichts loslässt, wird nie leicht genug, um sich tragen zu lassen.«
+Im Frühjahr erzählte ein Schiffer, an der Küste habe man ein Kästchen aus dem Wasser gezogen und in eine Kapelle getragen. Der Abt hörte es und schwieg lange. Dann sagte er zur Müllerin, halb im Ernst: »Wer nichts loslässt, wird nie leicht genug, um sich tragen zu lassen.«
 
 ## 40 · Die Suche
 *Ritter → Abt → Schmied · IV Ergründen · „Wer zu tief schürft, dem droht Gefahr.“*
@@ -443,15 +443,15 @@ In der dritten Nacht saß der Abt bei ihm und legte die Hand auf das nächste Bl
 Rüdiger ließ die Truhe wieder schließen. Ein Jahr später fragte ihn der Schmied, ob er nicht doch wissen wolle, was auf den letzten Blättern stehe. Rüdiger schüttelte den Kopf, und der Schmied brummte: »Wer gleich umkehrt, lässt das Wertvolle ungefunden.«
 
 ## 41 · Die Mühle
-*Ritter → Abt → Heilerin · V Ausholen · „Klug ist, wer alle Kräfte nutzt.“*
+*Ritter → Abt → Müllerin · V Ausholen · „Klug ist, wer alle Kräfte nutzt.“*
 
 Für die neue Brücke brauchte das Dorf einen Eichenstamm, und Rüdiger hatte versprochen, ihn zu bringen. Er nahm ihn sich aus dem Wald des Abts, oben am Bach. Doch der Stamm war zu schwer für jedes Gespann und der Bach zu flach, um ihn zu tragen. Tag für Tag stemmte sich Rüdiger mit Stangen dagegen und kam keine Elle weiter.
 
-Der Abt sah es eine Weile mit an. Dann ging er zur Heilerin und bat sie, an ihrer Klause oberhalb der Mühle den Bach zu stauen. Die Heilerin ließ das Wasser sich sammeln, drei Tage und drei Nächte, bis der Teich über die Ufer zu treten drohte.
+Der Abt sah es eine Weile mit an. Dann ging er zur Müllerin und bat sie, an ihrer Klause über der Mühle den Bach zu stauen. Die Müllerin ließ das Wasser sich sammeln, drei Tage und drei Nächte, bis der Teich über die Ufer zu treten drohte.
 
 Rüdiger wurde ungeduldig und wollte schon wieder an den Stamm. Der Abt hielt ihn am Arm zurück. »Sammle dich, bevor du handelst«, sagte er. »Was in der Ruhe zusammenkommt, entfaltet später eine Kraft, die kein hastiger Anlauf hätte. Halte zurück, bis es genug ist; dann lass es mit einem Mal los.«
 
-Am vierten Morgen zog die Heilerin das Brett. Das Wasser schoss herab, hob den Stamm und trug ihn bis vor das Dorf. Rüdiger sah ihm nach. Dann sah er zum Teich, den die Heilerin schon wieder füllte, und rief ihr zu: »Wer immer nur zurückhält, staut, bis der Damm bricht.«
+Am vierten Morgen zog die Müllerin das Brett. Das Wasser schoss herab, hob den Stamm und trug ihn bis vor das Dorf. Rüdiger sah ihm nach. Dann sah er zum Teich, den die Müllerin schon wieder füllte, und rief ihr zu: »Wer immer nur zurückhält, staut, bis der Damm bricht.«
 
 ## 42 · Der Fall
 *Ritter → Abt → Bäuerin · VI Beistehen · „Auch Fallen will gelernt sein.“*
@@ -476,15 +476,15 @@ Am nächsten Morgen gab die Bäuerin dem Schmied einen Korb gespaltener Scheite.
 Von da an ließ die Bäuerin jeden Abend spalten. Einmal, im Eifer, spaltete ihr Knecht so fein, dass nur Späne übrig blieben, die in einem Augenblick verbrannten. Der Schmied hielt der Bäuerin eine Handvoll hin und brummte: »Wer alles zerkleinert, hat bald nur noch Bruchstücke.«
 
 ## 44 · Das Boot
-*Ritter → Bäuerin → Heilerin · VIII Erschließen · „Was schwierig schien, wird einmal federleicht.“*
+*Ritter → Bäuerin → Müllerin · VIII Erschließen · „Was schwierig schien, wird einmal federleicht.“*
 
 Der Sturm hatte eine Eiche quer über den Weg zur Fähre geworfen, auf dem Land der Bäuerin. Rüdiger forderte, dass sie den Weg freimache. Sie stemmte sich mit dem Ochsen dagegen, doch der Stamm rührte sich nicht. Rüdiger ging lange um ihn herum und sagte dann, sie solle ihn nicht wegräumen, sondern aushöhlen.
 
-Den Herbst über höhlten sie den Stamm mit dem Knecht der Bäuerin aus, mit Beil und Dechsel, Span um Span. Was nicht trug, fiel weg; was blieb, wurde dünn und leicht. Damit das Holz nicht riss, holte die Bäuerin bei der Heilerin Pech und strich es Schicht um Schicht hinein. Die Heilerin gab es ihr nicht gern, aber sie gab es.
+Den Herbst über höhlten sie den Stamm mit dem Knecht der Bäuerin aus, mit Beil und Dechsel, Span um Span. Was nicht trug, fiel weg; was blieb, wurde dünn und leicht. Damit das Holz nicht riss, holte die Bäuerin bei der Müllerin Pech und strich es Schicht um Schicht hinein. Die Müllerin gab es ihr nicht gern, aber sie gab es.
 
 Im Frühjahr setzten sie das Boot ins Wasser. Es schwamm, und die Bäuerin fuhr damit ans andere Ufer, wohin die Fähre nie kam. Als sie zurückkam, wartete Rüdiger am Steg. »Geh mitten hindurch«, sagte er. »Etwas Sperriges lag dir im Weg. Mit klaren Entscheidungen hast du daraus etwas gemacht, das dich trägt, ans andere Ufer. Der kürzeste Weg führte nicht um das Hindernis herum, sondern durch es hindurch.«
 
-Das kurze Stück vom Wipfel, das sie nicht gebraucht hatten, ließ die Bäuerin am Ufer liegen. Im Sommer war es gerissen, vom einen Ende zum anderen. Die Heilerin zeigte darauf und sagte zur Bäuerin: »Was zu lange liegen bleibt, trocknet aus und reißt.«
+Das kurze Stück vom Wipfel, das sie nicht gebraucht hatten, ließ die Bäuerin am Ufer liegen. Im Sommer war es gerissen, vom einen Ende zum anderen. Die Müllerin zeigte darauf und sagte zur Bäuerin: »Was zu lange liegen bleibt, trocknet aus und reißt.«
 
 ## 45 · Die Wand
 *Ritter → Bäuerin → Abt · IX Festigen · „Wo Heimat ist, herrscht Ordnung.“*
@@ -520,145 +520,145 @@ In einer windigen Nacht sprang ein Funke in den Stapel. Rüdiger sah es als Erst
 Der Schmied nickte, zum ersten Mal ohne Widerspruch. Doch als Rüdiger im Herbst auch noch die Hecken rings um seinen eigenen Hof kahl schlug, brummte er: »Wer alles um sich kahl schlägt, steht am Ende allein.«
 
 ## 48 · Die Brunft
-*Ritter → Schmied → Heilerin · XII Umwälzen · „Wer sich jedem Kampf stellt, zahlt mit seiner Kraft.“*
+*Ritter → Schmied → Müllerin · XII Umwälzen · „Wer sich jedem Kampf stellt, zahlt mit seiner Kraft.“*
 
 Beim Herbstfest wollte der Schmied den ersten Tanz mit der Bäuerin, und Rüdiger auch. Der Schmied plusterte sich auf, prahlte mit seinem Gold und forderte Rüdiger heraus, im Armdrücken, im Steinstoßen, im Trinken. Rüdiger wich nicht zurück. Er stellte sich ihm, Runde um Runde, bis tief in die Nacht.
 
-Der Schmied verlor, und weil er nicht verlieren konnte, legte er sich gleich noch mit der Heilerin an, die über ihn lachte. Sie stritten bis zum Morgen, und keiner gab nach. Den ersten Tanz hatte die Bäuerin da längst mit dem Sohn des Müllers getanzt.
+Der Schmied verlor, und weil er nicht verlieren konnte, legte er sich gleich noch mit der Müllerin an, die über ihn lachte. Sie stritten bis zum Morgen, und keiner gab nach. Den ersten Tanz hatte die Bäuerin da längst mit dem Sohn des Wirts getanzt.
 
-Rüdiger saß erschöpft am Brunnen, die Hände wund. Die Heilerin setzte sich zu ihm. »Steh für das ein, was dir gehört. Es gibt Zeiten, in denen du dich behaupten musst, laut und sichtbar, gegen jeden, der dir den Platz streitig macht«, sagte sie. Dann, nach einer Weile: »Doch miss deine Kräfte: Auf jeden Kampf folgt ein Winter.«
+Rüdiger saß erschöpft am Brunnen, die Hände wund. Die Müllerin setzte sich zu ihm. »Steh für das ein, was dir gehört. Es gibt Zeiten, in denen du dich behaupten musst, laut und sichtbar, gegen jeden, der dir den Platz streitig macht«, sagte sie. Dann, nach einer Weile: »Doch miss deine Kräfte: Auf jeden Kampf folgt ein Winter.«
 
 Den ganzen Winter lag der Schmied mit Husten in seiner Schmiede, und Rüdiger tat die Schulter weh bis zum Frühjahr. Die Bäuerin brachte beiden Suppe und sagte: »Wer jeden Streit annimmt, hat keine Reserven mehr, wenn es kalt wird.«
 
 ## 49 · Die Blüte
-*Heilerin → Bäuerin → Schmied · I Fortschreiten · „Aus dem Schnee wächst die Blüte.“*
+*Müllerin → Bäuerin → Schmied · I Fortschreiten · „Aus dem Schnee wächst die Blüte.“*
 
-Im Spätherbst gab Hedwig der Bäuerin eine Handvoll Zwiebeln, unscheinbar und braun. Sie solle sie in die Erde legen und vergessen, raunte sie. Die Bäuerin legte sie ins Beet vor ihrem Fenster, und bald lag Schnee darüber.
+Im Spätherbst gab Morgana der Bäuerin eine Handvoll Zwiebeln, unscheinbar und braun. Sie solle sie in die Erde legen und vergessen, raunte sie. Die Bäuerin legte sie ins Beet vor ihrem Fenster, und bald lag Schnee darüber.
 
-Vergessen konnte sie sie nicht. Im Januar scharrte sie den Schnee beiseite, um nachzusehen, und im Februar wollte sie das Beet mit warmen Steinen aus dem Ofen wärmen. Hedwig kam vorbei und hielt sie zurück. »Vertrau darauf, dass das Stille Frucht trägt«, sagte sie. »Hilf nicht zu sehr nach; es kommt, wenn seine Zeit da ist.«
+Vergessen konnte sie sie nicht. Im Januar scharrte sie den Schnee beiseite, um nachzusehen, und im Februar wollte sie das Beet mit warmen Steinen aus dem Ofen wärmen. Morgana kam vorbei und hielt sie zurück. »Vertrau darauf, dass das Stille Frucht trägt«, sagte sie. »Hilf nicht zu sehr nach; es kommt, wenn seine Zeit da ist.«
 
 Im März stießen grüne Spitzen durch den letzten Schnee, und eines Morgens standen weiße und blaue Blüten im Beet. Die Bäuerin pflückte die erste und brachte sie dem Schmied, der darüber so rot wurde, dass er den Hammer fallen ließ. Er steckte sie an seine Esse, wo sie am Abend schon welk war.
 
-Hedwig sah das Beet voller Blüten und lächelte. »Was den Winter über in dir lag, treibt jetzt aus, und bald blüht es so, dass andere sich daran freuen«, sagte sie zur Bäuerin. Dann zeigte sie auf den Topf am Fenster des Müllers, in dem er eine Blume in der warmen Stube getrieben hatte, bleich und dünn. »Wer das Gelingen erzwingen will, bringt nur Kümmerliches hervor.«
+Morgana sah das Beet voller Blüten und lächelte. »Was den Winter über in dir lag, treibt jetzt aus, und bald blüht es so, dass andere sich daran freuen«, sagte sie zur Bäuerin. Dann zeigte sie auf den Topf am Fenster des Wirts, in dem er eine Blume in der warmen Stube getrieben hatte, bleich und dünn. »Wer das Gelingen erzwingen will, bringt nur Kümmerliches hervor.«
 
 ## 50 · Der Aufbruch
-*Heilerin → Bäuerin → Abt · II Prüfen · „Wer gehen kann, der findet einen Ort.“*
+*Müllerin → Bäuerin → Abt · II Prüfen · „Wer gehen kann, der findet einen Ort.“*
 
-In einer Frühjahrsnacht riss das Hochwasser Hedwigs Hütte fort, mit allem, was darin war. Am Morgen stand sie am leeren Ufer, nur mit dem Kelch, den sie die ganze Nacht im Arm gehalten hatte. Sie gab ihn der Bäuerin, die herbeigelaufen war: Sie solle ihn verwahren, sie selbst wisse nicht, wohin.
+In einer Frühjahrsnacht riss das Hochwasser Morganas Haus neben der Mühle fort, mit allem, was darin war. Am Morgen stand sie am leeren Ufer, nur mit dem Kelch, den sie die ganze Nacht im Arm gehalten hatte. Sie gab ihn der Bäuerin, die herbeigelaufen war: Sie solle ihn verwahren, sie selbst wisse nicht, wohin.
 
-Die Bäuerin ging mit dem Kelch zum Abt und bat ihn, Hedwig Land des Klosters zu geben, oben am Hang über ihrer Quelle, wo kein Wasser hinkam. Der Abt zögerte; eine Frau, über die im Dorf so viel geredet wurde, auf Klosterland. Dann gab er ihr die alte Schäferhütte am Waldrand.
+Die Bäuerin ging mit dem Kelch zum Abt und bat ihn, Morgana Land des Klosters zu geben, oben am Hang über ihrer Quelle, wo kein Wasser hinkam. Der Abt zögerte; eine Frau, über die im Dorf so viel geredet wurde, auf Klosterland. Dann gab er ihr die alte Schäferhütte am Waldrand.
 
-Hedwig zog hinauf. Im ersten Monat stand sie jeden Abend am Hang und sah hinunter zu der Stelle, an der ihre Hütte gestanden hatte. Der Abt fand sie dort und blieb neben ihr stehen. »Lass dich mitnehmen, wenn es dich losreißt«, sagte er schließlich. »Was dich bisher hielt, ist fort, doch die Kraft, Wurzeln zu schlagen, trägst du in dir. Wo du ankommst, kannst du neu beginnen.«
+Morgana zog hinauf. Im ersten Monat stand sie jeden Abend am Hang und sah hinunter zu der Stelle, an der ihr Haus gestanden hatte. Der Abt fand sie dort und blieb neben ihr stehen. »Lass dich mitnehmen, wenn es dich losreißt«, sagte er schließlich. »Was dich bisher hielt, ist fort, doch die Kraft, Wurzeln zu schlagen, trägst du in dir. Wo du ankommst, kannst du neu beginnen.«
 
-Im Sommer blühten um die Schäferhütte schon die ersten Kräuter. Die Bäuerin brachte den Kelch zurück, und Hedwig stellte ihn ins Fenster. »Wer überall nur kurz strandet, schlägt nirgends Wurzeln«, sagte sie, als dächte sie an jemand anderen.
+Im Sommer blühten um die Schäferhütte schon die ersten Kräuter. Die Bäuerin brachte den Kelch zurück, und Morgana stellte ihn ins Fenster. »Wer überall nur kurz strandet, schlägt nirgends Wurzeln«, sagte sie, als dächte sie an jemand anderen.
 
 ## 51 · Die Schur
-*Heilerin → Bäuerin → Ritter · III Begleiten · „Was nachwächst, darf man teilen.“*
+*Müllerin → Bäuerin → Ritter · III Begleiten · „Was nachwächst, darf man teilen.“*
 
-Im Frühjahr gab Hedwig der Bäuerin ein Lamm, dessen Mutter gestorben war. Die Bäuerin zog es mit der Flasche auf, trug es im Arm durch den letzten Schnee und ließ es neben dem Herd schlafen.
+Im Frühjahr gab Morgana der Bäuerin ein Lamm, dessen Mutter gestorben war. Die Bäuerin zog es mit der Flasche auf, trug es im Arm durch den letzten Schnee und ließ es neben dem Herd schlafen.
 
 Im Herbst kam der Ritter, dem der Wind durch den Mantel fuhr. Er wollte die Wolle des Schafs, jetzt gleich, für einen neuen Umhang. Die Bäuerin weigerte sich. Das Schaf solle seine Wolle über den Winter behalten; im Frühjahr könne er sie haben. Der Ritter ritt fröstelnd heim.
 
-Im Mai schor die Bäuerin das Schaf zum ersten Mal, vorsichtig, Strich um Strich. Hedwig saß dabei und sah zu, wie es danach, mager und nackt, zurück auf die Weide sprang. »Begleite, was du großziehst, durch das ganze Jahr«, sagte sie. »Erst hilfst du ihm auf die Beine, dann nimmst du ihm etwas ab, und es wächst trotzdem weiter. Wer gut begleitet, nimmt nur, was nachwachsen kann.«
+Im Mai schor die Bäuerin das Schaf zum ersten Mal, vorsichtig, Strich um Strich. Morgana saß dabei und sah zu, wie es danach, mager und nackt, zurück auf die Weide sprang. »Begleite, was du großziehst, durch das ganze Jahr«, sagte sie. »Erst hilfst du ihm auf die Beine, dann nimmst du ihm etwas ab, und es wächst trotzdem weiter. Wer gut begleitet, nimmt nur, was nachwachsen kann.«
 
 Der Ritter bekam seine Wolle und trug den Umhang den ganzen nächsten Winter. Als er ihn der Bäuerin zeigte, sagte sie fröhlich: »Wer zu früh nimmt, lässt die Seinen frieren.«
 
 ## 52 · Die Probe
-*Heilerin → Ritter → Abt · IV Ergründen · „Es ist nicht alles Gold, was glänzt.“*
+*Müllerin → Ritter → Abt · IV Ergründen · „Es ist nicht alles Gold, was glänzt.“*
 
 Für das Geleit der Pilger über den Pass nahm der Ritter vom Abt eine Goldmünze, die das Kloster seit Jahren in der Sakristei verwahrte, das Geschenk eines Fürsten. Er steckte sie ein, ohne sie anzusehen.
 
-Hedwig sah sie bei ihm glänzen und nahm sie ihm aus der Hand, ehe er es merkte. Sie strich sie über einen schwarzen Stein, gab einen Tropfen aus einem ihrer Fläschchen auf den Strich und sah zu, wie er verschwand. Messing, sagte sie, unter einer Haut aus Gold.
+Morgana sah sie bei ihm glänzen und nahm sie ihm aus der Hand, ehe er es merkte. Sie strich sie über einen schwarzen Stein, gab einen Tropfen aus einem ihrer Fläschchen auf den Strich und sah zu, wie er verschwand. Messing, sagte sie, unter einer Haut aus Gold.
 
-Der Ritter brachte die Münze zum Abt zurück. Der Abt drehte sie lange zwischen den Fingern; dreißig Jahre hatte das Kloster sie gehütet. Hedwig war mitgekommen. »Frag, woher deine Gewissheiten kommen«, sagte sie. »Was man dir als wertvoll übergeben hat, ist nicht schon deshalb echt. Prüf es, bevor du darauf baust, und prüf ebenso, was du selbst weitergibst.«
+Der Ritter brachte die Münze zum Abt zurück. Der Abt drehte sie lange zwischen den Fingern; dreißig Jahre hatte das Kloster sie gehütet. Morgana war mitgekommen. »Frag, woher deine Gewissheiten kommen«, sagte sie. »Was man dir als wertvoll übergeben hat, ist nicht schon deshalb echt. Prüf es, bevor du darauf baust, und prüf ebenso, was du selbst weitergibst.«
 
-Seitdem prüfte der Ritter jede Münze, die man ihm gab, mit den Zähnen, mit der Waage und mit Hedwigs Stein, bis die Leute ihn nicht mehr bezahlen mochten. Der Abt sah es und dachte: »Wer alles prüft, kann nichts mehr annehmen.«
+Seitdem prüfte der Ritter jede Münze, die man ihm gab, mit den Zähnen, mit der Waage und mit Morganas Stein, bis die Leute ihn nicht mehr bezahlen mochten. Der Abt sah es und dachte: »Wer alles prüft, kann nichts mehr annehmen.«
 
 ## 53 · Die Auswahl
-*Heilerin → Ritter → Bäuerin · V Ausholen · „Weniger trägt manchmal mehr.“*
+*Müllerin → Ritter → Bäuerin · V Ausholen · „Weniger trägt manchmal mehr.“*
 
-Im Mai kam ein später Frost und nahm Hedwig fast alle Blüten ihres alten Apfelbaums. Am Morgen hingen sie braun an den Zweigen. Hedwig lieh sich vom Ritter sein Messer und schnitt die erfrorenen Triebe aus, einen nach dem anderen, bis nur wenige grüne Knospen blieben.
+Im Mai kam ein später Frost und nahm Morgana fast alle Blüten ihres alten Apfelbaums. Am Morgen hingen sie braun an den Zweigen. Morgana lieh sich vom Ritter sein Messer und schnitt die erfrorenen Triebe aus, einen nach dem anderen, bis nur wenige grüne Knospen blieben.
 
 Der Ritter sah ihr dabei zu. Als sie zögerte, den nächsten Zweig abzuschneiden, sagte er: »Nimm hin, was dir genommen wird.« Und nach einer Weile: »Ein Rückschlag zur Unzeit trifft dich, und manches, das du begonnen hast, geht verloren. Sammle deine Kraft auf das, was bleibt; es wird dafür umso besser gedeihen.«
 
 Im Juni ging der Ritter zur Bäuerin, deren Bäume der Frost verschont hatte; sie hingen so voll, dass die Äste sich bogen. Er drängte sie, die Hälfte der kleinen Früchte abzunehmen. Sie wehrte sich lange, dann tat sie es, mit Tränen in den Augen.
 
-Im Herbst trug Hedwigs Baum zwölf Äpfel, groß und rot wie nie. Auch bei der Bäuerin waren die Äpfel größer als sonst, und kein Ast war gebrochen. Die Bäuerin wog einen in der Hand und sagte zu Hedwig: »Wer dem Verlust nachtrauert, übersieht manchmal, was ihm geblieben ist.«
+Im Herbst trug Morganas Baum zwölf Äpfel, groß und rot wie nie. Auch bei der Bäuerin waren die Äpfel größer als sonst, und kein Ast war gebrochen. Die Bäuerin wog einen in der Hand und sagte zu Morgana: »Wer dem Verlust nachtrauert, übersieht manchmal, was ihm geblieben ist.«
 
 ## 54 · Der Brunnen
-*Heilerin → Ritter → Schmied · VI Beistehen · „Wer sich selbst genügt, braucht Feinde nicht zu fürchten.“*
+*Müllerin → Ritter → Schmied · VI Beistehen · „Wer sich selbst genügt, braucht Feinde nicht zu fürchten.“*
 
-Als im Sommer die Scheune des Müllers abbrannte, hieß es im Dorf bald, Hedwig sei schuld. Der Schmied, dem sie im Frühjahr das Bier verhext haben sollte, schrie es am lautesten. Im Wirtshaus verabredeten sie sich, am Abend mit Fackeln zu ihrer Hütte zu ziehen.
+Als im Sommer die Scheune des Wirts abbrannte, hieß es im Dorf bald, Morgana sei schuld. Der Schmied, dem sie im Frühjahr das Bier verhext haben sollte, schrie es am lautesten. Im Wirtshaus verabredeten sie sich, am Abend mit Fackeln zu ihrer Mühle zu ziehen.
 
-Hedwig bekam Wind davon. Sie ging zum Ritter, der in jener Nacht bei ihr gewesen war, und nahm ihn beim Wort: Er habe gesehen, wo sie war, als das Feuer ausbrach. Der Ritter ging mit ihr zurück und stellte sich vor ihre Tür, noch bevor es dunkel wurde.
+Morgana bekam Wind davon. Sie ging zum Ritter, der in jener Nacht bei ihr gewesen war, und nahm ihn beim Wort: Er habe gesehen, wo sie war, als das Feuer ausbrach. Der Ritter ging mit ihr zurück und stellte sich vor ihre Tür, noch bevor es dunkel wurde.
 
-Die Leute kamen mit ihren Fackeln den Weg herauf, der Schmied an ihrer Spitze. Er forderte, dass der Ritter beiseitetrete. Der Ritter blieb stehen und sagte ruhig, was er gesehen hatte: eine heiße Nacht und eine umgestoßene Laterne im Heu. Der Schmied tobte, aber der Ritter wich nicht, und einer nach dem anderen gingen die Leute nach Hause. Drinnen hatte Hedwig die ganze Zeit still am Fenster gesessen. »Lehn dich an das Feste in dir«, sagte sie, als er hereinkam. »Du hast Grundsätze, die sich bewährt haben, und Menschen mit klarem Urteil an deiner Seite. Sie halten stand, wo es am heißesten zugeht. In ihrem Schutz behältst du die Ruhe.«
+Die Leute kamen mit ihren Fackeln den Weg herauf, der Schmied an ihrer Spitze. Er forderte, dass der Ritter beiseitetrete. Der Ritter blieb stehen und sagte ruhig, was er gesehen hatte: eine heiße Nacht und eine umgestoßene Laterne im Heu. Der Schmied tobte, aber der Ritter wich nicht, und einer nach dem anderen gingen die Leute nach Hause. Drinnen hatte Morgana die ganze Zeit still am Fenster gesessen. »Lehn dich an das Feste in dir«, sagte sie, als er hereinkam. »Du hast Grundsätze, die sich bewährt haben, und Menschen mit klarem Urteil an deiner Seite. Sie halten stand, wo es am heißesten zugeht. In ihrem Schutz behältst du die Ruhe.«
 
 Am nächsten Morgen kam der Schmied kleinlaut den Hang herauf, mit einem Korb voll Nägel für ihr Dach. Der Ritter sah ihn lange an und sagte: »Wer ohne Grundsätze in einen Streit geht, verliert sich darin.«
 
 ## 55 · Der Neubeginn
-*Heilerin → Schmied → Abt · VII Pflegen · „Wer alles verloren hat, hat die Chance auf einen echten Neubeginn.“*
+*Müllerin → Schmied → Abt · VII Pflegen · „Wer alles verloren hat, hat die Chance auf einen echten Neubeginn.“*
 
-Eine Fäule war in Hedwigs Garten gekommen. Alles, was sie gepflanzt hatte, Salbei, Raute, Wermut, wurde schwarz von den Wurzeln her. Sie bat den Schmied, den Garten abzubrennen, ganz und gar. Der Schmied kam mit Glut und Reisig herauf und tat es gründlich, und der Wind trug das Feuer über die Hecke bis auf den Hang dahinter, ein Stück Klosterland, das seit Jahren verwildert war.
+Eine Fäule war in Morganas Garten gekommen. Alles, was sie gepflanzt hatte, Salbei, Raute, Wermut, wurde schwarz von den Wurzeln her. Sie bat den Schmied, den Garten abzubrennen, ganz und gar. Der Schmied kam mit Glut und Reisig herauf und tat es gründlich, und der Wind trug das Feuer über die Hecke bis auf den Hang dahinter, ein Stück Klosterland, das seit Jahren verwildert war.
 
-Am Morgen lag alles schwarz. Hedwig kniete im Garten und wollte wenigstens die Wurzeln ihres alten Rosmarins retten. Der Schmied zog sie hoch. Sie sah ihn an, als wolle sie ihn verfluchen, dann über das verbrannte Land. »Fang dort an, wo es gebrannt hat«, sagte sie schließlich zu sich selbst. »Was verloren ist, lässt sich nicht zurückholen; aber der Boden, der bleibt, ist fruchtbarer, als er scheint.«
+Am Morgen lag alles schwarz. Morgana kniete im Garten und wollte wenigstens die Wurzeln ihres alten Rosmarins retten. Der Schmied zog sie hoch. Sie sah ihn an, als wolle sie ihn verfluchen, dann über das verbrannte Land. »Fang dort an, wo es gebrannt hat«, sagte sie schließlich zu sich selbst. »Was verloren ist, lässt sich nicht zurückholen; aber der Boden, der bleibt, ist fruchtbarer, als er scheint.«
 
-Der Schmied ging zum Abt, der seit Langem Land für Hafer suchte, und gab ihm den Hang: Das Roden habe er ihm schon abgenommen. Der Abt wartete bis nach dem ersten Regen und säte dann. Auch Hedwig wartete. »Warte den rechten Augenblick ab, dann säe«, sagte sie, als der Schmied fragte, warum sie nicht anfange.
+Der Schmied ging zum Abt, der seit Langem Land für Hafer suchte, und gab ihm den Hang: Das Roden habe er ihm schon abgenommen. Der Abt wartete bis nach dem ersten Regen und säte dann. Auch Morgana wartete. »Warte den rechten Augenblick ab, dann säe«, sagte sie, als der Schmied fragte, warum sie nicht anfange.
 
-Im Sommer stand der Hafer am Hang dicht und grün, und in Hedwigs Garten wuchsen neue Kräuter, kräftiger als die alten. Der Schmied dachte an den Rosmarin und sagte zu Hedwig: »Wer festhält, was ohnehin verloren ist, geht mit unter.«
+Im Sommer stand der Hafer am Hang dicht und grün, und in Morganas Garten wuchsen neue Kräuter, kräftiger als die alten. Der Schmied dachte an den Rosmarin und sagte zu Morgana: »Wer festhält, was ohnehin verloren ist, geht mit unter.«
 
 ## 56 · Die Rodung
-*Heilerin → Schmied → Bäuerin · VIII Erschließen · „Wer Land gewinnen will, muss das Feuer im Zaum halten.“*
+*Müllerin → Schmied → Bäuerin · VIII Erschließen · „Wer Land gewinnen will, muss das Feuer im Zaum halten.“*
 
-Hinter Hedwigs Hütte wucherte ein Dickicht aus Schlehen und Brombeeren, so dicht, dass kein Mensch hindurchkam. Früher, das wusste sie, war dort eine Wiese gewesen, auf der Arnika blühte. Sie bat den Schmied um sein Feuer, um das Dickicht niederzubrennen, und der Schmied war sofort Feuer und Flamme.
+Hinter der Mühle wucherte ein Dickicht aus Schlehen und Brombeeren, so dicht, dass kein Mensch hindurchkam. Früher, das wusste sie, war dort eine Wiese gewesen, auf der Arnika blühte. Sie bat den Schmied um sein Feuer, um das Dickicht niederzubrennen, und der Schmied war sofort Feuer und Flamme.
 
-Doch bevor er anzünden durfte, schickte Hedwig ihn zur Bäuerin. Er nahm sich ihre Ochsen und ihren Pflug, ohne viel zu fragen, und zog damit rings um das Dickicht drei Furchen in den Boden, bis nichts Brennbares mehr darüber reichte.
+Doch bevor er anzünden durfte, schickte Morgana ihn zur Bäuerin. Er nahm sich ihre Ochsen und ihren Pflug, ohne viel zu fragen, und zog damit rings um das Dickicht drei Furchen in den Boden, bis nichts Brennbares mehr darüber reichte.
 
-An einem windstillen Morgen zündete der Schmied an. Das Feuer fraß sich durch das Dickicht, laut und hoch, und blieb an den Furchen stehen. Hedwig stand mit einem Eimer daneben und sah zu. »Nutze die Kraft, die dir zur Verfügung steht, aber setz ihr Grenzen«, sagte sie, mehr zu sich als zum Schmied. »Was du freilegen willst, braucht ein Feuer, das du nicht ganz beherrschst. Bestimme vorher, wo es enden soll; dann gehört das Gewonnene dir.«
+An einem windstillen Morgen zündete der Schmied an. Das Feuer fraß sich durch das Dickicht, laut und hoch, und blieb an den Furchen stehen. Morgana stand mit einem Eimer daneben und sah zu. »Nutze die Kraft, die dir zur Verfügung steht, aber setz ihr Grenzen«, sagte sie, mehr zu sich als zum Schmied. »Was du freilegen willst, braucht ein Feuer, das du nicht ganz beherrschst. Bestimme vorher, wo es enden soll; dann gehört das Gewonnene dir.«
 
-Danach rodeten der Schmied und seine Gesellen die verkohlten Wurzelstöcke, einen nach dem anderen, und die Ochsen der Bäuerin rissen die letzten heraus. Zwei Sommer später blühte wieder Arnika auf der Wiese. Die Bäuerin, die ihre Ochsen längst zurückhatte, kam vorbei und staunte. Drüben im Nachbartal hatte ein Bauer im selben Jahr Feuer gelegt und dabei seine eigene Scheune verloren. »Wer die Kraft unkontrolliert entfesselt, zerstört mehr, als er gewinnt«, sagte Hedwig zur Bäuerin.
+Danach rodeten der Schmied und seine Gesellen die verkohlten Wurzelstöcke, einen nach dem anderen, und die Ochsen der Bäuerin rissen die letzten heraus. Zwei Sommer später blühte wieder Arnika auf der Wiese. Die Bäuerin, die ihre Ochsen längst zurückhatte, kam vorbei und staunte. Drüben im Nachbartal hatte ein Bauer im selben Jahr Feuer gelegt und dabei seine eigene Scheune verloren. »Wer die Kraft unkontrolliert entfesselt, zerstört mehr, als er gewinnt«, sagte Morgana zur Bäuerin.
 
 ## 57 · Das Aufscheinen
-*Heilerin → Schmied → Ritter · IX Festigen · „Erkanntes will gefestigt sein.“*
+*Müllerin → Schmied → Ritter · IX Festigen · „Erkanntes will gefestigt sein.“*
 
-Hedwig brauchte reines Silber für eine kleine Schale, in der sich das Wasser für ihre Kranken länger frisch hielt. Sie bat den Schmied, es ihr zu läutern. Der Schmied bat den Ritter um das Erz, der noch einen Sack davon aus dem Berg besaß. Der Ritter gab es nur gegen das Versprechen, dabei sein zu dürfen.
+Morgana brauchte reines Silber für eine kleine Schale, in der sich das Wasser für ihre Kranken länger frisch hielt. Sie bat den Schmied, es ihr zu läutern. Der Schmied bat den Ritter um das Erz, der noch einen Sack davon aus dem Berg besaß. Der Ritter gab es nur gegen das Versprechen, dabei sein zu dürfen.
 
-Der Schmied schmolz das Erz mit Blei in einer flachen Schale aus Asche und blies Luft darüber, Stunde um Stunde. Eine trübe, graue Haut lag auf der Schmelze und wollte nicht weichen. Der Ritter schlief ein, wachte auf und schlief wieder ein. Hedwig saß die ganze Zeit dabei und rührte sich nicht.
+Der Schmied schmolz das Erz mit Blei in einer flachen Schale aus Asche und blies Luft darüber, Stunde um Stunde. Eine trübe, graue Haut lag auf der Schmelze und wollte nicht weichen. Der Ritter schlief ein, wachte auf und schlief wieder ein. Morgana saß die ganze Zeit dabei und rührte sich nicht.
 
-Gegen Morgen riss die Haut auf, und für einen Augenblick lag das Silber blank darunter, hell wie ein Blitz. Hedwig sprang auf. »Wenn es aufscheint, ist der Augenblick kurz: Halte fest, was du erkannt hast«, rief sie, und der Schmied zog die Schale aus dem Feuer.
+Gegen Morgen riss die Haut auf, und für einen Augenblick lag das Silber blank darunter, hell wie ein Blitz. Morgana sprang auf. »Wenn es aufscheint, ist der Augenblick kurz: Halte fest, was du erkannt hast«, rief sie, und der Schmied zog die Schale aus dem Feuer.
 
 Später, als das Silber kühl in ihrer Hand lag, sagte sie leise: »Bleib dabei, bis das Wahre sichtbar wird. Lange verdeckt eine trübe Schicht, worum es eigentlich geht; Geduld und Hitze lösen sie.« Der Ritter, der den Augenblick verschlafen hatte, rieb sich die Augen. Der Schmied lachte: »Wer den kurzen Augenblick verpasst, in dem das Reine aufscheint, muss von vorn beginnen.«
 
 ## 58 · Die Klärung
-*Heilerin → Abt → Ritter · X Umkehren · „Mit der Zeit wird trübes Wasser klar.“*
+*Müllerin → Abt → Ritter · X Umkehren · „Mit der Zeit wird trübes Wasser klar.“*
 
-Nach dem Hochwasser war Hedwigs Quelle verschlammt. Wochenlang grub sie allein im zähen Morast, Eimer um Eimer, und das Wasser blieb braun. Der Abt kam und bot ihr an, die Quelle zuzuschütten; sie könne ihr Wasser künftig vom Klosterbrunnen holen. Hedwig dankte ihm, aber sie lehnte ab: Für ihre Kranken brauche sie frisches Wasser vor der Tür, nicht Eimer, die man den Hang heraufschleppen müsse.
+Nach dem Hochwasser war Morganas Quelle verschlammt. Wochenlang grub sie allein im zähen Morast, Eimer um Eimer, und das Wasser blieb braun. Der Abt kam und bot ihr an, die Quelle zuzuschütten; sie könne ihr Wasser künftig vom Klosterbrunnen holen. Morgana dankte ihm, aber sie lehnte ab: Für ihre Kranken brauche sie frisches Wasser vor der Tür, nicht Eimer, die man den Hang heraufschleppen müsse.
 
-Der Abt ging, aber nicht weit. Er gab dem Ritter die beste Schaufel des Klosters und einen Laib Brot und schickte ihn hinauf. Hedwig wollte erst keine Hilfe, dann ließ sie ihn graben.
+Der Abt ging, aber nicht weit. Er gab dem Ritter die beste Schaufel des Klosters und einen Laib Brot und schickte ihn hinauf. Morgana wollte erst keine Hilfe, dann ließ sie ihn graben.
 
-Am zwölften Tag stieß die Schaufel auf Stein, und darunter drang Wasser hervor, kalt und klar. Hedwig kniete nieder und trank. Der Ritter stützte sich auf die Schaufel. »Arbeite dich durch das Trübe«, sagte er. »Jetzt stößt du auf festen Grund, auf etwas Klares, das dir niemand mehr nehmen kann. Aus der Mühsal wird Klarheit.«
+Am zwölften Tag stieß die Schaufel auf Stein, und darunter drang Wasser hervor, kalt und klar. Morgana kniete nieder und trank. Der Ritter stützte sich auf die Schaufel. »Arbeite dich durch das Trübe«, sagte er. »Jetzt stößt du auf festen Grund, auf etwas Klares, das dir niemand mehr nehmen kann. Aus der Mühsal wird Klarheit.«
 
-Am Abend kam der Abt herauf und sah in das klare Becken. Hedwig schöpfte ihm einen Becher und sagte nichts. »Wer jeder Mühe ausweicht, sieht nie klar«, sagte der Abt.
+Am Abend kam der Abt herauf und sah in das klare Becken. Morgana schöpfte ihm einen Becher und sagte nichts. »Wer jeder Mühe ausweicht, sieht nie klar«, sagte der Abt.
 
 ## 59 · Der Lehm
-*Heilerin → Abt → Schmied · XI Standhalten · „Stetes Wirken legt frei, was vielen dient.“*
+*Müllerin → Abt → Schmied · XI Standhalten · „Stetes Wirken legt frei, was vielen dient.“*
 
-Der Bach nagte am Hang unter dem Kloster, Jahr um Jahr. Der Abt forderte von Hedwig, dass sie ihn in ein anderes Bett lenke. Hedwig weigerte sich. Der Bach tue, was er tun müsse, sagte sie, und ließ ihn weiter nagen.
+Der Bach nagte am Hang unter dem Kloster, Jahr um Jahr. Der Abt forderte von Morgana, dass sie ihn in ein anderes Bett lenke. Morgana weigerte sich. Der Bach tue, was er tun müsse, sagte sie, und ließ ihn weiter nagen.
 
 Im dritten Frühjahr hatte der Bach so viel Lehm vom Hang gewaschen, dass darunter eine Schicht freilag, grau und fein wie Butter: Ton, besser als jeder, den man im Tal kannte. Der Abt ließ ihn ausgraben, und ein Bruder, der das Töpfern verstand, drehte Krüge daraus, Schüsseln und Becher. Brennen ließ der Abt sie im Ofen des Schmieds, den er sich dafür lieh, mitsamt dem Schmied und seinem Blasebalg.
 
-Hedwig stand am Ufer und sah zu, wie der Bach weiter am Hang wusch. »Arbeite geduldig an dem, was fest scheint«, sagte sie, zum Bach oder vielleicht zu sich. »Gegen das Feste kommst du nicht direkt an, aber stetes Wirken legt frei, was darin steckt. Ein anderer gibt ihm Form, und am Ende ist vielen geholfen.«
+Morgana stand am Ufer und sah zu, wie der Bach weiter am Hang wusch. »Arbeite geduldig an dem, was fest scheint«, sagte sie, zum Bach oder vielleicht zu sich. »Gegen das Feste kommst du nicht direkt an, aber stetes Wirken legt frei, was darin steckt. Ein anderer gibt ihm Form, und am Ende ist vielen geholfen.«
 
-Im Herbst stand in jedem Haus im Dorf ein Krug aus dem Ton vom Bach. Der Schmied hatte die schönsten für sich behalten wollen, doch Hedwig sah ihn an und sagte: »Wer das Freigelegte für sich behält, hat umsonst gearbeitet.«
+Im Herbst stand in jedem Haus im Dorf ein Krug aus dem Ton vom Bach. Der Schmied hatte die schönsten für sich behalten wollen, doch Morgana sah ihn an und sagte: »Wer das Freigelegte für sich behält, hat umsonst gearbeitet.«
 
 ## 60 · Die Schwemme
-*Heilerin → Abt → Bäuerin · XII Umwälzen · „Erneuerung kommt von außen.“*
+*Müllerin → Abt → Bäuerin · XII Umwälzen · „Erneuerung kommt von außen.“*
 
-Jedes Frühjahr trat der Fluss über die Ufer, und jedes Frühjahr wollte der Abt einen Damm bauen, der die Wiesen des Klosters schützte. Diesmal stellte sich Hedwig dagegen. Sie riss nachts heraus, was die Mönche tagsüber aufschichteten, bis der Abt es aufgab.
+Jedes Frühjahr trat der Fluss über die Ufer, und jedes Frühjahr wollte der Abt einen Damm bauen, der die Wiesen des Klosters schützte. Diesmal stellte sich Morgana dagegen. Sie riss nachts heraus, was die Mönche tagsüber aufschichteten, bis der Abt es aufgab.
 
-Das Wasser kam, stand drei Wochen auf den Wiesen und ging wieder. Zurück blieb eine Schicht Schlamm, fett und dunkel. Der Abt stapfte hindurch und schimpfte. Hedwig ging neben ihm her. »Lass zu, dass etwas über dich hinweggeht«, sagte sie. »Was dich überschwemmt, scheint zunächst nur Unordnung zu bringen. Doch es lässt etwas zurück, das du allein nicht hättest schaffen können, und daraus wächst Neues.«
+Das Wasser kam, stand drei Wochen auf den Wiesen und ging wieder. Zurück blieb eine Schicht Schlamm, fett und dunkel. Der Abt stapfte hindurch und schimpfte. Morgana ging neben ihm her. »Lass zu, dass etwas über dich hinweggeht«, sagte sie. »Was dich überschwemmt, scheint zunächst nur Unordnung zu bringen. Doch es lässt etwas zurück, das du allein nicht hättest schaffen können, und daraus wächst Neues.«
 
 Im Sommer stand das Gras auf den Klosterwiesen so hoch wie nie. Im nächsten Frühjahr wollte die Bäuerin um ihre eigenen Felder einen Wall ziehen und bat den Abt um seine Steine dafür. Diesmal war es der Abt, der sich weigerte. Er führte sie auf seine Wiesen und ließ sie das Gras sehen.
 
-Die Bäuerin baute keinen Wall. Als das Wasser im nächsten Jahr kam, stand sie neben dem Abt und Hedwig am Ufer und sah es über ihre Felder gehen. Ganz wohl war ihr nicht dabei. »Wer sich gegen jeden Einfluss abschottet, bleibt arm«, sagte der Abt, mehr zu sich als zu ihr.
+Die Bäuerin baute keinen Wall. Als das Wasser im nächsten Jahr kam, stand sie neben dem Abt und Morgana am Ufer und sah es über ihre Felder gehen. Ganz wohl war ihr nicht dabei. »Wer sich gegen jeden Einfluss abschottet, bleibt arm«, sagte der Abt, mehr zu sich als zu ihr.
 

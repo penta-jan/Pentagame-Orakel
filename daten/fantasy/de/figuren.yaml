@@ -46,13 +46,13 @@ Metall:
   poss: sein
   wesen: sitzt auf einem kleinen Gut oben im Tal mit altem Wehrturm am Weg zum Pass, ein Lehen des Grafen, dem er dient; klar, streng, gerecht, hält sein Wort
 Wasser:
-  name: Heilerin
-  vorname: Hedwig
+  name: Müllerin
+  vorname: Morgana
   geschlecht: f
-  nom: die Heilerin
-  gen: der Heilerin
-  dat: der Heilerin
-  akk: die Heilerin
+  nom: die Müllerin
+  gen: der Müllerin
+  dat: der Müllerin
+  akk: die Müllerin
   pron: {nom: sie, dat: ihr, akk: sie}
   poss: ihr
-  wesen: kennt Kräuter, Wetter und Wasser; weiß Dinge, die anderen wie Zauberei vorkommen; tief, verschwiegen, weise
+  wesen: führt die Mühle des Klosters an ihrer Quelle; kennt Kräuter, Wetter und Wasser; weiß Dinge, die anderen wie Zauberei vorkommen; tief, verschwiegen, weise

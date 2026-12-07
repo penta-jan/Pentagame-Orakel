@@ -14,11 +14,11 @@ Holz-Feuer:
 Holz-Wasser:
   ding: Kelch
   text: |
-    Im Frühjahr wollte die Bäuerin alles zugleich: neue Reben setzen, die Wiese umbrechen, einen zweiten Stall bauen. Sie lief von früh bis spät, und eines Abends saß sie erschöpft am Bach, nicht weit von der Hütte der Heilerin.
+    Im Frühjahr wollte die Bäuerin alles zugleich: neue Reben setzen, die Wiese umbrechen, einen zweiten Stall bauen. Sie lief von früh bis spät, und eines Abends saß sie erschöpft am Bach, nicht weit von der Mühle.
 
-    Die Heilerin kam mit ihrem Kelch heraus und reichte ihn ihr, ohne ihn loszulassen. »{L1}«, sagte sie. »{L2}« Die Bäuerin trank langsam, Schluck für Schluck. Dann blieb sie sitzen, bis es dunkel wurde, und die Heilerin erzählte ihr von ihrer Mutter, die sie kaum gekannt hatte.
+    Die Müllerin kam mit ihrem Kelch heraus und reichte ihn ihr, ohne ihn loszulassen. »{L1}«, sagte sie. »{L2}« Die Bäuerin trank langsam, Schluck für Schluck. Dann blieb sie sitzen, bis es dunkel wurde, und die Müllerin erzählte ihr von ihrer Mutter, die sie kaum gekannt hatte.
 
-    Am nächsten Morgen setzte die Bäuerin die Reben und sonst nichts. Als sie der Heilerin den Kelch zurückbrachte, sagte sie nachdenklich: »{S}«
+    Am nächsten Morgen setzte die Bäuerin die Reben und sonst nichts. Als sie der Müllerin den Kelch zurückbrachte, sagte sie nachdenklich: »{S}«
 Holz-Erde:
   ding: Versprechen
   text: |
@@ -62,11 +62,11 @@ Feuer-Metall:
 Feuer-Wasser:
   ding: Esse
   text: |
-    Der Rauch aus der Esse zog jeden Abend über den Garten der Heilerin, und ihre Kräuter schmeckten bald nach Ruß. Sie verlangte vom Schmied, das Feuer zu löschen, doch er dachte nicht daran.
+    Der Rauch aus der Esse zog jeden Abend über den Garten der Müllerin, und ihre Kräuter schmeckten bald nach Ruß. Sie verlangte vom Schmied, das Feuer zu löschen, doch er dachte nicht daran.
 
     Sie sah zum Himmel und sagte nur, er werde schon sehen. Am nächsten Tag begann es zu regnen, Tag um Tag, eine ganze Woche lang, und der Schmied war sicher, dass sie es geschickt hatte. Die Glut zischte, die Kohle wurde nass. »{L1}«, sagte sich der Schmied. Er spannte Häute über die Esse und arbeitete weiter. »{L4}«
 
-    Am achten Tag hörte der Regen auf. Die Heilerin kam herüber und sah das Feuer, das noch immer brannte. Sie nickte und dachte: »{S2}« Den Rauch leitete der Schmied von da an durch ein Rohr nach Osten, fort von ihrem Garten.
+    Am achten Tag hörte der Regen auf. Die Müllerin kam herüber und sah das Feuer, das noch immer brannte. Sie nickte und dachte: »{S2}« Den Rauch leitete der Schmied von da an durch ein Rohr nach Osten, fort von ihrem Garten.
 Erde-Metall:
   ding: Silber
   text: |
@@ -86,7 +86,7 @@ Erde-Feuer:
 Erde-Wasser:
   ding: Rat
   text: |
-    Im Frühjahr stieg der Fluss höher als je zuvor, und das Wasser leckte schon an den Wiesen des Klosters unten in der Aue. Der Abt lief zur Heilerin und flehte sie an, etwas dagegen zu tun; man erzähle doch, sie könne zaubern.
+    Im Frühjahr stieg der Fluss höher als je zuvor, und das Wasser leckte schon an den Wiesen des Klosters unten in der Aue. Der Abt lief zur Müllerin und flehte sie an, etwas dagegen zu tun; man erzähle doch, sie könne zaubern.
 
     Sie schüttelte lächelnd den Kopf. »{L1}«, sagte sie. »Das kannst du selbst. {L2} {L3} {L4} {L5}«
 
@@ -104,9 +104,9 @@ Metall-Wasser:
   text: |
     Im Herbst wurde auf dem Gut des Ritters zum ersten Mal seit Jahren wieder Wein gelesen, an dem Hang, den sein Großvater bepflanzt hatte. Es gab vier Krüge mehr, als er brauchte. Er hätte sie verkaufen können oder trinken.
 
-    Doch er erinnerte sich, was die Heilerin ihm geraten hatte, als er das Gut übernahm. »{L1}«, hatte sie gesagt. »{L2}« Also verkaufte er einen Krug, behielt einen für sich und einen für den Winter, und den vierten brachte er ihr. Sie hatte den Reben im Frühjahr gegen den Frost geholfen; ohne sie wäre nichts zu lesen gewesen.
+    Doch er erinnerte sich, was die Müllerin ihm geraten hatte, als er das Gut übernahm. »{L1}«, hatte sie gesagt. »{L2}« Also verkaufte er einen Krug, behielt einen für sich und einen für den Winter, und den vierten brachte er ihr. Sie hatte den Reben im Frühjahr gegen den Frost geholfen; ohne sie wäre nichts zu lesen gewesen.
 
-    Die Heilerin schenkte zwei Becher ein, reichte ihm einen und sagte: »{S1}«
+    Die Müllerin schenkte zwei Becher ein, reichte ihm einen und sagte: »{S1}«
 Metall-Erde:
   ding: Laib Brot
   text: |
@@ -126,7 +126,7 @@ Metall-Holz:
 Metall-Feuer:
   ding: Eid
   text: |
-    Der Schmied lag seit dem Sommer im Streit mit der Heilerin, weil er glaubte, sie habe ihm eine Woche Regen geschickt. Er forderte vom Ritter einen Eid, ihm beizustehen, gegen sie und gegen jeden, der ihr half. Der Ritter verweigerte ihn.
+    Der Schmied lag seit dem Sommer im Streit mit der Müllerin, weil er glaubte, sie habe ihm eine Woche Regen geschickt. Er forderte vom Ritter einen Eid, ihm beizustehen, gegen sie und gegen jeden, der ihr half. Der Ritter verweigerte ihn.
 
     Der Schmied tobte. Er schrie, er drohte, er warf den Hammer in die Ecke, und die Hitze aus der Esse und aus seinem Zorn stieg dem Ritter ins Gesicht. Der Ritter blieb stehen. »{L1}«, sagte er sich. »{L4}«
 
@@ -134,31 +134,31 @@ Metall-Feuer:
 Wasser-Holz:
   ding: Weisheit
   text: |
-    Die Bäuerin wollte einen Obstgarten anlegen und wusste nicht, wie man Bäume veredelt. Also ging sie zur Heilerin. Die führte sie zu ihrem ältesten Apfelbaum, zeigte ihr den Schnitt, das Reis und den Bast und flüsterte ihr ein paar Worte ins Ohr, die sie in vielen Wintern gelernt hatte.
+    Die Bäuerin wollte einen Obstgarten anlegen und wusste nicht, wie man Bäume veredelt. Also ging sie zur Müllerin. Die führte sie zu ihrem ältesten Apfelbaum, zeigte ihr den Schnitt, das Reis und den Bast und flüsterte ihr ein paar Worte ins Ohr, die sie in vielen Wintern gelernt hatte.
 
-    »{L1}«, sagte sie sich, während die Bäuerin den ersten Schnitt versuchte. »{L2}« Die Bäuerin nickte so eifrig, dass die Heilerin lachen musste.
+    »{L1}«, sagte sie sich, während die Bäuerin den ersten Schnitt versuchte. »{L2}« Die Bäuerin nickte so eifrig, dass die Müllerin lachen musste.
 
-    Den ganzen Frühling kam die Heilerin jeden Tag an den Zaun und gab neue Ratschläge, ob die Bäuerin fragte oder nicht. Im Mai blühten die ersten Bäume, und eines Morgens sah die Heilerin, wie die Bäuerin sich beim Gießen vor ihr hinter der Scheune versteckte. Sie musste lächeln und dachte: »{S1}« Von da an kam sie nur noch, wenn man sie rief.
+    Den ganzen Frühling kam die Müllerin jeden Tag an den Zaun und gab neue Ratschläge, ob die Bäuerin fragte oder nicht. Im Mai blühten die ersten Bäume, und eines Morgens sah die Müllerin, wie die Bäuerin sich beim Gießen vor ihr hinter der Scheune versteckte. Sie musste lächeln und dachte: »{S1}« Von da an kam sie nur noch, wenn man sie rief.
 Wasser-Metall:
   ding: Ring
   text: |
-    Der Ritter trug am Finger einen schweren Ring mit dem Wappen seines Vaters. Die Heilerin hatte sich oft gefragt, was ein Mensch an so etwas festhält. Als der Ritter eines Nachts bei ihr am Feuer eingeschlafen war, zog sie ihm den Ring vom Finger und steckte ihn sich an. Er war schwer und kalt.
+    Der Ritter trug am Finger einen schweren Ring mit dem Wappen seines Vaters. Die Müllerin hatte sich oft gefragt, was ein Mensch an so etwas festhält. Als der Ritter eines Nachts bei ihr am Feuer eingeschlafen war, zog sie ihm den Ring vom Finger und steckte ihn sich an. Er war schwer und kalt.
 
     Am Morgen bemerkte der Ritter es sofort. Er nahm ihn ihr wieder ab, nicht grob, aber bestimmt. »{L1}«, warnte er. »{L3}«
 
-    Die Heilerin rieb sich den Finger, auf dem der Ring einen hellen Abdruck hinterlassen hatte. Sie sah dem Ritter nach, wie er davonritt, und dachte: »{S}«
+    Die Müllerin rieb sich den Finger, auf dem der Ring einen hellen Abdruck hinterlassen hatte. Sie sah dem Ritter nach, wie er davonritt, und dachte: »{S}«
 Wasser-Feuer:
   ding: Streit
   text: |
     Beim Erntefest hatte der Schmied zu viel getrunken. Er geriet mit den Burschen aus dem Dorf in Streit, wer die schwerste Garbe heben könne, und bald flogen die Krüge. Die Musik brach ab.
 
-    »{L1}«, sagte sich die Heilerin. Sie ging ohne Eile mitten zwischen die Streitenden und forderte den Schmied auf, sich zu setzen. »{L4}«, sagte sie leise zu ihm.
+    »{L1}«, sagte sich die Müllerin. Sie ging ohne Eile mitten zwischen die Streitenden und forderte den Schmied auf, sich zu setzen. »{L4}«, sagte sie leise zu ihm.
 
-    Der Schmied setzte sich, und nach und nach wurde es still. Die Burschen gingen zurück an ihre Tische, und die Musik spielte weiter. Erst als die Heilerin außer Hörweite war, knurrte der Schmied in seinen Krug: »{S1}«
+    Der Schmied setzte sich, und nach und nach wurde es still. Die Burschen gingen zurück an ihre Tische, und die Musik spielte weiter. Erst als die Müllerin außer Hörweite war, knurrte der Schmied in seinen Krug: »{S1}«
 Wasser-Erde:
   ding: Glas
   text: |
-    Jedes Frühjahr suchte sich der Bach ein neues Bett und riss ein Stück vom Damm des Abts mit. Der Abt bat die Heilerin, ihm zu sagen, wohin der Bach diesmal laufen würde; man erzählte, sie könne es in einer Schale Wasser lesen. Sie stellte die Schale fort und gab ihm keine Antwort.
+    Jedes Frühjahr suchte sich der Bach ein neues Bett und riss ein Stück vom Damm des Abts mit. Der Abt bat die Müllerin, ihm zu sagen, wohin der Bach diesmal laufen würde; man erzählte, sie könne es in einer Schale Wasser lesen. Sie stellte die Schale fort und gab ihm keine Antwort.
 
     »{L1}«, raunte sie. »{L3} {L4}« Der Abt wusste nicht recht, ob sie ihn meinte oder den Bach.
 

@@ -45,7 +45,7 @@ def ding_mit_possessiv(figur, ding):
 
 
 def ding_von(figur, ding):
-    """Ding eines anderen, eindeutig: 'das Schwert des Ritters' bzw. 'einen Rat von der Heilerin'."""
+    """Ding eines anderen, eindeutig: 'das Schwert des Ritters' bzw. 'einen Rat von der Müllerin'."""
     if ding.get('abstrakt'):
         return '%s %s %s' % (UNBEST_AKK[ding['g']], ding['wort'], von(figur))
     return '%s %s %s' % (BEST_AKK[ding['g']], ding['wort'], figur['gen'])
@@ -96,8 +96,8 @@ def fuelle(vorlage, p, pa=None, pb=None):
 
 def mit_namen(text, X):
     """In Geschichten und Begegnungen, die X beginnt, heißt X beim Vornamen statt beim Titel.
-    „der Ritter“ → „Rüdiger“, „das Pferd des Ritters“ → „Rüdigers Pferd“, „zur Hütte der Heilerin“ →
-    „zu Hedwigs Hütte“, „zur Bäuerin“ → „zu Berta“."""
+    „der Ritter“ → „Rüdiger“, „das Pferd des Ritters“ → „Rüdigers Pferd“, „zur Mühle der Müllerin“ →
+    „zu Morganas Mühle“, „zur Bäuerin“ → „zu Berta“."""
     n, t = X['vorname'], X['name']
     gen = n + ('' if n.endswith('s') else 's')
     g = ('des %ss?' % t) if X['geschlecht'] == 'm' else ('der %s' % t)

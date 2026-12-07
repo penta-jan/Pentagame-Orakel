@@ -45,7 +45,7 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 
 ## Wem was gehört
 
-- **Der Ritter** hat sein Gut vom Grafen zu Lehen. Sein Urgroßvater forderte einst Frondienst von den Höfen am
+- **Der Ritter** hat sein Gut vom Grafen zu Lehen. Sein Vater forderte einst Frondienst von den Höfen am
   Bach; der Hof der Bäuerin ist aber frei (11). Zum Burgwerk, der Arbeit am Wehrturm, ist jeder Hof
   verpflichtet, auch ein freier (45). Der Wald am Berg gehört dem Kloster und dem Rittergut, nicht den Bauern.
 - **Der Graf** ist Herr des Landes; er erscheint nie selbst. Ihm gehören Bach, See und Fluss (Wasserrecht, 6),

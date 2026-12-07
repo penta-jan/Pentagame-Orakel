@@ -218,7 +218,7 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
             rest = [x for x in EL if x not in (a, b)]
             nummern = [n for n in sorted(T) if sorted(T[n]['elemente']) == sorted(rest)]
             links = ['\\geschichtennr{%d}' % n for n in nummern]
-            out.append('\\begegnungsende{Was tun %s, %s und %s dieweil? Lies %s oder %s.}' % (
+            out.append('\\begegnungsende{Was tun %s, %s und %s währenddessen? Lies %s oder %s.}' % (
                 *(F[x]['name'] for x in rest), ', '.join(links[:-1]), links[-1]))
     with open(os.path.join(ziel_dir, 'begegnungen.tex'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(out) + '\n')
@@ -231,7 +231,7 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
             out.append('\\geschichtengruppe{%s %s}' % (F[a]['name'], F[a]['vorname']))
             gruppe = a
         d, e = [x for x in EL if x not in (a, b, c)]
-        ergaenzung = 'Was tun %s und %s dieweil? Lies \\begegnungsnr{%s} oder \\begegnungsnr{%s}.' % (
+        ergaenzung = 'Was tun %s und %s währenddessen? Lies \\begegnungsnr{%s} oder \\begegnungsnr{%s}.' % (
             F[d]['name'], F[e]['name'], buchstabe['%s-%s' % (d, e)], buchstabe['%s-%s' % (e, d)])
         # Fortsetzung: Wer zuletzt an der Reihe war, beginnt die nächste Geschichte mit den beiden,
         # die bisher zugesehen haben (die volle Ziehung a b c d e um zwei Stellen weitergedreht).

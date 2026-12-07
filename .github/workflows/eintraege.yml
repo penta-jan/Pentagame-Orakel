@@ -1,10 +1,10 @@
-# Erzeugt build/<sprache>/*.tex neu, sobald sich die YAML-Daten oder der Erzeuger ändern,
-# und legt das Ergebnis ins Repository. So kompiliert das Buch auch dort, wo kein Python läuft (Overleaf).
+# Erzeugt build/<sprache>/*.tex, build/fantasy und die Klang-App neu, sobald sich die YAML-Daten oder die
+# Erzeuger ändern, und legt das Ergebnis ins Repository. So kompiliert das Buch auch dort, wo kein Python läuft (Overleaf).
 name: Einträge erzeugen
 on:
   push:
     branches: [main]
-    paths: ['daten/**', 'tools/buch.py']
+    paths: ['daten/**', 'tools/buch.py', 'tools/fantasy.py', 'tools/klang.py']
   workflow_dispatch:
 permissions:
   contents: write
@@ -18,10 +18,14 @@ jobs:
           python-version: '3.12'
       - run: pip install pyyaml
       - name: Einträge für alle Sprachen
-        run: for s in daten/*/; do python3 tools/buch.py "$(basename "$s")"; done
+        run: for s in daten/*/; do [ "$(basename "$s")" = fantasy ] || python3 tools/buch.py "$(basename "$s")"; done
+      - name: Fantasy-Ausgabe
+        run: python3 tools/fantasy.py
+      - name: Klang-App
+        run: python3 tools/klang.py
       - name: Ins Repository legen, falls geändert
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898332+github-actions[bot]@users.noreply.github.com"
-          git add build
+          git add build klang
           git diff --cached --quiet || { git commit -m "Einträge aus den YAML-Daten neu erzeugt"; git push; }

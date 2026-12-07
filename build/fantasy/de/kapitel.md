@@ -68,7 +68,7 @@ Berta steckte die Ruten eine nach der anderen ins Ufer, umsichtig, mit einer Han
 
 Jahre gingen ins Land. Die Weiden wurden hoch, und ihre Wurzeln hielten das Ufer. Der Abt kam einmal vorbei und betrachtete den Bach, der noch immer seine Bögen schlug, nun aber zwischen festen Ufern. Da sah er ein: Wer jede Veränderung seiner Heimat abwehrt, erstarrt mit ihr.
 
-## 7 · Der Quader
+## 7 · Der Eckstein
 *Bäuerin → Abt → Ritter · VII Pflegen · „Feines wird aus Rohem.“*
 
 Berta brauchte einen Eckstein für die neue Brücke und bat den Abt, ihr einen aus dem Steinbruch des Klosters zu brechen. Den Hammer hatte sie schon mitgebracht.

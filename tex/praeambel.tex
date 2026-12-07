@@ -552,7 +552,7 @@
 % Unterüberschrift erscheint im Inhaltsverzeichnis und in den PDF-Lesezeichen. Für den Druck: \tocfeinfalse
 \newif\iftocfein \tocfeintrue
 \AtBeginDocument{\iftocfein\setcounter{tocdepth}{\subsectiontocdepth}\fi}
-\newcommand\verztoc[2]{\iftocfein\phantomsection\addcontentsline{toc}{section}{\ifx\relax#1\relax\else#1\enspace\fi #2}\fi}
+\newcommand\verztoc[2]{\iftocfein\phantomsection\addcontentsline{toc}{section}{\ifx\relax#1\relax\else#1\texorpdfstring{\enspace}{ }\fi #2}\fi}
 \newcommand\verz[3]{\edef\verz@tmp{\noexpand\verztoc{#1}{\unexpanded{#2}}\noexpand\addtocontents{ver}{\noexpand\verzeile{#1}{\unexpanded{#2}}{#3}{\noexpand\thepage}}}\verz@tmp}
 % \subsection* landet bei feinem Verzeichnis ebenfalls im Inhaltsverzeichnis
 \NewCommandCopy\subsection@orig\subsection

@@ -42,7 +42,7 @@
 % \begegnung{Buchstabe}{Titel}{Wer handelt an wem}{Urteil}
 \newcommand{\begegnung}[4]{%
   \par\ifgruppenkopf\global\gruppenkopffalse\else\clearpage\fi
-  \hypertarget{begegnung:#1}{}\addcontentsline{toc}{subsection}{#1\enspace #2}\markright{#1\enspace #2}%
+  \hypertarget{begegnung:#1}{}\addcontentsline{toc}{subsection}{#1\texorpdfstring{\enspace}{ }#2}\markright{#1\enspace #2}%
   {\noindent\large\bfseries #1\enspace·\enspace #2\par}\nopagebreak
   \motto{#4}\gdef\wer{#3}\noindent\ignorespaces}
 % Am Fuß der Begegnung: wer an wem handelt (rein technisch)
@@ -59,7 +59,7 @@
 \newcommand{\geschichte}[5]{%
   \clearpage
   \hypertarget{geschichte:#1}{}%
-  \addsec[#1\enspace #2]{#1\enspace·\enspace #2}%
+  \addsec[#1\texorpdfstring{\enspace}{ }#2]{#1\enspace·\enspace #2}%
   \markright{#1\enspace #2}%
   \vspace{-0.8\baselineskip}%
   \motto{#5}\gdef\wer{#3}\gdef\wendung{#4}%

@@ -16,13 +16,13 @@ Berta nickte langsam. Am Abend des Richtfests saß der Schmied mit einem Krug am
 ## 2 · Die Auslese
 *Bäuerin → Schmied → Ritter · II Prüfen · „Am Ertrag zeigt sich das Jahr.“*
 
-Im Frühjahr schenkte Berta dem Schmied den Weinberg am Südhang hinter seiner Schmiede, denn er wünschte sich nichts so sehr wie einen eigenen Wein. Den Sommer über war er jeden Tag bei den Reben, schnitt und erzog sie, wie Berta es ihm gezeigt hatte. Doch dann kam eine Dürre, wie sie keiner erlebt hatte, und dagegen half kein Gießen.
+Im Frühjahr überließ Berta dem Schmied den Weinberg am Südhang hinter seiner Schmiede, denn er wünschte sich nichts so sehr wie einen eigenen Wein. Den Sommer über war er jeden Tag bei den Reben, schnitt und erzog sie, wie Berta es ihm gezeigt hatte. Doch dann kam eine Dürre, wie sie keiner erlebt hatte, und dagegen half kein Gießen.
 
-Als die Zeit der Lese gekommen war, hingen an den Stöcken kleine Trauben. Manche Beeren waren eingeschrumpft, manche verdorrt, aber die übrigen waren süß wie Honig. Der Schmied bat den Ritter um sein Pferd, um die Körbe zur Kelter zu bringen. Der Ritter zögerte lange, denn das Pferd war fast alles, was er besaß, dann gab er ihm die Zügel.
+Als die Zeit der Lese gekommen war, hingen an den Stöcken kleine Trauben. Manche Beeren waren eingeschrumpft, manche verdorrt, aber die übrigen waren süß wie Honig. Berta ging mit dem Schmied die Reihen ab, und beide sahen, wie wenig es war. Der Schmied ließ die Schultern hängen. Der Ritter, der vorbeikam, blieb eine Weile bei ihnen stehen, bevor er sprach. »Steh zu dem, was das Jahr dir bringt«, sagte er. »Du hast vorbereitet und gepflegt; dann kam die Hitze, die du nicht in der Hand hattest. Was jetzt in der Kelter liegt, ist dein Jahrgang, mit seinen Stärken und Schwächen. Lies aus, was taugt.«
 
-Berta ging mit dem Schmied die Reihen ab, und beide sahen, wie wenig es war. Der Schmied ließ die Schultern hängen. Der Ritter blieb eine Weile bei ihnen stehen, bevor er sprach. »Steh zu dem, was das Jahr dir bringt«, sagte er. »Du hast vorbereitet und gepflegt; dann kam die Hitze, die du nicht in der Hand hattest. Was jetzt in der Kelter liegt, ist dein Jahrgang, mit seinen Stärken und Schwächen. Lies aus, was taugt.«
+Der Schmied las Beere um Beere aus, nur die besten, sorgfältiger, als man es ihm zugetraut hätte, und trug die Körbe selbst den Hang hinunter. Die Kelter aber stand im Kloster, eine Stunde Wegs entfernt. Der Schmied bat den Ritter um ein Pferd und einen Wagen. Der Ritter zögerte lange, dann ließ er anspannen.
 
-An der Kelter las der Schmied Beere um Beere aus, nur die besten, sorgfältiger, als man es ihm zugetraut hätte. Es wurde nur ein kleines Fass, aber ein Wein, von dem man im Dorf noch Jahre später sprach. Als Berta ihn zum ersten Mal kostete, dachte sie: »Wer nur gute Jahre gelten lässt, verachtet die Hälfte seiner Arbeit.«
+Es wurde nur ein kleines Fass, aber ein Wein, von dem man im Dorf noch Jahre später sprach. Als Berta ihn zum ersten Mal kostete, dachte sie: »Wer nur gute Jahre gelten lässt, verachtet die Hälfte seiner Arbeit.«
 
 ## 3 · Das Nest
 *Bäuerin → Schmied → Heilerin · III Begleiten · „Wer behütet, lehrt auch fliegen.“*
@@ -40,7 +40,7 @@ Berta, die dabeistand, dachte: »Wer nie loslässt, hält die Jungen im Nest fes
 
 Berta wollte ihren Most in einem alten Fass aufbewahren, doch es war über den Sommer ausgetrocknet, und als sie es füllte, rann es aus allen Fugen. Sie trug es zur Heilerin und bat um Hilfe. Die Heilerin goss Wasser hinein, doch es lief nur durch. Sie wiegte nachdenklich den Kopf und sagte, das Fass brauche Eisen.
 
-Sie ging zum Ritter. Er hatte zwei alte Fassreifen im Gepäck, Lohn für einen Winter Wache in einem Weinkeller in der Stadt, und wollte sie dem Schmied verkaufen. Die Heilerin erbat sie sich, und nach langem Hin und Her gab er sie ihr. Sie zog sie um das Fass, und Berta goss es voll Wasser. Das Holz quoll langsam gegen das Eisen, und am dritten Morgen war das Fass dicht.
+Sie ging zum Ritter. Auf seinem Gut lagen zwei alte Fassreifen in der Scheune, die er dem Schmied verkaufen wollte. Die Heilerin erbat sie sich, und nach langem Hin und Her gab er sie ihr. Sie zog sie um das Fass, und Berta goss es voll Wasser. Das Holz quoll langsam gegen das Eisen, und am dritten Morgen war das Fass dicht.
 
 Der Ritter kam, um nach seinen Reifen zu sehen, und fand sie eng um das Fass gezogen. Er klopfte mit dem Knöchel gegen das Holz und dachte eine Weile nach. »Lass dich von deinen Grenzen halten«, sagte er dann zu Berta. »Unter seinem Druck wirst du nicht kleiner, sondern fest.«
 
@@ -106,7 +106,7 @@ Als der Herbst kam, stand der Teich, und die ersten Fische schwammen darin. Bert
 
 Berta wollte mit ihrem Boot hinaus auf den See. Der Ritter riet ihr ab, denn im Herbst drehten die Winde schnell. Sie schlug seinen Rat in den Wind und machte das Boot los.
 
-Da ritt er zur Heilerin und gab ihr das lange Seil, das er für sein Packpferd mitführte. Einen Anker hatte niemand im Dorf. Die Heilerin nahm eine alte Reuse, füllte sie mit Steinen und band das Seil daran. Dann lief sie zum Ufer, wo Berta gerade ablegte, und warf ihr den Korb ins Boot. »Er hält, wenn auch nicht auf Dauer«, raunte sie.
+Da ritt er zur Heilerin und gab ihr ein langes Seil aus seinem Stall. Einen Anker hatte niemand im Dorf. Die Heilerin nahm eine alte Reuse, füllte sie mit Steinen und band das Seil daran. Dann lief sie zum Ufer, wo Berta gerade ablegte, und warf ihr den Korb ins Boot. »Er hält, wenn auch nicht auf Dauer«, raunte sie.
 
 In der Nacht drehte der Wind. Das Boot drehte sich mit ihm, das Seil spannte sich und gab nach, und der Korb mit den Steinen hielt.
 
@@ -115,13 +115,13 @@ Am Morgen stand der Ritter am Ufer, wo er genächtigt hatte. Berta legte an und 
 ## 11 · Die Narbe
 *Bäuerin → Ritter → Abt · XI Standhalten · „Alle Wunden heilt die Zeit.“*
 
-Im Herbst schickte der Graf den Ritter für den Winter ins Dorf und bestimmte, dass er bei Berta Quartier nehme. Der Ritter kam mit Pferd und Rüstung, nahm die warme Kammer über dem Stall und stellte sein Pferd neben ihre Kuh. In den alten Apfelbaum im Hof schlug er einen eisernen Haken, um Sattel und Zaumzeug daran zu hängen.
+Schon der Vater des Ritters hatte von allen Höfen am Bach Frondienst gefordert: zur Heuernte, mit Knechten und Gespann. Die Bauern hatten gedient, auch Bertas Vater. Als der Ritter das Gut übernahm, forderte er im ersten Sommer ihre Knechte, wie früher.
 
-Berta war außer sich und lief zum Abt. Der hörte sie an und schwieg lange. »Kämpfe nicht, wachse«, sagte er dann. »Gegen eine harte Vorschrift oder einen starken Gegner richtest du mit Gewalt nichts aus. Nimm ihn in dein Leben auf, ohne dich ihm zu unterwerfen, und wachse weiter. Mit der Zeit verliert er seine Macht, und der Raum, um den gestritten wurde, gehört dir.«
+Berta war außer sich und lief zum Abt. Der hörte sie an. »Kämpfe nicht, wachse«, sagte er. »Gegen eine harte Vorschrift oder einen starken Gegner richtest du mit Gewalt nichts aus. Nimm ihn in dein Leben auf, ohne dich ihm zu unterwerfen, und wachse weiter. Mit der Zeit verliert er seine Macht, und der Raum, um den gestritten wurde, gehört dir.«
 
-Also stritt sie nicht um die Kammer und nicht um den Haken. Sie stand auf wie immer, fütterte, molk, ging aufs Feld und ließ den Ritter in ihrem Haus leben, als gehöre er dazu und doch nicht ganz. Wenn er befahl, nickte sie und tat, was sie ohnehin vorgehabt hatte. Im Frühjahr wurde der Ritter es leid, in einem Haus zu wohnen, in dem ihn niemand brauchte. Er ging zum Abt, und der bot ihm eine Zelle im Kloster an. Der Ritter nahm sie an und zog hinauf. Nur der Haken blieb im Apfelbaum.
+Also stritt sie nicht. Sie schickte ihre Knechte, aber erst, wenn ihr eigenes Heu in der Scheune war, und keinen Tag länger als nötig. Sie klagte nicht; sie wuchs, ein Jahr um einen neuen Acker, das nächste um einen zweiten Stall. Im dritten Sommer fragte der Ritter den Abt, wie er Berta zwingen könne. Der Abt las ihm eine alte Urkunde vor: Bertas Hof war frei, ihre Vorfahren hatten ihn einst vom Kloster gekauft. Der Ritter nahm hin, was darin stand.
 
-Jahre später war er kaum noch zu sehen. Der Baum war über das Eisen gewachsen, und nur eine Narbe in der Rinde zeigte, wo es saß. Berta strich im Vorbeigehen darüber und dachte: »Wer jedes Hindernis in sich aufnimmt, trägt am Ende viel Fremdes mit sich herum.«
+So hatte ihr Vater all die Jahre einen Dienst geleistet, den er nicht schuldig war. Das tat Berta weh wie eine alte Wunde. Mit der Zeit verheilte es, aber eine Narbe blieb. Auf der Wiese, auf der ihr Vater für den alten Ritter Heu gemacht hatte, dachte sie: »Wer jedes Hindernis in sich aufnimmt, trägt am Ende viel Fremdes mit sich herum.«
 
 ## 12 · Der Keller
 *Bäuerin → Ritter → Schmied · XII Umwälzen · „Trennung kann bewahren.“*
@@ -203,7 +203,7 @@ Bis zum Ende der Ernte stellte sie jeden Abend einen Eimer Wasser neben die Esse
 ## 19 · Der Kessel
 *Schmied → Ritter → Heilerin · VII Pflegen · „Das rechte Maß findet sich im Tun.“*
 
-Sebald wollte zum Winterfest eine Suppe kochen, die das ganze Dorf satt machte. Er bat den Ritter um den großen eisernen Kessel, den dieser auf seinem Karren mitführte. Der Ritter zögerte lange, dann lud er ihn ab.
+Sebald wollte zum Winterfest eine Suppe kochen, die das ganze Dorf satt machte. Er bat den Ritter um den großen eisernen Kessel aus der Küche seines Guts. Der Ritter zögerte lange, dann lud er ihn ab.
 
 Sebald füllte ihn mit Wasser und Rüben, hängte ihn über seine Esse und trat den Blasebalg. Sofort kochte er über, und die halbe Suppe zischte in die Glut. Er trat schwächer, und sie wurde kalt; er trat stärker, und sie kochte wieder über. Schließlich warf er fluchend den Löffel hin.
 
@@ -214,7 +214,7 @@ Bis zum Abend rückte sie den Kessel noch dreimal höher und einmal tiefer, und 
 ## 20 · Die Pflugschar
 *Schmied → Ritter → Abt · VIII Erschließen · „Manches taugt zu Besserem, als es gedacht war.“*
 
-Der Ritter führte die alte Rüstung seines Vaters seit Jahren auf seinem Karren mit, verbeult und zu eng, zu schade zum Wegwerfen und zu schwer zum Mitschleppen. Sebald sah sie und wollte sie haben: Gutes Eisen sei selten, und hier liege es nutzlos herum. Der Ritter zögerte; es war alles, was ihm vom Vater geblieben war.
+Auf dem Gut des Ritters hing seit Jahren die alte Rüstung seines Vaters an der Wand, verbeult und zu eng, zu schade zum Wegwerfen. Sebald sah sie, als er dort die Pferde beschlug, und wollte sie haben: Gutes Eisen sei selten, und hier hänge es nutzlos herum. Der Ritter zögerte; es war alles, was ihm vom Vater geblieben war.
 
 Er ritt zum Kloster und fragte den Abt um Rat. Der Abt führte ihn in den Schuppen, wo der Pflug des Klosters seit Jahren ohne Schar lag. »Gib dem Ausgedienten eine neue Aufgabe«, sagte er. »Was abgenutzt scheint, trägt noch Wert in sich. Bring es dorthin, wo es neu geformt wird, und es dient besser als zuvor.« Der Ritter nahm den Rat an.
 
@@ -280,7 +280,7 @@ Im Herbst gruben die Mönche noch immer, weil Agricola es so wollte, obwohl das 
 ## 26 · Das Kraut
 *Abt → Ritter → Bäuerin · II Prüfen · „Nicht jedes Kraut ist Unkraut.“*
 
-Bevor der Ritter wieder auf Fahrt ging, zeigte ihm Agricola das alte Kräuterbuch des Klosters, in dem jedes Kraut gezeichnet war, damit er sich unterwegs zu helfen wisse. Er selbst hielt nicht viel davon. Im Klostergarten ließ er ausreißen, was nicht in Reihen wuchs.
+Bevor der Ritter wieder für den Grafen ins Feld zog, zeigte ihm Agricola das alte Kräuterbuch des Klosters, in dem jedes Kraut gezeichnet war, damit er sich unterwegs zu helfen wisse. Er selbst hielt nicht viel davon. Im Klostergarten ließ er ausreißen, was nicht in Reihen wuchs.
 
 Im Herbst kam der Ritter zurück, mit einer Wunde am Arm, die nicht heilen wollte. Er bat Agricola, ihm das Buch noch einmal zu zeigen, und fand unter den Bildern das Kraut, das er suchte: Beinwell. Es wuchs am Zaun der Bäuerin, die es gerade ausreißen wollte. Er bat sie darum. Sie lachte, das sei Unkraut, und gab es ihm.
 
@@ -376,7 +376,7 @@ Er brachte sie selbst ans Kloster. Agricola drehte sie lange in den Händen. »M
 
 Mit der Hacke ließ Agricola die Wurzelstöcke an der Mauer ausgraben, einen nach dem anderen, und von da an blieb die Mauer frei. Die Bäuerin pflückte ihre Beeren auf ihrer Seite. Als er einmal hinübersah, wo die Ranken inzwischen ihren eigenen Garten überwucherten, dachte er: »Wer alles wuchern lässt, verliert sich selbst darunter.«
 
-## 35 · Die Pfahlgründung
+## 35 · Die Gründung
 *Abt → Bäuerin → Heilerin · XI Standhalten · „Was im Verborgenen ausharrt, trägt am längsten.“*
 
 Am Bach sollte eine Mühle stehen, doch der Grund war weich wie Brei. Den ganzen Sommer ließ Agricola Pfähle in den Schlamm rammen, einen neben den anderen, und von außen sah man nichts davon. Die Bäuerin, die mit ihrem Korn auf die Mühle wartete, drängte, er solle endlich bauen. Er weigerte sich und ließ weiterrammen.
@@ -394,14 +394,14 @@ Seit Jahren lagerte die Bäuerin ihr Korn im Speicher des Klosters, wo es trocke
 
 Die Bäuerin räumte ihre Kammer leer, flickte das Dach mit Brettern vom alten Wagen und stellte die Säcke auf Böcke gegen die Mäuse. Es war ein Behelf, aber er hielt.
 
-Im Winter kam der Ritter, den der Graf für ein paar Wochen in Dienst genommen hatte. Zum Zehnten, den das Kloster bekam, verlangte der Graf in diesem Jahr einen zweiten für sich, und der Ritter sollte ihn eintreiben. Die Bäuerin stellte sich in die Tür, den Dreschflegel in der Hand, und rührte sich nicht. Der Ritter sah sie lange an, dann den Flegel, und zog ab; ganz recht war ihm sein Auftrag ohnehin nicht gewesen.
+Im Winter kam der Ritter im Auftrag des Grafen. Zum Zehnten, den das Kloster bekam, verlangte der Graf in diesem Jahr einen zweiten für sich, und der Ritter sollte ihn eintreiben. Die Bäuerin stellte sich in die Tür, den Dreschflegel in der Hand, und rührte sich nicht. Der Ritter sah sie lange an, dann den Flegel, und zog ab; ganz recht war ihm sein Auftrag ohnehin nicht gewesen.
 
 Am Abend erzählte sie es Agricola. Er sah auf den Dreschflegel, den sie noch immer in der Hand hielt, und lachte zum ersten Mal seit Langem. »Aus dem, was du immer schon hattest, machst du das Werkzeug deines Aufstands«, sagte er. Dann wurde er ernst: »Wer jedes Werkzeug zur Waffe macht, hat am Ende nichts mehr, womit er ernten kann.«
 
 ## 37 · Der Speicher
 *Ritter → Heilerin → Bäuerin · I Fortschreiten · „Gute Arbeit trägt mehrfach Frucht.“*
 
-Für einen Winter Dienst an der Grenze hatte Rüdiger drei Säcke Korn bekommen. Er hatte keinen Speicher; also brachte er sie der Heilerin, die unter ihrem Dach einen trockenen, luftigen Boden hatte, und sagte, sie solle davon nehmen, was sie brauche.
+Nach einer reichen Ernte hatte Rüdiger mehr Korn, als der Speicher seines Guts fasste. Drei Säcke brachte er der Heilerin, die unter ihrem Dach einen trockenen, luftigen Boden hatte, und sagte, sie solle davon nehmen, was sie brauche. Dann zog er für den Grafen an die Grenze.
 
 Die Heilerin nahm, was sie brauchte, und keinen Scheffel mehr. Im Frühjahr kam die Bäuerin zu ihr, verzweifelt: Der Hagel hatte im Vorjahr ihre Ernte zerschlagen, und sie hatte alles aufgegessen, auch das Saatkorn. Die Heilerin gab ihr einen der Säcke.
 
@@ -489,18 +489,18 @@ Das kurze Stück vom Wipfel, das sie nicht gebraucht hatten, ließ die Bäuerin 
 ## 45 · Die Wand
 *Ritter → Bäuerin → Abt · IX Festigen · „Wo Heimat ist, herrscht Ordnung.“*
 
-Nach vielen Jahren unterwegs wollte Rüdiger nicht mehr weiterziehen. Er bat die Bäuerin um ein Stück Land am Rand ihres Hofs, für ein Haus. Sie überließ es ihm, doch Steine hatte sie keine, und bauen konnte er nicht.
+Nach vielen Jahren im Dienst des Grafen wollte Rüdiger auf seinem Gut bleiben. Der alte Wehrturm, den sein Großvater gebaut hatte, war halb verfallen, und ohne ihn war das Gut und das ganze untere Tal schutzlos. Zum Burgwerk war jeder Hof im Tal verpflichtet, auch ein freier, und so forderte er von der Bäuerin Knechte für den Bau. Sie schickte ihm zwei.
 
-Da ging sie zum Abt und bat ihn um die Steine aus dem alten Klosterbruch und um seine Hilfe. Der Abt kam, aber er legte keinen Stein. Er zeigte Rüdiger, wie man den Grund gräbt, wie man den Mörtel anrührt und wie man jede Lage richtet, bevor die nächste kommt.
+Doch Steine hatte Rüdiger keine, und bauen konnte er nicht. Da ging die Bäuerin zum Abt: Der Turm schütze auch das Dorf, und sie bat ihn um Steine aus dem Klosterbruch und um seine Hilfe. Der Abt kam, aber er legte keinen Stein. Er zeigte Rüdiger und seinen Knechten, wie man den Grund gräbt, wie man den Mörtel anrührt und wie man jede Lage richtet, bevor die nächste kommt.
 
-Den ganzen Sommer stand Rüdiger beim ersten Hahnenschrei auf, mischte Mörtel, setzte Steine und prüfte mit dem Lot. Es war wie damals im Kloster, als er ein Junge war. Abends saß er müde auf der halben Mauer. Der Abt setzte sich zu ihm. »Bau Schicht für Schicht«, sagte er. »Eine Ordnung folgt auf die andere, Tag für Tag, und für Eigenes bleibt wenig Raum. Doch was so entsteht, trägt und schützt dich, und du bist heimgekehrt zu dem, woraus du kommst.«
+Den ganzen Sommer stand Rüdiger beim ersten Hahnenschrei auf, ließ Mörtel mischen, setzte mit den Knechten Stein auf Stein und prüfte jede Lage mit dem Lot. Es war wie damals im Kloster, als er ein Junge war. Abends saß er müde auf der halben Mauer. Der Abt setzte sich zu ihm. »Bau Schicht für Schicht«, sagte er. »Eine Ordnung folgt auf die andere, Tag für Tag, und für Eigenes bleibt wenig Raum. Doch was so entsteht, trägt und schützt dich, und du bist heimgekehrt zu dem, woraus du kommst.«
 
 Einmal wollte Rüdiger an einem Tag zwei Lagen setzen. Am Morgen danach war die Ecke abgerutscht. Die Bäuerin stand davor und sagte mit einem Lächeln: »Wer zu viel auf einmal will, baut schief.«
 
 ## 46 · Die Läuterung
 *Ritter → Schmied → Abt · X Umkehren · „Gutes ist noch besser ohne Schlechtes.“*
 
-Rüdiger kam aus einem schlechten Jahr zurück. Er hatte Pferd und Karren verloren, und von seiner Rüstung waren nur Stücke übrig, schartig und verbeult. Der Schmied wollte ihm daraus eine neue machen, mit Gold an den Rändern und einem Helm mit Federbusch. Rüdiger lehnte ab. Nur das Eisen solle er umschmelzen, sonst nichts.
+Rüdiger kam aus einem schlechten Jahr zurück. Er hatte im Dienst des Grafen sein Streitross verloren, und von seiner Rüstung waren nur Stücke übrig, schartig und verbeult. Der Schmied wollte ihm daraus eine neue machen, mit Gold an den Rändern und einem Helm mit Federbusch. Rüdiger lehnte ab. Nur das Eisen solle er umschmelzen, sonst nichts.
 
 Der Schmied brummte beleidigt, doch er tat es. Er schmolz die Stücke, und aus der Glut floss die Schlacke ab, schwarz und schwer, bis nur reines Eisen blieb. Die Schlacke schaufelte er auf einen Karren und gab sie dem Abt, der seit Jahren den Weg zum Kloster befestigen wollte.
 
@@ -517,7 +517,7 @@ Jede Nacht saß er am Rand des Streifens und wachte. Der Schmied aber holte sich
 
 In einer windigen Nacht sprang ein Funke in den Stapel. Rüdiger sah es als Erster, weckte den Schmied, und gemeinsam schlugen sie die Flammen aus, bevor sie über den Streifen kamen. Am Morgen stand Rüdiger auf der schwarzen Erde und sah zum Korn hinüber, das noch stand. »Halte den Raum um dich frei und sei wach«, sagte er zum Schmied. »Wo nichts Deckung bietet, kann sich nichts unbemerkt nähern. Eine Grenze schützt nur, wenn jemand auf sie achtet.«
 
-Der Schmied nickte, zum ersten Mal ohne Widerspruch. Doch als Rüdiger im Herbst auch noch die Hecken rings um seinen eigenen Lagerplatz kahl schlug, brummte er: »Wer alles um sich kahl schlägt, steht am Ende allein.«
+Der Schmied nickte, zum ersten Mal ohne Widerspruch. Doch als Rüdiger im Herbst auch noch die Hecken rings um seinen eigenen Hof kahl schlug, brummte er: »Wer alles um sich kahl schlägt, steht am Ende allein.«
 
 ## 48 · Die Brunft
 *Ritter → Schmied → Heilerin · XII Umwälzen · „Wer sich jedem Kampf stellt, zahlt mit seiner Kraft.“*
@@ -557,7 +557,7 @@ Im Sommer blühten um die Schäferhütte schon die ersten Kräuter. Die Bäuerin
 
 Im Frühjahr gab Hedwig der Bäuerin ein Lamm, dessen Mutter gestorben war. Die Bäuerin zog es mit der Flasche auf, trug es im Arm durch den letzten Schnee und ließ es neben dem Herd schlafen.
 
-Im Herbst kam der Ritter, dem der Wind durch den Mantel fuhr. Er wollte die Wolle des Schafs, jetzt gleich, für einen neuen Umhang. Die Bäuerin weigerte sich. Das Schaf solle seine Wolle über den Winter behalten; im Frühjahr könne er sie haben. Der Ritter zog fröstelnd weiter.
+Im Herbst kam der Ritter, dem der Wind durch den Mantel fuhr. Er wollte die Wolle des Schafs, jetzt gleich, für einen neuen Umhang. Die Bäuerin weigerte sich. Das Schaf solle seine Wolle über den Winter behalten; im Frühjahr könne er sie haben. Der Ritter ritt fröstelnd heim.
 
 Im Mai schor die Bäuerin das Schaf zum ersten Mal, vorsichtig, Strich um Strich. Hedwig saß dabei und sah zu, wie es danach, mager und nackt, zurück auf die Weide sprang. »Begleite, was du großziehst, durch das ganze Jahr«, sagte sie. »Erst hilfst du ihm auf die Beine, dann nimmst du ihm etwas ab, und es wächst trotzdem weiter. Wer gut begleitet, nimmt nur, was nachwachsen kann.«
 

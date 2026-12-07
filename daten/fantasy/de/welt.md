@@ -29,21 +29,25 @@ spätere Karte und Illustrationen. Wenn eine Geschichte einen neuen Ort braucht,
   das Haus des Schmieds mit Stube und Ofen. Dahinter ein Südhang mit Reben, die die Bäuerin ihm geschenkt
   hat (2).
 - **Das Kloster** am Hang über dem Dorf: Kirche, Kreuzgang, Schreibstube, Speicher, Stall, Scheune,
-  Klostergarten an der Klostermauer, Krypta, Brunnen. Der Abt leitet es; es gibt weitere Mönche.
+  Klostergarten an der Klostermauer, Krypta, Brunnen, die Kelter für das ganze Dorf (2). Der Abt leitet es; es gibt weitere Mönche.
 - **Die Hütte der Heilerin** am Dorfrand, bei der Quelle und ihrem Teich. Der Teich hat ein Wehr und fließt
   in den Bach ab (9, 24). Daneben ihr Kräutergarten, ein alter Apfelbaum und ein Erlenbruch (35).
-- **Der Ritter** hat keinen festen Ort. Im Dorf wohnt er in einer Kammer beim Wirt; sein Besitz sind Pferd,
-  Karren, Rüstung, Schwert, Zelt.
+- **Das Gut des Ritters** am Fluss, unterhalb des Sees: ein festes Haus mit einem alten Wehrturm (45),
+  Stall und Scheune, Weiden für die Pferde, etwas Acker und ein Weinhang (Begegnung N). Ein Lehen des Grafen;
+  der Ritter schuldet ihm dafür Dienst und ist deshalb oft im Feld oder im Auftrag des Grafen unterwegs.
 
 ## Wer für wen arbeitet
 
 Schwere Arbeit tun die fünf nicht allein, sondern lassen sie tun: die Bäuerin durch ihre Knechte und Mägde,
-der Abt durch seine Mönche, der Schmied mit Gesellen und einem Lehrling. Der Ritter hat kein Gefolge und
-packt selbst an; die Heilerin arbeitet meist allein. Handwerke wie Radmachen oder Töpfern übt keiner der
+der Abt durch seine Mönche, der Schmied mit Gesellen und einem Lehrling. Der Ritter hat einige Knechte auf seinem Gut,
+packt aber oft selbst mit an; die Heilerin arbeitet meist allein. Handwerke wie Radmachen oder Töpfern übt keiner der
 fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 
 ## Wem was gehört
 
+- **Der Ritter** hat sein Gut vom Grafen zu Lehen. Sein Vater forderte einst Frondienst von den Höfen am
+  Bach; der Hof der Bäuerin ist aber frei (11). Zum Burgwerk, der Arbeit am Wehrturm, ist jeder Hof
+  verpflichtet, auch ein freier (45). Der Wald am Berg gehört dem Kloster und dem Rittergut, nicht den Bauern.
 - **Der Graf** ist Herr des Landes; er erscheint nie selbst. Ihm gehören Bach, See und Fluss (Wasserrecht, 6),
   und er erhebt Grundzins und Abgaben; den Zehnten bekommt das Kloster. Eine zusätzliche Abgabe des Grafen ist unrecht und wird abgewehrt (36). Seine Burg liegt weiter unten im Tal.
 - **Das Kloster** besitzt den Hang über dem Dorf mit Wald und Steinbruch, die Silberader im Berg, Wiesen und

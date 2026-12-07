@@ -258,9 +258,9 @@ Sebald betrachtete die Heilerin, die ihren Eimer ausschüttelte, und brummte: »
 ## 24 · Das Land
 *Schmied → Heilerin → Abt · XII Umwälzen · „Wo nichts war, kann vieles werden.“*
 
-Sebald brauchte Torf für seine Esse. Das Moor am Fuß des Berges aber lebte vom Wasser der Heilerin, und sie verbot ihm, dort zu stechen. Eines Sommers lehnte er sich offen gegen sie auf: Er zog einen Graben, um den Rand trockenzulegen, und brannte das Schilf ab. Das Feuer fraß sich in den trockenen Torf und schwelte wochenlang unter der Erde weiter. Die Heilerin öffnete alle Wehre an ihrem Teich und setzte das Moor unter Wasser, dazu kam ein nasser Herbst, und das ganze Tal war voller Rauch und Wasser.
+Sebald brauchte Torf für seine Esse. Die Heilerin aber verbot ihm, im Moor am Fuß des Berges zu stechen: Es lebte von ihrem Wasser, und dort wuchsen Sonnentau und Fieberklee für ihre Kranken. Da lehnte er sich offen gegen sie auf: Er zog einen Graben, um den Rand trockenzulegen, und brannte das Schilf ab. Das Feuer fraß sich in den trockenen Torf und schwelte wochenlang unter der Erde. Die Heilerin öffnete alle Wehre an ihrem Teich und setzte das Moor unter Wasser, dazu kam ein nasser Herbst, und das ganze Tal war voller Rauch und Wasser.
 
-Schließlich erlosch das Feuer. Wo der Rand des Moores gewesen war, lag ein Stück Land, schwarz von Asche. Der Abt kam und wollte es urbar machen. Doch nun lehnte sich die Heilerin gegen ihn auf: Dieses Land sei ihr Moor gewesen und gehöre ihr. Jede Nacht öffnete sie ihr Wehr, und das Wasser lief zurück in seine alten Rinnen.
+Schließlich erlosch das Feuer. Wo der Rand des Moores gewesen war, lag ein Stück Land, schwarz von Asche. Der Abt wollte es urbar machen, doch nun lehnte sich die Heilerin gegen ihn auf: Das Land sei ihr Moor gewesen. Jede Nacht öffnete sie ihr Wehr, und das Wasser lief zurück in seine alten Rinnen.
 
 Der Abt ließ sich nicht vertreiben. Er ließ Gräben ziehen und Dämme bauen und säte erst Hafer, dann Gerste, und auf der Asche wuchs das Korn besser als irgendwo sonst im Tal. Eines Abends saß Sebald bei ihm. »Lass das Alte bersten, wenn es sein muss«, sagte der Abt nach einer Weile. »Es wird laut, und nichts bleibt, wie es war. Doch aus diesem Aufruhr kann Neues entstehen. Wer danach Geduld hat, erntet reicher als zuvor.«
 

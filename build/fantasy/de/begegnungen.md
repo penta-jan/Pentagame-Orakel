@@ -15,13 +15,13 @@ Drei Tage später hing die Glocke im Turm des Klosters. Als sie zum ersten Mal l
 
 
 ### B · Die Wurzel
-*Bäuerin → Heilerin · nehmen · „Die Wurzel zieht Wasser aus der Tiefe.“*
+*Bäuerin → Müllerin · nehmen · „Die Wurzel zieht Wasser aus der Tiefe.“*
 
-Im Frühjahr wollte Berta alles zugleich: neue Reben setzen, die Wiese umbrechen, einen zweiten Stall bauen. Sie lief von früh bis spät, und eines Abends saß sie erschöpft am Bach, nicht weit von der Mühle der Heilerin.
+Im Frühjahr wollte Berta alles zugleich: neue Reben setzen, die Wiese umbrechen, einen zweiten Stall bauen. Sie lief von früh bis spät, und eines Abends saß sie erschöpft am Bach, nicht weit von der Mühle.
 
-Die Heilerin kam mit ihrem Kelch heraus und reichte ihn ihr, ohne ihn loszulassen. »Trink, bevor du weiterwächst«, sagte sie. »Wende dich dem zu, was dich nährt: der Stille, dem Wissen, deiner Herkunft.« Berta trank langsam, Schluck für Schluck. Dann blieb sie sitzen, bis es dunkel wurde, und die Heilerin erzählte ihr von ihrer Mutter, die sie kaum gekannt hatte.
+Die Müllerin kam mit ihrem Kelch heraus und reichte ihn ihr, ohne ihn loszulassen. »Trink, bevor du weiterwächst«, sagte sie. »Wende dich dem zu, was dich nährt: der Stille, dem Wissen, deiner Herkunft.« Berta trank langsam, Schluck für Schluck. Dann blieb sie sitzen, bis es dunkel wurde, und die Müllerin erzählte ihr von ihrer Mutter, die sie kaum gekannt hatte.
 
-Am nächsten Morgen setzte Berta die Reben und sonst nichts. Als sie der Heilerin den Kelch zurückbrachte, sagte sie nachdenklich: »Wer nur nach außen wächst, hat in der ersten Dürre nichts, woraus er schöpfen kann. Wer sich nur in die Tiefe zurückzieht, kommt nie ans Licht.«
+Am nächsten Morgen setzte Berta die Reben und sonst nichts. Als sie der Müllerin den Kelch zurückbrachte, sagte sie nachdenklich: »Wer nur nach außen wächst, hat in der ersten Dürre nichts, woraus er schöpfen kann. Wer sich nur in die Tiefe zurückzieht, kommt nie ans Licht.«
 
 
 ### C · Der Keim
@@ -77,13 +77,13 @@ Am vierten Tag lag die Rüstung glatt und blank auf der Bank. Der Ritter strich 
 
 
 ### H · Der Schauer
-*Schmied → Heilerin · sich auflehnen · „Das Feuer zischt im Regen und brennt dennoch weiter.“*
+*Schmied → Müllerin · sich auflehnen · „Das Feuer zischt im Regen und brennt dennoch weiter.“*
 
-Der Rauch aus der Esse zog jeden Abend über den Garten der Heilerin, und ihre Kräuter schmeckten bald nach Ruß. Sie verlangte von Sebald, das Feuer zu löschen, doch er dachte nicht daran.
+Der Rauch aus der Esse zog jeden Abend über den Garten der Müllerin, und ihre Kräuter schmeckten bald nach Ruß. Sie verlangte von Sebald, das Feuer zu löschen, doch er dachte nicht daran.
 
 Sie sah zum Himmel und sagte nur, er werde schon sehen. Am nächsten Tag begann es zu regnen, Tag um Tag, eine ganze Woche lang, und Sebald war sicher, dass sie es geschickt hatte. Die Glut zischte, die Kohle wurde nass. »Erlaube der Ernüchterung nicht, deine Leidenschaft zu löschen«, sagte sich Sebald. Er spannte Häute über die Esse und arbeitete weiter. »Was danach noch brennt, ist echt.«
 
-Am achten Tag hörte der Regen auf. Die Heilerin kam herüber und sah das Feuer, das noch immer brannte. Sie nickte und dachte: »Wer beim ersten Zweifel aufgibt, war nie wirklich begeistert.« Den Rauch leitete Sebald von da an durch ein Rohr nach Osten, fort von ihrem Garten.
+Am achten Tag hörte der Regen auf. Die Müllerin kam herüber und sah das Feuer, das noch immer brannte. Sie nickte und dachte: »Wer beim ersten Zweifel aufgibt, war nie wirklich begeistert.« Den Rauch leitete Sebald von da an durch ein Rohr nach Osten, fort von ihrem Garten.
 
 
 ## Abt
@@ -109,9 +109,9 @@ Zwei Tage und zwei Nächte brannte das Feuer, und der Schmied schlief neben dem 
 
 
 ### L · Der Wall
-*Abt → Heilerin · verlangen · „Der Wall hält das Wasser.“*
+*Abt → Müllerin · verlangen · „Der Wall hält das Wasser.“*
 
-Im Frühjahr stieg der Fluss höher als je zuvor, und das Wasser leckte schon an den Wiesen des Klosters unten in der Aue. Agricola lief zur Heilerin und flehte sie an, etwas dagegen zu tun; man erzähle doch, sie könne zaubern.
+Im Frühjahr stieg der Fluss höher als je zuvor, und das Wasser leckte schon an den Wiesen des Klosters unten in der Aue. Agricola lief zur Müllerin und flehte sie an, etwas dagegen zu tun; man erzähle doch, sie könne zaubern.
 
 Sie schüttelte lächelnd den Kopf. »Gib dem Fließenden Halt«, sagte sie. »Das kannst du selbst. Um dich herum ist viel in Bewegung: Gefühle, Ideen, Menschen, die nicht wissen, wohin. Bei dir finden sie eine Grenze, an der sie sich sammeln können. Das ist keine Enge, sondern Schutz.«
 
@@ -131,13 +131,13 @@ Die Bäuerin zog weiter, zu Fuß durch die Nacht, und schimpfte auf jeden Stein.
 ## Ritter
 
 ### N · Der Vorrat
-*Ritter → Heilerin · geben · „Nach der Ernte füllt sich der Speicher für den Winter.“*
+*Ritter → Müllerin · geben · „Nach der Ernte füllt sich der Speicher für den Winter.“*
 
 Im Herbst wurde auf Rüdigers Gut zum ersten Mal seit Jahren wieder Wein gelesen, an dem Hang, den sein Großvater bepflanzt hatte. Es gab vier Krüge mehr, als er brauchte. Er hätte sie verkaufen können oder trinken.
 
-Doch er erinnerte sich, was die Heilerin ihm geraten hatte, als er das Gut übernahm. »Teile die Ernte klug«, hatte sie gesagt. »Ein Teil wird verbraucht, ein Teil für das Frühjahr bewahrt, und ein Teil gehört nicht dir: als Dank und Gabe an die, ohne die nichts gewachsen wäre.« Also verkaufte er einen Krug, behielt einen für sich und einen für den Winter, und den vierten brachte er ihr. Sie hatte den Reben im Frühjahr gegen den Frost geholfen; ohne sie wäre nichts zu lesen gewesen.
+Doch er erinnerte sich, was die Müllerin ihm geraten hatte, als er das Gut übernahm. »Teile die Ernte klug«, hatte sie gesagt. »Ein Teil wird verbraucht, ein Teil für das Frühjahr bewahrt, und ein Teil gehört nicht dir: als Dank und Gabe an die, ohne die nichts gewachsen wäre.« Also verkaufte er einen Krug, behielt einen für sich und einen für den Winter, und den vierten brachte er ihr. Sie hatte den Reben im Frühjahr gegen den Frost geholfen; ohne sie wäre nichts zu lesen gewesen.
 
-Die Heilerin schenkte zwei Becher ein, reichte ihm einen und sagte: »Wer nichts abgibt, dem wird der Vorrat zur Last.«
+Die Müllerin schenkte zwei Becher ein, reichte ihm einen und sagte: »Wer nichts abgibt, dem wird der Vorrat zur Last.«
 
 
 ### O · Der Berg
@@ -163,49 +163,49 @@ Im Frühjahr trieb die Hecke dichter aus als je zuvor, und die Amseln kamen wied
 ### Q · Die Tür
 *Ritter → Schmied · sich auflehnen · „Die eiserne Tür hält der Glut stand.“*
 
-Der Schmied lag seit dem Sommer im Streit mit der Heilerin, weil er glaubte, sie habe ihm eine Woche Regen geschickt. Er forderte von Rüdiger einen Eid, ihm beizustehen, gegen sie und gegen jeden, der ihr half. Rüdiger verweigerte ihn.
+Der Schmied lag seit dem Sommer im Streit mit der Müllerin, weil er glaubte, sie habe ihm eine Woche Regen geschickt. Er forderte von Rüdiger einen Eid, ihm beizustehen, gegen sie und gegen jeden, der ihr half. Rüdiger verweigerte ihn.
 
 Der Schmied tobte. Er schrie, er drohte, er warf den Hammer in die Ecke, und die Hitze aus der Esse und aus seinem Zorn stieg Rüdiger ins Gesicht. Rüdiger blieb stehen. »Bleib dir treu, wenn es heiß wird«, sagte er sich. »Du darfst die Hitze spüren und behältst doch deine Form.«
 
 Am Ende stampfte der Schmied davon und polterte über die Schulter: »Wer jeder Hitze standhalten will, wird spröde.« Eine Woche später kam er zurück und bat Rüdiger, ihm beim Beschlagen eines Pferdes zu helfen, als sei nichts gewesen.
 
 
-## Heilerin
+## Müllerin
 
 ### R · Der Regen
-*Heilerin → Bäuerin · geben · „Der Regen tränkt die Wurzeln.“*
+*Müllerin → Bäuerin · geben · „Der Regen tränkt die Wurzeln.“*
 
-Die Bäuerin wollte einen Obstgarten anlegen und wusste nicht, wie man Bäume veredelt. Also ging sie zu Hedwig. Die führte sie zu ihrem ältesten Apfelbaum, zeigte ihr den Schnitt, das Reis und den Bast und flüsterte ihr ein paar Worte ins Ohr, die sie in vielen Wintern gelernt hatte.
+Die Bäuerin wollte einen Obstgarten anlegen und wusste nicht, wie man Bäume veredelt. Also ging sie zu Morgana. Die führte sie zu ihrem ältesten Apfelbaum, zeigte ihr den Schnitt, das Reis und den Bast und flüsterte ihr ein paar Worte ins Ohr, die sie in vielen Wintern gelernt hatte.
 
-»Gib weiter, was du gesammelt hast«, sagte sie sich, während die Bäuerin den ersten Schnitt versuchte. »Du hast lange still gelegen, nachgedacht, gelernt.« Die Bäuerin nickte so eifrig, dass Hedwig lachen musste.
+»Gib weiter, was du gesammelt hast«, sagte sie sich, während die Bäuerin den ersten Schnitt versuchte. »Du hast lange still gelegen, nachgedacht, gelernt.« Die Bäuerin nickte so eifrig, dass Morgana lachen musste.
 
-Den ganzen Frühling kam Hedwig jeden Tag an den Zaun und gab neue Ratschläge, ob die Bäuerin fragte oder nicht. Im Mai blühten die ersten Bäume, und eines Morgens sah Hedwig, wie die Bäuerin sich beim Gießen vor ihr hinter der Scheune versteckte. Sie musste lächeln und dachte: »Wer zu viel gibt, erstickt, was er fördern will.« Von da an kam sie nur noch, wenn man sie rief.
+Den ganzen Frühling kam Morgana jeden Tag an den Zaun und gab neue Ratschläge, ob die Bäuerin fragte oder nicht. Im Mai blühten die ersten Bäume, und eines Morgens sah Morgana, wie die Bäuerin sich beim Gießen vor ihr hinter der Scheune versteckte. Sie musste lächeln und dachte: »Wer zu viel gibt, erstickt, was er fördern will.« Von da an kam sie nur noch, wenn man sie rief.
 
 
 ### S · Die Quelle
-*Heilerin → Ritter · nehmen · „Die Quelle entspringt dem Fels.“*
+*Müllerin → Ritter · nehmen · „Die Quelle entspringt dem Fels.“*
 
-Der Ritter trug am Finger einen schweren Ring mit dem Wappen seines Vaters. Hedwig hatte sich oft gefragt, was ein Mensch an so etwas festhält. Als der Ritter eines Nachts bei ihr am Feuer eingeschlafen war, zog sie ihm den Ring vom Finger und steckte ihn sich an. Er war schwer und kalt.
+Der Ritter trug am Finger einen schweren Ring mit dem Wappen seines Vaters. Morgana hatte sich oft gefragt, was ein Mensch an so etwas festhält. Als der Ritter eines Nachts bei ihr am Feuer eingeschlafen war, zog sie ihm den Ring vom Finger und steckte ihn sich an. Er war schwer und kalt.
 
 Am Morgen bemerkte der Ritter es sofort. Er nahm ihn ihr wieder ab, nicht grob, aber bestimmt. »Kehr zu dem zurück, was du klar weißt«, warnte er. »Grundsätze, Gewissheiten, ein klares Ja und ein klares Nein.«
 
-Hedwig rieb sich den Finger, auf dem der Ring einen hellen Abdruck hinterlassen hatte. Sie sah dem Ritter nach, wie er davonritt, und dachte: »Wer zu lange an seinen Grundsätzen festhält, wird hart. Wer keine hat, verliert sich.«
+Morgana rieb sich den Finger, auf dem der Ring einen hellen Abdruck hinterlassen hatte. Sie sah dem Ritter nach, wie er davonritt, und dachte: »Wer zu lange an seinen Grundsätzen festhält, wird hart. Wer keine hat, verliert sich.«
 
 
 ### T · Das Löschen
-*Heilerin → Schmied · verlangen · „Wasser löscht die Glut.“*
+*Müllerin → Schmied · verlangen · „Wasser löscht die Glut.“*
 
 Beim Erntefest hatte der Schmied zu viel getrunken. Er geriet mit den Burschen aus dem Dorf in Streit, wer die schwerste Garbe heben könne, und bald flogen die Krüge. Die Musik brach ab.
 
-»Bring Ruhe in die Aufregung«, sagte sich Hedwig. Sie ging ohne Eile mitten zwischen die Streitenden und forderte den Schmied auf, sich zu setzen. »Bleib ruhig; deine Ruhe breitet sich aus, und was eben noch loderte, kommt zur Besinnung«, sagte sie leise zu ihm.
+»Bring Ruhe in die Aufregung«, sagte sich Morgana. Sie ging ohne Eile mitten zwischen die Streitenden und forderte den Schmied auf, sich zu setzen. »Bleib ruhig; deine Ruhe breitet sich aus, und was eben noch loderte, kommt zur Besinnung«, sagte sie leise zu ihm.
 
-Der Schmied setzte sich, und nach und nach wurde es still. Die Burschen gingen zurück an ihre Tische, und die Musik spielte weiter. Erst als Hedwig außer Hörweite war, knurrte der Schmied in seinen Krug: »Wer jede Leidenschaft löscht, sitzt bald im Kalten.«
+Der Schmied setzte sich, und nach und nach wurde es still. Die Burschen gingen zurück an ihre Tische, und die Musik spielte weiter. Erst als Morgana außer Hörweite war, knurrte der Schmied in seinen Krug: »Wer jede Leidenschaft löscht, sitzt bald im Kalten.«
 
 
 ### U · Die Rinne
-*Heilerin → Abt · sich auflehnen · „Wasser gräbt sich eine Rinne.“*
+*Müllerin → Abt · sich auflehnen · „Wasser gräbt sich eine Rinne.“*
 
-Jedes Frühjahr suchte sich der Bach ein neues Bett und riss ein Stück vom Damm des Abts mit. Der Abt bat Hedwig, ihm zu sagen, wohin der Bach diesmal laufen würde; man erzählte, sie könne es in einer Schale Wasser lesen. Sie stellte die Schale fort und gab ihm keine Antwort.
+Jedes Frühjahr suchte sich der Bach ein neues Bett und riss ein Stück vom Damm des Abts mit. Der Abt bat Morgana, ihm zu sagen, wohin der Bach diesmal laufen würde; man erzählte, sie könne es in einer Schale Wasser lesen. Sie stellte die Schale fort und gab ihm keine Antwort.
 
 »Stell dich deinen Grenzen«, raunte sie. »Arbeite dich an ihnen ab, geduldig und beharrlich, Jahr um Jahr. Mit der Zeit formst du selbst das Ufer, das dich führt.« Der Abt wusste nicht recht, ob sie ihn meinte oder den Bach.
 

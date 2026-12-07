@@ -5,7 +5,7 @@ spätere Karte und Illustrationen. Wenn eine Geschichte einen neuen Ort braucht,
 
 ## Grundregel: Wasser fließt bergab
 
-Was am Bach liegt, liegt umso höher, je weiter oben am Bach es liegt. Die Heilerin muss zuoberst wohnen,
+Was am Bach liegt, liegt umso höher, je weiter oben am Bach es liegt. Die Müllerin muss zuoberst wohnen,
 denn sie hält mit ihrer Klause den Bach in der Hand (9, 24, 41) und ihre Quelle liegt über dem Kloster
 (31, 58). Ein Ort an einer Talflanke kann höher liegen als einer, der weiter bachaufwärts auf dem Talboden
 liegt (das Kloster liegt über dem Dorf, obwohl es bachabwärts davon steht).
@@ -15,7 +15,7 @@ liegt (das Kloster liegt über dem Dorf, obwohl es bachabwärts davon steht).
 Die fünf Orte liegen wie der Kreis der Wandlungsphasen auf einem Kompass mit Norden oben:
 
 ```
-                    Heilerin (Wasser)
+                    Müllerin (Wasser)
                     Talschluss, Norden
                            |
    Ritter (Metall)         |  Bach
@@ -32,18 +32,18 @@ Die fünf Orte liegen wie der Kreis der Wandlungsphasen auf einem Kompass mit No
 ```
 
 Im Uhrzeigersinn von oben: Wasser → Holz → Feuer → Erde → Metall → Wasser, der nährende Kreis.
-Der Bach schwingt von der Heilerin hinüber zur Bäuerin, zurück unter das Kloster und hinaus am Schmied vorbei.
+Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Kloster und hinaus am Schmied vorbei.
 
 ## Landschaft
 
 - **Das Tal** läuft von Norden nach Süden und hat Berge an drei Seiten. Im Norden **der Berg** mit dem
   **Pass** (27, 52) und den **Bergdörfern** (13); dort zieht das Wetter auf (14). An den Hängen Wald
   (Buchen, weiter oben Fichten), der Steinbruch des Klosters und, im Fels über dem Tal, eine Silberader (23).
-- **Der Bach** entspringt am Talschluss bei der Quelle der Heilerin, fließt durch ihren Teich (die Klause)
+- **Der Bach** entspringt am Talschluss bei der Quelle der Müllerin, fließt durch ihren Teich (die Klause)
   und über das Mühlrad, durch den Wald des Abts (41), hinüber ans Ostufer durch den Weiher der Bäuerin und
   am Dorf vorbei, schwingt zurück an den Hang unter dem Kloster (59) und wird unterhalb zum **Fluss**.
-  Im Frühjahr führt er Hochwasser, das bis an das Haus der Heilerin reichen kann (50, 58).
-- **Das Moor** liegt am Fuß des Berges im Talschluss, unterhalb des Teichs der Heilerin, der es speist (24).
+  Im Frühjahr führt er Hochwasser, das bis an das Haus der Müllerin reichen kann (50, 58).
+- **Das Moor** liegt am Fuß des Berges im Talschluss, unterhalb des Teichs der Müllerin, der es speist (24).
   Es ist ein **Niedermoor** (vom Grund- und Quellwasser gespeist), kein Hochmoor. Man sticht dort Torf.
 - **Der Weiher der Bäuerin** liegt in der Talmitte am Ostufer, neben ihrem Hof: ein großer, von ihren
   Vorfahren aufgestauter Weiher mit altem Damm (9), auf dem sie ein Boot hat (10). Er ist ihr Eigentum;
@@ -57,14 +57,14 @@ Der Bach schwingt von der Heilerin hinüber zur Bäuerin, zurück unter das Klos
 
 ## Die fünf Orte der Figuren
 
-- **Die Mühle der Heilerin** ganz oben im Tal, wo der Bach aus dem Berg kommt. Die Heilerin ist zugleich
-  die Müllerin: Sie führt die Mühle des Klosters (Bannmühle; das ganze Tal mahlt dort) und wohnt im Haus
-  daneben. Dazu ihre Quelle, ihr Teich mit Wehr, der als **Klause** den Bach staut und das Mühlrad treibt
+- **Die Mühle der Müllerin** ganz oben im Tal, wo der Bach aus dem Berg kommt. Sie führt die Mühle des
+  Klosters (Bannmühle; das ganze Tal mahlt dort) und wohnt im Haus daneben. Zugleich ist sie die Heilerin
+  des Tals: Sie kennt Kräuter, Wetter und Wasser, und die Kranken kommen zu ihr. Dazu ihre Quelle, ihr Teich mit Wehr, der als **Klause** den Bach staut und das Mühlrad treibt
   (41), ihr Kräutergarten mit Hecke (55), ein alter Apfelbaum und ein Erlenbruch (35). Die Mühle steht auf
   weichem Grund, auf Erlenpfählen, die das Kloster schlagen ließ, als es die alte, morsche Mühle ersetzte
   (35). Nach dem Hochwasser, das ihr Wohnhaus fortreißt, bekommt sie Klosterland oben am Hang über ihrer
   Quelle (50). Auf dem Weg zu ihr geht es überall „den Hang herauf“ (54, 58). Mühlen lagen abseits, das Rad
-  ging bei Nacht, und man redete über die, die dort wohnten; das nährt das Gerede über die Heilerin.
+  ging bei Nacht, und man redete über die, die dort wohnten; das nährt das Gerede über die Müllerin.
 - **Das Gut des Ritters** an der Westflanke im oberen Tal: ein festes Haus mit einem alten Wehrturm, der
   das obere Tal und den Weg zum Pass schützt (45), Stall und Scheune, Weiden für die Pferde, etwas Acker und
   ein Weinhang (Begegnung N). Im Bach unterhalb wäscht er Gold (32). Ein Lehen des Grafen; der Ritter
@@ -76,7 +76,7 @@ Der Bach schwingt von der Heilerin hinüber zur Bäuerin, zurück unter das Klos
 - **Das Kloster** an der Westflanke im unteren Tal, auf einer Terrasse über dem Bach, der den Hang darunter
   annagt (59), gegenüber dem Dorf; man geht vom Dorf „den Hang herauf“ (36, 46). Kirche, Kreuzgang,
   Schreibstube, Speicher, Stall, Scheune, Klostergarten an der Klostermauer, gewässert über einen Graben von
-  der Quelle der Heilerin (31), Krypta, flacher Brunnen (25), die Kelter für das ganze Dorf (2).
+  der Quelle der Müllerin (31), Krypta, flacher Brunnen (25), die Kelter für das ganze Dorf (2).
   Der Abt leitet es; es gibt weitere Mönche.
 - **Die Schmiede** am unteren Dorfausgang am Talausgang, wo die Straße zur Stadt hinausführt, mit Abstand zu
   den Häusern (Rauch, Funken, Lärm); der Weg dorthin ist für die Bäuerin weit (18). Zum Kloster geht es von
@@ -87,7 +87,7 @@ Der Bach schwingt von der Heilerin hinüber zur Bäuerin, zurück unter das Klos
 
 Schwere Arbeit tun die fünf nicht allein, sondern lassen sie tun: die Bäuerin durch ihre Knechte und Mägde,
 der Abt durch seine Mönche, der Schmied mit Gesellen und einem Lehrling. Der Ritter hat einige Knechte auf seinem Gut,
-packt aber oft selbst mit an; die Heilerin hat für die Mühle einen Mühlknecht, ihre Kranken versorgt sie allein. Handwerke wie Radmachen oder Töpfern übt keiner der
+packt aber oft selbst mit an; die Müllerin hat für die Mühle einen Mühlknecht, ihre Kranken versorgt sie allein. Handwerke wie Radmachen oder Töpfern übt keiner der
 fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 
 ## Wem was gehört
@@ -100,11 +100,11 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
   unrecht und wird abgewehrt (36). Seine Burg liegt unterhalb des Tals am Fluss.
 - **Das Kloster** besitzt den Westhang mit Wald und Steinbruch, Land oben am Hang (Schäferhütte, 50), die
   Silberader im Berg, Wiesen und Felder in der Aue, ein Brachfeld hinter der Klostermauer (8), einen
-  verwilderten Hang über dem Garten der Heilerin (55) und die Mühle, die die Heilerin für das Kloster führt.
+  verwilderten Hang über dem Garten der Müllerin (55) und die Mühle, die die Müllerin führt.
 - **Die Bäuerin** besitzt ihren freien Hof mit Garten, Feldern, der Wiese am Bach und dem Weiher.
 - **Der Schmied** besitzt Schmiede, Haus und den Südhang mit den Reben.
-- **Die Heilerin** besitzt Haus, Quelle, Teich mit Klause, Kräutergarten und den Erlenbruch; die Mühle führt sie für das Kloster.
+- **Die Müllerin** besitzt Haus, Quelle, Teich mit Klause, Kräutergarten und den Erlenbruch; die Mühle führt sie für das Kloster.
 - **Das Dorf gemeinsam**: Dorfbrunnen (25), Erntewagen (21), Feuerplatz auf dem Hügel, Weide; das Moor ist
   strittig (24).
-- **Weitere Leute im Dorf**: der Wirt und sein Sohn (48, 49, 54), der Mühlknecht der Heilerin, Burschen, Kinder, Pilger auf dem
+- **Weitere Leute im Dorf**: der Wirt und sein Sohn (48, 49, 54), der Mühlknecht der Müllerin, Burschen, Kinder, Pilger auf dem
   Weg über den Pass (52).

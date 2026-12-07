@@ -1,0 +1,33 @@
+% Gemeinsam für Orakel (tex/praeambel.tex) und Fantasy-Ausgabe (buch-fantasy.tex).
+% Voraussetzungen: xcolor, tikz, \cjk (Schrift für die chinesischen Zeichen).
+% Farben der Elemente: nur hier ändern, gilt überall.
+\colorlet{Holz}{green!70!black}
+\colorlet{Feuer}{red!85!black}
+\colorlet{Erde}{yellow!85!orange}
+\colorlet{Metall}{white}
+\colorlet{Wasser}{blue!75!black}
+
+% Chinesisches Zeichen und Schriftfarbe im Kreis, je Element
+\newcommand{\zeichenHolz}{木}   \colorlet{HolzZeichen}{white}
+\newcommand{\zeichenFeuer}{火}  \colorlet{FeuerZeichen}{white}
+\newcommand{\zeichenErde}{土}   \colorlet{ErdeZeichen}{black}
+\newcommand{\zeichenMetall}{金} \colorlet{MetallZeichen}{black}
+\newcommand{\zeichenWasser}{水} \colorlet{WasserZeichen}{white}
+
+% Ein Kreis mit Zeichen: \elementkreis{Radius}{x-Position}{Element}
+\newcommand{\elementkreis}[3]{%
+  \filldraw[fill=#3, draw=black!60, line width=0.5pt] (#2,0) circle (#1);
+  \pgfmathsetmacro{\zeichenskala}{#1/1em}%
+  \node[text=#3Zeichen, scale=\zeichenskala, inner sep=0pt] at (#2,0)
+    {\cjk\csname zeichen#3\endcsname};%
+}
+
+% \mycombination[Radius]{Holz}{Feuer}{Erde} -> drei Kreise mit Zeichen
+\newcommand{\mycombination}[4][1em]{%
+  \tikz[baseline=-0.6ex]{%
+    \elementkreis{#1}{0}{#2}
+    \elementkreis{#1}{2.3*#1}{#3}
+    \elementkreis{#1}{4.6*#1}{#4}
+  }%
+}
+

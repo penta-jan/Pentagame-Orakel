@@ -213,6 +213,7 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
             b = ziel(a, s)
             k = '%s-%s' % (a, b)
             p = P[k]
+            out.append('\\elemente{%s}{%s}{}' % (a, b))
             out.append('\\begegnung{%s}{%s}{%s}{%s}' % (buchstabe[k], p['titel'], gross(satz_handlung(F[a], F[b], s)), p['urteil']))
             out.append(tex(mit_namen(fuelle(Z[k]['text'], p), F[a])) if k in Z else '')
             rest = [x for x in EL if x not in (a, b)]
@@ -239,6 +240,7 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
         nach = {tuple(T[m]['elemente']): m for m in T}
         ergaenzung += '\\\\ Wie geht es weiter? Lies \\geschichtennr{%d} oder \\geschichtennr{%d}.' % (nach[(c, d, e)], nach[(c, e, d)])
         wer = '%s, %s' % (gross(satz_handlung(F[a], F[b], schritt(a, b))), satz_handlung(F[b], F[c], schritt(b, c)))
+        out.append('\\elemente{%s}{%s}{%s}' % (a, b, c))
         out.append('\\geschichte{%d}{%s}{%s}{%s %s}{%s}' % (nr, t['titel'], wer, t['wendung'], W[t['wendung']]['name'], t['urteil']))
         if nr in K:
             out.append(tex(mit_namen(fuelle(K[nr]['text'].strip(), t, P['%s-%s' % (a, b)], P['%s-%s' % (b, c)]), F[a])))

@@ -335,7 +335,7 @@ Am vierten Tag war es im Stall so warm, dass die Luft stickig wurde, und Agricol
 ## 31 · Die Beete
 *Abt → Müllerin → Bäuerin · VII Pflegen · „Wo jedes seinen Platz hat, gedeiht vieles.“*
 
-Agricola ließ einen neuen Garten anlegen, mit Wegen und Rändern aus Buchs, Beet neben Beet. Doch im Sommer trocknete alles aus. Er ging zur Müllerin und bat sie, ihn vom Wasser ihrer Quelle teilhaben zu lassen. Die Müllerin ließ sich lange bitten. Dann ging sie mit einer Weidengabel über die Wiese, bis die Gabel in ihren Händen zuckte, und zeigte ihm, wo er den Graben ziehen musste, der das Wasser ihrer Quelle den Hang entlang bis an die Gartenmauer führte.
+Agricola ließ einen neuen Garten anlegen, mit Wegen und Rändern aus Buchs, Beet neben Beet. Doch im Sommer trocknete alles aus. Er ging zur Müllerin und bat sie, ihm vom Wasser ihres Teiches abzugeben. Die Müllerin ließ sich lange bitten. Dann ging sie mit einer Setzwaage den Hang entlang, Schritt für Schritt, und zeigte ihm, wo er den Graben ziehen musste, der das Wasser aus ihrem Teich bis an die Gartenmauer führte.
 
 Agricola ließ es in schmalen Rinnen zwischen den Beeten hindurchleiten und jede Rinne mit Steinen einfassen. Die Müllerin sah ihm eine Weile zu. »Gib dem Lebendigen einen Rahmen«, sagte sie. »Wo du Grenzen ziehst, bleibt, was nährt, an seinem Ort. Dann bekommt jedes, was es braucht, und vieles Verschiedene kann nebeneinander gedeihen.«
 
@@ -412,7 +412,7 @@ Im Herbst stand das Korn der Bäuerin dicht und hoch. Sie brachte der Müllerin 
 ## 38 · Das Härten
 *Ritter → Müllerin → Schmied · II Prüfen · „Abkühlung stählt.“*
 
-Rüdigers Schwert bog sich bei jedem harten Hieb. Er gab es der Müllerin, denn man erzählte, das Wasser ihrer Quelle mache Eisen hart. Die Müllerin lachte, das Wasser allein könne gar nichts; sie trug das Schwert zum Schmied und bat ihn, es in ihrem Wasser zu härten.
+Rüdigers Schwert bog sich bei jedem harten Hieb. Er gab es der Müllerin, denn man erzählte, das Wasser unter ihrem Mühlrad mache Eisen hart. Die Müllerin lachte, das Wasser allein könne gar nichts; sie trug das Schwert zum Schmied und bat ihn, es in ihrem Wasser zu härten.
 
 Der Schmied murrte über das kalte Zeug, aber er tat es. Er glühte die Klinge, tauchte sie zischend in den Eimer der Müllerin, wärmte sie wieder an, sah auf die Farbe des Stahls und tauchte sie noch einmal. Den ganzen Tag ging es so, Hitze und Kälte, und jedes Mal musste er den Augenblick genau treffen.
 
@@ -546,7 +546,7 @@ Morgana sah das Beet voller Blüten und lächelte. »Was den Winter über in dir
 
 In einer Frühjahrsnacht riss das Hochwasser Morganas Haus neben der Mühle fort, mit allem, was darin war. Am Morgen stand sie am leeren Ufer, nur mit dem Kelch, den sie die ganze Nacht im Arm gehalten hatte. Sie gab ihn der Bäuerin, die herbeigelaufen war: Sie solle ihn verwahren, sie selbst wisse nicht, wohin.
 
-Die Bäuerin ging mit dem Kelch zum Abt und bat ihn, Morgana Land des Klosters zu geben, oben am Hang über ihrer Quelle, wo kein Wasser hinkam. Der Abt zögerte; eine Frau, über die im Dorf so viel geredet wurde, auf Klosterland. Dann gab er ihr die alte Schäferhütte am Waldrand.
+Die Bäuerin ging mit dem Kelch zum Abt und bat ihn, Morgana Land des Klosters zu geben, oben am Hang über ihrer Mühle, wo kein Wasser hinkam. Der Abt zögerte; eine Frau, über die im Dorf so viel geredet wurde, auf Klosterland. Dann gab er ihr die alte Schäferhütte am Waldrand.
 
 Morgana zog hinauf. Im ersten Monat stand sie jeden Abend am Hang und sah hinunter zu der Stelle, an der ihr Haus gestanden hatte. Der Abt fand sie dort und blieb neben ihr stehen. »Lass dich mitnehmen, wenn es dich losreißt«, sagte er schließlich. »Was dich bisher hielt, ist fort, doch die Kraft, Wurzeln zu schlagen, trägst du in dir. Wo du ankommst, kannst du neu beginnen.«
 
@@ -632,13 +632,13 @@ Später, als das Silber kühl in ihrer Hand lag, sagte sie leise: »Bleib dabei,
 ## 58 · Die Klärung
 *Müllerin → Abt → Ritter · X Umkehren · „Mit der Zeit wird trübes Wasser klar.“*
 
-Nach dem Hochwasser war Morganas Quelle verschlammt. Wochenlang grub sie allein im zähen Morast, Eimer um Eimer, und das Wasser blieb braun. Der Abt kam und bot ihr an, die Quelle zuzuschütten; sie könne ihr Wasser künftig vom Klosterbrunnen holen. Morgana dankte ihm, aber sie lehnte ab: Für ihre Kranken brauche sie frisches Wasser vor der Tür, nicht Eimer, die man den Hang heraufschleppen müsse.
+Nach dem Hochwasser war Morganas Klause voller Schlamm und Geröll. Der Teich stand flach und braun, und das Mühlrad drehte sich nur noch träge. Wochenlang grub sie mit ihrem Mühlknecht im zähen Morast, Eimer um Eimer, doch das Wasser blieb trüb. Der Abt kam und bot ihr an, die Klause aufzugeben; das Kloster wolle ihr weiter unten am Bach eine neue Mühle bauen. Morgana dankte ihm, aber sie lehnte ab: Die Mühle gehöre an die Klause, und sie an die Mühle.
 
 Der Abt ging, aber nicht weit. Er gab dem Ritter die beste Schaufel des Klosters und einen Laib Brot und schickte ihn hinauf. Morgana wollte erst keine Hilfe, dann ließ sie ihn graben.
 
-Am zwölften Tag stieß die Schaufel auf Stein, und darunter drang Wasser hervor, kalt und klar. Morgana kniete nieder und trank. Der Ritter stützte sich auf die Schaufel. »Arbeite dich durch das Trübe«, sagte er. »Jetzt stößt du auf festen Grund, auf etwas Klares, das dir niemand mehr nehmen kann. Aus der Mühsal wird Klarheit.«
+Am zwölften Tag stieß die Schaufel auf die alte steinerne Sohle der Klause, und das Wasser, das nachlief, war kalt und klar. Morgana kniete nieder und trank. Der Ritter stützte sich auf die Schaufel. »Arbeite dich durch das Trübe«, sagte er. »Jetzt stößt du auf festen Grund, auf etwas Klares, das dir niemand mehr nehmen kann. Aus der Mühsal wird Klarheit.«
 
-Am Abend kam der Abt herauf und sah in das klare Becken. Morgana schöpfte ihm einen Becher und sagte nichts. »Wer jeder Mühe ausweicht, sieht nie klar«, sagte der Abt.
+Am Abend kam der Abt herauf. Der Teich war klar, und das Rad drehte sich wieder. Morgana schöpfte ihm einen Becher und sagte nichts. »Wer jeder Mühe ausweicht, sieht nie klar«, sagte der Abt.
 
 ## 59 · Der Lehm
 *Müllerin → Abt → Schmied · XI Standhalten · „Stetes Wirken legt frei, was vielen dient.“*

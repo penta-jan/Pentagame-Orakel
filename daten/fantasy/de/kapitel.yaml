@@ -12,7 +12,7 @@
   text: |
     Die Bäuerin träumte von einem Haus, in dem alle Platz hätten, die im Winter kein Dach fanden. Den ganzen Herbst ließ sie ihre Knechte Lehm am Bach stechen und in Formen streichen, und als die Reihen der Ziegel trocken waren, karrte sie sie zum Schmied an den Dorfausgang und bat ihn, sie zu brennen.
 
-    Der Schmied betrachtete lange die krummen Ziegel. »{AL1}«, brummte er schließlich, schichtete sie in seinen Ofen und trat drei Tage lang den Blasebalg. Dann fuhr er sie selbst hinunter zum Abt, der wusste, wie man Mauern setzt.
+    Der Schmied betrachtete lange die krummen Ziegel. »{AL1}«, brummte er schließlich, schichtete sie in seinen Ofen und trat drei Tage lang den Blasebalg. Dann fuhr er sie selbst hinauf zum Abt, der wusste, wie man Mauern setzt.
 
     Den Winter über geschah wenig. Doch im Frühjahr kamen die ersten Leute aus dem Dorf, um mitzuhelfen, dann immer mehr. Die Mauern wuchsen, und als der Sommer kam, setzten Fremde die Fenster ein, die die Bäuerin nie gesehen hatte. Sie stand daneben und wurde unruhig. Der Abt bemerkte es, wischte sich den Lehm von den Händen und setzte sich zu ihr. Er schwieg eine Weile, dann sagte er: »{L1} {L3}« Und nach einer Pause: »{L4}«
 
@@ -82,16 +82,16 @@
     Als der Schmied kam, um seinen Topf zu holen, lag in einer der Furchen eine rostige Spange, die der Pflug aus der Tiefe geholt hatte. Er betrachtete sie misstrauisch und brummte: »{S1}«
 9:
   text: |
-    Die Bäuerin wollte einen Fischteich und verlangte vom Abt, dass er ihr den Damm baue. Er sagte zu, doch nur, wenn sie jeden Abend mitarbeite.
+    Der Damm am Weiher der Bäuerin war alt und undicht geworden, und jeden Sommer sank das Wasser ein Stück tiefer. Sie verlangte vom Abt, dass er ihn ihr neu baue. Er sagte zu, doch nur, wenn sie jeden Abend mitarbeite.
 
-    Den ganzen Sommer über schichteten sie Äste und Lehm, Nacht für Nacht. Die Heilerin, deren Teich oberhalb in den Bach abfloss, öffnete zweimal ihr Wehr, und das Wasser riss die halbe Arbeit fort. Beim zweiten Mal trat der Abt vor ihre Tür und verlangte, dass sie ihr Wehr geschlossen halte. Sie sah ihn lange an und gab schließlich nach.
+    Den ganzen Sommer über schichteten sie Äste und Lehm, Nacht für Nacht. Die Heilerin, deren Teich oben am Bach lag, öffnete zweimal ihr Wehr, und das Wasser riss die halbe Arbeit fort. Beim zweiten Mal trat der Abt vor ihre Tür und verlangte, dass sie ihr Wehr geschlossen halte. Sie sah ihn lange an und gab schließlich nach.
 
     Auf dem Rückweg war die Bäuerin müde und mutlos. Der Abt ging eine Weile schweigend neben ihr her. »{L1}«, sagte er dann. »{L2} {L3} {L4} {L5}«
 
-    Als der Herbst kam, stand der Teich, und die ersten Fische schwammen darin. Die Bäuerin maulte trotzdem noch einmal über die vielen Abende. Die Heilerin hörte es vom anderen Ufer und raunte: »{S2}«
+    Als der Herbst kam, hielt der Damm, und der Weiher stieg wieder bis an die alte Uferlinie. Die Bäuerin maulte trotzdem noch einmal über die vielen Abende. Die Heilerin hörte es vom anderen Ufer und raunte: »{S2}«
 10:
   text: |
-    Die Bäuerin wollte mit ihrem Boot hinaus auf den See. Der Ritter riet ihr ab, denn im Herbst drehten die Winde schnell. Sie schlug seinen Rat in den Wind und machte das Boot los.
+    Die Bäuerin wollte mit ihrem Boot hinaus auf ihren Weiher. Der Ritter riet ihr ab, denn im Herbst drehten die Winde schnell. Sie schlug seinen Rat in den Wind und machte das Boot los.
 
     Da ritt er zur Heilerin und gab ihr ein langes Seil aus seinem Stall. Einen Anker hatte niemand im Dorf. Die Heilerin nahm eine alte Reuse, füllte sie mit Steinen und band das Seil daran. Dann lief sie zum Ufer, wo die Bäuerin gerade ablegte, und warf ihr den Korb ins Boot. »Er hält, wenn auch nicht auf Dauer«, raunte sie.
 
@@ -280,7 +280,7 @@
     Am vierten Tag war es im Stall so warm, dass die Luft stickig wurde, und der Abt wollte auch noch die letzten Ritzen mit Stroh stopfen. Die Heilerin hielt ihn zurück und erklärte ihm: »{S1}«
 31:
   text: |
-    Der Abt ließ einen neuen Garten anlegen, mit Wegen und Rändern aus Buchs, Beet neben Beet. Doch im Sommer trocknete alles aus. Er ging zur Heilerin und bat sie, ihn vom Wasser ihrer Quelle teilhaben zu lassen. Die Heilerin ließ sich lange bitten. Dann ging sie mit einer Weidengabel über die Wiese, bis die Gabel in ihren Händen zuckte, und zeigte ihm, wo er den Graben ziehen musste, der das Wasser ihrer Quelle bis an die Gartenmauer führte.
+    Der Abt ließ einen neuen Garten anlegen, mit Wegen und Rändern aus Buchs, Beet neben Beet. Doch im Sommer trocknete alles aus. Er ging zur Heilerin und bat sie, ihn vom Wasser ihrer Quelle teilhaben zu lassen. Die Heilerin ließ sich lange bitten. Dann ging sie mit einer Weidengabel über die Wiese, bis die Gabel in ihren Händen zuckte, und zeigte ihm, wo er den Graben ziehen musste, der das Wasser ihrer Quelle den Hang entlang bis an die Gartenmauer führte.
 
     Der Abt ließ es in schmalen Rinnen zwischen den Beeten hindurchleiten und jede Rinne mit Steinen einfassen. Die Heilerin sah ihm eine Weile zu. »{L1}«, sagte sie. »{L2} {L3}«
 
@@ -289,13 +289,13 @@
     Der Abt aber ließ auch die Wege einfassen und dann die Ränder der Ränder. Die Bäuerin sah ihm eine Weile zu und dachte: »{S1}«
 32:
   text: |
-    Der Ritter hatte gehört, im Fluss liege Gold, und stand jeden Tag bis zu den Knien im Wasser, mit einem Sieb so fein, dass er nur Sand herauszog. Der Abt sah es eine Weile mit an.
+    Der Ritter hatte gehört, im Bach liege Gold, und stand jeden Tag bis zu den Knien im Wasser, mit einem Sieb so fein, dass er nur Sand herauszog. Der Abt sah es eine Weile mit an.
 
-    Dann ging er zur Heilerin und wollte von ihr wissen, wann der Fluss eine Woche lang ruhig fließen werde. Sie wollte wissen, wozu, und er sagte es ihr nicht; sie sagte es ihm trotzdem: Ende des Sommers, wenn das Wasser am niedrigsten stehe. Der Abt legte eine Reihe Steine quer durch das Wasser, nicht hoch, gerade so, dass die Strömung dahinter langsamer wurde. Dann ging er zurück an seine Arbeit.
+    Dann ging er zur Heilerin und wollte von ihr wissen, wann der Bach eine Woche lang ruhig fließen werde. Sie wollte wissen, wozu, und er sagte es ihr nicht; sie sagte es ihm trotzdem: Ende des Sommers, wenn das Wasser am niedrigsten stehe. Der Abt legte eine Reihe Steine quer durch das Wasser, nicht hoch, gerade so, dass die Strömung dahinter langsamer wurde. Dann ging er zurück an seine Arbeit.
 
     Am nächsten Morgen nahm die Heilerin dem Ritter das feine Sieb aus der Hand und warf es ans Ufer. »{S2}«, erklärte sie ihm. Als der Sommer zu Ende ging, gingen sie zusammen zu den Steinen. Der leichte Sand war fortgespült, und zwischen den Kieseln glänzte es.
 
-    Der Ritter kniete nieder. Am Abend kam der Abt vorbei, und der Ritter hielt ihm eine Handvoll Körner hin. Der Abt nahm die Steine wieder aus dem Fluss, einen nach dem anderen. »{L1}«, sagte er. »{L2} {L3} {L4}«
+    Der Ritter kniete nieder. Am Abend kam der Abt vorbei, und der Ritter hielt ihm eine Handvoll Körner hin. Der Abt nahm die Steine wieder aus dem Bach, einen nach dem anderen. »{L1}«, sagte er. »{L2} {L3} {L4}«
 33:
   text: |
     Das Dach der Klosterkirche brauchte neue Ziegel, Tausende. Der Abt formte sie mit den Brüdern den ganzen Frühsommer, einen nach dem anderen, und legte sie in Reihen auf die Wiese. Dann wollte er von der Heilerin wissen, ob drei trockene Wochen kämen. Sie murrte, die Felder bräuchten Regen; doch sie sah lange zum Himmel und sagte: Ja, drei Wochen, nicht mehr.
@@ -372,7 +372,7 @@
   text: |
     Für die neue Brücke brauchte das Dorf einen Eichenstamm, und der Ritter hatte versprochen, ihn zu bringen. Er nahm ihn sich aus dem Wald des Abts, oben am Bach. Doch der Stamm war zu schwer für jedes Gespann und der Bach zu flach, um ihn zu tragen. Tag für Tag stemmte sich der Ritter mit Stangen dagegen und kam keine Elle weiter.
 
-    Der Abt sah es eine Weile mit an. Dann ging er zur Heilerin und bat sie, den Bach oberhalb zu stauen, an der Klause der Mühle. Die Heilerin ließ das Wasser sich sammeln, drei Tage und drei Nächte, bis der Teich über die Ufer zu treten drohte.
+    Der Abt sah es eine Weile mit an. Dann ging er zur Heilerin und bat sie, an ihrer Klause oberhalb der Mühle den Bach zu stauen. Die Heilerin ließ das Wasser sich sammeln, drei Tage und drei Nächte, bis der Teich über die Ufer zu treten drohte.
 
     Der Ritter wurde ungeduldig und wollte schon wieder an den Stamm. Der Abt hielt ihn am Arm zurück. »{L1}«, sagte er. »{L2} {L3}«
 
@@ -406,7 +406,7 @@
     Das kurze Stück vom Wipfel, das sie nicht gebraucht hatten, ließ die Bäuerin am Ufer liegen. Im Sommer war es gerissen, vom einen Ende zum anderen. Die Heilerin zeigte darauf und sagte zur Bäuerin: »{S2}«
 45:
   text: |
-    Nach vielen Jahren im Dienst des Grafen wollte der Ritter auf seinem Gut bleiben. Der alte Wehrturm, den sein Großvater gebaut hatte, war halb verfallen, und ohne ihn war das Gut und das ganze untere Tal schutzlos. Zum Burgwerk war jeder Hof im Tal verpflichtet, auch ein freier, und so forderte er von der Bäuerin Knechte für den Bau. Sie schickte ihm zwei.
+    Nach vielen Jahren im Dienst des Grafen wollte der Ritter auf seinem Gut bleiben. Der alte Wehrturm, den sein Großvater gebaut hatte, war halb verfallen, und ohne ihn waren das Gut, das obere Tal und der Weg zum Pass schutzlos. Zum Burgwerk war jeder Hof im Tal verpflichtet, auch ein freier, und so forderte er von der Bäuerin Knechte für den Bau. Sie schickte ihm zwei.
 
     Doch Steine hatte der Ritter keine, und bauen konnte er nicht. Da ging die Bäuerin zum Abt: Der Turm schütze auch das Dorf, und sie bat ihn um Steine aus dem Klosterbruch und um seine Hilfe. Der Abt kam, aber er legte keinen Stein. Er zeigte dem Ritter und seinen Knechten, wie man den Grund gräbt, wie man den Mörtel anrührt und wie man jede Lage richtet, bevor die nächste kommt.
 
@@ -453,7 +453,7 @@
   text: |
     In einer Frühjahrsnacht riss das Hochwasser die Hütte der Heilerin fort, mit allem, was darin war. Am Morgen stand sie am leeren Ufer, nur mit dem Kelch, den sie die ganze Nacht im Arm gehalten hatte. Sie gab ihn der Bäuerin, die herbeigelaufen war: Sie solle ihn verwahren, sie selbst wisse nicht, wohin.
 
-    Die Bäuerin ging mit dem Kelch zum Abt und bat ihn, der Heilerin Land des Klosters zu geben, oben am Hang, wo kein Wasser hinkam. Der Abt zögerte; eine Frau, über die im Dorf so viel geredet wurde, auf Klosterland. Dann gab er ihr die alte Schäferhütte am Waldrand.
+    Die Bäuerin ging mit dem Kelch zum Abt und bat ihn, der Heilerin Land des Klosters zu geben, oben am Hang über ihrer Quelle, wo kein Wasser hinkam. Der Abt zögerte; eine Frau, über die im Dorf so viel geredet wurde, auf Klosterland. Dann gab er ihr die alte Schäferhütte am Waldrand.
 
     Die Heilerin zog hinauf. Im ersten Monat stand sie jeden Abend am Hang und sah hinunter zu der Stelle, an der ihre Hütte gestanden hatte. Der Abt fand sie dort und blieb neben ihr stehen. »{L1}«, sagte er schließlich. »{L2} {L3}«
 
@@ -496,11 +496,11 @@
     Am nächsten Morgen kam der Schmied kleinlaut den Hang herauf, mit einem Korb voll Nägel für ihr Dach. Der Ritter sah ihn lange an und sagte: »{S2}«
 55:
   text: |
-    Eine Fäule war in den Garten der Heilerin gekommen. Alles, was sie gepflanzt hatte, Salbei, Raute, Wermut, wurde schwarz von den Wurzeln her. Sie bat den Schmied, den Garten abzubrennen, ganz und gar. Der Schmied tat es gründlich, und der Wind trug das Feuer über die Hecke bis auf den Hang hinter seiner eigenen Schmiede.
+    Eine Fäule war in den Garten der Heilerin gekommen. Alles, was sie gepflanzt hatte, Salbei, Raute, Wermut, wurde schwarz von den Wurzeln her. Sie bat den Schmied, den Garten abzubrennen, ganz und gar. Der Schmied kam mit Glut und Reisig herauf und tat es gründlich, und der Wind trug das Feuer über die Hecke bis auf den Hang dahinter, ein Stück Klosterland, das seit Jahren verwildert war.
 
     Am Morgen lag alles schwarz. Die Heilerin kniete im Garten und wollte wenigstens die Wurzeln ihres alten Rosmarins retten. Der Schmied zog sie hoch. Sie sah ihn an, als wolle sie ihn verfluchen, dann über das verbrannte Land. »{L1}«, sagte sie schließlich zu sich selbst. »{L2}«
 
-    Den verbrannten Hang gab der Schmied dem Abt, der seit Langem Land für Hafer suchte. Der Abt wartete bis nach dem ersten Regen und säte dann. Auch die Heilerin wartete. »{L3}«, sagte sie, als der Schmied fragte, warum sie nicht anfange.
+    Der Schmied ging zum Abt, der seit Langem Land für Hafer suchte, und gab ihm den Hang: Das Roden habe er ihm schon abgenommen. Der Abt wartete bis nach dem ersten Regen und säte dann. Auch die Heilerin wartete. »{L3}«, sagte sie, als der Schmied fragte, warum sie nicht anfange.
 
     Im Sommer stand der Hafer am Hang dicht und grün, und im Garten der Heilerin wuchsen neue Kräuter, kräftiger als die alten. Der Schmied dachte an den Rosmarin und sagte zur Heilerin: »{S1}«
 56:

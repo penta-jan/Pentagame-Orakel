@@ -37,7 +37,7 @@ Am nächsten Morgen saß er neben ihr auf dem Karren, steif und schweigsam, die 
 ### D · Der Wurzelstock
 *Bäuerin → Ritter · sich auflehnen · „Zähe Wurzelstöcke machen die Sense stumpf.“*
 
-Der Ritter war den ganzen Sommer im Dorf geblieben und hatte Berta bei der Ernte geholfen. Am letzten Abend, bevor er weiterzog, bat er sie um eine Locke als Zeichen ihrer Gunst, wie es die Ritter in den Liedern tun.
+Der Ritter war den ganzen Sommer im Dorf geblieben und hatte Berta bei der Ernte geholfen. Am letzten Abend, bevor er mit dem Grafen in den Krieg zog, bat er sie um eine Locke als Zeichen ihrer Gunst, wie es die Ritter in den Liedern tun.
 
 Berta zögerte. Sie mochte ihn, aber sie wollte nicht das Pfand eines Mannes sein, der morgen fort war. Sie band ihr Tuch fester um das Haar. »Gib nicht jedem Anspruch nach«, sagte sie, mehr zu sich selbst als zu ihm. »Halte dagegen, nicht mit Gewalt, sondern mit deiner eigenen Spannung, mit dem, was in dir gewachsen ist.«
 
@@ -69,7 +69,7 @@ Er setzte sich auf den Amboss und aß, einen Apfel nach dem anderen, bis der Kor
 ### G · Die Hitze
 *Schmied → Ritter · verlangen · „Hitze macht Metall geschmeidig.“*
 
-Der Ritter kam aus einem harten Winter zurück, die Rüstung voller Beulen, und wollte so weiterziehen. Sebald sah sie und forderte ihn auf, sie abzulegen. Der Ritter zögerte, denn ohne sie fühlte er sich nackt; dann schnallte er sie ab.
+Der Ritter kam aus einem harten Winter zurück, die Rüstung voller Beulen, und wollte so wieder ausreiten. Sebald sah sie und forderte ihn auf, sie abzulegen. Der Ritter zögerte, denn ohne sie fühlte er sich nackt; dann schnallte er sie ab.
 
 »Bring in Bewegung, was erstarrt ist«, polterte Sebald. Er legte das Eisen in die Esse und trat den Blasebalg, bis es rot glühte, nahm es heraus, schlug, legte es zurück. Drei Tage ging das so. »Bleib beharrlich dran, bis es nachgibt, und gib ihm dann Form«, brummte er, als der Ritter fragte, warum es so lange dauere.
 
@@ -95,7 +95,7 @@ Als der Ritter dreißig wurde, stieg Agricola in die Krypta hinab und holte ein 
 
 Er gab es ihm. Der Ritter wog es lange in der Hand. »Du hast gepflegt, gehütet, durchgetragen, oft ohne zu sehen, wozu«, sagte er schließlich zu Agricola. »Jetzt zeigt sich, was darin herangereift ist: etwas Klares und Wertvolles. Lass es ans Licht.«
 
-Am nächsten Morgen ritt er davon, das Kästchen in der Satteltasche. Agricola stand am Tor, bis er hinter der Biegung verschwunden war. Dann stieg er in die Krypta hinab, sah lange auf den leeren Platz und dachte: »Wer das Gereifte zu schnell verbraucht, steht bald mit leeren Händen da.«
+Am nächsten Morgen ritt er heim auf sein Gut, das Kästchen in der Satteltasche. Agricola stand am Tor, bis er hinter der Biegung verschwunden war. Dann stieg er in die Krypta hinab, sah lange auf den leeren Platz und dachte: »Wer das Gereifte zu schnell verbraucht, steht bald mit leeren Händen da.«
 
 
 ### K · Das Gefäß
@@ -133,9 +133,9 @@ Die Bäuerin zog weiter, zu Fuß durch die Nacht, und schimpfte auf jeden Stein.
 ### N · Der Vorrat
 *Ritter → Heilerin · geben · „Nach der Ernte füllt sich der Speicher für den Winter.“*
 
-Im Herbst half Rüdiger bei der Weinlese am Südhang. Die Arbeit war schwer, und als Lohn bekam er vier Krüge vom neuen Wein. Er hätte sie verkaufen können oder trinken.
+Im Herbst wurde auf Rüdigers Gut zum ersten Mal seit Jahren wieder Wein gelesen, an dem Hang, den sein Großvater bepflanzt hatte. Es gab vier Krüge mehr, als er brauchte. Er hätte sie verkaufen können oder trinken.
 
-Doch er erinnerte sich, was die Heilerin ihm geraten hatte, als er zum ersten Mal Lohn bekam. »Teile die Ernte klug«, hatte sie gesagt. »Ein Teil wird verbraucht, ein Teil für das Frühjahr bewahrt, und ein Teil gehört nicht dir: als Dank und Gabe an die, ohne die nichts gewachsen wäre.« Also verkaufte er einen Krug, behielt einen für sich und einen für den Winter, und den vierten brachte er ihr. Sie hatte den Reben im Frühjahr gegen den Frost geholfen; ohne sie wäre nichts zu lesen gewesen.
+Doch er erinnerte sich, was die Heilerin ihm geraten hatte, als er das Gut übernahm. »Teile die Ernte klug«, hatte sie gesagt. »Ein Teil wird verbraucht, ein Teil für das Frühjahr bewahrt, und ein Teil gehört nicht dir: als Dank und Gabe an die, ohne die nichts gewachsen wäre.« Also verkaufte er einen Krug, behielt einen für sich und einen für den Winter, und den vierten brachte er ihr. Sie hatte den Reben im Frühjahr gegen den Frost geholfen; ohne sie wäre nichts zu lesen gewesen.
 
 Die Heilerin schenkte zwei Becher ein, reichte ihm einen und sagte: »Wer nichts abgibt, dem wird der Vorrat zur Last.«
 
@@ -143,7 +143,7 @@ Die Heilerin schenkte zwei Becher ein, reichte ihm einen und sagte: »Wer nichts
 ### O · Der Berg
 *Ritter → Abt · nehmen · „Das Erz kommt aus dem Berg.“*
 
-Nach vielen Jahren unterwegs kehrte Rüdiger in das Kloster zurück, in dem er aufgewachsen war. Er kam am Abend, staubig und wortkarg, und setzte sich im Speisesaal auf denselben Platz wie früher.
+Nach vielen Jahren im Dienst des Grafen kehrte Rüdiger in das Kloster zurück, in dem er aufgewachsen war. Er kam am Abend, staubig und wortkarg, und setzte sich im Speisesaal auf denselben Platz wie früher.
 
 Der Abt brach das Brot und reichte ihm ein Stück. Rüdiger zögerte, dann nahm er es an. »Kehr zurück zu dem, was dich hervorgebracht hat«, sagte der Abt. »Hinter deiner Klarheit und Strenge liegt ein Grund, der dich getragen hat: Menschen, die für dich gesorgt haben, ein Ort, eine lange Geduld. Nimm an, was er dir gibt; deine Härte bekommt dadurch Wärme.« Rüdiger aß schweigend.
 

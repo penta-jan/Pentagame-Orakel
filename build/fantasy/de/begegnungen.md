@@ -17,7 +17,7 @@ Drei Tage später hing die Glocke im Turm des Klosters. Als sie zum ersten Mal l
 ### B · Die Wurzel
 *Bäuerin → Heilerin · nehmen · „Die Wurzel zieht Wasser aus der Tiefe.“*
 
-Im Frühjahr wollte Berta alles zugleich: neue Reben setzen, die Wiese umbrechen, einen zweiten Stall bauen. Sie lief von früh bis spät, und eines Abends saß sie erschöpft am Bach, nicht weit von der Hütte der Heilerin.
+Im Frühjahr wollte Berta alles zugleich: neue Reben setzen, die Wiese umbrechen, einen zweiten Stall bauen. Sie lief von früh bis spät, und eines Abends saß sie erschöpft am Bach, nicht weit von der Mühle der Heilerin.
 
 Die Heilerin kam mit ihrem Kelch heraus und reichte ihn ihr, ohne ihn loszulassen. »Trink, bevor du weiterwächst«, sagte sie. »Wende dich dem zu, was dich nährt: der Stille, dem Wissen, deiner Herkunft.« Berta trank langsam, Schluck für Schluck. Dann blieb sie sitzen, bis es dunkel wurde, und die Heilerin erzählte ihr von ihrer Mutter, die sie kaum gekannt hatte.
 

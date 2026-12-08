@@ -160,6 +160,35 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 - **Weitere Leute im Dorf**: der Wirt und sein Sohn (48, 49, 54), der Mühlknecht der Müllerin, Burschen, Kinder, Pilger auf dem
   Weg über den Pass (52).
 
+## Gerede und Gefühle
+
+Die Leute im Dorf reden übereinander, und sie liegen oft daneben. Gerüchte kommen sparsam vor, je ein Satz
+(„im Dorf hieß es …“), und werden nicht aufgeklärt; der Leser sieht selbst, was stimmt. Bisher: die Müllerin
+schicke Gewitter (3) und habe Bier verhext (54), der Abt zähle sein Heu wie ein Geizhals (14), der Ritter
+habe einen Schatz im Turm (32) und baue den Turm aus Angst (45).
+
+| Figur | Wie sie wirklich ist | Was das Dorf über sie redet |
+|---|---|---|
+| Bäuerin | jung, voller Pläne, ungeduldig, warmherzig | Keiner ist ihr gut genug; zu stolz für einen Bauern; sie habe es auf das Gut des Ritters abgesehen. |
+| Schmied | hitzköpfig, großzügig, im Kern weich (3) | Säufer und Raufbold; verschenkt alles und steht beim Wirt in der Kreide. |
+| Abt | geduldig, verlässlich, sorgt vor | Reich und geizig, der Speicher voll vom Zehnten (14); im Kloster gebe es Wein und Fleisch an Fasttagen; das Silber aus dem Berg (23) liege in der Krypta. |
+| Ritter | jung und im Grunde unsicher; streng, weil er Vater und Großvater gerecht werden will (20, 45); im Kloster aufgewachsen (45) | Hochnäsig, ein Junge, der den Herrn spielt; der Graf habe ihn heimgeschickt; er habe einen Schatz (32). |
+| Müllerin | tief, verschwiegen, weise | Hexe, schickt Gewitter (3), verhext Bier (54); und wie allen Müllern sagt man ihr nach, sie nehme mehr Mahlgeld, als ihr zusteht. |
+
+Wer wen wie sieht (Zeile über Spalte):
+
+| | Bäuerin | Schmied | Abt | Ritter | Müllerin |
+|---|---|---|---|---|---|
+| **Bäuerin** | | lieb, ein Kindskopf; sein Flirten schmeichelt ihr | verlässlich, aber zu langsam | findet ihn anziehend und möchte ihn eigentlich; ärgert sich über seine Strenge | Ratgeberin, ein wenig unheimlich |
+| **Schmied** | verliebt | | Spielverderber, aber er weiß, wer ihn im Winter füttert (14) | Rivale, „Angeber in Blech“ | fürchtet sie ein bisschen |
+| **Abt** | väterlich; ihr Drängen strengt ihn an | sorgt sich um den Verschwender | | sieht den unsicheren Jungen und respektiert ihn | braucht sie und misstraut ihrem Kräuterwissen |
+| **Ritter** | heimlich verliebt, zeigt es nicht | unberechenbar | eine Art Vaterersatz | | unheimlich anziehend; sie verunsichert ihn |
+| **Müllerin** | mag sie, ein ungeduldiges Kind | laut, mit gutem Herzen | Hausherr der Mühle; sie hält Abstand | unreif, aber anziehend: unverheiratet und von Adel | |
+
+Beim Herbstfest wollen Schmied und Ritter den ersten Tanz mit der Bäuerin, und sie tanzt mit dem Sohn des
+Wirts (48). Zwischen Bäuerin und Ritter bleibt etwas offen; die Müllerin ist stille Rivalin. Ausgesprochen
+wird davon wenig; es zeigt sich in Blicken und kleinen Gesten.
+
 ## Tiere
 
 In einem Dorf dieser Zeit gibt es überall Tiere; sie sollen in den Geschichten vorkommen.

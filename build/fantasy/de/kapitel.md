@@ -154,7 +154,7 @@ Der Abt aber dachte an den Winter. Als über den Bergen dunkle Wolken aufzogen u
 
 Am dritten Abend war die Scheune voll bis unters Dach. Sebald, der den Sommer über nichts beiseitegelegt hatte, lachte: Bis zum Winter sei es noch weit. Der Abt setzte sich zu ihm und schwieg eine Weile. »Sorge vor, solange es warm ist«, sagte er dann nachdenklich. »Was du in guten Tagen zusammenträgst, muss dich durch die kargen tragen. Erst der Winter zeigt, ob du genug gesammelt hast.«
 
-Im Winter kam Sebald frierend ans Kloster, ohne Kohle für seine Esse und ohne Mehl, und der Abt gab ihm aus seinen Vorräten. Er selbst aber ging jede Woche in die Scheune und sah nach, wie weit der Heustock gesunken war, auch als längst klar war, dass das Heu reichte. Die Müllerin sah es und sprach: »Wer nie genug zu haben glaubt, kommt nie zur Ruhe.«
+Im Winter kam Sebald frierend ans Kloster, ohne Kohle für seine Esse und ohne Mehl, und der Abt gab ihm aus seinen Vorräten. Er selbst aber ging jede Woche in die Scheune und sah nach, wie weit der Heustock gesunken war, auch als längst klar war, dass das Heu reichte. Im Dorf hieß es bald, der Abt zähle sein Heu wie ein Geizhals sein Geld. Die Müllerin sah es und sprach: »Wer nie genug zu haben glaubt, kommt nie zur Ruhe.«
 
 ## 15 · Der Meiler
 *Schmied → Abt → Bäuerin · III Begleiten · „Durch Verminderung gewinnen.“*
@@ -346,7 +346,7 @@ Agricola aber ließ auch die Wege einfassen und dann die Ränder der Ränder. Di
 ## 32 · Der Fund
 *Abt → Müllerin → Ritter · VIII Erschließen · „Am Grunde liegt das Gold.“*
 
-Der Ritter hatte gehört, im Bach liege Gold, und stand jeden Tag bis zu den Knien im Wasser, mit einem Sieb so fein, dass er nur Sand herauszog. Agricola sah es eine Weile mit an.
+Der Ritter hatte gehört, im Bach liege Gold, und stand jeden Tag bis zu den Knien im Wasser, mit einem Sieb so fein, dass er nur Sand herauszog. Im Dorf hieß es bald, er habe längst einen Schatz in seinem Turm. Agricola sah es eine Weile mit an.
 
 Dann ging er zur Müllerin und wollte von ihr wissen, wann der Bach eine Woche lang ruhig fließen werde. Sie wollte wissen, wozu, und er sagte es ihr nicht; sie sagte es ihm trotzdem: Ende des Sommers, wenn das Wasser am niedrigsten stehe. Agricola legte eine Reihe Steine quer durch das Wasser, nicht hoch, gerade so, dass die Strömung dahinter langsamer wurde. Dann ging er zurück an seine Arbeit.
 
@@ -489,7 +489,7 @@ Den alten Einbaum hatte die Bäuerin ans Ufer gezogen und dort liegen lassen. Im
 ## 45 · Die Wand
 *Ritter → Bäuerin → Abt · IX Festigen · „Wo Heimat ist, herrscht Ordnung.“*
 
-Nach vielen Jahren im Dienst des Grafen wollte Rüdiger auf seinem Gut bleiben. Der alte Wehrturm, den sein Großvater gebaut hatte, war halb verfallen, und ohne ihn waren das Gut, das obere Tal und der Weg zum Pass schutzlos. Zum Burgwerk war jeder Hof im Tal verpflichtet, auch ein freier, und so forderte er von der Bäuerin Knechte für den Bau. Sie schickte ihm zwei.
+Nach vielen Jahren im Dienst des Grafen wollte Rüdiger auf seinem Gut bleiben. Der alte Wehrturm, den sein Großvater gebaut hatte, war halb verfallen, und ohne ihn waren das Gut, das obere Tal und der Weg zum Pass schutzlos. Zum Burgwerk war jeder Hof im Tal verpflichtet, auch ein freier, und so forderte er von der Bäuerin Knechte für den Bau. Sie schickte ihm zwei. Im Dorf sagte man, er baue den Turm nur, weil er sich fürchte.
 
 Doch Steine hatte Rüdiger keine, und bauen konnte er nicht. Da ging die Bäuerin zum Abt: Der Turm schütze auch das Dorf, und sie bat ihn um Steine aus dem Klosterbruch und um seine Hilfe. Der Abt kam, aber er legte keinen Stein. Er zeigte Rüdiger und seinen Knechten, wie man den Grund gräbt, wie man den Mörtel anrührt und wie man jede Lage richtet, bevor die nächste kommt.
 

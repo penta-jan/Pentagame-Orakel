@@ -1,0 +1,1346 @@
+# Fingerabdrücke der deutschen Texte, nach denen zuletzt übersetzt wurde (tools/uebersetzung.py).
+# Nicht von Hand bearbeiten; nach dem Übersetzen: python3 tools/uebersetzung.py abgleichen
+daten/de/elemente.yaml:
+  Erde.licht: 7e49bd889e
+  Erde.name: 759f24713a
+  Erde.pinyin: 4651c5c1e3
+  Erde.schatten: e08e378159
+  Erde.spruch: 080f9a1b2f
+  Erde.tabelle.Farbe: 9642c76035
+  Erde.tabelle.Gemütsbewegung: 5137c627c4
+  Erde.tabelle.Himmelsrichtung: 649ad24628
+  Erde.tabelle.Jahreszeit: 4810a6f752
+  Erde.tabelle.Organ, Geschmack: 8b4b153e0d
+  Erde.tabelle.Planet: 7c14ab20f3
+  Erde.tabelle.Tugend: 949bfc66f0
+  Erde.text: efc42420bb
+  Erde.urteil: 7320b2305e
+  Erde.zeichen: 90fbc9b1ac
+  Feuer.licht: 247caef2fb
+  Feuer.name: 084f04b73a
+  Feuer.pinyin: d4e164cc84
+  Feuer.schatten: 1d683b3f76
+  Feuer.spruch: cd1a8bc335
+  Feuer.tabelle.Farbe: ab9513c764
+  Feuer.tabelle.Gemütsbewegung: 2bd288ca06
+  Feuer.tabelle.Himmelsrichtung: 538d3989e9
+  Feuer.tabelle.Jahreszeit: 35cd6eb515
+  Feuer.tabelle.Organ, Geschmack: a7ecc87737
+  Feuer.tabelle.Planet: 1778011d76
+  Feuer.tabelle.Tugend: 86b0cad9e8
+  Feuer.text: 968debfa92
+  Feuer.urteil: b66878123c
+  Feuer.zeichen: efb2620838
+  Holz.licht: b0a80ba378
+  Holz.name: 5f624bf777
+  Holz.pinyin: d519f11841
+  Holz.schatten: 0e2c211432
+  Holz.spruch: 8653402b0f
+  Holz.tabelle.Farbe: c348636227
+  Holz.tabelle.Gemütsbewegung: 3c1e07c007
+  Holz.tabelle.Himmelsrichtung: ca9d98f999
+  Holz.tabelle.Jahreszeit: 6355ebe2e5
+  Holz.tabelle.Organ, Geschmack: 6b2e15a070
+  Holz.tabelle.Planet: 88d1577dcc
+  Holz.tabelle.Tugend: f424caceea
+  Holz.text: 8e0f5ab252
+  Holz.urteil: d01ee53518
+  Holz.zeichen: 8294db3a20
+  Metall.licht: 46c0fe937a
+  Metall.name: bb42a48886
+  Metall.pinyin: ad0fd391fb
+  Metall.schatten: be10ff7428
+  Metall.spruch: 16286015cd
+  Metall.tabelle.Farbe: fb938e0288
+  Metall.tabelle.Gemütsbewegung: 6dc20e228f
+  Metall.tabelle.Himmelsrichtung: f54aa5e253
+  Metall.tabelle.Jahreszeit: b728acf6a9
+  Metall.tabelle.Organ, Geschmack: 78f12a36cf
+  Metall.tabelle.Planet: '7106897246'
+  Metall.tabelle.Tugend: dd75e3c329
+  Metall.text: 524e7d1711
+  Metall.urteil: 289f8be4bb
+  Metall.zeichen: b59df8c44a
+  Wasser.licht: 71a0eb3382
+  Wasser.name: 021ad07bc8
+  Wasser.pinyin: da9b72b2cb
+  Wasser.schatten: 788a8f39b3
+  Wasser.spruch: db6979ca29
+  Wasser.tabelle.Farbe: 368722101a
+  Wasser.tabelle.Gemütsbewegung: 08f8a729dc
+  Wasser.tabelle.Himmelsrichtung: f151534538
+  Wasser.tabelle.Jahreszeit: 24615d93d2
+  Wasser.tabelle.Organ, Geschmack: 2972db4534
+  Wasser.tabelle.Planet: e0a8e36129
+  Wasser.tabelle.Tugend: e546a6696b
+  Wasser.text: 86ebc06613
+  Wasser.urteil: 644a786171
+  Wasser.zeichen: 8ffbf19293
+daten/de/oberflaeche.yaml:
+  dreiecke.Yang: 760f587055
+  dreiecke.Yin: f709b04e0f
+  texte.AlleFuenfPaare: e002dc6209
+  texte.AlleFuenfTripel: 09ebf0900d
+  texte.AlleSechsTripel: 0823fa54ec
+  texte.DasBild: 06a12437a4
+  texte.DasGemuet: 001ffd40fb
+  texte.DerSinn: 0ef8a22a9d
+  texte.DieVierPaare: 17f8f0ec7a
+  texte.Dreieck: b3914feebf
+  texte.Ecke: 20018cc220
+  texte.ErgaenzendePaare: 62370e3771
+  texte.ErgaenztTripel: 12ff74f21e
+  texte.ImLicht: 65150bdc3d
+  texte.ImSchatten: e878d0e67e
+  texte.Kreuzung: 2d5c7049dd
+  texte.Richtung: 1a8a752012
+  texte.Ring: 96ddaccf58
+  texte.Schritte: 5d14d849a4
+  texte.Wendung: e2f9cc9d8d
+daten/de/paare.yaml:
+  Erde-Feuer.gemuet: 85de5d0d27
+  Erde-Feuer.licht: 437ac5ce18
+  Erde-Feuer.schatten: 5dafca9ae5
+  Erde-Feuer.sinn: 149eada764
+  Erde-Feuer.titel: cd410da0ae
+  Erde-Feuer.urteil: 2a238549d3
+  Erde-Holz.gemuet: bc5ab3ac9c
+  Erde-Holz.licht: aa170e4818
+  Erde-Holz.schatten: d1e5331d61
+  Erde-Holz.sinn: e2a6bd9b1c
+  Erde-Holz.titel: 14b40d61b7
+  Erde-Holz.urteil: 9ff5f38425
+  Erde-Metall.gemuet: f529ca2618
+  Erde-Metall.licht: 3b187b053b
+  Erde-Metall.schatten: efcaff726b
+  Erde-Metall.sinn: 4a0811e661
+  Erde-Metall.titel: ffc98b6e9d
+  Erde-Metall.urteil: 594457f00c
+  Erde-Wasser.gemuet: dc5914a282
+  Erde-Wasser.licht: db0a89197b
+  Erde-Wasser.schatten: 3f7fc326fc
+  Erde-Wasser.sinn: cd33099b58
+  Erde-Wasser.titel: cd3444af9c
+  Erde-Wasser.urteil: 4334970f0d
+  Feuer-Erde.gemuet: a28b45debe
+  Feuer-Erde.licht: 4bdc513512
+  Feuer-Erde.schatten: 4a2f9c1299
+  Feuer-Erde.sinn: aa33fa031c
+  Feuer-Erde.titel: b8150cd59a
+  Feuer-Erde.urteil: 201cba41a1
+  Feuer-Holz.gemuet: c369212c56
+  Feuer-Holz.licht: b8320bb0fb
+  Feuer-Holz.schatten: acef11cf97
+  Feuer-Holz.sinn: f362ed7e61
+  Feuer-Holz.titel: d8eab5fb1e
+  Feuer-Holz.urteil: ee3758c433
+  Feuer-Metall.gemuet: d1503b3d22
+  Feuer-Metall.licht: 689f8faea4
+  Feuer-Metall.schatten: ca860f40a3
+  Feuer-Metall.sinn: ab17dada9d
+  Feuer-Metall.titel: ca650e2e51
+  Feuer-Metall.urteil: bbcd111c8d
+  Feuer-Wasser.gemuet: 170bfcbba8
+  Feuer-Wasser.licht: ee1c1cbe60
+  Feuer-Wasser.schatten: 825d3642e4
+  Feuer-Wasser.sinn: 648b68070b
+  Feuer-Wasser.titel: 718871c1b5
+  Feuer-Wasser.urteil: 53ae2d8260
+  Holz-Erde.gemuet: 0031cdab3e
+  Holz-Erde.licht: 83b6e2f3ad
+  Holz-Erde.schatten: 267af36487
+  Holz-Erde.sinn: 8f0295266f
+  Holz-Erde.titel: 83e54c013d
+  Holz-Erde.urteil: 5756997a8f
+  Holz-Feuer.gemuet: ab564668e1
+  Holz-Feuer.licht: 9440c81818
+  Holz-Feuer.schatten: 99b6d7876d
+  Holz-Feuer.sinn: 89d5d8889e
+  Holz-Feuer.titel: 9fd8b6bb69
+  Holz-Feuer.urteil: 60384436ef
+  Holz-Metall.gemuet: 3add4da504
+  Holz-Metall.licht: 7a6775e104
+  Holz-Metall.schatten: abc625ce02
+  Holz-Metall.sinn: 34bbb45226
+  Holz-Metall.titel: 235e9ee770
+  Holz-Metall.urteil: 396fbf3782
+  Holz-Wasser.gemuet: c07744c689
+  Holz-Wasser.licht: b203f957cc
+  Holz-Wasser.schatten: 24a18d6cb0
+  Holz-Wasser.sinn: 3dc0be0630
+  Holz-Wasser.titel: d2d36bc06a
+  Holz-Wasser.urteil: 235d885f45
+  Metall-Erde.gemuet: 979cde7a04
+  Metall-Erde.licht: 9e7724af0c
+  Metall-Erde.schatten: 1f3bc58982
+  Metall-Erde.sinn: 2b291f49f5
+  Metall-Erde.titel: e9d00f606f
+  Metall-Erde.urteil: 4efe14bce5
+  Metall-Feuer.gemuet: 9037ab92c7
+  Metall-Feuer.licht: 5e67b8e9a9
+  Metall-Feuer.schatten: 8cd79ca1ed
+  Metall-Feuer.sinn: 73328ea9c8
+  Metall-Feuer.titel: 4eaceacc4f
+  Metall-Feuer.urteil: af29c63196
+  Metall-Holz.gemuet: bab125fef8
+  Metall-Holz.licht: c50f82de08
+  Metall-Holz.schatten: afc39e1cc5
+  Metall-Holz.sinn: e59ce29a81
+  Metall-Holz.titel: 80db429e4c
+  Metall-Holz.urteil: f015207dbc
+  Metall-Wasser.gemuet: 9e003451ff
+  Metall-Wasser.licht: 016e7d31ee
+  Metall-Wasser.schatten: 7e1f29e8f5
+  Metall-Wasser.sinn: c58bb269e7
+  Metall-Wasser.titel: 7b75afdb50
+  Metall-Wasser.urteil: 4fe204337e
+  Wasser-Erde.gemuet: 568da4f3e2
+  Wasser-Erde.licht: 34c87142ae
+  Wasser-Erde.schatten: 3b8b49f311
+  Wasser-Erde.sinn: 12a1b5fc86
+  Wasser-Erde.titel: 7d6f59ddc2
+  Wasser-Erde.urteil: 5599e69b5f
+  Wasser-Feuer.gemuet: a9030e8191
+  Wasser-Feuer.licht: 92eb5b7f02
+  Wasser-Feuer.schatten: a82695e46d
+  Wasser-Feuer.sinn: a03b88f97a
+  Wasser-Feuer.titel: d755339ae1
+  Wasser-Feuer.urteil: 4392d31bd1
+  Wasser-Holz.gemuet: 4d4860a31e
+  Wasser-Holz.licht: 50367e195d
+  Wasser-Holz.schatten: d7a8b5d793
+  Wasser-Holz.sinn: 7ccd66cc7b
+  Wasser-Holz.titel: 2d5e2c9d00
+  Wasser-Holz.urteil: bdda543081
+  Wasser-Metall.gemuet: 006fa1ec13
+  Wasser-Metall.licht: e18d97cfeb
+  Wasser-Metall.schatten: 92516cd399
+  Wasser-Metall.sinn: d90fc0a891
+  Wasser-Metall.titel: 9b924cfdad
+  Wasser-Metall.urteil: 2eb26cf605
+daten/de/richtungen.yaml:
+  1.gemuet: aa8707197f
+  1.licht: b6e5a42e12
+  1.name: 7fd6ae5948
+  1.pinyin: e1ccc2a283
+  1.schatten: d7cc6185ae
+  1.text: b0ee4c726d
+  1.urteil: a06767f190
+  1.verb: b1f703004e
+  1.weg[0]: d4b7944aa4
+  1.weg[1]: c6f0d27838
+  1.zeichen: 3eb31f888c
+  2.gemuet: 7530f9ccfd
+  2.licht: 6be56a853d
+  2.name: 57feca1806
+  2.pinyin: 2ca28c6185
+  2.schatten: 555b0fe048
+  2.text: 187502c2e0
+  2.urteil: 00bfee360e
+  2.verb: eeef7c65c9
+  2.weg[0]: 3bc3d7f488
+  2.weg[1]: 3453ab85ea
+  2.zeichen: a9f67bd55c
+  3.gemuet: 55e1d045a1
+  3.licht: f92b21a534
+  3.name: a87454d21a
+  3.pinyin: e36c46877d
+  3.schatten: 35f28494b9
+  3.text: d95623365d
+  3.urteil: d3b2ca2f47
+  3.verb: e7ef07b1e6
+  3.weg[0]: 7d53a2b7c9
+  3.weg[1]: cad7e089b6
+  3.zeichen: 81c990eca4
+  4.gemuet: bdec42a775
+  4.licht: 96e44673a8
+  4.name: c1c1e0405a
+  4.pinyin: fd1ac9d893
+  4.schatten: f234050749
+  4.text: 56788d9917
+  4.urteil: 0dbf1b8604
+  4.verb: bcb3b8d95a
+  4.weg[0]: c35869cb54
+  4.weg[1]: 45a396245b
+  4.zeichen: 8b87f444d3
+daten/de/tripel.yaml:
+  1.bild: b4fba5d6fe
+  1.elemente[0]: 5f624bf777
+  1.elemente[1]: 084f04b73a
+  1.elemente[2]: 759f24713a
+  1.gemuet: b7bcc8b9d2
+  1.licht: 110abe9ae0
+  1.schatten: b319a6b846
+  1.sinn: 2fceff3af1
+  1.titel: 9c4c91f5d0
+  1.urteil: 87becffd25
+  1.wendung: ca73ab6556
+  10.bild: 991bc04a8f
+  10.elemente[0]: 5f624bf777
+  10.elemente[1]: bb42a48886
+  10.elemente[2]: 021ad07bc8
+  10.gemuet: f2a7786e7a
+  10.licht: ffac4aa8b4
+  10.schatten: f7cf06df37
+  10.sinn: 80d511700f
+  10.titel: 007bfabebe
+  10.urteil: e4af03ab1c
+  10.wendung: c032adc1ff
+  11.bild: c451e828a6
+  11.elemente[0]: 5f624bf777
+  11.elemente[1]: bb42a48886
+  11.elemente[2]: 759f24713a
+  11.gemuet: 382308dc1c
+  11.licht: aedb402213
+  11.schatten: 54a20b090b
+  11.sinn: ae2ac99dc3
+  11.titel: 81aa09fd74
+  11.urteil: db06311639
+  11.wendung: e10b995c19
+  12.bild: 8cced57580
+  12.elemente[0]: 5f624bf777
+  12.elemente[1]: bb42a48886
+  12.elemente[2]: 084f04b73a
+  12.gemuet: d8cdbd9c30
+  12.licht: 5b605281e9
+  12.schatten: cd606346d5
+  12.sinn: 5701e7c78f
+  12.titel: 38b1c8908b
+  12.urteil: e5a1cdf964
+  12.wendung: 6bbe5bb0cb
+  13.bild: 1b368e619e
+  13.elemente[0]: 084f04b73a
+  13.elemente[1]: 759f24713a
+  13.elemente[2]: bb42a48886
+  13.gemuet: b8319a5fd1
+  13.licht: 4c830c4360
+  13.schatten: 58eceea078
+  13.sinn: 9665f7fa6d
+  13.titel: 451961f450
+  13.urteil: 5625e22cda
+  13.wendung: ca73ab6556
+  14.bild: 691fa533e3
+  14.elemente[0]: 084f04b73a
+  14.elemente[1]: 759f24713a
+  14.elemente[2]: 021ad07bc8
+  14.gemuet: 1a468ae994
+  14.licht: 241f2fc582
+  14.schatten: 1d6b79cf05
+  14.sinn: 7f1495aac9
+  14.titel: dfa1c68d3e
+  14.urteil: fc7492cc10
+  14.wendung: e95267a3d7
+  15.bild: 10e4c8db04
+  15.elemente[0]: 084f04b73a
+  15.elemente[1]: 759f24713a
+  15.elemente[2]: 5f624bf777
+  15.gemuet: 466794b202
+  15.licht: edb20ddb16
+  15.schatten: f0e496002c
+  15.sinn: 6460ee3f91
+  15.titel: 6c45f82f4b
+  15.urteil: 7c1c061e99
+  15.wendung: a6178c525a
+  16.bild: c305439e75
+  16.elemente[0]: 084f04b73a
+  16.elemente[1]: 5f624bf777
+  16.elemente[2]: 021ad07bc8
+  16.gemuet: c0dbfc0cfa
+  16.licht: 2f47ab9912
+  16.schatten: 5f2ff97a63
+  16.sinn: 31743b9b6c
+  16.titel: 88b4e7eb72
+  16.urteil: 8acd315040
+  16.wendung: 932eaaf5a3
+  17.bild: c38c8bcb4a
+  17.elemente[0]: 084f04b73a
+  17.elemente[1]: 5f624bf777
+  17.elemente[2]: 759f24713a
+  17.gemuet: 74ea49019a
+  17.licht: 9055c4da7d
+  17.schatten: ffb3876f36
+  17.sinn: 3eb374b5e1
+  17.titel: '7390365713'
+  17.urteil: 2c385a7a84
+  17.wendung: c9ee5681d3
+  18.bild: 1bd8d019ef
+  18.elemente[0]: 084f04b73a
+  18.elemente[1]: 5f624bf777
+  18.elemente[2]: bb42a48886
+  18.gemuet: 1bf86949af
+  18.licht: b587c8f629
+  18.schatten: b83faf167a
+  18.sinn: dff5cadfe9
+  18.titel: 6f11326e2f
+  18.urteil: 0f328bfd98
+  18.wendung: 85ebe39d57
+  19.bild: dfc79eae2e
+  19.elemente[0]: 084f04b73a
+  19.elemente[1]: bb42a48886
+  19.elemente[2]: 021ad07bc8
+  19.gemuet: 02c65f9dda
+  19.licht: ba3fc5e9e7
+  19.schatten: 5ca9aeda81
+  19.sinn: f012190f1e
+  19.titel: ad277ce8e5
+  19.urteil: 024b7cc1c3
+  19.wendung: 0ea48fa719
+  2.bild: e1564d30be
+  2.elemente[0]: 5f624bf777
+  2.elemente[1]: 084f04b73a
+  2.elemente[2]: bb42a48886
+  2.gemuet: 63cbbd1d73
+  2.licht: 0af4c3af9a
+  2.schatten: d52b622915
+  2.sinn: 2cd18fab54
+  2.titel: a4254b786f
+  2.urteil: eba35a07fa
+  2.wendung: e95267a3d7
+  20.bild: '6671591643'
+  20.elemente[0]: 084f04b73a
+  20.elemente[1]: bb42a48886
+  20.elemente[2]: 759f24713a
+  20.gemuet: 9fa9f8485d
+  20.licht: 27075d864d
+  20.schatten: 7ab8edbf7e
+  20.sinn: 42af5347b7
+  20.titel: e59b1a3c74
+  20.urteil: a1b335cba1
+  20.wendung: 8985afbe1f
+  21.bild: acd6c821d7
+  21.elemente[0]: 084f04b73a
+  21.elemente[1]: bb42a48886
+  21.elemente[2]: 5f624bf777
+  21.gemuet: 04b811b4b6
+  21.licht: e6993e6e3f
+  21.schatten: 1fc9073a68
+  21.sinn: 7aefd64a6f
+  21.titel: 6cb99a83b2
+  21.urteil: 9677405fd0
+  21.wendung: b04dce27f8
+  22.bild: 2930279ed2
+  22.elemente[0]: 084f04b73a
+  22.elemente[1]: 021ad07bc8
+  22.elemente[2]: 5f624bf777
+  22.gemuet: b9110f0c26
+  22.licht: 7c9b5409e7
+  22.schatten: 817fea4046
+  22.sinn: c56c241caf
+  22.titel: 057e86f47a
+  22.urteil: 25c6aa63f9
+  22.wendung: c032adc1ff
+  23.bild: f57ea8aa01
+  23.elemente[0]: 084f04b73a
+  23.elemente[1]: 021ad07bc8
+  23.elemente[2]: bb42a48886
+  23.gemuet: b34c5ec05a
+  23.licht: 5c7c3c6fbb
+  23.schatten: 13dc522096
+  23.sinn: 02cb1b3edb
+  23.titel: 90ad6a7b0f
+  23.urteil: e1a614ba7d
+  23.wendung: e10b995c19
+  24.bild: 58240b407b
+  24.elemente[0]: 084f04b73a
+  24.elemente[1]: 021ad07bc8
+  24.elemente[2]: 759f24713a
+  24.gemuet: a8b206618e
+  24.licht: 67d428dca1
+  24.schatten: c7bc29bb01
+  24.sinn: 3af5c2e483
+  24.titel: bdff35c6aa
+  24.urteil: 6d4ee66c04
+  24.wendung: 6bbe5bb0cb
+  25.bild: 4fe4b2ea65
+  25.elemente[0]: 759f24713a
+  25.elemente[1]: bb42a48886
+  25.elemente[2]: 021ad07bc8
+  25.gemuet: abeaeb33aa
+  25.licht: 8ad762f231
+  25.schatten: 8b2bdf7a1a
+  25.sinn: e19253d8ba
+  25.titel: 2e2a5a85f3
+  25.urteil: 11b18573d1
+  25.wendung: ca73ab6556
+  26.bild: '9602821189'
+  26.elemente[0]: 759f24713a
+  26.elemente[1]: bb42a48886
+  26.elemente[2]: 5f624bf777
+  26.gemuet: 001e3db3d3
+  26.licht: 16ab7e547b
+  26.schatten: f639bed7e8
+  26.sinn: 79cca5fa35
+  26.titel: f2f40d74b6
+  26.urteil: 4c86aec675
+  26.wendung: e95267a3d7
+  27.bild: b279c0a5c9
+  27.elemente[0]: 759f24713a
+  27.elemente[1]: bb42a48886
+  27.elemente[2]: 084f04b73a
+  27.gemuet: f683eaa718
+  27.licht: fbb3ce3a15
+  27.schatten: b6bcac6969
+  27.sinn: 69c6327e6c
+  27.titel: dd375018ec
+  27.urteil: f74333c1da
+  27.wendung: a6178c525a
+  28.bild: '2351624539'
+  28.elemente[0]: 759f24713a
+  28.elemente[1]: 084f04b73a
+  28.elemente[2]: 5f624bf777
+  28.gemuet: 4bad29ec45
+  28.licht: '6354614167'
+  28.schatten: 53471655e8
+  28.sinn: 97fc7b9057
+  28.titel: 04c606b00b
+  28.urteil: 771fd18b65
+  28.wendung: 932eaaf5a3
+  29.bild: 2302885e62
+  29.elemente[0]: 759f24713a
+  29.elemente[1]: 084f04b73a
+  29.elemente[2]: bb42a48886
+  29.gemuet: f15e115802
+  29.licht: 545a64573f
+  29.schatten: df94efea24
+  29.sinn: 5ca2d65b1a
+  29.titel: 5ca88553cf
+  29.urteil: 6833ebde9c
+  29.wendung: c9ee5681d3
+  3.bild: da361ca63e
+  3.elemente[0]: 5f624bf777
+  3.elemente[1]: 084f04b73a
+  3.elemente[2]: 021ad07bc8
+  3.gemuet: 97ded9b0d4
+  3.licht: 99ffacf08a
+  3.schatten: 31dd2227d7
+  3.sinn: b313b23e4c
+  3.titel: b7aa20d9ef
+  3.urteil: '9347936487'
+  3.wendung: a6178c525a
+  30.bild: 79365b2f8e
+  30.elemente[0]: 759f24713a
+  30.elemente[1]: 084f04b73a
+  30.elemente[2]: 021ad07bc8
+  30.gemuet: 5a39f9ce22
+  30.licht: 82c6727d96
+  30.schatten: 2131b9c7f6
+  30.sinn: c26b65646f
+  30.titel: 064b6dbb20
+  30.urteil: 693589ea10
+  30.wendung: 85ebe39d57
+  31.bild: f714bbbd4c
+  31.elemente[0]: 759f24713a
+  31.elemente[1]: 021ad07bc8
+  31.elemente[2]: 5f624bf777
+  31.gemuet: 2d8b886e77
+  31.licht: 2ff313c063
+  31.schatten: ed87a548c0
+  31.sinn: f516443aa8
+  31.titel: e14848475e
+  31.urteil: 2c94b536c0
+  31.wendung: 0ea48fa719
+  32.bild: 4b77fb1b66
+  32.elemente[0]: 759f24713a
+  32.elemente[1]: 021ad07bc8
+  32.elemente[2]: bb42a48886
+  32.gemuet: 16f5b2419b
+  32.licht: 007995a341
+  32.schatten: cfcc009384
+  32.sinn: cbd1be747c
+  32.titel: d68b72315d
+  32.urteil: 554ca7c4ec
+  32.wendung: 8985afbe1f
+  33.bild: 90f1d76157
+  33.elemente[0]: 759f24713a
+  33.elemente[1]: 021ad07bc8
+  33.elemente[2]: 084f04b73a
+  33.gemuet: b96c8a5b2d
+  33.licht: a59498a213
+  33.schatten: 6e3f6f5976
+  33.sinn: 32ce0b8495
+  33.titel: ae000eb8f8
+  33.urteil: 512e4d3682
+  33.wendung: b04dce27f8
+  34.bild: 333c13be17
+  34.elemente[0]: 759f24713a
+  34.elemente[1]: 5f624bf777
+  34.elemente[2]: 084f04b73a
+  34.gemuet: f4e19732e7
+  34.licht: 84c247a31d
+  34.schatten: 6b36e125e7
+  34.sinn: 2fe3a285d5
+  34.titel: fff053d65e
+  34.urteil: 4d82d14339
+  34.wendung: c032adc1ff
+  35.bild: aa049d9d56
+  35.elemente[0]: 759f24713a
+  35.elemente[1]: 5f624bf777
+  35.elemente[2]: 021ad07bc8
+  35.gemuet: c5cceec99e
+  35.licht: 9f13f39e3d
+  35.schatten: f14ebcb978
+  35.sinn: ad595516e9
+  35.titel: 45f90b0875
+  35.urteil: '1194592713'
+  35.wendung: e10b995c19
+  36.bild: b7d089c2ca
+  36.elemente[0]: 759f24713a
+  36.elemente[1]: 5f624bf777
+  36.elemente[2]: bb42a48886
+  36.gemuet: 672ed5a4d1
+  36.licht: 4a23bc6d7d
+  36.schatten: 7d86f1647d
+  36.sinn: c06e17c028
+  36.titel: c98ba35505
+  36.urteil: 75b4d05807
+  36.wendung: 6bbe5bb0cb
+  37.bild: c871f63c32
+  37.elemente[0]: bb42a48886
+  37.elemente[1]: 021ad07bc8
+  37.elemente[2]: 5f624bf777
+  37.gemuet: 47acb8fee5
+  37.licht: d9701673c0
+  37.schatten: 927152b3e2
+  37.sinn: 4ac46eed33
+  37.titel: 29348da4df
+  37.urteil: 9e42709834
+  37.wendung: ca73ab6556
+  38.bild: ba335b23e0
+  38.elemente[0]: bb42a48886
+  38.elemente[1]: 021ad07bc8
+  38.elemente[2]: 084f04b73a
+  38.gemuet: 05591b7cd5
+  38.licht: 026c7295a8
+  38.schatten: d2a670ca8d
+  38.sinn: 575f351ba3
+  38.titel: dc516e2b2a
+  38.urteil: d5117876d9
+  38.wendung: e95267a3d7
+  39.bild: 74cf7b47ec
+  39.elemente[0]: bb42a48886
+  39.elemente[1]: 021ad07bc8
+  39.elemente[2]: 759f24713a
+  39.gemuet: fe7b3eacdf
+  39.licht: 00e0f394ac
+  39.schatten: 3034d8819c
+  39.sinn: dfebc0dd47
+  39.titel: dc741c5ce6
+  39.urteil: c0dcfad59f
+  39.wendung: a6178c525a
+  4.bild: 6b286bbff0
+  4.elemente[0]: 5f624bf777
+  4.elemente[1]: 021ad07bc8
+  4.elemente[2]: bb42a48886
+  4.gemuet: 4ea7ef6045
+  4.licht: 0668c207e6
+  4.schatten: c411f4dcd7
+  4.sinn: 884da91de5
+  4.titel: 751721862a
+  4.urteil: 8f59c8e527
+  4.wendung: 932eaaf5a3
+  40.bild: 57b3cbccbe
+  40.elemente[0]: bb42a48886
+  40.elemente[1]: 759f24713a
+  40.elemente[2]: 084f04b73a
+  40.gemuet: 3adf3bd0d0
+  40.licht: 879c7aa40c
+  40.schatten: 37f2b932f7
+  40.sinn: db807a5c0b
+  40.titel: 0dadff99cc
+  40.urteil: c72526200f
+  40.wendung: 932eaaf5a3
+  41.bild: ba3eb49f8d
+  41.elemente[0]: bb42a48886
+  41.elemente[1]: 759f24713a
+  41.elemente[2]: 021ad07bc8
+  41.gemuet: a000c0020b
+  41.licht: 591a16dfa5
+  41.schatten: 7f53a304c0
+  41.sinn: 86e9d6a19a
+  41.titel: bfb4f82bda
+  41.urteil: e93de13ce1
+  41.wendung: c9ee5681d3
+  42.bild: 5b50a83462
+  42.elemente[0]: bb42a48886
+  42.elemente[1]: 759f24713a
+  42.elemente[2]: 5f624bf777
+  42.gemuet: d657dc687a
+  42.licht: ac68d0a7b8
+  42.schatten: c0dc74ceea
+  42.sinn: 9865b8c777
+  42.titel: 0d574037e0
+  42.urteil: e2df62ccab
+  42.wendung: 85ebe39d57
+  43.bild: 55699ac36e
+  43.elemente[0]: bb42a48886
+  43.elemente[1]: 5f624bf777
+  43.elemente[2]: 084f04b73a
+  43.gemuet: 54999958ad
+  43.licht: 7dd84a54f2
+  43.schatten: ceb08acad0
+  43.sinn: c11adeb998
+  43.titel: 26f4ea8a5c
+  43.urteil: 8c8ea534d4
+  43.wendung: 0ea48fa719
+  44.bild: c6fc7cc99d
+  44.elemente[0]: bb42a48886
+  44.elemente[1]: 5f624bf777
+  44.elemente[2]: 021ad07bc8
+  44.gemuet: 6ceecc30bf
+  44.licht: 00eaa5be54
+  44.schatten: c67a4a22c6
+  44.sinn: 207662897e
+  44.titel: d12d49d38a
+  44.urteil: e135ac4d00
+  44.wendung: 8985afbe1f
+  45.bild: ae5cac5d48
+  45.elemente[0]: bb42a48886
+  45.elemente[1]: 5f624bf777
+  45.elemente[2]: 759f24713a
+  45.gemuet: cc3900df78
+  45.licht: 71599b02c9
+  45.schatten: f6428f9bb3
+  45.sinn: fc0a292642
+  45.titel: 08abccc03d
+  45.urteil: 5010b32b75
+  45.wendung: b04dce27f8
+  46.bild: 4346e87016
+  46.elemente[0]: bb42a48886
+  46.elemente[1]: 084f04b73a
+  46.elemente[2]: 759f24713a
+  46.gemuet: 04fb026aa7
+  46.licht: 7eb69de023
+  46.schatten: 75f7e02bc9
+  46.sinn: 8121596c4e
+  46.titel: 96c9adc570
+  46.urteil: a0a5ed78d9
+  46.wendung: c032adc1ff
+  47.bild: 6ab832f02b
+  47.elemente[0]: bb42a48886
+  47.elemente[1]: 084f04b73a
+  47.elemente[2]: 5f624bf777
+  47.gemuet: 5814844c20
+  47.licht: 16a820d07a
+  47.schatten: 4e0d733183
+  47.sinn: df50261be4
+  47.titel: af02166a68
+  47.urteil: 3c1888e8d3
+  47.wendung: e10b995c19
+  48.bild: c755a6b12d
+  48.elemente[0]: bb42a48886
+  48.elemente[1]: 084f04b73a
+  48.elemente[2]: 021ad07bc8
+  48.gemuet: 4eda0d3926
+  48.licht: 5be8eb9d72
+  48.schatten: 0ce3425fd0
+  48.sinn: 8c95739afb
+  48.titel: 04ff70317c
+  48.urteil: dd33b635a5
+  48.wendung: 6bbe5bb0cb
+  49.bild: cb8fbee8fc
+  49.elemente[0]: 021ad07bc8
+  49.elemente[1]: 5f624bf777
+  49.elemente[2]: 084f04b73a
+  49.gemuet: 202e078881
+  49.licht: 253e422a68
+  49.schatten: 00b8a87231
+  49.sinn: 960b0442a6
+  49.titel: a2d78876e0
+  49.urteil: afa6f3b762
+  49.wendung: ca73ab6556
+  5.bild: 47529a3c98
+  5.elemente[0]: 5f624bf777
+  5.elemente[1]: 021ad07bc8
+  5.elemente[2]: 084f04b73a
+  5.gemuet: fa3134b9f1
+  5.licht: fabea55021
+  5.schatten: 71e5d70f81
+  5.sinn: 805c9fe012
+  5.titel: 65267444e3
+  5.urteil: c48ba6ee9e
+  5.wendung: c9ee5681d3
+  50.bild: 5be1f66faa
+  50.elemente[0]: 021ad07bc8
+  50.elemente[1]: 5f624bf777
+  50.elemente[2]: 759f24713a
+  50.gemuet: b3152455c8
+  50.licht: fbde2be472
+  50.schatten: 24bb7a9800
+  50.sinn: 6e19b3c613
+  50.titel: 71ca82eb9d
+  50.urteil: 5b28469278
+  50.wendung: e95267a3d7
+  51.bild: ee9e1548c1
+  51.elemente[0]: 021ad07bc8
+  51.elemente[1]: 5f624bf777
+  51.elemente[2]: bb42a48886
+  51.gemuet: ca2bf4c0e4
+  51.licht: 1b5b5d395a
+  51.schatten: f0d4c6d7c5
+  51.sinn: 7248b037e5
+  51.titel: d98f30f95f
+  51.urteil: 27438f3a34
+  51.wendung: a6178c525a
+  52.bild: 90295ea922
+  52.elemente[0]: 021ad07bc8
+  52.elemente[1]: bb42a48886
+  52.elemente[2]: 759f24713a
+  52.gemuet: 0f911eecfd
+  52.licht: ee19d4ee90
+  52.schatten: f6447994a3
+  52.sinn: 51c3e6a9cd
+  52.titel: 3361be2f9e
+  52.urteil: bdff8ec68f
+  52.wendung: 932eaaf5a3
+  53.bild: 43e5cd7492
+  53.elemente[0]: 021ad07bc8
+  53.elemente[1]: bb42a48886
+  53.elemente[2]: 5f624bf777
+  53.gemuet: 75bdac8b61
+  53.licht: 312638830a
+  53.schatten: 0157a4d55e
+  53.sinn: 307a142c2f
+  53.titel: 317f24c7be
+  53.urteil: ce1e8f12e8
+  53.wendung: c9ee5681d3
+  54.bild: 0721d22450
+  54.elemente[0]: 021ad07bc8
+  54.elemente[1]: bb42a48886
+  54.elemente[2]: 084f04b73a
+  54.gemuet: 362b2c955f
+  54.licht: d3c442834b
+  54.schatten: 8c537f9076
+  54.sinn: 94e38d16d6
+  54.titel: 1cc484530f
+  54.urteil: 1c11978845
+  54.wendung: 85ebe39d57
+  55.bild: f853e14ea3
+  55.elemente[0]: 021ad07bc8
+  55.elemente[1]: 084f04b73a
+  55.elemente[2]: 759f24713a
+  55.gemuet: c58bddd5af
+  55.licht: aca7c0a4ce
+  55.schatten: cb352b939c
+  55.sinn: fb7cd1a0ce
+  55.titel: 3a93d23a33
+  55.urteil: bf197f51f7
+  55.wendung: 0ea48fa719
+  56.bild: e352cca968
+  56.elemente[0]: 021ad07bc8
+  56.elemente[1]: 084f04b73a
+  56.elemente[2]: 5f624bf777
+  56.gemuet: f75d0c1d9d
+  56.licht: 4d1a1448bb
+  56.schatten: 191ac633c0
+  56.sinn: 455bd60b93
+  56.titel: 43785553f9
+  56.urteil: 63b35d0e15
+  56.wendung: 8985afbe1f
+  57.bild: 523930e18a
+  57.elemente[0]: 021ad07bc8
+  57.elemente[1]: 084f04b73a
+  57.elemente[2]: bb42a48886
+  57.gemuet: 78d790893c
+  57.licht: 4c5cfcef86
+  57.schatten: e8eaf11b54
+  57.sinn: 9e3c0f89dd
+  57.titel: 33405fbc2f
+  57.urteil: 97889b9668
+  57.wendung: b04dce27f8
+  58.bild: fc0ecf9754
+  58.elemente[0]: 021ad07bc8
+  58.elemente[1]: 759f24713a
+  58.elemente[2]: bb42a48886
+  58.gemuet: 03058d6dfd
+  58.licht: d27dd23e23
+  58.schatten: 7b4a9cf5e7
+  58.sinn: fabacc094f
+  58.titel: abe32c668e
+  58.urteil: 19c139abf3
+  58.wendung: c032adc1ff
+  59.bild: 1ba314b89c
+  59.elemente[0]: 021ad07bc8
+  59.elemente[1]: 759f24713a
+  59.elemente[2]: 084f04b73a
+  59.gemuet: 51e633cf3f
+  59.licht: 0ab1bbc33a
+  59.schatten: 307b34358f
+  59.sinn: 6a9214b27a
+  59.titel: 147b10c604
+  59.urteil: 81b1dbea13
+  59.wendung: e10b995c19
+  6.bild: 4d69159822
+  6.elemente[0]: 5f624bf777
+  6.elemente[1]: 021ad07bc8
+  6.elemente[2]: 759f24713a
+  6.gemuet: d19f9d1b23
+  6.licht: bf6051dc30
+  6.schatten: bb4a32e360
+  6.sinn: bbdeb056e4
+  6.titel: c20a2265eb
+  6.urteil: c95e464dab
+  6.wendung: 85ebe39d57
+  60.bild: 8b6bf4843c
+  60.elemente[0]: 021ad07bc8
+  60.elemente[1]: 759f24713a
+  60.elemente[2]: 5f624bf777
+  60.gemuet: c329d03edc
+  60.licht: 28cf9efa87
+  60.schatten: 68af104f8e
+  60.sinn: e5e2011797
+  60.titel: 99a7366647
+  60.urteil: 02eb607a8f
+  60.wendung: 6bbe5bb0cb
+  7.bild: 7531af2a5e
+  7.elemente[0]: 5f624bf777
+  7.elemente[1]: 759f24713a
+  7.elemente[2]: bb42a48886
+  7.gemuet: 9f2d192080
+  7.licht: 5148752a8d
+  7.schatten: 9fd3b190a4
+  7.sinn: 97ecb0be99
+  7.titel: d748497839
+  7.urteil: 584bfc730f
+  7.wendung: 0ea48fa719
+  8.bild: 167bd5e748
+  8.elemente[0]: 5f624bf777
+  8.elemente[1]: 759f24713a
+  8.elemente[2]: 084f04b73a
+  8.gemuet: e516de5b7b
+  8.licht: 3eac2a1c0f
+  8.schatten: 3aa4147268
+  8.sinn: 351ab1befa
+  8.titel: 154e74cd5e
+  8.urteil: d6e7dfed66
+  8.wendung: 8985afbe1f
+  9.bild: b1bfa3b2e3
+  9.elemente[0]: 5f624bf777
+  9.elemente[1]: 759f24713a
+  9.elemente[2]: 021ad07bc8
+  9.gemuet: ec4ab1a036
+  9.licht: 6b52ea4da4
+  9.schatten: 709c8c9367
+  9.sinn: 0309ea8557
+  9.titel: a4d267cde3
+  9.urteil: e08e38e7e6
+  9.wendung: b04dce27f8
+daten/de/wendungen.yaml:
+  I.gemuet: 88f1ba338b
+  I.licht: 6f4aff68bc
+  I.name: 88dfbad309
+  I.schatten: b69a3a20a1
+  I.urteil: 697ded4450
+  II.gemuet: 05ed6a4437
+  II.licht: d624d87baa
+  II.name: 5af98a0f46
+  II.schatten: 97633ba61f
+  II.urteil: 350eab8654
+  III.gemuet: f0985390c1
+  III.licht: f01ffe5ac9
+  III.name: c8b8f8c28a
+  III.schatten: 11d29543ef
+  III.urteil: 8c211b44ce
+  IV.gemuet: 49f53e22bf
+  IV.licht: 5df8740e6f
+  IV.name: 08c08dda90
+  IV.schatten: 5641fa152d
+  IV.urteil: f561eb777e
+  IX.gemuet: aa806d746e
+  IX.licht: ec74feefa8
+  IX.name: f05c829173
+  IX.schatten: 645d4e0de5
+  IX.urteil: 98859160a6
+  V.gemuet: 561d68dd61
+  V.licht: 98b7e51af3
+  V.name: 1a85703ab4
+  V.schatten: 609ca98320
+  V.urteil: d1af1df238
+  VI.gemuet: bfa4daaf99
+  VI.licht: f251dcff61
+  VI.name: c514f7c566
+  VI.schatten: efadbaadc9
+  VI.urteil: 1a8bb8b3b6
+  VII.gemuet: b2f218db5e
+  VII.licht: acf92261ea
+  VII.name: 20e26d8f88
+  VII.schatten: 83be01874d
+  VII.urteil: 8a673e62a8
+  VIII.gemuet: 83eb77a915
+  VIII.licht: 8fdd108de6
+  VIII.name: bf6bfb5495
+  VIII.schatten: 0e107d4fc5
+  VIII.urteil: '8036464763'
+  X.gemuet: f7138bc0a6
+  X.licht: 768d3068c8
+  X.name: 1e1918e60d
+  X.schatten: 2bdf216cf2
+  X.urteil: afee02879e
+  XI.gemuet: ca740c830e
+  XI.licht: 9504a45c66
+  XI.name: 25aac86011
+  XI.schatten: 5cc3435a10
+  XI.urteil: 35e84b076a
+  XII.gemuet: 56db5b1e98
+  XII.licht: fbbd3a7a7c
+  XII.name: 59f91ea702
+  XII.schatten: 8e136530e0
+  XII.urteil: 38a9310d5a
+daten/fantasy/de/figuren.yaml:
+  Erde.akk: b1fc1ab977
+  Erde.dat: 6d0a11c070
+  Erde.gen: a26441ccac
+  Erde.geschlecht: 6b0d31c0d5
+  Erde.name: ddfbf460f1
+  Erde.nom: 5a7b7c750b
+  Erde.poss: acdc21e7d5
+  Erde.pron.akk: c930559124
+  Erde.pron.dat: d13a0d9e9f
+  Erde.pron.nom: 602c57ffb5
+  Erde.vorname: e1f2a11798
+  Erde.wesen: e13293a1ac
+  Feuer.akk: 8967f16ac3
+  Feuer.dat: 786f2a811f
+  Feuer.gen: a457386446
+  Feuer.geschlecht: 6b0d31c0d5
+  Feuer.name: 8762f69d54
+  Feuer.nom: c49ad59658
+  Feuer.poss: acdc21e7d5
+  Feuer.pron.akk: c930559124
+  Feuer.pron.dat: d13a0d9e9f
+  Feuer.pron.nom: 602c57ffb5
+  Feuer.vorname: 08225c92f5
+  Feuer.wesen: 17fc72082c
+  Holz.akk: 8f7be28c66
+  Holz.dat: 69b29eed26
+  Holz.gen: 69b29eed26
+  Holz.geschlecht: 4a0a19218e
+  Holz.name: 77932dc865
+  Holz.nom: 8f7be28c66
+  Holz.poss: 14a1bc80e7
+  Holz.pron.akk: 8d78e8e149
+  Holz.pron.dat: 14a1bc80e7
+  Holz.pron.nom: 8d78e8e149
+  Holz.vorname: e1920fee83
+  Holz.wesen: d22c3255aa
+  Metall.akk: 61084eb02a
+  Metall.dat: bbd0e4648c
+  Metall.gen: a6ad030fbe
+  Metall.geschlecht: 6b0d31c0d5
+  Metall.name: 8af656fa4f
+  Metall.nom: 2928ec78dd
+  Metall.poss: acdc21e7d5
+  Metall.pron.akk: c930559124
+  Metall.pron.dat: d13a0d9e9f
+  Metall.pron.nom: 602c57ffb5
+  Metall.vorname: 744c3cde6e
+  Metall.wesen: a4758b478d
+  Wasser.akk: 519961ebbd
+  Wasser.dat: 76ba5d4930
+  Wasser.gen: 76ba5d4930
+  Wasser.geschlecht: 4a0a19218e
+  Wasser.name: fbbd7647fe
+  Wasser.nom: 519961ebbd
+  Wasser.poss: 14a1bc80e7
+  Wasser.pron.akk: 8d78e8e149
+  Wasser.pron.dat: 14a1bc80e7
+  Wasser.pron.nom: 8d78e8e149
+  Wasser.vorname: 46aed97caf
+  Wasser.wesen: 7358a64349
+daten/fantasy/de/kapitel.yaml:
+  1.text: 5e80531af2
+  10.text: c93eb2bcef
+  11.text: b65bc99326
+  12.text: 33de8d7f1f
+  13.text: 46c1b7b83e
+  14.text: 556a05ce66
+  15.text: b2a29930c4
+  16.text: 41f4387c4e
+  17.text: c7e29256d4
+  18.text: 32fb7cd7a1
+  19.text: 1f8231cc72
+  2.text: 0a67d48f80
+  20.text: b65342a056
+  21.text: 66cfb700de
+  22.text: a9ab5fcdc8
+  23.text: ebfe472085
+  24.text: f6c85d7db3
+  25.text: 6a9cb27a53
+  26.text: 6cd28dfec1
+  27.text: a4935106ea
+  28.text: 91235d064f
+  29.text: f1c716784d
+  3.text: 78027b4b31
+  30.text: cb54c420d6
+  31.text: 891ae107f7
+  32.text: ead382754c
+  33.text: 6d52ec6bbb
+  34.text: ac7ce8a367
+  35.text: a6f38d0210
+  36.text: a9aca249c9
+  37.text: ada3dd7500
+  38.text: a341b313ab
+  39.text: cfb106d439
+  4.text: cdb54a51c7
+  40.text: b01c2e8297
+  41.text: bcf872a348
+  42.text: 5b0ebd16e5
+  43.text: 5a266d7452
+  44.text: bd59da71bd
+  45.text: 6d01a9849d
+  46.text: f6c11c9a39
+  47.text: cfbe23ae6b
+  48.text: f5276c1779
+  49.text: d7d8e2cab9
+  5.text: a7f2a768bc
+  50.text: 8edad093ae
+  51.text: d24b6ab027
+  52.text: dc54cd1255
+  53.text: 3b35ce59d8
+  54.text: '7082159843'
+  55.text: 0a74ce9b31
+  56.text: 954f85fa8a
+  57.text: 55c3c23e92
+  58.text: bebc395e57
+  59.text: 03a215a560
+  6.text: b2da43f601
+  60.text: 33589d9731
+  7.text: 2184b0c565
+  8.text: 56a202c413
+  9.text: 9a0d32bdf8
+daten/fantasy/de/szenen.yaml:
+  Erde-Feuer.ding: 084f04b73a
+  Erde-Feuer.text: 9b4b0e37ed
+  Erde-Holz.ding: 0770198726
+  Erde-Holz.text: d9febba3e9
+  Erde-Metall.ding: 8c50fd6632
+  Erde-Metall.text: 83ba892df0
+  Erde-Wasser.ding: 34aefad978
+  Erde-Wasser.text: 14dda36af7
+  Feuer-Erde.ding: 6bdab159bb
+  Feuer-Erde.text: 28d1cdd9ba
+  Feuer-Holz.ding: 8f436e1490
+  Feuer-Holz.text: 29d831975c
+  Feuer-Metall.ding: 219669d1fc
+  Feuer-Metall.text: 400f362d42
+  Feuer-Wasser.ding: 796737f362
+  Feuer-Wasser.text: 468dcb2f98
+  Holz-Erde.ding: 0658cc6051
+  Holz-Erde.text: 6596fef735
+  Holz-Feuer.ding: a2eae7cbf2
+  Holz-Feuer.text: f5f6132463
+  Holz-Metall.ding: 8f4313380f
+  Holz-Metall.text: 6b5126cc8b
+  Holz-Wasser.ding: 7a3d6768f0
+  Holz-Wasser.text: 725fd62a12
+  Metall-Erde.ding: f942403231
+  Metall-Erde.text: ff41aafc64
+  Metall-Feuer.ding: a66c2a0a42
+  Metall-Feuer.text: c2cb8a3ec2
+  Metall-Holz.ding: f456d8c5f5
+  Metall-Holz.text: 966da15feb
+  Metall-Wasser.ding: c127a796bb
+  Metall-Wasser.text: fd77af74b1
+  Wasser-Erde.ding: e4a16a9c1f
+  Wasser-Erde.text: 21415ba7d9
+  Wasser-Feuer.ding: f0608af21f
+  Wasser-Feuer.text: 6897778d9d
+  Wasser-Holz.ding: cbcacb69c3
+  Wasser-Holz.text: b9ef2f0ba2
+  Wasser-Metall.ding: 96ddaccf58
+  Wasser-Metall.text: 3cd4d146f6
+kapitel/de/brett.tex:
+- 17058539e8
+- 8ffa087472
+- 5c35aa0901
+- 304c321160
+- a03691d69e
+- c2af388875
+- 6873276c55
+- cbf71dd305
+- ceb5fbb460
+- f2ab89621b
+- cf0f946383
+- 89e68f66f4
+kapitel/de/einfuehrung.tex:
+- 6ff7c690aa
+- f8e53e5614
+- 2c50190154
+- 03254cd2b2
+- '8064396333'
+- 366d3ea14e
+- 830adb8c51
+- 4c0d3e987a
+- d539e4af4f
+- 0196c755e9
+- cab07b4b7f
+- 89848857f9
+- 689978b1fc
+- e953b4cbcc
+- 27d436950c
+- d8b3cf1cd3
+- 8e3863861c
+- fb218bc879
+- 947142cb8e
+- 0528f8bae1
+- f6c13b6b53
+- b4a0128dc7
+- 2a3c3a3f35
+- 88c73fa2c1
+- db91f74632
+- '5723165873'
+- ad23d42753
+- cb5a3a2843
+- f68fe227b9
+- 089479a00e
+- b74f7d0d37
+- 64365a7f6f
+- 831e77f05e
+kapitel/de/elemente.tex:
+- b5e4d9f47f
+- 506db4e68c
+- cca73a2532
+- a1d6f7ee02
+- 307a80b234
+- 26fa628652
+- 670988a31d
+- 628d726f62
+- b9d5e1e212
+- 8db8449d9c
+- d66ccecbba
+- f207e34e1d
+- 4b4b314278
+- 3cd12f3a5c
+- 4e6b0a0bee
+- 4c49536308
+- 4b958ee2d9
+- 8a9cbd9e97
+- a87d8a69ba
+kapitel/de/nachwort.tex:
+- 2bd1327b5c
+- f17e4abdf2
+- 49841acbe0
+- 04d1b47a38
+- 265d8ff487
+- 6bcd54e55f
+- 9071bfc570
+- ae53151f73
+- 4f0c0f5cf1
+- 89e68f66f4
+kapitel/de/paare.tex:
+- aa54011346
+- 27254a7d54
+- 8ea67f7aae
+- ad3018508f
+- 7253c1e28d
+- c2f669cfa3
+- 6d27f2f31e
+- b4a0128dc7
+- 67e551a042
+- e94abaa749
+- 9607942f43
+- 89e68f66f4
+kapitel/de/quellen.tex:
+- 3b0cbde5f4
+- 29242a625b
+- dd4a5bb453
+- ef3bbf4e17
+- 5abb2a2504
+- afb0f2db8c
+kapitel/de/register.tex:
+- c6d6be67b0
+- 7f7f51c656
+- 631fdf99b4
+- 89e68f66f4
+kapitel/de/richtungen.tex:
+- 101e50987a
+- 7a5fc65e79
+- 4079d1c65f
+- 043d765907
+- 9a25921e28
+- 729e779867
+- 03170aa54f
+- 1ac0b61525
+- 6842f70f37
+- 1e0f96f655
+- a3a652efe9
+- 8e495f8bba
+- a4692465e5
+- '8269297699'
+- 44085712da
+- b8f0c37ea0
+- f99f94ddd0
+- 3b89e3e2a1
+kapitel/de/titel.tex:
+- b796bbca78
+- db7cc672fd
+kapitel/de/tripel.tex:
+- 4db115c6ab
+- 2c3c84134d
+- 36bb379dec
+- b94eb5a9de
+- 8e52ea3d63
+- 7c7bf94caf
+kapitel/de/verzeichnis.tex:
+- 29782f51b7
+- fc68c6a4b1
+kapitel/de/vorwort.tex:
+- e50f3069f4
+- a867a4089d
+- 64d9d22007
+- 5c41cb67c9
+- 6a4233e204
+- 26edbffb40
+- 24a8e1420a
+- 0dc13fe05b
+- 437a7a80e0
+- d05823d497
+- 8c094786c7
+- 06aced373f
+kapitel/de/wendungen.tex:
+- 123122411b
+- 5d670849f4
+- 0d1eaa330b
+- b43c62469d
+- 685eecd31f
+- 93a079ca8f
+- d988de0cd6
+- d31146baa9
+- 4ec6a60c07
+- fe21f09ab7
+- 3dff175efa
+- 740913277a
+- c63172fdb4
+- 240e0cbb90
+- b328876e69
+kapitel/fantasy/de/anhang.tex:
+- 2bf118dc10
+- 1fe8582fe9
+- da86c2953e
+- 89060f9a8f
+- a058b145bb
+- 67fcb0a542
+- 578734f7e0
+- 24a7c1b92b
+- 1ebfc9c574
+- 6c22c5c9ac
+- '6401427453'
+- ba698dc088
+kapitel/fantasy/de/lesen.tex:
+- 7064f91cb6
+- aeddce236b
+- d7849dbf0d
+- 8f74648eb5
+- b27625e27f
+- 951eebb63d
+- 074cac5bac
+- baed866be8
+- 7f64e212bc
+- 6923def4e4
+kapitel/fantasy/de/prolog.tex:
+- f7e14c9fa2
+- d8b58ef43c
+- bc17391773
+- 9af7b4b5d0
+- a84c3f8162
+- 198409d210
+- d46ef1988d

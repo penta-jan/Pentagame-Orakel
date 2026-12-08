@@ -124,7 +124,7 @@ def pruefe_fantasy(sprache):
 
 
 if __name__ == '__main__':
-    sprachen = sys.argv[1:] or sorted(d for d in os.listdir(DATEN) if d not in ('de', 'fantasy'))
+    sprachen = sys.argv[1:] or sorted(d for d in os.listdir(DATEN) if d not in ('de', 'fantasy') and os.path.isdir(os.path.join(DATEN, d)))
     gesamt = 0
     # Deutsch selbst: nur Klammern prüfen
     for name in DATEIEN:
@@ -149,4 +149,7 @@ if __name__ == '__main__':
             gesamt += 1
         else:
             print('fantasy/fortsetzung.yaml: beide Empfehlungen je eine Runde durch alle 60')
+    # Übersetzungsstand: deutsche Texte, die sich seit der letzten Übersetzung geändert haben (nur Hinweis)
+    import uebersetzung
+    uebersetzung.bericht('en')
     sys.exit(1 if gesamt else 0)

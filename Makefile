@@ -8,7 +8,8 @@
 #   make fantasy    Fantasy-Ausgabe main-fantasy.pdf
 #   make geschichten / en-geschichten   Orakel mit den Geschichten nach jedem Paar und Tripel
 #                   (main-geschichten.pdf, main-en-geschichten.pdf)
-#   make pruefen    vergleicht die Sprachfassungen der Daten (fehlende Übersetzungen)
+#   make pruefen    vergleicht die Sprachfassungen der Daten (fehlende und veraltete Übersetzungen)
+#   make abgleichen nach dem Übersetzen: heutigen deutschen Stand als übersetzt vermerken
 # Voraussetzungen: xelatex (TeX Live), Python 3 mit pyyaml und pypdf (pip install pyyaml pypdf)
 
 XELATEX = xelatex -interaction=nonstopmode -halt-on-error
@@ -19,7 +20,7 @@ EINTRAEGE = build/de/oberflaeche.tex
 DATEN_EN = $(wildcard daten/en/*.yaml)
 EINTRAEGE_EN = build/en/oberflaeche.tex
 
-.PHONY: all buch en fantasy geschichten en-geschichten karten schachtel klang pruefen clean
+.PHONY: all buch en fantasy geschichten en-geschichten karten schachtel klang pruefen abgleichen clean
 
 all: buch en karten schachtel klang
 
@@ -76,6 +77,10 @@ en-geschichten: $(EINTRAEGE_EN) $(FANTASY)
 
 pruefen:
 	python3 tools/pruefe.py
+
+# nach dem Übersetzen: den heutigen deutschen Stand als übersetzt vermerken
+abgleichen:
+	python3 tools/uebersetzung.py abgleichen
 
 clean:
 	rm -f *.aux *.log *.out *.toc *.ver schachtel/*.aux schachtel/*.log schachtel/*.out

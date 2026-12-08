@@ -1069,7 +1069,7 @@ daten/fantasy/de/kapitel.yaml:
   27.text: a4935106ea
   28.text: 91235d064f
   29.text: f1c716784d
-  3.text: 6b6b243c1c
+  3.text: 979daad971
   30.text: cb54c420d6
   31.text: 9ec5fd0994
   32.text: 1f09bae69f
@@ -1177,7 +1177,7 @@ kapitel/de/einfuehrung.tex:
 - 689978b1fc
 - e953b4cbcc
 - 27d436950c
-- d8b3cf1cd3
+- f918ab62b5
 - 8e3863861c
 - fb218bc879
 - 947142cb8e
@@ -1189,7 +1189,7 @@ kapitel/de/einfuehrung.tex:
 - db91f74632
 - '5723165873'
 - ad23d42753
-- cb5a3a2843
+- dbb626cdac
 - f68fe227b9
 - 089479a00e
 - b74f7d0d37
@@ -1286,15 +1286,16 @@ kapitel/de/verzeichnis.tex:
 kapitel/de/vorwort.tex:
 - e50f3069f4
 - a867a4089d
-- 64d9d22007
+- c4941c97bb
 - 5c41cb67c9
 - 6a4233e204
 - 26edbffb40
 - 24a8e1420a
 - 0dc13fe05b
-- 437a7a80e0
-- d05823d497
-- 8c094786c7
+- 7e561ccb95
+- 057472fb3c
+- 9bbca5c68f
+- cb2ad3cdec
 - 06aced373f
 kapitel/de/wendungen.tex:
 - 123122411b
@@ -1328,19 +1329,19 @@ kapitel/fantasy/de/anhang.tex:
 kapitel/fantasy/de/lesen.tex:
 - 7064f91cb6
 - aeddce236b
-- d7849dbf0d
-- 8f74648eb5
-- b27625e27f
-- 951eebb63d
-- 074cac5bac
-- baed866be8
-- 7f64e212bc
+- 261f14c3bb
+- 109adce5b1
+- cedb56f3ff
+- 5ffbb88ade
+- c3b9de1012
+- bb2592a9d8
+- 120d8d7d5c
 - 6923def4e4
 kapitel/fantasy/de/prolog.tex:
 - f7e14c9fa2
 - d8b58ef43c
 - bc17391773
-- 9af7b4b5d0
-- a84c3f8162
+- 734a8587be
+- 972e5fb8a2
 - 198409d210
-- d46ef1988d
+- 5f813db2f2

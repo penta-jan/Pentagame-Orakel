@@ -53,7 +53,7 @@ Berta wollte zum Winterfest das ganze Dorf wärmen und ließ im Wald frisches Ho
 
 Die Müllerin schüttelte den Kopf, langsam, als habe sie diese Bitte schon oft gehört. »Lass dir Zeit, bevor du dich verschenkst«, sagte sie. »Deine Begeisterung drängt nach außen, aber sie ist noch nicht reif. Was du danach gibst, hält länger vor.«
 
-Der Schmied, der von dem Fest gehört hatte, war schon mit seinem Blasebalg gekommen, um das Holz an seiner Esse zu dörren. Die Müllerin hob die Hand und forderte ihn auf, sein Feuer bei sich zu behalten. Er brummte verächtlich, doch er gehorchte. »Wer sich zu früh verschenkt, gibt Rauch statt Wärme«, erklärte sie ihm.
+Als Berta mit der Müllerin zurückkam, stand der Schmied schon mit seinem Blasebalg am Feuer und trat ihn, dass Rauch und Funken stoben: Das grüne Holz sollte brennen, ob es wollte oder nicht. Die Müllerin hob die Hand und forderte ihn auf, aufzuhören. Er brummte verächtlich, doch er gehorchte. »Wer sich zu früh verschenkt, gibt Rauch statt Wärme«, erklärte sie ihm.
 
 Berta stapelte das Holz sorgfältig unter das Vordach. Ein Jahr ging hin. Im nächsten Winter brannte es hell, und das Fest wurde das längste seit Langem.
 
@@ -165,7 +165,7 @@ Sebald betrachtete enttäuscht den qualmenden Hügel. Der Abt klopfte die letzte
 
 Tag und Nacht wachte der Abt beim Meiler. Am dritten Tag kam die Bäuerin mit einer schweren Kiepe Reisig vorbei und bat ihn, ihr tragen zu helfen, nur bis zum Waldrand. Er verweigerte es ihr freundlich, aber bestimmt, denn der Meiler durfte keine Stunde unbewacht bleiben, und teilte stattdessen sein Brot mit ihr.
 
-Nach zwölf Tagen öffnete er den Meiler. Darin lag die Kohle, dicht und schwarz und schwer, genug für Sebalds Esse bis zum Frühjahr. Er gab auch der Bäuerin einen Teil davon für ihren Herd und sagte: »Wer nichts zurückhält, sieht alles in einem Strohfeuer vergehen.«
+Nach zwölf Tagen öffnete er den Meiler. Darin lag die Kohle, dicht und schwarz und schwer, genug für die Schmiede bis zum Frühjahr. Er gab auch der Bäuerin einen Teil davon für ihren Herd und sagte: »Wer nichts zurückhält, sieht alles in einem Strohfeuer vergehen.«
 
 ## 16 · Die Jahresringe
 *Schmied → Bäuerin → Müllerin · IV Ergründen · „Alles hinterlässt Spuren.“*
@@ -192,13 +192,13 @@ Bald standen die jungen Pflanzen dicht in ihren Reihen. Der Abt kam vorbei, sah 
 ## 18 · Der Amboss
 *Schmied → Bäuerin → Ritter · VI Beistehen · „Widerstand ist Stärke.“*
 
-In der Erntezeit verloren die Pferde und Ochsen fast jeden Tag ein Eisen, und der Weg zur Schmiede am Dorfausgang war weit. Also schlug Sebald seine Esse für ein paar Wochen auf dem Hof der Bäuerin auf, mitten zwischen den Feldern, und die Gänse zogen sich schnatternd hinter die Scheune zurück. Als Ambossstock nahm er sich den alten Eichenstumpf, an dem sie seit Jahren ihr Holz hackte. Sie seufzte, aber sie ließ es zu.
+In der Erntezeit verloren die Pferde und Ochsen fast jeden Tag ein Eisen, und der Weg zur Schmiede am Dorfausgang war weit. Also trug Sebald Amboss, Blasebalg und ein Becken voll Glut für ein paar Wochen auf den Hof der Bäuerin, mitten zwischen die Felder, und die Gänse zogen sich schnatternd hinter die Scheune zurück. Als Ambossstock nahm er sich den alten Eichenstumpf, an dem sie seit Jahren ihr Holz hackte. Sie seufzte, aber sie ließ es zu.
 
-Der Stumpf hielt. Funken fielen darauf und versengten ihn, doch er trug den Amboss und fing jeden Schlag ab. Bald kam der Ritter: Die Funken flögen bis zu den Scheunen, in denen schon das Korn lag, und die Esse müsse fort. Die Bäuerin stellte sich vor den Stumpf und lehnte sich gegen ihn auf. Solange die Ernte draußen sei, brauche sie Sebald hier. Sie wich nicht.
+Der Stumpf hielt. Funken fielen darauf und versengten ihn, doch er trug den Amboss und fing jeden Schlag ab. Bald kam der Ritter: Die Funken flögen bis zu den Scheunen, in denen schon das Korn lag, und das Feuer müsse fort. Die Bäuerin stellte sich vor den Stumpf und lehnte sich gegen ihn auf. Solange die Ernte draußen sei, brauche sie Sebald hier. Sie wich nicht.
 
 Am Abend, als der Ritter fort war, setzte sie sich zu Sebald. Er war zum ersten Mal verzagt. Sie legte die Hand auf das versengte Holz und sah ihn eindringlich an. »Verlass dich auf die, die hinter dir stehen«, sagte sie. »Wenn du strauchelst, fangen sie dich auf. So hältst du stand, auch wenn die Schläge hart werden, und an deiner Festigkeit kann vieles Gestalt annehmen.«
 
-Bis zum Ende der Ernte stellte sie jeden Abend einen Eimer Wasser neben die Esse, und keine Scheune fing Feuer. Nach der Ernte kam der Ritter in die Schmiede, diesmal mit einer schartigen Klinge, die er ausgebessert haben wollte. Er sah zu, wie Sebald sie sorgfältig schliff, und dachte nach einer Weile: »Wer bei jedem Schlag nachgibt, an dem kann nichts Gestalt annehmen.«
+Bis zum Ende der Ernte stellte sie jeden Abend einen Eimer Wasser neben das Glutbecken, und keine Scheune fing Feuer. Nach der Ernte kam der Ritter in die Schmiede, diesmal mit einer schartigen Klinge, die er ausgebessert haben wollte. Er sah zu, wie Sebald sie sorgfältig schliff, und dachte nach einer Weile: »Wer bei jedem Schlag nachgibt, an dem kann nichts Gestalt annehmen.«
 
 ## 19 · Der Kessel
 *Schmied → Ritter → Müllerin · VII Pflegen · „Das rechte Maß findet sich im Tun.“*
@@ -467,11 +467,11 @@ Die Linde fiel genau auf die Wiese, und kein Dach wurde berührt. Die Bäuerin w
 ## 43 · Die Scheite
 *Ritter → Bäuerin → Schmied · VII Pflegen · „Wer das Holz bereitet, hält das Feuer.“*
 
-Den ganzen Winter lieferte die Bäuerin dem Schmied Holz für seine Esse, ganze Rundlinge, so wie sie sie im Wald schlug. Die Esse qualmte, und der Schmied fluchte jeden Morgen. Rüdiger, der bei ihm seine Rüstung ausbessern lassen wollte und tagelang wartete, sah sich das eine Weile an.
+Den ganzen Winter lieferte die Bäuerin dem Schmied Holz für seine Schmiede, ganze Rundlinge, so wie sie sie im Wald schlug. Das Feuer qualmte, und der Schmied fluchte jeden Morgen. Rüdiger, der bei ihm seine Rüstung ausbessern lassen wollte und tagelang wartete, sah sich das eine Weile an.
 
 Dann ging er zur Bäuerin und forderte sie auf, das Holz zu spalten, bevor sie es bringe. Sie lachte ihn aus, das sei Arbeit für einen ganzen Tag. Er nahm ihr Beil und zeigte es ihr: ein Rundling, vier Scheite, acht Scheite, und dazu Späne zum Anzünden.
 
-Am nächsten Morgen gab die Bäuerin dem Schmied einen Korb gespaltener Scheite. Die Esse brannte hell, und am Abend war die Rüstung fertig. Rüdiger sah dem Schmied zu, der jede Stunde ein paar Scheite nachlegte. »Bereite vor, was die Wärme erhält«, sagte er zur Bäuerin. »Was zu grob ist, brennt schlecht; geteilt und zurechtgemacht, nährt es die Glut. Kleine, stetige Mühe hält ein Feuer, das lange gebrannt hat.«
+Am nächsten Morgen gab die Bäuerin dem Schmied einen Korb gespaltener Scheite. Das Feuer loderte auf, und am Abend war die Rüstung fertig. Rüdiger sah dem Schmied zu, der jede Stunde ein paar Scheite nachlegte. »Bereite vor, was die Wärme erhält«, sagte er zur Bäuerin. »Was zu grob ist, brennt schlecht; geteilt und zurechtgemacht, nährt es die Glut. Kleine, stetige Mühe hält ein Feuer, das lange gebrannt hat.«
 
 Von da an ließ die Bäuerin jeden Abend spalten. Einmal, im Eifer, spaltete ihr Knecht so fein, dass nur Späne übrig blieben, die in einem Augenblick verbrannten. Der Schmied hielt der Bäuerin eine Handvoll hin und brummte: »Wer alles zerkleinert, hat bald nur noch Bruchstücke.«
 
@@ -537,7 +537,7 @@ Im Spätherbst gab Morgana der Bäuerin eine Handvoll Zwiebeln, unscheinbar und 
 
 Vergessen konnte sie sie nicht. Im Januar scharrte sie den Schnee beiseite, um nachzusehen, und im Februar wollte sie das Beet mit warmen Steinen aus dem Ofen wärmen. Morgana kam vorbei und hielt sie zurück. »Vertrau darauf, dass das Stille Frucht trägt«, sagte sie. »Hilf nicht zu sehr nach; es kommt, wenn seine Zeit da ist.«
 
-Im März stießen grüne Spitzen durch den letzten Schnee, und eines Morgens standen weiße und blaue Blüten im Beet. Die Bäuerin pflückte die erste und brachte sie dem Schmied, der darüber so rot wurde, dass er den Hammer fallen ließ. Er steckte sie an seine Esse, wo sie am Abend schon welk war.
+Im März stießen grüne Spitzen durch den letzten Schnee, und eines Morgens standen weiße und blaue Blüten im Beet. Die Bäuerin pflückte die erste und brachte sie dem Schmied, der darüber so rot wurde, dass er den Hammer fallen ließ. Er legte sie in die Nähe seiner Esse, wo sie am Abend schon welk war.
 
 Morgana sah das Beet voller Blüten und lächelte. »Was den Winter über in dir lag, treibt jetzt aus, und bald blüht es so, dass andere sich daran freuen«, sagte sie zur Bäuerin. Dann zeigte sie auf den Topf am Fenster des Wirts, in dem er eine Blume in der warmen Stube getrieben hatte, bleich und dünn. »Wer das Gelingen erzwingen will, bringt nur Kümmerliches hervor.«
 

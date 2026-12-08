@@ -36,6 +36,7 @@ Die fünf Orte liegen wie der Kreis der Wandlungsphasen auf einem Kompass mit No
 ```
 
 Im Uhrzeigersinn von oben: Wasser → Holz → Feuer → Erde → Metall → Wasser, der nährende Kreis.
+In der Mitte liegt das Dorf mit dem Anger (siehe unten).
 Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Kloster und hinaus am Schmied vorbei.
 
 ## Landschaft
@@ -56,8 +57,28 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
   Im Frühjahr tritt der Fluss über die Ufer (60, Begegnungen L und Erde–Wasser). Der Fluss
   fließt aus dem Tal zur Burg des Grafen, zur Stadt und bis ans Meer (39).
 - **Der Hügel** am Osthang über dem Dorf mit dem Feuerplatz für die Sonnenwende (3, 22).
+- **Sonne und Wein.** Das Tal ist nach Süden offen. Weil es von Norden nach Süden läuft, schaut die
+  Westflanke nach Osten (Morgensonne) und die Ostflanke nach Westen (Abendsonne). Der beste Weinhang ist der
+  **Südhang hinter der Schmiede** am Talausgang (2). Der Weinhang des Ritters an der Westflanke liegt hoch
+  und bekommt nur Morgensonne; er erfriert leicht und trägt nur in guten Jahren (Begegnung Metall–Wasser).
+  Neue Reben der Bäuerin (Begegnung Holz–Wasser) stehen an der Ostflanke unter dem Hügel. Gekeltert wird
+  im Kloster (2).
 - **Die Straße** kommt von der Stadt talaufwärts, an der Schmiede vorbei durchs Dorf, am Gut des Ritters
   vorüber und über den Pass.
+
+## Das Dorf
+
+Das Dorf liegt in der Talmitte zu beiden Seiten des Bachs; auf der Karte ist es die Mitte des Pentagramms.
+Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein gehört.
+
+- **Der Anger** ist die Mitte des Dorfes, am Fuß des Klosterhangs: Allmende, Weide für Gänse und Kälber,
+  Festplatz. Darauf der **Dorfbrunnen** (25) und die **Tanzlinde** am Rand des Angers, gleich unter der
+  Klostermauer; die alte fällt der Ritter, die Bäuerin pflanzt eine junge (42). Hier wird beim Herbstfest
+  getanzt (48).
+- **Die Brücke** über den Bach (41) verbindet den Anger mit dem Ostufer, wo der Hof der Bäuerin liegt.
+- **Das Wirtshaus** am Anger, mit Scheune (54); davor sitzen die Burschen (13).
+- **Die Kirche** des Dorfes ist die Klosterkirche; eine eigene Dorfkirche gibt es nicht.
+- **Zäune**: Gärten haben Flechtzäune oder Hecken, Weiden und Koppeln Latten- oder Stangenzäune.
 
 ## Die fünf Orte der Figuren
 
@@ -74,13 +95,20 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
   beginnen zu modern (58).
   Auf dem Weg zu ihr geht es überall „den Hang herauf“ (54, 58). Mühlen lagen abseits, das Rad ging bei
   Nacht, und man redete über die, die dort wohnten; das nährt das Gerede über die Müllerin.
-- **Das Gut des Ritters** an der Westflanke im oberen Tal: ein festes Haus mit einem alten Wehrturm, der
-  das obere Tal und den Weg zum Pass schützt (45), Stall und Scheune, Weiden für die Pferde, etwas Acker und
-  ein Weinhang (Begegnung N). Im Bach unterhalb wäscht er Gold (32). Ein Lehen des Grafen; der Ritter
+- **Das Gut des Ritters** an der Westflanke im oberen Tal: eine Hofmauer mit Tor; ein festes Haus, unten
+  Stein, oben Fachwerk, mit großer Küche (Kessel, 19); daneben der alte Wehrturm, der das obere Tal und den
+  Weg zum Pass schützt (45), mit einem Taubenschlag. Pferdestall mit Sattelkammer, davor die Koppel mit
+  Lattenzaun; Jagdhunde im Zwinger; Scheune (4) und Speicher (37); der Hof, auf dem er übt (38), mit Hecken
+  ringsum (47). Weiden für die Pferde, etwas Acker und ein Weinhang (Begegnung N). Gesinde: Knechte, ein
+  Stallknecht, eine Köchin. Tauben zu halten ist ein Herrenrecht; die Tauben des Ritters fressen auch auf
+  den Feldern der Bäuerin (Stoff für eine Geschichte). Im Bach unterhalb wäscht er Gold (32). Ein Lehen des Grafen; der Ritter
   schuldet ihm dafür Dienst und ist deshalb oft im Feld oder im Auftrag des Grafen unterwegs.
-- **Der Hof der Bäuerin** in der Talmitte am Ostufer, im Dorf, am Bach und an ihrem Weiher: Haus, Scheune,
-  Keller (12), Garten mit Hecke (Begegnung P) und dem alten Eichenstumpf, Bienen (28, Begegnung A),
-  Obstbäume (53, Begegnung R), die Wiese am Bach mit den Weiden (6), Felder bis hinunter in die Aue.
+- **Der Hof der Bäuerin** in der Talmitte am Ostufer, im Dorf, am Bach und an ihrem Weiher. Ein Hoftor zur
+  Dorfstraße mit dem Hofhund; in der Mitte der Misthaufen. Das Wohnhaus mit Küche und offenem Herd (15, 51),
+  Stube, Kammern für die Mägde und dem Kornboden darüber; darunter der Keller (12). Stall für Kühe und Ochsen,
+  ein zweiter Stall (11), Schweinekoben, Hühnerstall mit Hahn, Küken im Hof, Gänse am Weiher; ein Gänsejunge
+  treibt sie auf den Anger. Scheune mit Tenne, Garten mit Hecke (Begegnung P) und dem alten Eichenstumpf, Bienen (28, Begegnung A),
+  Obstbäume (53, Begegnung R), die Wiese am Bach mit den Weiden (6) und den Schobern, Felder bis hinunter in die Aue.
   Ihr Land grenzt an die Klostermauer (Brombeeren, 34).
 - **Das Kloster** an der Westflanke im unteren Tal, auf einer Terrasse über dem Bach, der den Hang darunter
   annagt (59), gegenüber dem Dorf; man geht vom Dorf „den Hang herauf“ (36, 46). Kirche, Kreuzgang,
@@ -92,9 +120,21 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
   dort hinauf (1, 46). Daneben das Haus des Schmieds mit Stube und Ofen. Dahinter ein Südhang mit Reben, die
   die Bäuerin ihm überlassen hat (2).
 
+## Scheune, Schober, Speicher, Keller
+
+- **Schober**: Heu im Freien, auf der Wiese aufgesetzt, mit Stangen und kleinem Dach.
+- **Scheune**: Heu und ungedroschenes Korn in Garben. Darin die **Tenne**, auf der im Winter gedroschen wird.
+  Darum brennen in 18 „die Scheunen, in denen schon das Korn lag“. Heu liegt lose als Heustock, nicht in
+  Ballen (14).
+- **Speicher**: gedroschenes Korn, trocken und vor Mäusen sicher, auf Stelzen oder als Kornboden unterm Dach.
+  Die Bäuerin hat nur einen kleinen Kornboden; ihren großen Vorrat lagert sie im Speicher des Klosters (36).
+  Der Ritter hat einen eigenen Speicher (37).
+- **Keller**: Wein, Most, Rüben, Kraut. Die Bäuerin hat ihren Weinkeller (12), im Kloster steht im Keller
+  die alte Truhe (40).
+
 ## Wer für wen arbeitet
 
-Schwere Arbeit tun die fünf nicht allein, sondern lassen sie tun: die Bäuerin durch ihre Knechte und Mägde,
+Schwere Arbeit tun die fünf nicht allein, sondern lassen sie tun: die Bäuerin durch ihr Gesinde (einen Großknecht, Knechte, Mägde und einen Hütejungen, die alle an ihrem Tisch essen),
 der Abt durch seine Mönche, der Schmied mit Gesellen und einem Lehrling. Der Ritter hat einige Knechte auf seinem Gut,
 packt aber oft selbst mit an; die Müllerin hat für die Mühle einen Mühlknecht. Die Mühle braucht ständig
 eiserne Teile vom Schmied (Mühleisen, Zapfen, Bänder, Reifen); das gibt Stoff für weitere Geschichten. Handwerke wie Radmachen oder Töpfern übt keiner der
@@ -115,7 +155,7 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 - **Der Schmied** besitzt Schmiede, Haus und den Südhang mit den Reben; ein ererbter, verwilderter Hang weit oben
   über dem Garten der Müllerin geht an das Kloster (55).
 - **Die Müllerin** besitzt Haus mit Stube und Backofen, Schafe, Brunnen, Teich mit Klause, Kräutergarten und den Erlenbruch; die Mühle führt sie für das Kloster.
-- **Das Dorf gemeinsam**: Dorfbrunnen (25), Erntewagen (21), Feuerplatz auf dem Hügel, Weide; das Moor ist
+- **Das Dorf gemeinsam**: Dorfbrunnen (25), Erntewagen (21), Feuerplatz auf dem Hügel, der Anger mit Linde und Weide; das Moor ist
   strittig (24).
 - **Weitere Leute im Dorf**: der Wirt und sein Sohn (48, 49, 54), der Mühlknecht der Müllerin, Burschen, Kinder, Pilger auf dem
   Weg über den Pass (52).
@@ -124,10 +164,10 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 
 In einem Dorf dieser Zeit gibt es überall Tiere; sie sollen in den Geschichten vorkommen.
 
-- **Bäuerin**: Kühe (6), Ochsen (44), Schweine, Gänse (18), Hühner, Bienen (28), Hofkatzen, ein Hofhund;
+- **Bäuerin**: Kühe (6), Ochsen (44), Schweine, Gänse (18), Hühner mit Hahn und Küken, Bienen (28), Hofkatzen, ein Hofhund;
   das Waisenlamm aus 51 wird ihr Schaf.
 - **Müllerin**: Schafe, die die Kleie fressen (50, 51); Katzen gegen die Mäuse im Mehl.
-- **Ritter**: Pferde (2, 23); Jagdhunde möglich.
+- **Ritter**: Pferde (2, 23), Jagdhunde, Tauben im Wehrturm.
 - **Kloster**: Kühe, Schweine, Bienen für das Wachs.
 - **Schmied**: beschlägt Pferde und Ochsen (18); ein Hund am Haus.
 - **Wild**: Hasen, Igel, Füchse, Rehe im Wald, Forellen im Bach, Raben. Im Spiel kommen Hasen, Igel, Gänse

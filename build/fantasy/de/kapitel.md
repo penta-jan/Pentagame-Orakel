@@ -154,7 +154,7 @@ Der Abt aber dachte an den Winter. Als über den Bergen dunkle Wolken aufzogen u
 
 Am dritten Abend war die Scheune voll bis unters Dach. Sebald, der den Sommer über nichts beiseitegelegt hatte, lachte: Bis zum Winter sei es noch weit. Der Abt setzte sich zu ihm und schwieg eine Weile. »Sorge vor, solange es warm ist«, sagte er dann nachdenklich. »Was du in guten Tagen zusammenträgst, muss dich durch die kargen tragen. Erst der Winter zeigt, ob du genug gesammelt hast.«
 
-Im Winter kam Sebald frierend ans Kloster, ohne Kohle für seine Esse und ohne Mehl, und der Abt gab ihm aus seinen Vorräten. Er selbst aber ging jede Woche in die Scheune und zählte die Ballen, auch als längst klar war, dass sie reichten. Die Müllerin sah es und sprach: »Wer nie genug zu haben glaubt, kommt nie zur Ruhe.«
+Im Winter kam Sebald frierend ans Kloster, ohne Kohle für seine Esse und ohne Mehl, und der Abt gab ihm aus seinen Vorräten. Er selbst aber ging jede Woche in die Scheune und sah nach, wie weit der Heustock gesunken war, auch als längst klar war, dass das Heu reichte. Die Müllerin sah es und sprach: »Wer nie genug zu haben glaubt, kommt nie zur Ruhe.«
 
 ## 15 · Der Meiler
 *Schmied → Abt → Bäuerin · III Begleiten · „Durch Verminderung gewinnen.“*
@@ -456,7 +456,7 @@ Am vierten Morgen zog die Müllerin das Brett. Das Wasser schoss herab, hob den 
 ## 42 · Der Fall
 *Ritter → Abt → Bäuerin · VI Beistehen · „Auch Fallen will gelernt sein.“*
 
-Die alte Linde am Kloster war innen hohl, und bei jedem Sturm ächzte sie über den Dächern. Rüdiger, der in seinem Leben schon viele Bäume gefällt hatte, nahm sich die Glockenseile und die Axt des Abts. Er ging lange um die Linde herum, sah hinauf zu ihrer Krone und hinüber zu den Dächern, und band die Seile hoch oben fest.
+Die alte Linde am Rand des Angers, gleich unter der Klostermauer, war innen hohl, und bei jedem Sturm ächzte sie über den Dächern. Rüdiger, der in seinem Leben schon viele Bäume gefällt hatte, nahm sich die Glockenseile und die Axt des Abts. Er ging lange um die Linde herum, sah hinauf zu ihrer Krone und hinüber zu den Dächern, und band die Seile hoch oben fest.
 
 Da kam die Bäuerin gelaufen. Unter dieser Linde habe schon ihre Großmutter getanzt, und sie bat den Abt, das Fällen zu verbieten. Der Abt hörte sie an, doch er ließ sich nicht abbringen; lieber jetzt, sagte er, als im nächsten Sturm auf das Dach der Schule.
 

@@ -710,6 +710,8 @@
 % Die Texte erzeugt tools/fantasy.py in build/fantasy/<sprache>/einzeln/.
 \newcommand{\geschichtezu}[1]{\ifdefined\mitgeschichten\clearpage\input{build/fantasy/\sprache/einzeln/#1}\fi}
 % \orakelgeschichte{Titel}{wer an wem}{Verweise} Text \orakelgeschichteende
+% Texte, die im Orakel mit Geschichten anders lauten als in der Fantasy-Ausgabe allein
+\newcommand{\jenachbuch}[2]{#1}
 \newcommand{\geschichtewer}{}\newcommand{\geschichteverweis}{}
 \newcommand{\orakelgeschichte}[3]{%
   \gdef\geschichtewer{#2}\gdef\geschichteverweis{#3}%

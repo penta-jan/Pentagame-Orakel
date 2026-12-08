@@ -23,6 +23,8 @@
 \DeclareRobustCommand{\kopfkreise}[3]{\normalfont\raisebox{2pt}{\mycombination[\kopfradius]{#1}{#2}{#3}}}
 \DeclareRobustCommand{\kopfpaar}[2]{\normalfont\raisebox{2pt}{\tikz[baseline=-0.6ex]{\elementkreis{\kopfradius}{0}{#1}\elementkreis{\kopfradius}{2.3*\kopfradius}{#2}}}}
 \newcommand{\elemente}[3]{\gdef\elA{#1}\gdef\elB{#2}\gdef\elC{#3}}
+% Texte, die in der Fantasy-Ausgabe und im Orakel mit Geschichten verschieden lauten (kapitel/fantasy/*/lesen.tex)
+\newcommand{\jenachbuch}[2]{#2}
 \newcommand{\elA}{}\newcommand{\elB}{}\newcommand{\elC}{}
 \usepackage{array}
 \usepackage[hidelinks]{hyperref}

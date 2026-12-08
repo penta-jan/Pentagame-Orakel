@@ -5,6 +5,10 @@
 \input{kapitel/\sprache/titel}
 \mainmatter
 \input{kapitel/\sprache/vorwort}
+\ifdefined\mitgeschichten
+  \input{kapitel/fantasy/\sprache/prolog}
+  \input{kapitel/fantasy/\sprache/lesen}
+\fi
 \input{kapitel/\sprache/einfuehrung}
 \input{kapitel/\sprache/elemente}
 \input{kapitel/\sprache/brett}

@@ -28,15 +28,22 @@ Keine von ihnen führt in einer einzigen Runde durch das Buch. Der Grund liegt i
 \addsec{Die gewählte Tabelle}
 Mindestens vier Weichen muss man gegen eine solche Regel stellen, damit beide Empfehlungen je eine einzige Runde bilden. Das gelingt nur von den acht besten Regeln aus, mit jeweils 100 Möglichkeiten. Es gibt also genau 800 Tabellen mit nur vier Ausnahmen. Dieses Buch verwendet Regel~\fsregel. Sie lautet: Die Zuschauer werden in derselben Ordnung genannt, in der die Handelnden auftreten, beide vom letzten Handelnden~c aus im Uhrzeigersinn gezählt; stehen die beiden Handelnden aber an den Plätzen \fslagen{} hinter~c, in umgekehrter Ordnung. Davon abweichend sind \fsanzahl{} Weichen umgestellt, bei den Geschichten \fsausnahmen. Dort ist die Reihenfolge der beiden Empfehlungen gegenüber der Regel vertauscht.
 
-\par\medskip\noindent\begin{minipage}{\linewidth}\centering
+\begin{figure}[!ht]\centering
 \begin{tabular}{@{}c@{\hspace{0.6em}}c@{\hspace{0.6em}}c@{}}
 \input{build/fantasy/zifferblatt-bisher} & \input{build/fantasy/zifferblatt-regel} & \input{build/fantasy/zifferblatt-tabelle}\\[1ex]
-\footnotesize früher & \footnotesize Regel \fsregel & \footnotesize mit \fsanzahl{} Ausnahmen
+\scriptsize einfache Regel & \scriptsize Regel \fsregel & \scriptsize Regel \fsregel{} mit \fsanzahl{} Ausnahmen
 \end{tabular}
 
 \smallskip
-\parbox{0.92\linewidth}{\footnotesize Die sechzig Geschichten wie Minuten auf einem Zifferblatt, 1 oben, im Uhrzeigersinn. Die Farbe zeigt, wer beginnt. Jeder Strich führt zur ersten Empfehlung. Schwarz ist die längste Runde, rot sind die übrigen; grau gestrichelt ist, was nur hinein-, aber nicht wieder herausführt. Früher wurden die Zuschauer einfach in der Reihenfolge des Kreises genannt; die erste Empfehlung führte dann in eine von zwei Runden zu je sechs Geschichten, und die Hälfte der Geschichten kam nie als erste Empfehlung vor.}
-\end{minipage}\par\medskip
+\parbox{0.92\linewidth}{\footnotesize Die sechzig Geschichten wie Minuten auf einem Zifferblatt, 1 oben, im Uhrzeigersinn. Die Farbe zeigt, wer beginnt. Jeder Strich führt zur ersten Empfehlung. Schwarz ist die längste Runde, rot sind die übrigen; grau gestrichelt ist, was nur hinein-, aber nicht wieder herausführt. Die einfache Regel nennt die Zuschauer in der Reihenfolge des Kreises; die erste Empfehlung führt dann in eine von zwei Runden zu je sechs Geschichten, und die Hälfte der Geschichten kommt nie als erste Empfehlung vor.}
+\end{figure}
 
-\addsec{Selbst nachrechnen}
-Die Tabelle steht in \texttt{daten/fantasy/fortsetzung.yaml} und lässt sich gegen jede andere der $14\,241\,840$ austauschen. Das Programm \texttt{tools/fortsetzung.py} prüft eine Tabelle, sucht neue, zählt und zeichnet die Zifferblätter.
+\addsec{Spiel und Ordnung}
+Dass ein Spiel eine eigene Ordnung schafft, mit Regeln, die nur innerhalb des Spiels gelten und doch streng befolgt werden, hat Johan Huizinga in \textit{Homo Ludens} (1938) beschrieben; für ihn ist das Spiel älter als die Kultur und eine ihrer Wurzeln. Hermann Hesse hat in seinem Roman \textit{Das Glasperlenspiel} (1943) ein Spiel erdacht, das die Inhalte aller Künste und Wissenschaften wie die Töne einer Musik zueinander in Beziehung setzt. Die Wege durch dieses Buch sind ein kleines Spiel derselben Art: Die Regel steht fest, denn wer zuletzt gehandelt hat, beginnt; doch wohin man geht, wählt man selbst, und jede Wahl verbindet zwei Geschichten, die sonst nichts voneinander wüssten.
+
+\medskip
+{\small\noindent Johan Huizinga: \textit{Homo Ludens. Vom Ursprung der Kultur im Spiel} (1938).\\
+Hermann Hesse: \textit{Das Glasperlenspiel} (1943).\par}
+
+% \addsec{Selbst nachrechnen}
+% Die Tabelle steht in \texttt{daten/fantasy/fortsetzung.yaml} und lässt sich gegen jede andere der $14\,241\,840$ austauschen. Das Programm \texttt{tools/fortsetzung.py} prüft eine Tabelle, sucht neue, zählt und zeichnet die Zifferblätter.

@@ -255,7 +255,7 @@ def zifferblatt(f):
     for k, rd in enumerate(rr):
         for n in rd:
             farbe[n] = 'black' if k == 0 else 'red!75!black'
-    out = ['\\begin{tikzpicture}[scale=0.56]',
+    out = ['\\begin{tikzpicture}[scale=0.42]',
            '\\draw[gray!40] (0,0) circle (%.2f);' % r]
     for n, m in sorted(f.items()):
         w1, w2 = 90 - (n - 1) * 6, 90 - (m - 1) * 6

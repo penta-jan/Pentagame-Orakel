@@ -34,7 +34,7 @@ main-en.pdf: main-en.tex buch.tex tex/praeambel.tex tex/sprache-en.tex $(wildcar
 	$(XELATEX) main-en.tex >/dev/null && $(XELATEX) main-en.tex >/dev/null
 
 FANTASY = build/fantasy/de/kapitel.tex
-$(FANTASY): $(DATEN) $(DATEN_EN) $(wildcard daten/fantasy/*/*.yaml) tools/fantasy.py
+$(FANTASY): $(DATEN) $(DATEN_EN) $(wildcard daten/fantasy/*.yaml daten/fantasy/*/*.yaml) tools/fantasy.py tools/fortsetzung.py
 	python3 tools/fantasy.py
 
 fantasy: main-fantasy.pdf

@@ -20,7 +20,7 @@ Im Frühjahr überließ Berta dem Schmied den Weinberg am Südhang hinter seiner
 
 Als die Zeit der Lese gekommen war, hingen an den Stöcken kleine Trauben. Manche Beeren waren eingeschrumpft, manche verdorrt, aber die übrigen waren süß wie Honig. Berta ging mit dem Schmied die Reihen ab, und beide sahen, wie wenig es war. Der Schmied ließ die Schultern hängen. Der Ritter, der vorbeikam, blieb eine Weile bei ihnen stehen, bevor er sprach. »Steh zu dem, was das Jahr dir bringt«, sagte er. »Du hast vorbereitet und gepflegt; dann kam die Hitze, die du nicht in der Hand hattest. Was jetzt in der Kelter liegt, ist dein Jahrgang, mit seinen Stärken und Schwächen. Lies aus, was taugt.«
 
-Der Schmied las Beere um Beere aus, nur die besten, sorgfältiger, als man es ihm zugetraut hätte, und trug die Körbe selbst den Hang hinunter. Die Kelter aber stand im Kloster, eine Stunde Wegs entfernt. Der Schmied bat den Ritter um ein Pferd und einen Wagen. Der Ritter zögerte erst, dann ließ er anspannen.
+Der Schmied las Beere um Beere aus, nur die besten, sorgfältiger, als man es ihm zugetraut hätte, und trug die Körbe selbst den Hang hinunter. Die Kelter aber stand im Kloster, drüben am Hang. Der Schmied bat den Ritter um ein Pferd und einen Wagen. Der Ritter zögerte erst, dann ließ er anspannen.
 
 Es wurde nur ein kleines Fass, aber ein Wein, von dem man im Dorf noch Jahre später sprach. Als Berta ihn zum ersten Mal kostete, dachte sie: »Wer nur gute Jahre gelten lässt, verachtet die Hälfte seiner Arbeit.«
 
@@ -207,7 +207,7 @@ Sebald wollte zum Winterfest eine Suppe kochen, die das ganze Dorf satt machte. 
 
 Sebald füllte ihn mit Rüben und Brühe, hängte ihn über seine Esse und trat den Blasebalg. Sofort kochte er über, und die halbe Suppe zischte in die Glut. Er trat schwächer, und sie wurde kalt; er trat stärker, und sie kochte wieder über. Schließlich warf er fluchend den Löffel hin.
 
-Der Ritter nahm den Kessel und brachte ihn hinauf zur Müllerin, die dort ihre Tränke kochte. Sie hängte ihn an eine Kette über ihr Feuer, sah eine Weile hinein und zog ihn ein Glied höher. »Finde das rechte Maß, indem du hinsiehst«, sagte sie zu Sebald, der ihr gefolgt war. »Was zu heftig wird, zwingst du nicht mit Gewalt nieder; gib ihm etwas mehr Abstand. Kleine Korrekturen zur rechten Zeit erhalten, was sonst überliefe.«
+Der Ritter nahm den Kessel und brachte ihn hinauf zur Mühle, wo die Müllerin ihre Tränke kochte. Sie hängte ihn an eine Kette über ihr Feuer, sah eine Weile hinein und zog ihn ein Glied höher. »Finde das rechte Maß, indem du hinsiehst«, sagte sie zu Sebald, der ihr gefolgt war. »Was zu heftig wird, zwingst du nicht mit Gewalt nieder; gib ihm etwas mehr Abstand. Kleine Korrekturen zur rechten Zeit erhalten, was sonst überliefe.«
 
 Bis zum Abend rückte sie den Kessel noch dreimal höher und einmal tiefer, und die Suppe wurde gut. Sebald aß drei Schüsseln und brummte zufrieden, aber ein wenig spöttisch: »Wer ständig nachregelt, kommt nie zur Ruhe.«
 

@@ -6,6 +6,8 @@
 #   make en         englische Fassung main-en.pdf
 #   make klang      Klang-App neu (de + en)
 #   make fantasy    Fantasy-Ausgabe main-fantasy.pdf
+#   make geschichten / en-geschichten   Orakel mit den Geschichten nach jedem Paar und Tripel
+#                   (main-geschichten.pdf, main-en-geschichten.pdf)
 #   make pruefen    vergleicht die Sprachfassungen der Daten (fehlende Übersetzungen)
 # Voraussetzungen: xelatex (TeX Live), Python 3 mit pyyaml und pypdf (pip install pyyaml pypdf)
 
@@ -17,7 +19,7 @@ EINTRAEGE = build/de/oberflaeche.tex
 DATEN_EN = $(wildcard daten/en/*.yaml)
 EINTRAEGE_EN = build/en/oberflaeche.tex
 
-.PHONY: all buch en fantasy karten schachtel klang pruefen clean
+.PHONY: all buch en fantasy geschichten en-geschichten karten schachtel klang pruefen clean
 
 all: buch en karten schachtel klang
 
@@ -32,7 +34,7 @@ main-en.pdf: main-en.tex buch.tex tex/praeambel.tex tex/sprache-en.tex $(wildcar
 	$(XELATEX) main-en.tex >/dev/null && $(XELATEX) main-en.tex >/dev/null
 
 FANTASY = build/fantasy/de/kapitel.tex
-$(FANTASY): $(DATEN) $(wildcard daten/fantasy/de/*.yaml) tools/fantasy.py
+$(FANTASY): $(DATEN) $(DATEN_EN) $(wildcard daten/fantasy/*/*.yaml) tools/fantasy.py
 	python3 tools/fantasy.py
 
 fantasy: main-fantasy.pdf
@@ -65,6 +67,12 @@ schachtel/%.pdf: tools/%.koerper.tex tools/schachtel.py tex/praeambel.tex $(EINT
 klang: klang/index.html
 klang/index.html: klang/vorlage.html tools/klang.py $(DATEN)
 	python3 tools/klang.py
+
+geschichten: $(EINTRAEGE) $(FANTASY)
+	$(XELATEX) -jobname=main-geschichten "\\def\\mitgeschichten{1}\\input{main}" >/dev/null && $(XELATEX) -jobname=main-geschichten "\\def\\mitgeschichten{1}\\input{main}" >/dev/null
+
+en-geschichten: $(EINTRAEGE_EN) $(FANTASY)
+	$(XELATEX) -jobname=main-en-geschichten "\\def\\mitgeschichten{1}\\input{main-en}" >/dev/null && $(XELATEX) -jobname=main-en-geschichten "\\def\\mitgeschichten{1}\\input{main-en}" >/dev/null
 
 pruefen:
 	python3 tools/pruefe.py

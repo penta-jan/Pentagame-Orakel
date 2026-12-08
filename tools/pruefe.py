@@ -124,7 +124,7 @@ def pruefe_fantasy(sprache):
 
 
 if __name__ == '__main__':
-    sprachen = sys.argv[1:] or sorted(d for d in os.listdir(DATEN) if d not in ('de', 'fantasy'))
+    sprachen = sys.argv[1:] or sorted(d for d in os.listdir(DATEN) if d not in ('de', 'fantasy') and os.path.isdir(os.path.join(DATEN, d)))
     gesamt = 0
     # Deutsch selbst: nur Klammern prüfen
     for name in DATEIEN:

@@ -632,7 +632,7 @@ Später, als das Silber kühl in ihrer Hand lag, sagte sie leise: »Bleib dabei,
 ## 58 · Die Klärung
 *Müllerin → Abt → Ritter · X Umkehren · „Mit der Zeit wird trübes Wasser klar.“*
 
-Nach dem Hochwasser war Morganas Klause voller Schlamm und Geröll. Der Teich stand flach und braun, und das Mühlrad drehte sich nur noch träge. Wochenlang grub sie mit ihrem Mühlknecht im zähen Morast, Eimer um Eimer, doch das Wasser blieb trüb. Der Abt kam und bot ihr an, die Klause aufzugeben; das Kloster wolle ihr weiter unten am Bach eine neue Mühle bauen. Morgana dankte ihm, aber sie lehnte ab: Die Mühle gehöre an die Klause, und sie an die Mühle.
+Nach dem Hochwasser war Morganas Klause voller Schlamm und Geröll. Der Teich stand flach und braun, und das Mühlrad drehte sich nur noch träge. Wochenlang grub sie mit ihrem Mühlknecht im zähen Morast, Eimer um Eimer, doch das Wasser blieb trüb. Der Abt kam und sah die Pfähle unter der Radstube, die aus dem Wasser ragten und schon grau wurden. Er bot ihr an, die Klause aufzugeben; das Kloster wolle ihr weiter unten am Bach eine neue Mühle bauen. Morgana dankte ihm, aber sie lehnte ab: Die Mühle gehöre an die Klause, und sie an die Mühle.
 
 Der Abt ging, aber nicht weit. Er gab dem Ritter ein paar Mönche mit Schaufeln mit und schickte ihn hinauf. Morgana wollte erst keine Hilfe, dann ließ sie die Brüder graben.
 

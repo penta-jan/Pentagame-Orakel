@@ -1,0 +1,42 @@
+\addchap{Appendix: Paths through the Stories}
+\markboth{Appendix: Paths through the Stories}{}
+\input{build/fantasy/en/fortsetzung}
+Under every story it says: “What happens next? Read \dots{} or \dots.” Which two stories these are follows from the content: whoever acted last begins the next one, together with the two who have been watching. Because the two watchers can appear in two orders, there are always exactly two continuations. The only open question is which one is named first. This appendix tells how that choice was made, and why there is no simple rule for it.
+
+\addsec{The aim}
+Whoever always follows the first recommendation should read all sixty stories and then arrive back at the first; likewise whoever always follows the second, by a different path. Starting from story~1, the two rounds look like this:
+
+\begin{quote}\small\raggedright
+\textit{Always the first:} \fsersterunde
+
+\smallskip
+\textit{Always the second:} \fszweiterunde
+\end{quote}
+
+Whoever alternates can get from any story to any other, in at most seven steps, on average in just over four.
+
+\addsec{Switches}
+The stories a‑b‑c and b‑a‑c have the same two actors and the same end~c. So both lead to the same two continuations c‑d‑e and c‑e‑d. If every story is to appear exactly once as a first recommendation, the two must point in different directions. Such a pair is called a \emph{switch} here. There are thirty switches, each with two settings. That gives $2^{30} = 1\,073\,741\,824$ possible tables.
+
+In $82\,944\,000 = 2^{13}\cdot 3^4\cdot 5^3$ of them the first recommendation forms a single round through all sixty. That is the number of Euler tours through the network of switches (by the theorem of de~Bruijn, van Aardenne-Ehrenfest, Smith and Tutte). In $14\,241\,840$ tables this holds for both recommendations at once. That is how many different books one could print in which every story is followed by its first recommendation and in which the second recommendation also leads through the whole book.
+
+\addsec{Rules that treat everyone alike}
+The nicest would be a rule that does not ask for names, only for how the characters stand to one another in the circle. Such a rule can choose the order only by the turn of the story. That gives $2^{12} = 4096$ rules. Only 64 of them let every story be a first recommendation exactly once. They set each switch according to the places behind the last actor~c (counted clockwise, 1 to 4) at which the two other actors stand. There are six possibilities for that, hence $2^6 = 64$ rules.
+
+None of them leads through the book in a single round. The reason lies in the number five. Turn all the characters one step further round the circle, and story~$n$ becomes story $n+12$. On the dial below, the picture turns by twelve minutes. A rule that treats everyone alike therefore gives a picture with fivefold symmetry. Every round is then either symmetric itself, and its length is divisible by five, or it comes in five rotated copies. The best rules reach a round of 55 and one of 5 for the first recommendation, but then the second falls apart into 45 and three times 5. Eight rules manage a round of 50 and two of 5 each for both recommendations.
+
+\addsec{The chosen table}
+At least four switches must be set against such a rule for both recommendations to form a single round each. That is possible only starting from the eight best rules, with 100 possibilities each. So there are exactly 800 tables with only four exceptions. This book uses rule~\fsregel. It says: the watchers are named in the same order in which the actors appear, both counted clockwise from the last actor~c; but if the two actors stand at places \fslagen{} behind~c, in the reverse order. In departure from that, \fsanzahl{} switches are reset, at the stories \fsausnahmen. There the order of the two recommendations is swapped relative to the rule.
+
+\par\medskip\noindent\begin{minipage}{\linewidth}\centering
+\begin{tabular}{@{}c@{\hspace{0.6em}}c@{\hspace{0.6em}}c@{}}
+\input{build/fantasy/zifferblatt-bisher} & \input{build/fantasy/zifferblatt-regel} & \input{build/fantasy/zifferblatt-tabelle}\\[1ex]
+\footnotesize before & \footnotesize rule \fsregel & \footnotesize with \fsanzahl{} exceptions
+\end{tabular}
+
+\smallskip
+\parbox{0.92\linewidth}{\footnotesize The sixty stories like minutes on a dial, 1 at the top, clockwise. The colour shows who begins. Every line leads to the first recommendation. Black is the longest round, red the others; dashed grey is what only leads in but never out again. Before, the watchers were simply named in the order of the circle; the first recommendation then led into one of two rounds of six stories each, and half of the stories never appeared as a first recommendation.}
+\end{minipage}\par\medskip
+
+\addsec{Check it yourself}
+The table is in \texttt{daten/fantasy/fortsetzung.yaml} and can be exchanged for any other of the $14\,241\,840$. The program \texttt{tools/fortsetzung.py} checks a table, searches for new ones, counts and draws the dials.

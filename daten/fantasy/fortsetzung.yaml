@@ -1,0 +1,68 @@
+# Reihenfolge der beiden Fortsetzungen („Wie geht es weiter? Lies X oder Y.“), erzeugt mit
+# tools/fortsetzung.py. Je Geschichte die zuerst genannte Fortsetzung; die zweite ist die andere
+# der beiden möglichen (c-d-e bzw. c-e-d). Wer immer der ersten folgt, liest alle 60 Geschichten,
+# ebenso, wer immer der zweiten folgt. Austauschbar: jede andere Tabelle mit dieser Eigenschaft.
+# Grundregel 56 mit 4 Ausnahmen (eine der 800 kleinsten Lösungen)
+regel: 56          # symmetrische Grundregel (eine von 64), siehe tools/fortsetzung.py
+ausnahmen: [[15, 28], [43, 12], [1, 17], [57, 23]]     # Weichen (Geschichtenpaare), an denen die Tabelle von der Regel abweicht
+erste:
+  1: 25
+  2: 41
+  3: 58
+  4: 40
+  5: 13
+  6: 27
+  7: 48
+  8: 23
+  9: 57
+  10: 55
+  11: 30
+  12: 24
+  13: 44
+  14: 53
+  15: 4
+  16: 52
+  17: 32
+  18: 39
+  19: 60
+  20: 35
+  21: 9
+  22: 7
+  23: 45
+  24: 26
+  25: 56
+  26: 5
+  27: 22
+  28: 10
+  29: 37
+  30: 51
+  31: 12
+  32: 47
+  33: 21
+  34: 19
+  35: 54
+  36: 38
+  37: 8
+  38: 17
+  39: 34
+  40: 16
+  41: 49
+  42: 3
+  43: 14
+  44: 59
+  45: 33
+  46: 31
+  47: 6
+  48: 50
+  49: 20
+  50: 29
+  51: 46
+  52: 28
+  53: 1
+  54: 15
+  55: 36
+  56: 11
+  57: 42
+  58: 43
+  59: 18
+  60: 2

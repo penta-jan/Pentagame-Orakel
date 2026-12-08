@@ -149,4 +149,7 @@ if __name__ == '__main__':
             gesamt += 1
         else:
             print('fantasy/fortsetzung.yaml: beide Empfehlungen je eine Runde durch alle 60')
+    # Übersetzungsstand: deutsche Texte, die sich seit der letzten Übersetzung geändert haben (nur Hinweis)
+    import uebersetzung
+    uebersetzung.bericht('en')
     sys.exit(1 if gesamt else 0)

@@ -68,8 +68,9 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
   als **Klause** den Bach staut und das Mühlrad treibt (41), ihr Kräutergarten mit Hecke (55), ein alter
   Apfelbaum und ein Erlenbruch (35), ein Schafstall; die Schafe fressen die Kleie (51). Das Hochwasser reißt
   den Stall neben der Mühle fort, und sie baut einen neuen oben im alten Schafpferch des Klosters am
-  Waldrand (50); nach dem Hochwasser ist auch die Klause verschlammt (58). Die Mühle steht auf weichem
-  Grund, auf Erlenpfählen, die das Kloster schlagen ließ, als es die alte, morsche Mühle ersetzte (35).
+  Waldrand (50); nach dem Hochwasser ist auch die Klause verschlammt (58). Die Radstube, in der das Rad
+  läuft, steht auf weichem Grund, auf Erlenpfählen, die der Abt für die Gemeinde rammen ließ, als er die alte,
+  morsche Radstube ersetzte (35).
   Auf dem Weg zu ihr geht es überall „den Hang herauf“ (54, 58). Mühlen lagen abseits, das Rad ging bei
   Nacht, und man redete über die, die dort wohnten; das nährt das Gerede über die Müllerin.
 - **Das Gut des Ritters** an der Westflanke im oberen Tal: ein festes Haus mit einem alten Wehrturm, der

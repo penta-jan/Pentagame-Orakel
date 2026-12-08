@@ -74,7 +74,7 @@ Erde-Metall:
 
     Er gab es ihm. Der Ritter wog es lange in der Hand. »{L2}«, sagte er schließlich zum Abt. »{L3} {L4}«
 
-    Am nächsten Morgen ritt er heim auf sein Gut, das Kästchen in der Satteltasche. Der Abt stand am Tor, bis er hinter der Biegung verschwunden war. Dann stieg er in die Krypta hinab, sah lange auf den leeren Platz und dachte: »{S1}«
+    Am nächsten Morgen ritt er heim auf sein Gut, das Kästchen in der Satteltasche. Der Abt stand am Tor, bis er hinter der Biegung verschwunden war. Dann stieg er in die Krypta hinab, sah auf den leeren Platz und dachte: »{S1}«
 Erde-Feuer:
   ding: Feuer
   text: |
@@ -98,7 +98,7 @@ Erde-Holz:
 
     Der Abt reichte ihr Brot und eine Laterne durch das Gitter. Es fiel ihm schwer. »{L1}«, sagte er sich. »{L4}«
 
-    Die Bäuerin zog weiter, zu Fuß durch die Nacht, und schimpfte auf jeden Stein. Als sie im Morgengrauen ihren Hof erreichte, war sie müde, aber nichts war ihr geschehen. Am nächsten Sonntag brachte sie dem Abt die Laterne zurück und sagte: »{S1}«
+    Die Bäuerin zog weiter, zu Fuß durch die Nacht, und zeterte über jeden Stein. Als sie im Morgengrauen ihren Hof erreichte, war sie müde, aber nichts war ihr geschehen. Am nächsten Sonntag brachte sie dem Abt die Laterne zurück und sagte: »{S1}«
 Metall-Wasser:
   ding: Krug Wein
   text: |
@@ -130,7 +130,7 @@ Metall-Feuer:
 
     Der Schmied tobte. Er schrie, er drohte, er warf den Hammer in die Ecke, und die Hitze aus der Esse und aus seinem Zorn stieg dem Ritter ins Gesicht. Der Ritter blieb stehen. »{L1}«, sagte er sich. »{L4}«
 
-    Am Ende stampfte der Schmied davon und polterte über die Schulter: »{S1}« Eine Woche später kam er zurück und bat den Ritter, ihm beim Beschlagen eines Pferdes zu helfen, als sei nichts gewesen.
+    Am Ende stampfte der Schmied davon und fauchte über die Schulter: »{S1}« Eine Woche später kam er zurück und bat den Ritter, ihm beim Beschlagen eines Pferdes zu helfen, als sei nichts gewesen.
 Wasser-Holz:
   ding: Weisheit
   text: |
@@ -162,4 +162,4 @@ Wasser-Erde:
 
     »{L1}«, flüsterte sie. »{L3} {L4}« Der Abt wusste nicht recht, ob sie ihn meinte oder den Bach.
 
-    Er ging zurück an seinen Damm und ließ weiterbauen, Stein um Stein, Jahr um Jahr. Allmählich grub sich der Bach an der Mauer entlang eine Rinne und lief schließlich dort, wo der Abt ihn haben wollte. Der Abt sah lange auf das Wasser und dachte: »{S2}«
+    Er ging zurück an seinen Damm und ließ weiterbauen, Stein um Stein, Jahr um Jahr. Allmählich grub sich der Bach an der Mauer entlang eine Rinne und lief schließlich dort, wo der Abt ihn haben wollte. Der Abt blickte auf das Wasser und dachte: »{S2}«

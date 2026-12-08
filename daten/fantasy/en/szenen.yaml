@@ -71,7 +71,7 @@ Erde-Metall:
 
     He gave it to him. The knight weighed it in his hand for a long time. “{L2}” he said at last to the abbot. “{L3} {L4}”
 
-    The next morning he rode home to his estate, the casket in his saddlebag. The abbot stood at the gate until he had disappeared round the bend. Then he went down into the crypt, looked at the empty place for a long time and thought: “{S1}”
+    The next morning he rode home to his estate, the casket in his saddlebag. The abbot stood at the gate until he had disappeared round the bend. Then he went down into the crypt, looked at the empty place and thought: “{S1}”
 
 Erde-Feuer:
   text: |
@@ -95,7 +95,7 @@ Erde-Holz:
 
     The abbot handed her bread and a lantern through the grille. It was hard for him. “{L1}” he told himself. “{L4}”
 
-    The farmer went on, on foot through the night, cursing every stone. When she reached her farm at dawn she was tired, but nothing had happened to her. The next Sunday she brought the abbot back his lantern and said: “{S1}”
+    The farmer went on, on foot through the night, railing at every stone. When she reached her farm at dawn she was tired, but nothing had happened to her. The next Sunday she brought the abbot back his lantern and said: “{S1}”
 
 Metall-Wasser:
   text: |
@@ -127,7 +127,7 @@ Metall-Feuer:
 
     The smith raged. He shouted, he threatened, he threw his hammer into the corner, and the heat from the forge and from his anger rose into the knight's face. The knight held his ground. “{L1}” he told himself. “{L3}”
 
-    In the end the smith stamped off and thundered over his shoulder: “{S1}” A week later he came back and asked the knight to help him shoe a horse, as if nothing had happened.
+    In the end the smith stamped off and hissed over his shoulder: “{S1}” A week later he came back and asked the knight to help him shoe a horse, as if nothing had happened.
 
 Wasser-Holz:
   text: |
@@ -159,4 +159,4 @@ Wasser-Erde:
 
     “{L1}” she murmured. “{L3} {L4}” The abbot did not quite know whether she meant him or the brook.
 
-    He went back to his dam and had them go on building, stone by stone, year by year. Gradually the brook dug itself a channel along the wall and in the end ran where the abbot wanted it. The abbot looked at the water for a long time and thought: “{S2}”
+    He went back to his dam and had them go on building, stone by stone, year by year. Gradually the brook dug itself a channel along the wall and in the end ran where the abbot wanted it. The abbot gazed at the water and thought: “{S2}”

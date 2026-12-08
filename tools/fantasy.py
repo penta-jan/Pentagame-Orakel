@@ -203,6 +203,15 @@ import fortsetzung as _fs
 TAB = _fs.lade_tabelle()
 
 
+def initiale(text, element):
+    """Erster Buchstabe als farbige Initiale (lettrine) in der Farbe dessen, der beginnt:
+    „Berta träumte …“ → \\initiale{Holz}{B}{erta} träumte …"""
+    m = re.match(r'([A-ZÄÖÜ])([\wäöüß]*)', text)
+    if not m:
+        return text
+    return '\\initiale{%s}{%s}{%s}%s' % (element, m.group(1), m.group(2), text[m.end():])
+
+
 def tex(text):
     for a, b in (('\\', r'\textbackslash{}'), ('&', r'\&'), ('%', r'\%'), ('$', r'\$'), ('#', r'\#'), ('_', r'\_')):
         text = text.replace(a, b)
@@ -230,7 +239,7 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
             p = P[k]
             out.append('\\elemente{%s}{%s}{}' % (a, b))
             out.append('\\begegnung{%s}{%s}{%s}{%s}' % (buchstabe[k], p['titel'], gross(satz_handlung(F[a], F[b], s)), p['urteil']))
-            out.append(tex(mit_namen(fuelle(Z[k]['text'], p), F[a])) if k in Z else '')
+            out.append(initiale(tex(mit_namen(fuelle(Z[k]['text'], p), F[a])), a) if k in Z else '')
             rest = [x for x in EL if x not in (a, b)]
             nummern = [n for n in sorted(T) if sorted(T[n]['elemente']) == sorted(rest)]
             links = ['\\geschichtennr{%d}' % n for n in nummern]
@@ -258,7 +267,7 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
         out.append('\\elemente{%s}{%s}{%s}' % (a, b, c))
         out.append('\\geschichte{%d}{%s}{%s}{%s %s}{%s}' % (nr, t['titel'], wer, t['wendung'], W[t['wendung']]['name'], t['urteil']))
         if nr in K:
-            out.append(tex(mit_namen(fuelle(K[nr]['text'].strip(), t, P['%s-%s' % (a, b)], P['%s-%s' % (b, c)]), F[a])))
+            out.append(initiale(tex(mit_namen(fuelle(K[nr]['text'].strip(), t, P['%s-%s' % (a, b)], P['%s-%s' % (b, c)]), F[a])), a))
         else:
             out.append('\\emph{(noch nicht geschrieben)}')
         out.append('\\ergaenzend{%s}' % ergaenzung)
@@ -357,7 +366,7 @@ def einzeln(sprache, basis):
         t = T[nr]; a, b, c = t['elemente']
         de, e = [x for x in EL if x not in (a, b, c)]
         if nr in K:
-            text = tex(namen(fu(K[nr]['text'].strip(), t, P['%s-%s' % (a, b)], P['%s-%s' % (b, c)]), F[a]))
+            text = initiale(tex(namen(fu(K[nr]['text'].strip(), t, P['%s-%s' % (a, b)], P['%s-%s' % (b, c)]), F[a])), a)
             zahl += 1
         else:
             text = '\\emph{(%s)}' % ('noch nicht geschrieben' if sprache == 'de' else 'not yet written')
@@ -372,7 +381,7 @@ def einzeln(sprache, basis):
             k = '%s-%s' % (a, b)
             p = P[k]
             if k in Z:
-                text = tex(namen(fu(Z[k]['text'], p), F[a]))
+                text = initiale(tex(namen(fu(Z[k]['text'], p), F[a])), a)
                 zahl += 1
             else:
                 text = '\\emph{(%s)}' % ('noch nicht geschrieben' if sprache == 'de' else 'not yet written')

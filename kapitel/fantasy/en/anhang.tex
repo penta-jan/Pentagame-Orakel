@@ -28,15 +28,15 @@ None of them leads through the book in a single round. The reason lies in the nu
 \addsec{The chosen table}
 At least four switches must be set against such a rule for both recommendations to form a single round each. That is possible only starting from the eight best rules, with 100 possibilities each. So there are exactly 800 tables with only four exceptions. This book uses rule~\fsregel. It says: the watchers are named in the same order in which the actors appear, both counted clockwise from the last actor~c; but if the two actors stand at places \fslagen{} behind~c, in the reverse order. In departure from that, \fsanzahl{} switches are reset, at the stories \fsausnahmen. There the order of the two recommendations is swapped relative to the rule.
 
-\par\medskip\noindent\begin{minipage}{\linewidth}\centering
+\begin{figure}[!ht]\centering
 \begin{tabular}{@{}c@{\hspace{0.6em}}c@{\hspace{0.6em}}c@{}}
 \input{build/fantasy/zifferblatt-bisher} & \input{build/fantasy/zifferblatt-regel} & \input{build/fantasy/zifferblatt-tabelle}\\[1ex]
-\footnotesize before & \footnotesize rule \fsregel & \footnotesize with \fsanzahl{} exceptions
+\scriptsize simple rule & \scriptsize rule \fsregel & \scriptsize rule \fsregel{} with \fsanzahl{} exceptions
 \end{tabular}
 
 \smallskip
-\parbox{0.92\linewidth}{\footnotesize The sixty stories like minutes on a dial, 1 at the top, clockwise. The colour shows who begins. Every line leads to the first recommendation. Black is the longest round, red the others; dashed grey is what only leads in but never out again. Before, the watchers were simply named in the order of the circle; the first recommendation then led into one of two rounds of six stories each, and half of the stories never appeared as a first recommendation.}
-\end{minipage}\par\medskip
+\parbox{0.92\linewidth}{\footnotesize The sixty stories like minutes on a dial, 1 at the top, clockwise. The colour shows who begins. Every line leads to the first recommendation. Black is the longest round, red the others; dashed grey is what only leads in but never out again. The simple rule names the watchers in the order of the circle; the first recommendation then leads into one of two rounds of six stories each, and half of the stories never appear as a first recommendation.}
+\end{figure}
 
-\addsec{Check it yourself}
-The table is in \texttt{daten/fantasy/fortsetzung.yaml} and can be exchanged for any other of the $14\,241\,840$. The program \texttt{tools/fortsetzung.py} checks a table, searches for new ones, counts and draws the dials.
+% \addsec{Check it yourself}
+% The table is in \texttt{daten/fantasy/fortsetzung.yaml} and can be exchanged for any other of the $14\,241\,840$. The program \texttt{tools/fortsetzung.py} checks a table, searches for new ones, counts and draws the dials.

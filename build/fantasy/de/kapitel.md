@@ -27,7 +27,7 @@ Es wurde nur ein kleines Fass, aber ein Wein, von dem man im Dorf noch Jahre sp�
 ## 3 · Das Nest
 *Bäuerin → Schmied → Müllerin · III Begleiten · „Wer behütet, lehrt auch fliegen.“*
 
-An einem Morgen im Frühsommer fand Berta unter der alten Eiche einen jungen Falken, der aus dem Nest gefallen war, noch flaumig und zu schwach zum Fliegen. Sie brachte ihn zum Schmied, denn in seiner Schmiede war es Tag und Nacht warm. Der Schmied polterte, er habe für so etwas keine Zeit; dann baute er einen Vogelbauer und fütterte den Falken mit Fleischstückchen von der Spitze seiner Zange.
+An einem Morgen im Frühsommer fand Berta unter der alten Eiche einen jungen Falken, der aus dem Nest gefallen war, noch flaumig und zu schwach zum Fliegen. Sie brachte ihn zum Schmied, denn in seiner Schmiede war es Tag und Nacht warm. Der Schmied polterte, er habe für so etwas keine Zeit. Doch endlich baute er doch einen Vogelbauer und fütterte den Falken mit Fleischstückchen von der Spitze seiner Zange.
 
 Bald darauf kam die Müllerin. Ein Falke gehöre nicht in eine Schmiede, sagte sie; sie wolle ihn zu sich nehmen. Der Schmied verweigerte ihn ihr und schob sie zur Tür hinaus. Am selben Abend ging ein Gewitter nieder, und im Dorf hieß es, die Müllerin habe es geschickt. Der Falke duckte sich bei jedem Donner, und der Schmied blieb die ganze Nacht neben dem Vogelbauer sitzen.
 

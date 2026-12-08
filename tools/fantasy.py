@@ -188,6 +188,21 @@ def satz_handlung(A, B, s):
     return '%s %s %s' % (A['nom'], verb, B['dat'] if fall == 'dat' else von(B))
 
 
+def weiter(nr, x, y):
+    """Reihenfolge der beiden Fortsetzungen aus daten/fantasy/fortsetzung.yaml (tools/fortsetzung.py);
+    ohne Tabelle in Kreisreihenfolge."""
+    if TAB is None:
+        return x, y
+    erste = TAB[nr]
+    if erste not in (x, y):
+        raise SystemExit('fortsetzung.yaml: %d → %d passt nicht' % (nr, erste))
+    return (x, y) if erste == x else (y, x)
+
+
+import fortsetzung as _fs
+TAB = _fs.lade_tabelle()
+
+
 def tex(text):
     for a, b in (('\\', r'\textbackslash{}'), ('&', r'\&'), ('%', r'\%'), ('$', r'\$'), ('#', r'\#'), ('_', r'\_')):
         text = text.replace(a, b)
@@ -238,7 +253,7 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
         # die bisher zugesehen haben (die volle Ziehung a b c d e um zwei Stellen weitergedreht).
         # Reihenfolge wie bei den Begegnungen: c-d-e gehört zu d-e, c-e-d zu e-d.
         nach = {tuple(T[m]['elemente']): m for m in T}
-        ergaenzung += '\\\\ Wie geht es weiter? Lies \\geschichtennr{%d} oder \\geschichtennr{%d}.' % (nach[(c, d, e)], nach[(c, e, d)])
+        ergaenzung += '\\\\ Wie geht es weiter? Lies \\geschichtennr{%d} oder \\geschichtennr{%d}.' % weiter(nr, nach[(c, d, e)], nach[(c, e, d)])
         wer = '%s, %s' % (gross(satz_handlung(F[a], F[b], schritt(a, b))), satz_handlung(F[b], F[c], schritt(b, c)))
         out.append('\\elemente{%s}{%s}{%s}' % (a, b, c))
         out.append('\\geschichte{%d}{%s}{%s}{%s %s}{%s}' % (nr, t['titel'], wer, t['wendung'], W[t['wendung']]['name'], t['urteil']))
@@ -348,7 +363,7 @@ def einzeln(sprache, basis):
             text = '\\emph{(%s)}' % ('noch nicht geschrieben' if sprache == 'de' else 'not yet written')
         wer = '%s, %s' % (gross(satz(F[a], F[b], schritt(a, b))), satz(F[b], F[c], schritt(b, c)))
         verweis = (tx['dieweil2'] % (nenne(de), nenne(e), plink('%s-%s' % (de, e)), plink('%s-%s' % (e, de)))
-                   + '\\\\ ' + tx['weiter'] % (tlink(nach[(c, de, e)]), tlink(nach[(c, e, de)])))
+                   + '\\\\ ' + tx['weiter'] % tuple(map(tlink, weiter(nr, nach[(c, de, e)], nach[(c, e, de)]))))
         with open(os.path.join(ziel_dir, 'tripel-%d.tex' % nr), 'w', encoding='utf-8') as f:
             f.write('\\orakelgeschichte{%s}{%s}{%s}\n%s\n\\orakelgeschichteende\n' % (t['titel'], wer, verweis, text))
     for a in EL:
@@ -376,3 +391,4 @@ if __name__ == '__main__':
     _basis = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     for _sp in ('de', 'en'):
         einzeln(_sp, _basis)
+    _fs.bilder()

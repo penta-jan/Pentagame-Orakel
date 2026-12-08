@@ -139,4 +139,14 @@ if __name__ == '__main__':
         for x in f[:200]:
             print('  ', x)
         gesamt += len(f)
+    # Fortsetzungen der Fantasy-Geschichten: beide Empfehlungen je eine Runde durch alle 60
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import fortsetzung
+    tab = fortsetzung.lade_tabelle()
+    if tab is not None:
+        if len(tab) != 60 or not fortsetzung.ok(tab):
+            print('fantasy/fortsetzung.yaml: erste oder zweite Empfehlung bildet keine Runde durch alle 60')
+            gesamt += 1
+        else:
+            print('fantasy/fortsetzung.yaml: beide Empfehlungen je eine Runde durch alle 60')
     sys.exit(1 if gesamt else 0)

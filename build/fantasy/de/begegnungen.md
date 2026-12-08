@@ -59,7 +59,7 @@ Sebald kam vorbei und sah es. »Lass die Begeisterung zur Ruhe kommen«, sagte d
 ### F · Die Flamme
 *Schmied → Bäuerin · nehmen · „Die Flamme greift nach dem Holz.“*
 
-Sebald hatte seit dem frühen Morgen an einem Gitter für das Kloster gearbeitet und darüber das Essen vergessen. Am Nachmittag kam die Bäuerin an seiner Esse vorbei, einen Korb Äpfel vom ersten eigenen Baum auf dem Arm.
+Sebald hatte seit dem frühen Morgen an einem Gitter für das Kloster gearbeitet und darüber das Essen vergessen. Am Nachmittag kam die Bäuerin an seiner Schmiede vorbei, einen Korb Äpfel vom ersten eigenen Baum auf dem Arm.
 
 Sie reichte ihm den Korb über den Zaun. Sebald wollte ihn erst nicht nehmen, dann wurde er rot bis über beide Ohren. »Nimm, was dich nährt«, sagte sie fröhlich. »Greif zu, ohne dich zu schämen.«
 

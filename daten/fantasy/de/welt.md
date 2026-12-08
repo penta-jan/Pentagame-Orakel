@@ -70,7 +70,8 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
   den Stall neben der Mühle fort, und sie baut einen neuen oben im alten Schafpferch des Klosters am
   Waldrand (50); nach dem Hochwasser ist auch die Klause verschlammt (58). Die Radstube, in der das Rad
   läuft, steht auf weichem Grund, auf Erlenpfählen, die der Abt für die Gemeinde rammen ließ, als er die alte,
-  morsche Radstube ersetzte (35).
+  morsche Radstube ersetzte (35). Unter Wasser halten sie; fällt der Teich, ragen sie heraus und
+  beginnen zu modern (58).
   Auf dem Weg zu ihr geht es überall „den Hang herauf“ (54, 58). Mühlen lagen abseits, das Rad ging bei
   Nacht, und man redete über die, die dort wohnten; das nährt das Gerede über die Müllerin.
 - **Das Gut des Ritters** an der Westflanke im oberen Tal: ein festes Haus mit einem alten Wehrturm, der

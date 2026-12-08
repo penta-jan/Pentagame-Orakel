@@ -277,5 +277,102 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
     print('build/fantasy/de/*.tex: Begegnungen, Geschichten, Verzeichnis')
 
 
+# ---------------------------------------------------------------- Geschichten im Orakel-Buch
+
+# Für main.tex / main-en.tex mit \def\mitgeschichten{1}: nach jedem Paar und Tripel eine Seite mit der
+# Geschichte bzw. Begegnung. Eine Datei je Eintrag in build/fantasy/<sprache>/einzeln/.
+TEXTE = {
+    'de': {'verb': {1: 'gibt', 4: 'nimmt von', 2: 'verlangt von', 3: 'widersetzt sich'},
+           'dieweil2': 'Was tun %s und %s währenddessen? Lies %s oder %s.',
+           'dieweil3': 'Was tun %s, %s und %s währenddessen? Lies %s oder %s.',
+           'weiter': 'Wie geht es weiter? Lies %s oder %s.'},
+    'en': {'verb': {1: 'gives to', 4: 'takes from', 2: 'demands of', 3: 'resists'},
+           'dieweil2': 'What are %s and %s doing meanwhile? Read %s or %s.',
+           'dieweil3': 'What are %s, %s and %s doing meanwhile? Read %s or %s.',
+           'weiter': 'What happens next? Read %s or %s.'},
+}
+
+
+def mit_namen_en(text, X):
+    """English: 'the knight' → 'Rüdiger', "the knight's" → "Rüdiger's" in stories that X begins."""
+    t, n = X['name'].lower(), X['vorname']
+    return re.sub(r"\b[Tt]he %s\b" % re.escape(t), n, text)
+
+
+def fuelle_en(vorlage, p, pa=None, pb=None):
+    text = fuelle(vorlage, p, pa, pb)
+    # “Come.” she said → “Come,” she said
+    return re.sub(r'\.”(\s+[a-z])', r',”\1', text)
+
+
+def einzeln(sprache, basis):
+    d = lambda *t: os.path.join(basis, 'daten', *t)
+    pf = d('fantasy', sprache, 'figuren.yaml')
+    if not os.path.exists(pf):
+        return
+    F = lade(pf)
+    P = lade(d(sprache, 'paare.yaml'))
+    T = lade(d(sprache, 'tripel.yaml'))
+    kp, zp = d('fantasy', sprache, 'kapitel.yaml'), d('fantasy', sprache, 'szenen.yaml')
+    K = lade(kp) if os.path.exists(kp) else {}
+    Z = lade(zp) if os.path.exists(zp) else {}
+    tx = TEXTE[sprache]
+    if sprache == 'de':
+        namen, fu = mit_namen, fuelle
+        nenne = lambda x: F[x]['name']
+        satz = lambda A, B, s: satz_handlung(A, B, s)
+    else:
+        namen, fu = mit_namen_en, fuelle_en
+        nenne = lambda x: 'the ' + F[x]['name'].lower()
+        def satz(A, B, s):
+            return '%s %s %s' % (A['nom'], tx['verb'][s], B['nom'])
+    buchstabe = {}
+    n = 0
+    for a in EL:
+        for s in SCHRITTE:
+            buchstabe['%s-%s' % (a, ziel(a, s))] = BUCHSTABEN[n]
+            n += 1
+    plink = lambda k: '\\hyperlink{paar:%s}{%s}' % (k, buchstabe[k])
+    tlink = lambda m: '\\hyperlink{spruch:%d}{%d}' % (m, m)
+    ziel_dir = os.path.join(basis, 'build', 'fantasy', sprache, 'einzeln')
+    os.makedirs(ziel_dir, exist_ok=True)
+    nach = {tuple(T[m]['elemente']): m for m in T}
+    zahl = 0
+    for nr in sorted(T):
+        t = T[nr]; a, b, c = t['elemente']
+        de, e = [x for x in EL if x not in (a, b, c)]
+        if nr in K:
+            text = tex(namen(fu(K[nr]['text'].strip(), t, P['%s-%s' % (a, b)], P['%s-%s' % (b, c)]), F[a]))
+            zahl += 1
+        else:
+            text = '\\emph{(%s)}' % ('noch nicht geschrieben' if sprache == 'de' else 'not yet written')
+        wer = '%s, %s' % (gross(satz(F[a], F[b], schritt(a, b))), satz(F[b], F[c], schritt(b, c)))
+        verweis = (tx['dieweil2'] % (nenne(de), nenne(e), plink('%s-%s' % (de, e)), plink('%s-%s' % (e, de)))
+                   + '\\\\ ' + tx['weiter'] % (tlink(nach[(c, de, e)]), tlink(nach[(c, e, de)])))
+        with open(os.path.join(ziel_dir, 'tripel-%d.tex' % nr), 'w', encoding='utf-8') as f:
+            f.write('\\orakelgeschichte{%s}{%s}{%s}\n%s\n\\orakelgeschichteende\n' % (t['titel'], wer, verweis, text))
+    for a in EL:
+        for s in SCHRITTE:
+            b = ziel(a, s)
+            k = '%s-%s' % (a, b)
+            p = P[k]
+            if k in Z:
+                text = tex(namen(fu(Z[k]['text'], p), F[a]))
+                zahl += 1
+            else:
+                text = '\\emph{(%s)}' % ('noch nicht geschrieben' if sprache == 'de' else 'not yet written')
+            rest = [x for x in EL if x not in (a, b)]
+            nummern = [m for m in sorted(T) if sorted(T[m]['elemente']) == sorted(rest)]
+            links = [tlink(m) for m in nummern]
+            verweis = tx['dieweil3'] % (*(nenne(x) for x in rest), ', '.join(links[:-1]), links[-1])
+            wer = gross(satz(F[a], F[b], s))
+            with open(os.path.join(ziel_dir, 'paar-%s.tex' % k), 'w', encoding='utf-8') as f:
+                f.write('\\orakelgeschichte{%s}{%s}{%s}\n%s\n\\orakelgeschichteende\n' % (p['titel'], wer, verweis, text))
+    print('build/fantasy/%s/einzeln/: %d Texte für das Orakel-Buch' % (sprache, zahl))
+
+
 if __name__ == '__main__':
     main()
+    _basis = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    for _sp in ('de', 'en'):
+        einzeln(_sp, _basis)

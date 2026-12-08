@@ -93,6 +93,7 @@ def tripel(T, Wd):
         out.append('\\spruch{%d}{%s}{%s}{%s}{%s %s}{%s}{%s}' % (n, a, b, c, t['wendung'], Wd[t['wendung']]['name'], t['titel'], t['urteil']))
         out.append('  {%s}' % t['licht'])
         out.append('  {%s}' % t['schatten'])
+        out.append('\\geschichtezu{tripel-%d}' % n)
     return '\n'.join(out) + '\n'
 
 
@@ -130,6 +131,7 @@ def paare(P, T, ui):
             out.append('   \\begin{tabular*}{\\linewidth}{@{}l@{\\extracolsep{\\fill}}lllll@{}}')
             out.append('   %s' % ' & '.join(ergaenzt))
             out.append('   \\end{tabular*}\\par}')
+            out.append('\\geschichtezu{paar-%s-%s}' % (a, b))
     return '\n'.join(out) + '\n'
 
 

@@ -77,6 +77,49 @@ def pruefe(sprache):
             for k in v:
                 if k in a and v[k].get(feld) != a[k].get(feld):
                     fehler.append('%s.%s.%s: muss gleich bleiben (%s)' % (name, k, feld, v[k].get(feld)))
+    fehler += pruefe_fantasy(sprache)
+    return fehler
+
+
+def saetze(text):
+    return re.split(r'(?<=[.!?:;])\s+(?=[A-ZÄÖÜ»])', text.strip())
+
+
+def pruefe_fantasy(sprache):
+    """Fantasy-Ausgabe: dieselben Geschichten und Begegnungen wie im Deutschen, und jeder Platzhalter
+    ({L2}, {S1}, {AL1} …) zeigt auf einen Satz, den es in den Sprüchen dieser Sprache gibt."""
+    fehler = []
+    def f(name):
+        pf = os.path.join(DATEN, 'fantasy', sprache, name + '.yaml')
+        if not os.path.exists(pf):
+            return None
+        with open(pf, encoding='utf-8') as d:
+            return yaml.safe_load(d)
+    K, Z = f('kapitel'), f('szenen')
+    if K is None and Z is None:
+        return fehler
+    with open(os.path.join(DATEN, 'fantasy', 'de', 'kapitel.yaml'), encoding='utf-8') as d:
+        Kd = yaml.safe_load(d)
+    with open(os.path.join(DATEN, 'fantasy', 'de', 'szenen.yaml'), encoding='utf-8') as d:
+        Zd = yaml.safe_load(d)
+    T, P = lade(sprache, 'tripel'), lade(sprache, 'paare')
+    for name, de, an in (('fantasy/kapitel', Kd, K or {}), ('fantasy/szenen', Zd, Z or {})):
+        for k in de:
+            if k not in an:
+                fehler.append('%s.%s: fehlt' % (name, k))
+    def platz(text, q, wo):
+        for m in re.finditer(r'\{((?:[AB])?[LS])(?:(\d+)(?:-(\d+))?)?\}', text):
+            k, a, b = m.groups()
+            if a and int(b or a) > len(q[k]):
+                fehler.append('%s: %s, der Spruch hat nur %d Sätze' % (wo, m.group(0), len(q[k])))
+    for n, v in (K or {}).items():
+        a, b, c = T[n]['elemente']
+        q = {'L': saetze(T[n]['licht']), 'S': saetze(T[n]['schatten'])}
+        for x, k in (('A', '%s-%s' % (a, b)), ('B', '%s-%s' % (b, c))):
+            q[x + 'L'], q[x + 'S'] = saetze(P[k]['licht']), saetze(P[k]['schatten'])
+        platz(v['text'], q, 'fantasy/kapitel.%s' % n)
+    for k, v in (Z or {}).items():
+        platz(v['text'], {'L': saetze(P[k]['licht']), 'S': saetze(P[k]['schatten'])}, 'fantasy/szenen.%s' % k)
     return fehler
 
 

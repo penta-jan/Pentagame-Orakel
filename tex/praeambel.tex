@@ -710,6 +710,12 @@
 % Die Texte erzeugt tools/fantasy.py in build/fantasy/<sprache>/einzeln/.
 \newcommand{\geschichtezu}[1]{\ifdefined\mitgeschichten\clearpage\input{build/fantasy/\sprache/einzeln/#1}\fi}
 % \orakelgeschichte{Titel}{wer an wem}{Verweise} Text \orakelgeschichteende
+% Beginn der Einträge (Elemente bis Tripel): alles zentriert; die Gruppe endet in kapitel/<sprache>/tripel.tex
+\newcommand{\eintraegeanfang}{\newpage\begingroup\centering\setlength{\parindent}{0pt}\setlength{\parskip}{0.3ex}\renewcommand{\raggedsection}{\centering}}
+% Einleitung der Geschichten (kapitel/fantasy/*/prolog.tex, lesen.tex) im Orakel eine Stufe tiefer:
+% Abschnitte in der Einführung statt eigener Kapitel
+\newcommand{\fkapitel}[1]{\addsec{#1}\markright{#1}}
+\newcommand{\fabschnitt}[1]{\subsection*{#1}}
 % Texte, die im Orakel mit Geschichten anders lauten als in der Fantasy-Ausgabe allein
 \newcommand{\jenachbuch}[2]{#1}
 \newcommand{\geschichtewer}{}\newcommand{\geschichteverweis}{}

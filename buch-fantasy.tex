@@ -25,6 +25,9 @@
 \newcommand{\elemente}[3]{\gdef\elA{#1}\gdef\elB{#2}\gdef\elC{#3}}
 % Texte, die in der Fantasy-Ausgabe und im Orakel mit Geschichten verschieden lauten (kapitel/fantasy/*/lesen.tex)
 \newcommand{\jenachbuch}[2]{#2}
+% Kapitel und Abschnitte der Einleitung (im Orakel mit Geschichten eine Stufe tiefer, siehe tex/praeambel.tex)
+\newcommand{\fkapitel}[1]{\addchap{#1}\markboth{#1}{}}
+\newcommand{\fabschnitt}[1]{\addsec{#1}}
 \newcommand{\elA}{}\newcommand{\elB}{}\newcommand{\elC}{}
 \usepackage{array}
 \usepackage[hidelinks]{hyperref}

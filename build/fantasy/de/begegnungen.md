@@ -95,7 +95,7 @@ Als der Ritter dreißig wurde, stieg Agricola in die Krypta hinab und holte ein 
 
 Er gab es ihm. Der Ritter wog es lange in der Hand. »Du hast gepflegt, gehütet, durchgetragen, oft ohne zu sehen, wozu«, sagte er schließlich zu Agricola. »Jetzt zeigt sich, was darin herangereift ist: etwas Klares und Wertvolles. Lass es ans Licht.«
 
-Am nächsten Morgen ritt er heim auf sein Gut, das Kästchen in der Satteltasche. Agricola stand am Tor, bis er hinter der Biegung verschwunden war. Dann stieg er in die Krypta hinab, sah lange auf den leeren Platz und dachte: »Wer das Gereifte zu schnell verbraucht, steht bald mit leeren Händen da.«
+Am nächsten Morgen ritt er heim auf sein Gut, das Kästchen in der Satteltasche. Agricola stand am Tor, bis er hinter der Biegung verschwunden war. Dann stieg er in die Krypta hinab, sah auf den leeren Platz und dachte: »Wer das Gereifte zu schnell verbraucht, steht bald mit leeren Händen da.«
 
 
 ### K · Das Gefäß
@@ -125,7 +125,7 @@ Auf dem Heimweg vom Markt geriet die Bäuerin in die Dunkelheit. Spät am Abend 
 
 Agricola reichte ihr Brot und eine Laterne durch das Gitter. Es fiel ihm schwer. »Lass dich nicht umgraben«, sagte er sich. »Gerade indem du festhältst, gibst du dem Neuen den Halt, den es zum Stehen braucht.«
 
-Die Bäuerin zog weiter, zu Fuß durch die Nacht, und schimpfte auf jeden Stein. Als sie im Morgengrauen ihren Hof erreichte, war sie müde, aber nichts war ihr geschehen. Am nächsten Sonntag brachte sie Agricola die Laterne zurück und sagte: »Wer zu fest ist, lässt nichts Neues ein.«
+Die Bäuerin zog weiter, zu Fuß durch die Nacht, und zeterte über jeden Stein. Als sie im Morgengrauen ihren Hof erreichte, war sie müde, aber nichts war ihr geschehen. Am nächsten Sonntag brachte sie Agricola die Laterne zurück und sagte: »Wer zu fest ist, lässt nichts Neues ein.«
 
 
 ## Ritter
@@ -167,7 +167,7 @@ Der Schmied lag seit dem Sommer im Streit mit der Müllerin, weil er glaubte, si
 
 Der Schmied tobte. Er schrie, er drohte, er warf den Hammer in die Ecke, und die Hitze aus der Esse und aus seinem Zorn stieg Rüdiger ins Gesicht. Rüdiger blieb stehen. »Bleib dir treu, wenn es heiß wird«, sagte er sich. »Du darfst die Hitze spüren und behältst doch deine Form.«
 
-Am Ende stampfte der Schmied davon und polterte über die Schulter: »Wer jeder Hitze standhalten will, wird spröde.« Eine Woche später kam er zurück und bat Rüdiger, ihm beim Beschlagen eines Pferdes zu helfen, als sei nichts gewesen.
+Am Ende stampfte der Schmied davon und fauchte über die Schulter: »Wer jeder Hitze standhalten will, wird spröde.« Eine Woche später kam er zurück und bat Rüdiger, ihm beim Beschlagen eines Pferdes zu helfen, als sei nichts gewesen.
 
 
 ## Müllerin
@@ -209,6 +209,6 @@ Jedes Frühjahr suchte sich der Bach ein neues Bett und riss ein Stück vom Damm
 
 »Stell dich deinen Grenzen«, flüsterte sie. »Arbeite dich an ihnen ab, geduldig und beharrlich, Jahr um Jahr. Mit der Zeit formst du selbst das Ufer, das dich führt.« Der Abt wusste nicht recht, ob sie ihn meinte oder den Bach.
 
-Er ging zurück an seinen Damm und ließ weiterbauen, Stein um Stein, Jahr um Jahr. Allmählich grub sich der Bach an der Mauer entlang eine Rinne und lief schließlich dort, wo der Abt ihn haben wollte. Der Abt sah lange auf das Wasser und dachte: »Wer jedem Widerstand ausweicht, verliert jede Richtung.«
+Er ging zurück an seinen Damm und ließ weiterbauen, Stein um Stein, Jahr um Jahr. Allmählich grub sich der Bach an der Mauer entlang eine Rinne und lief schließlich dort, wo der Abt ihn haben wollte. Der Abt blickte auf das Wasser und dachte: »Wer jedem Widerstand ausweicht, verliert jede Richtung.«
 
 

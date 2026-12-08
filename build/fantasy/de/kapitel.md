@@ -412,9 +412,9 @@ Im Herbst stand das Korn der Bäuerin dicht und hoch. Sie brachte der Müllerin 
 ## 38 · Das Härten
 *Ritter → Müllerin → Schmied · II Prüfen · „Abkühlung stählt.“*
 
-Rüdigers Schwert bog sich bei jedem harten Hieb. Er gab es der Müllerin, denn man erzählte, das Wasser unter ihrem Mühlrad mache Eisen hart. Die Müllerin lachte, das Wasser allein könne gar nichts; sie trug das Schwert zum Schmied und bat ihn, es in ihrem Wasser zu härten.
+Rüdigers Klinge bog sich bei jedem harten Hieb. Er gab sie der Müllerin, denn man erzählte, das Wasser unter ihrem Mühlrad mache Eisen hart. Die Müllerin lachte, das Wasser allein könne gar nichts; sie trug die Klinge zum Schmied und bat ihn, sie in ihrem Wasser zu härten.
 
-Der Schmied murrte über das kalte Zeug, aber er tat es. Er glühte die Klinge, tauchte sie zischend in den Eimer der Müllerin, wärmte sie wieder an, sah auf die Farbe des Stahls und tauchte sie noch einmal. Den ganzen Tag ging es so, Hitze und Kälte, und jedes Mal musste er den Augenblick genau treffen.
+Der Schmied murrte über die Arbeit, aber er tat es. Er glühte die Klinge, tauchte sie zischend in den Eimer der Müllerin, wärmte sie wieder an, sah auf die Farbe des Stahls und tauchte sie noch einmal. Den ganzen Tag ging es so, Hitze und Kälte, und jedes Mal musste er den Augenblick genau treffen.
 
 Am Abend übte Rüdiger mit der neuen Klinge auf dem Hof, Hieb um Hieb, bis ihm die Arme schwer wurden, und am nächsten Morgen wieder. Die Müllerin kam vorbei und blieb eine Weile stehen. »Übe, bis es sitzt«, sagte sie. »Anspannung und Ruhe wechseln, jeder Schritt verlangt Genauigkeit. Doch daraus werden Grundsätze, auf die du dich stützen kannst.«
 

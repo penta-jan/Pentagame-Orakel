@@ -214,7 +214,7 @@ Bis zum Abend rückte sie den Kessel noch dreimal höher und einmal tiefer, und 
 ## 20 · Die Pflugschar
 *Schmied → Ritter → Abt · VIII Erschließen · „Manches taugt zu Besserem, als es gedacht war.“*
 
-Auf dem Gut des Ritters hing seit Jahren die alte Rüstung seines Vaters an der Wand, verbeult und zu eng, zu schade zum Wegwerfen. Sebald sah sie, als er dort die Pferde beschlug, und wollte sie haben: Gutes Eisen sei selten, und hier hänge es nutzlos herum. Der Ritter zögerte; es war alles, was ihm vom Vater geblieben war.
+Auf dem Gut des Ritters hing seit Jahren die alte Rüstung seines Vaters an der Wand, verbeult und zu eng, zu schade zum Wegwerfen. Sebald sah sie, als er dort die Pferde beschlug, und wollte sie haben: Gutes Eisen sei selten, und hier hänge es nutzlos herum. Der Ritter zögerte; es war immerhin ein Erbstück.
 
 Er ritt zum Kloster und fragte den Abt um Rat. Der Abt führte ihn in den Schuppen, wo der Pflug des Klosters seit Jahren ohne Schar lag. »Gib dem Ausgedienten eine neue Aufgabe«, sagte er. »Was abgenutzt scheint, trägt noch Wert in sich. Bring es dorthin, wo es neu geformt wird, und es dient besser als zuvor.« Der Ritter nahm den Rat an.
 

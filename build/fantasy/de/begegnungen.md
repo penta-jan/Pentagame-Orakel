@@ -49,7 +49,7 @@ Der Ritter verneigte sich steif und ging. Im Frühjahr kam er wieder, und sie ga
 ### E · Die Asche
 *Schmied → Abt · geben · „Das Feuer erlischt, und seine Asche düngt den Boden.“*
 
-Nach einem Sommer voller Aufträge war Sebalds Esse kalt geworden. Er hatte Pflugscharen, Hufeisen und Nägel für das halbe Tal gemacht; jetzt saß er missmutig vor dem Aschenhaufen und wusste nichts mit sich anzufangen.
+Nach einem Sommer voller Aufträge war Sebalds Esse erkaltet. Er hatte Pflugscharen, Hufeisen und Nägel für das halbe Tal gemacht; jetzt saß er missmutig vor dem Aschenhaufen und wusste nichts mit sich anzufangen.
 
 Schließlich füllte er drei Säcke mit Asche und schüttete sie dem Abt vor die Pforte, für den Klostergarten. Der Abt ließ sie im Herbst unter die Beete arbeiten, Spaten um Spaten. Im Frühjahr säten die Brüder darauf Kohl und Bohnen, und alles wuchs dichter als sonst.
 

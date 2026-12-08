@@ -95,18 +95,18 @@ Als der Schmied kam, um seinen Topf zu holen, lag in einer der Furchen eine rost
 
 Der Damm an Bertas Weiher war alt und undicht geworden, und jeden Sommer sank das Wasser ein Stück tiefer. Sie verlangte vom Abt, dass er ihn ihr neu baue. Er sagte zu, doch nur, wenn sie jeden Abend mitarbeite.
 
-Den ganzen Sommer über schichteten sie Äste und Lehm, Nacht für Nacht. Die Müllerin, deren Teich oben am Bach lag, öffnete zweimal ihr Wehr, und das Wasser riss die halbe Arbeit fort. Beim zweiten Mal trat der Abt vor ihre Tür und verlangte, dass sie ihr Wehr geschlossen halte. Sie sah ihn lange an und gab schließlich nach.
+Den ganzen Sommer über schichteten sie Äste und Lehm, Nacht für Nacht. Die Müllerin, deren Teich oben am Bach lag, öffnete zweimal ihr Wehr, und das Hochwasser riss die halbe Arbeit fort. Beim zweiten Mal trat der Abt vor ihre Tür und verlangte, dass sie ihr Wehr geschlossen halte. Sie sah ihn an und hatte ein Einsehen.
 
 Auf dem Rückweg war Berta müde und mutlos. Der Abt ging eine Weile schweigend neben ihr her. »Bleib bei der Sache«, sagte er dann. »Gute Arbeit verlangt Genauigkeit, und keine Nachlässigkeit bleibt ohne Folgen. Das fühlt sich vielleicht eng an. Aber die strenge Ordnung hat einen Sinn: Am Ende führt sie dir zu, was dich nährt.«
 
-Als der Herbst kam, hielt der Damm, und der Weiher stieg wieder bis an die alte Uferlinie. Berta maulte trotzdem noch einmal über die vielen Abende. Die Müllerin hörte es vom anderen Ufer und raunte: »Wer alles laufen lässt, verliert, was er hätte nutzen können.«
+Als der Herbst kam, hielt der Damm, und der Weiher stieg wieder bis an die alte Uferlinie. Berta maulte trotzdem noch einmal über die vielen Abende. Die Müllerin hörte es vom anderen Ufer und murmelte: »Wer alles laufen lässt, verliert, was er hätte nutzen können.«
 
 ## 10 · Der Anker
 *Bäuerin → Ritter → Müllerin · X Umkehren · „Wer fest verankert ist, kann sich drehen.“*
 
 Berta wollte mit ihrem Boot hinaus auf ihren Weiher. Der Ritter riet ihr ab, denn im Herbst drehten die Winde schnell. Sie schlug seinen Rat in den Wind und machte das Boot los.
 
-Da ritt er zur Müllerin und gab ihr ein langes Seil aus seinem Stall. Einen Anker hatte niemand im Dorf. Die Müllerin nahm eine alte Reuse, füllte sie mit Steinen und band das Seil daran. Dann lief sie zum Ufer, wo Berta gerade ablegte, und warf ihr den Korb ins Boot. »Er hält, wenn auch nicht auf Dauer«, raunte sie.
+Da ritt er zur Müllerin und gab ihr ein langes Seil aus seinem Stall. Einen Anker hatte niemand im Dorf. Die Müllerin nahm eine alte Reuse, füllte sie mit Steinen und band das Seil daran. Dann lief sie zum Ufer, wo Berta gerade ablegte, und warf ihr den Korb ins Boot. »Er hält, wenn auch nicht auf Dauer«, flüsterte sie.
 
 In der Nacht drehte der Wind. Das Boot drehte sich mit ihm, das Seil spannte sich und gab nach, und der Korb mit den Steinen hielt.
 
@@ -154,7 +154,7 @@ Der Abt aber dachte an den Winter. Als über den Bergen dunkle Wolken aufzogen u
 
 Am dritten Abend war die Scheune voll bis unters Dach. Sebald, der den Sommer über nichts beiseitegelegt hatte, lachte: Bis zum Winter sei es noch weit. Der Abt setzte sich zu ihm und schwieg eine Weile. »Sorge vor, solange es warm ist«, sagte er dann nachdenklich. »Was du in guten Tagen zusammenträgst, muss dich durch die kargen tragen. Erst der Winter zeigt, ob du genug gesammelt hast.«
 
-Im Winter kam Sebald frierend ans Kloster, ohne Kohle für seine Esse und ohne Mehl, und der Abt gab ihm aus seinen Vorräten. Er selbst aber ging jede Woche in die Scheune und zählte die Ballen, auch als längst klar war, dass sie reichten. Die Müllerin sah es und raunte: »Wer nie genug zu haben glaubt, kommt nie zur Ruhe.«
+Im Winter kam Sebald frierend ans Kloster, ohne Kohle für seine Esse und ohne Mehl, und der Abt gab ihm aus seinen Vorräten. Er selbst aber ging jede Woche in die Scheune und zählte die Ballen, auch als längst klar war, dass sie reichten. Die Müllerin sah es und sprach: »Wer nie genug zu haben glaubt, kommt nie zur Ruhe.«
 
 ## 15 · Der Meiler
 *Schmied → Abt → Bäuerin · III Begleiten · „Durch Verminderung gewinnen.“*
@@ -181,7 +181,7 @@ Sebald legte das Scheit vorsichtig in den Ofen. Die Bäuerin sah den Ringen nach
 ## 17 · Das Beet
 *Schmied → Bäuerin → Abt · V Ausholen · „Loslassen gibt Kraft.“*
 
-Den ganzen Winter nahm Sebald von der Bäuerin das Holz für seinen Ofen und machte ihr dafür, was auf dem Hof fehlte. Hinter seinem Haus wuchs ein Berg aus Asche, grau und fein.
+Den ganzen Winter nahm Sebald von der Bäuerin Holz für seinen Ofen und machte ihr dafür, was auf dem Hof fehlte. Hinter seinem Haus wuchs ein Berg aus Asche, grau und fein.
 
 Im Frühjahr wollte die Bäuerin den Kohl ziehen, den die Mönche aus dem Süden mitgebracht hatten, mit Köpfen so groß wie ein Brotlaib. Sie ging zum Abt und bat ihn um Samen. Der Abt zögerte; davon gab er nicht gern etwas her. Dann band er ihr eine Handvoll in ein Tuch, nicht mehr.
 
@@ -240,7 +240,7 @@ In der längsten Nacht des Jahres bat die Müllerin um Dunkelheit; nur so, sagte
 
 Die Leute kamen aus ihren Häusern und stellten sich darum. Es wärmte sie, und sie blieben bis zum Morgen. Sebald hielt das Feuer die ganze Nacht wach, auch als ihm die Arme schwer wurden. Gegen Morgen trat die Müllerin neben ihn und sah eine Weile in die Flammen. »Halte das Licht wach, wenn es am dunkelsten ist«, sagte sie dann, leiser als sonst. »Die Stille des Winters ist keine Leere: Was dir jetzt entgegensteht, wird zum Boden für das, was im Frühjahr aufbricht.«
 
-Dann ging sie zur Bäuerin, die bei den anderen stand, und gab ihr einen Beutel mit Samen, den sie den Herbst über gesammelt hatte. Für das Frühjahr, raunte sie; die Sterne seien trotz allem gut gewesen.
+Dann ging sie zur Bäuerin, die bei den anderen stand, und gab ihr einen Beutel mit Samen, den sie den Herbst über gesammelt hatte. Für das Frühjahr, murmelte sie; die Sterne seien trotz allem gut gewesen.
 
 Von da an wurden die Tage länger. Die Bäuerin bewahrte das Saatgut sicher bis zur Aussaat, und als sie die ersten Körner in die Erde legte, sagte sie sich: »Wer sich der Dunkelheit ganz überlässt, merkt nicht, wann das Licht zurückkehrt.«
 
@@ -394,7 +394,7 @@ Seit Jahren lagerte die Bäuerin ihr Korn im Speicher des Klosters, wo es trocke
 
 Die Bäuerin räumte ihre Kammer leer, flickte das Dach mit Brettern vom alten Wagen und stellte die Säcke auf Böcke gegen die Mäuse. Es war ein Behelf, aber er hielt.
 
-Im Winter kam der Ritter im Auftrag des Grafen. Zum Zehnten, den das Kloster bekam, verlangte der Graf in diesem Jahr einen zweiten für sich, und der Ritter sollte ihn eintreiben. Die Bäuerin stellte sich in die Tür, den Dreschflegel in der Hand, und rührte sich nicht. Der Ritter sah sie lange an, dann den Flegel, und zog ab; ganz recht war ihm sein Auftrag ohnehin nicht gewesen.
+Im Winter kam der Ritter im Auftrag des Grafen. Zum Zehnten, den das Kloster bekam, verlangte der Graf in diesem Jahr einen zweiten für sich, und der Ritter sollte ihn eintreiben. Die Bäuerin stellte sich in die Tür, den Dreschflegel in der Hand, und rührte sich nicht. Der Ritter sah erst sie an, dann den Flegel, und zog ab; ganz recht war ihm sein Auftrag ohnehin nicht gewesen.
 
 Am Abend erzählte sie es Agricola. Er sah auf den Dreschflegel, den sie noch immer in der Hand hielt, und lachte zum ersten Mal seit Langem. »Aus dem, was du immer schon hattest, machst du das Werkzeug deines Aufstands«, sagte er. Dann wurde er ernst: »Wer jedes Werkzeug zur Waffe macht, hat am Ende nichts mehr, womit er ernten kann.«
 
@@ -533,7 +533,7 @@ Den ganzen Winter lag der Schmied mit Husten in seiner Schmiede, und Rüdiger ta
 ## 49 · Die Blüte
 *Müllerin → Bäuerin → Schmied · I Fortschreiten · „Aus dem Schnee wächst die Blüte.“*
 
-Im Spätherbst gab Morgana der Bäuerin eine Handvoll Zwiebeln, unscheinbar und braun. Sie solle sie in die Erde legen und vergessen, raunte sie. Die Bäuerin legte sie ins Beet vor ihrem Fenster, und bald lag Schnee darüber.
+Im Spätherbst gab Morgana der Bäuerin eine Handvoll Zwiebeln, unscheinbar und braun. Sie solle sie in die Erde legen und vergessen, flüsterte sie. Die Bäuerin legte sie ins Beet vor ihrem Fenster, und bald lag Schnee darüber.
 
 Vergessen konnte sie sie nicht. Im Januar scharrte sie den Schnee beiseite, um nachzusehen, und im Februar wollte sie das Beet mit warmen Steinen aus dem Ofen wärmen. Morgana kam vorbei und hielt sie zurück. »Vertrau darauf, dass das Stille Frucht trägt«, sagte sie. »Hilf nicht zu sehr nach; es kommt, wenn seine Zeit da ist.«
 
@@ -594,7 +594,7 @@ Morgana bekam Wind davon. Sie ging zum Ritter, der in jener Nacht bei ihr gewese
 
 Die Leute kamen mit ihren Fackeln den Weg herauf, der Schmied an ihrer Spitze. Er forderte, dass der Ritter beiseitetrete. Der Ritter blieb stehen und sagte ruhig, was er gesehen hatte: eine heiße Nacht und eine umgestoßene Laterne im Heu. Der Schmied tobte, aber der Ritter wich nicht, und einer nach dem anderen gingen die Leute nach Hause. Drinnen hatte Morgana die ganze Zeit still am Fenster gesessen. »Lehn dich an das Feste in dir«, sagte sie, als er hereinkam. »Du hast Grundsätze, die sich bewährt haben, und Menschen mit klarem Urteil an deiner Seite. Sie halten stand, wo es am heißesten zugeht. In ihrem Schutz behältst du die Ruhe.«
 
-Am nächsten Morgen kam der Schmied kleinlaut den Hang herauf, mit einem Korb voll Nägel für ihr Dach. Der Ritter sah ihn lange an und sagte: »Wer ohne Grundsätze in einen Streit geht, verliert sich darin.«
+Am nächsten Morgen kam der Schmied kleinlaut den Hang herauf, mit einem Korb voll Nägel für ihr Dach. Der Ritter sah ihn an und sagte: »Wer ohne Grundsätze in einen Streit geht, verliert sich darin.«
 
 ## 55 · Der Neubeginn
 *Müllerin → Schmied → Abt · VII Pflegen · „Wer alles verloren hat, hat die Chance auf einen echten Neubeginn.“*

@@ -1033,7 +1033,7 @@ daten/fantasy/de/figuren.yaml:
   Metall.pron.dat: d13a0d9e9f
   Metall.pron.nom: 602c57ffb5
   Metall.vorname: 744c3cde6e
-  Metall.wesen: 0a142d0418
+  Metall.wesen: 9bee77e561
   Wasser.akk: 519961ebbd
   Wasser.dat: 76ba5d4930
   Wasser.gen: 76ba5d4930
@@ -1081,7 +1081,7 @@ daten/fantasy/de/kapitel.yaml:
   38.text: 87df6c643c
   39.text: d0379a2778
   4.text: ebd96daed9
-  40.text: a332b488bc
+  40.text: 7a280e5ff1
   41.text: 25483ef1e2
   42.text: ba11296986
   43.text: c05980e7a5
@@ -1107,6 +1107,12 @@ daten/fantasy/de/kapitel.yaml:
   7.text: 96ebb8a385
   8.text: acd3fb4b55
   9.text: 7091f328eb
+daten/fantasy/de/portraets.yaml:
+  Erde.text: f388ce05e2
+  Feuer.text: ddb21ab05b
+  Holz.text: 42cb7ad504
+  Metall.text: 56d12fc10a
+  Wasser.text: 03df191b3c
 daten/fantasy/de/szenen.yaml:
   Erde-Feuer.ding: 084f04b73a
   Erde-Feuer.text: 9b4b0e37ed
@@ -1292,7 +1298,7 @@ kapitel/de/vorwort.tex:
 - 26edbffb40
 - 24a8e1420a
 - 0dc13fe05b
-- 7e561ccb95
+- 6e58029769
 - 057472fb3c
 - 9bbca5c68f
 - cb2ad3cdec
@@ -1330,21 +1336,16 @@ kapitel/fantasy/de/anhang.tex:
 - '6401427453'
 - ba698dc088
 kapitel/fantasy/de/lesen.tex:
-- 7064f91cb6
+- d5c0e496bc
 - aeddce236b
 - 261f14c3bb
-- 109adce5b1
+- fe7306e4c1
 - cedb56f3ff
 - 5ffbb88ade
 - c3b9de1012
-- bb2592a9d8
-- 04bfbb6d59
-- 6923def4e4
+- 9411d8e06a
+- fb878d0592
+- 86ae882df1
 kapitel/fantasy/de/prolog.tex:
-- f7e14c9fa2
-- c24a6a00dc
-- bc17391773
-- 734a8587be
-- 8bc2f019fb
-- 198409d210
-- 5f813db2f2
+- 6c6dafb2af
+- ac62d74dfa

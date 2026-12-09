@@ -434,7 +434,7 @@ Im Frühjahr erzählte ein Schiffer, an der Küste habe man ein Kästchen aus de
 ## 40 · Die Suche
 *Ritter → Abt → Schmied · IV Ergründen · „Wer zu tief schürft, dem droht Gefahr.“*
 
-Rüdiger wollte wissen, wie genau sein Großvater gestorben war. Er nahm sich vom Abt die Chronik des Klosters und las darin, Nacht für Nacht. Doch die Jahre, die er suchte, fehlten; sie lagen, sagte der Abt, in der alten Truhe im Keller, zu der seit Langem der Schlüssel fehlte.
+Rüdiger wollte wissen, wie genau sein Großvater gestorben war. Er nahm sich vom Abt die Chronik des Klosters, denn eine eigene hatte das uralte Geschlecht derer vom und zum Drudenfuß nicht, und las darin, Nacht für Nacht. Doch die Jahre, die er suchte, fehlten; sie lagen, sagte der Abt, in der alten Truhe im Keller, zu der seit Langem der Schlüssel fehlte.
 
 Der Abt lieh sich vom Schmied dessen schwersten Hammer und schlug das Schloss auf. Darin lagen Briefe und Urkunden, und Rüdiger las weiter. Er fand den Namen seines Großvaters, dann eine Fehde, dann ein niedergebranntes Dorf. Je weiter er las, desto blasser wurde er.
 

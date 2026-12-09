@@ -202,6 +202,14 @@ def weiter(nr, x, y):
     return (x, y) if erste == x else (y, x)
 
 
+def wege(nr, x, y):
+    """(zuvor, weiter): mit Weg II die beiden Vorgänger und Nachfolger, sonst (None, Weg I)."""
+    if TAB2 is None:
+        return None, weiter(nr, x, y)
+    vor = (next(m for m in TAB2[0] if TAB2[0][m] == nr), next(m for m in TAB2[1] if TAB2[1][m] == nr))
+    return vor, weiter2(nr)
+
+
 def weiter2(nr):
     """Weg II (c-b-x / c-x-b) aus daten/fantasy/fortsetzung.yaml, weg2; ohne Tabelle None."""
     return None if TAB2 is None else (TAB2[0][nr], TAB2[1][nr])
@@ -252,7 +260,7 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
             rest = [x for x in EL if x not in (a, b)]
             nummern = [n for n in sorted(T) if sorted(T[n]['elemente']) == sorted(rest)]
             links = ['\\geschichtennr{%d}' % n for n in nummern]
-            out.append('\\begegnungsende{Was tun %s, %s und %s währenddessen? Lies %s oder %s.}' % (
+            out.append('\\begegnungsende{Zurück zu %s, %s und %s: Lies %s oder %s.}' % (
                 *(F[x]['name'] for x in rest), ', '.join(links[:-1]), links[-1]))
     with open(os.path.join(ziel_dir, 'begegnungen.tex'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(out) + '\n')
@@ -271,12 +279,10 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
         # die bisher zugesehen haben (die volle Ziehung a b c d e um zwei Stellen weitergedreht).
         # Reihenfolge wie bei den Begegnungen: c-d-e gehört zu d-e, c-e-d zu e-d.
         nach = {tuple(T[m]['elemente']): m for m in T}
-        w1 = weiter(nr, nach[(c, d, e)], nach[(c, e, d)])
-        if weiter2(nr):
-            ergaenzung += ('\\\\ Wie geht es weiter? I.~Lies \\geschichtennr{%d} oder \\geschichtennr{%d}.\\quad II.~Lies \\geschichtennr{%d} oder \\geschichtennr{%d}.'
-                           % (w1 + weiter2(nr)))
-        else:
-            ergaenzung += '\\\\ Wie geht es weiter? Lies \\geschichtennr{%d} oder \\geschichtennr{%d}.' % w1
+        vor, nach_ = wege(nr, nach[(c, d, e)], nach[(c, e, d)])
+        if vor:
+            ergaenzung += '\\\\ Was geschah zuvor? Lies \\geschichtennr{%d} oder \\geschichtennr{%d}.' % vor
+        ergaenzung += '\\\\ Wie geht es weiter? Lies \\geschichtennr{%d} oder \\geschichtennr{%d}.' % nach_
         wer = '%s, %s' % (gross(satz_handlung(F[a], F[b], schritt(a, b))), satz_handlung(F[b], F[c], schritt(b, c)))
         out.append('\\elemente{%s}{%s}{%s}' % (a, b, c))
         out.append('\\geschichte{%d}{%s}{%s}{%s %s}{%s}' % (nr, t['titel'], wer, t['wendung'], W[t['wendung']]['name'], t['urteil']))
@@ -322,14 +328,14 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
 TEXTE = {
     'de': {'verb': {1: 'gibt', 4: 'nimmt von', 2: 'verlangt von', 3: 'widersetzt sich'},
            'dieweil2': 'Was tun %s und %s währenddessen? Lies %s oder %s.',
-           'dieweil3': 'Was tun %s, %s und %s währenddessen? Lies %s oder %s.',
-           'weiter': 'Wie geht es weiter? Lies %s oder %s.',
-           'weiter2': 'Wie geht es weiter? I.~Lies %s oder %s.\\quad II.~Lies %s oder %s.'},
+           'dieweil3': 'Zurück zu %s, %s und %s: Lies %s oder %s.',
+           'zuvor': 'Was geschah zuvor? Lies %s oder %s.',
+           'weiter': 'Wie geht es weiter? Lies %s oder %s.'},
     'en': {'verb': {1: 'gives to', 4: 'takes from', 2: 'demands of', 3: 'resists'},
            'dieweil2': 'What are %s and %s doing meanwhile? Read %s or %s.',
-           'dieweil3': 'What are %s, %s and %s doing meanwhile? Read %s or %s.',
-           'weiter': 'What happens next? Read %s or %s.',
-           'weiter2': 'What happens next? I.~Read %s or %s.\\quad II.~Read %s or %s.'},
+           'dieweil3': 'Back to %s, %s and %s: read %s or %s.',
+           'zuvor': 'What happened before? Read %s or %s.',
+           'weiter': 'What happens next? Read %s or %s.'},
 }
 
 
@@ -387,9 +393,11 @@ def einzeln(sprache, basis):
         else:
             text = '\\emph{(%s)}' % ('noch nicht geschrieben' if sprache == 'de' else 'not yet written')
         wer = '%s, %s' % (gross(satz(F[a], F[b], schritt(a, b))), satz(F[b], F[c], schritt(b, c)))
-        verweis = (tx['dieweil2'] % (nenne(de), nenne(e), plink('%s-%s' % (de, e)), plink('%s-%s' % (e, de)))
-                   + '\\\\ ' + (tx['weiter2'] % tuple(map(tlink, weiter(nr, nach[(c, de, e)], nach[(c, e, de)]) + weiter2(nr)))
-                                if weiter2(nr) else tx['weiter'] % tuple(map(tlink, weiter(nr, nach[(c, de, e)], nach[(c, e, de)])))))
+        vor, nach_ = wege(nr, nach[(c, de, e)], nach[(c, e, de)])
+        verweis = tx['dieweil2'] % (nenne(de), nenne(e), plink('%s-%s' % (de, e)), plink('%s-%s' % (e, de)))
+        if vor:
+            verweis += '\\\\ ' + tx['zuvor'] % tuple(map(tlink, vor))
+        verweis += '\\\\ ' + tx['weiter'] % tuple(map(tlink, nach_))
         with open(os.path.join(ziel_dir, 'tripel-%d.tex' % nr), 'w', encoding='utf-8') as f:
             f.write('\\orakelgeschichte{%s}{%s}{%s}\n%s\n\\orakelgeschichteende\n' % (t['titel'], wer, verweis, text))
     for a in EL:

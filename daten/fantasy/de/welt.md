@@ -170,6 +170,10 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 Müllerin, Meierin, Schmied und Schulze: die alten Ämter jedes Tals, und heute die häufigsten deutschen
 Familiennamen (Müller, Meier, Schmidt, Schulz). Das wird nirgends erklärt; wer es bemerkt, hat seinen Spaß daran.
 
+Abt und Ritter tragen Titel, die größer sind als sie selbst. Agricola heißt schon wie ein Bauer und benimmt
+sich auch so. Rüdiger ist ein wenig Don Quijote: Fast alles an ihm ist alt oder beschädigt, die Rüstung des
+Vaters verbeult (20), die eigene zerschlagen (46), der Wehrturm verfallen (45), das Pferd ein alter Klepper (23).
+
 ## Gerede und Gefühle
 
 Die Leute im Dorf reden übereinander, und sie liegen oft daneben. Gerüchte kommen sparsam vor, je ein Satz
@@ -206,7 +210,7 @@ In einem Dorf dieser Zeit gibt es überall Tiere; sie sollen in den Geschichten 
 - **Bäuerin**: Kühe (6), Ochsen (44), Schweine, Gänse (18), Hühner mit Hahn und Küken, Bienen (28), Hofkatzen, ein Hofhund;
   das Waisenlamm aus 51 wird ihr Schaf.
 - **Müllerin**: Schafe, die die Kleie fressen (50, 51); Katzen gegen die Mäuse im Mehl.
-- **Ritter**: Pferde (2, 23), Jagdhunde, Tauben im Wehrturm.
+- **Ritter**: Pferde (2), darunter ein alter Klepper (23), Jagdhunde, Tauben im Wehrturm.
 - **Kloster**: Kühe, Schweine, Bienen für das Wachs.
 - **Schmied**: beschlägt Pferde und Ochsen (18); ein Hund am Haus.
 - **Wild**: Hasen, Igel, Füchse, Rehe im Wald, Forellen im Bach, Raben. Im Spiel kommen Hasen, Igel, Gänse

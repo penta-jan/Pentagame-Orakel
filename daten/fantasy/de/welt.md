@@ -215,9 +215,9 @@ Wer wen wie sieht (Zeile über Spalte):
 |---|---|---|---|---|---|
 | **Bäuerin** | | lieb, ein Kindskopf; sein Flirten schmeichelt ihr | verlässlich, aber zu langsam | findet ihn anziehend und möchte ihn eigentlich; ärgert sich über seine Strenge | Ratgeberin, ein wenig unheimlich |
 | **Schmied** | verliebt | | Spielverderber, aber er weiß, wer ihn im Winter füttert (14) | Rivale, „Angeber in Blech“ | fürchtet sie ein bisschen |
-| **Abt** | väterlich; ihr Drängen strengt ihn an | sorgt sich um den Verschwender | | sieht den unsicheren Jungen und respektiert ihn | braucht sie und misstraut ihrem Kräuterwissen |
+| **Abt** | väterlich; ihr Drängen strengt ihn an | sorgt sich um den Verschwender | | sieht den unsicheren Jungen und respektiert ihn | kennt sie aus Jugendtagen, weiß um ihre gute Seele und nimmt sie in Schutz; ihrem Kräuterwissen traut er nicht ganz |
 | **Ritter** | heimlich verliebt, zeigt es nicht | unberechenbar | eine Art Vaterersatz | | unheimlich anziehend; sie verunsichert ihn |
-| **Müllerin** | mag sie, ein ungeduldiges Kind | laut, mit gutem Herzen | Hausherr der Mühle; sie hält Abstand | unreif, aber anziehend: unverheiratet und von Adel | |
+| **Müllerin** | mag sie, ein ungeduldiges Kind | laut, mit gutem Herzen | kennt ihn aus Jugendtagen; er ist der Herr ihrer Mühle, und was einmal zwischen ihnen war, sagt keiner | unreif, aber anziehend: unverheiratet und von Adel | |
 
 Beim Herbstfest wollen Schmied und Ritter den ersten Tanz mit der Bäuerin, und sie tanzt mit dem Sohn des
 Wirts (48). Zwischen Bäuerin und Ritter bleibt etwas offen; die Müllerin ist stille Rivalin. Ausgesprochen

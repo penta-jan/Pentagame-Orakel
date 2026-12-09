@@ -1,7 +1,7 @@
 \addchap{Anhang: Wege durch die Geschichten}
 \markboth{Anhang: Wege durch die Geschichten}{}
 \input{build/fantasy/de/fortsetzung}
-Unter jeder Geschichte steht: „Wie geht es weiter? Lies \dots{} oder \dots.“ Welche zwei Geschichten das sind, ergibt sich aus dem Inhalt: Wer zuletzt gehandelt hat, beginnt die nächste, zusammen mit den beiden, die bisher zugesehen haben. Weil die beiden Zuschauer in zwei Reihenfolgen auftreten können, gibt es immer genau zwei Fortsetzungen. Offen ist nur, welche zuerst genannt wird. Dieser Anhang erzählt, wie diese Wahl getroffen ist, und warum es dafür keine einfache Regel gibt.
+Unter jeder Geschichte steht: „Wie geht es weiter? I.~Lies \dots{} oder \dots. II.~Lies \dots{} oder \dots.“ Auf Weg~I ergibt sich aus dem Inhalt, welche zwei Geschichten das sind: ergibt sich aus dem Inhalt: Wer zuletzt gehandelt hat, beginnt die nächste, zusammen mit den beiden, die bisher zugesehen haben. Weil die beiden Zuschauer in zwei Reihenfolgen auftreten können, gibt es immer genau zwei Fortsetzungen. Offen ist nur, welche zuerst genannt wird. Dieser Anhang erzählt, wie diese Wahl getroffen ist, und warum es dafür keine einfache Regel gibt; am Ende folgt Weg~II.
 
 \addsec{Das Ziel}
 Wer immer der ersten Empfehlung folgt, soll alle sechzig Geschichten lesen und dann wieder bei der ersten ankommen; ebenso, wer immer der zweiten folgt, auf einem anderen Weg. Von Geschichte~1 aus sehen die beiden Runden so aus:
@@ -37,6 +37,20 @@ Mindestens vier Weichen muss man gegen eine solche Regel stellen, damit beide Em
 \smallskip
 \parbox{0.92\linewidth}{\footnotesize Die sechzig Geschichten wie Minuten auf einem Zifferblatt, 1 oben, im Uhrzeigersinn. Die Farbe zeigt, wer beginnt. Jeder Strich führt zur ersten Empfehlung. Schwarz ist die längste Runde, rot sind die übrigen; grau gestrichelt ist, was nur hinein-, aber nicht wieder herausführt. Die einfache Regel nennt die Zuschauer in der Reihenfolge des Kreises; die erste Empfehlung führt dann in eine von zwei Runden zu je sechs Geschichten, und die Hälfte der Geschichten kommt nie als erste Empfehlung vor.}
 \end{figure}
+
+\addsec{Weg II}
+Auf Weg~II beginnt ebenfalls, wer zuletzt gehandelt hat (c). Aber der, mit dem er zuletzt zu tun hatte (b), bleibt dabei, und nur einer der beiden Zuschauer kommt hinzu: c‑b‑x oder c‑x‑b, mit x gleich d oder e. Das sind vier Fortsetzungen statt zwei, und die Geschichten hängen enger zusammen, weil zwei Figuren bleiben.
+
+Näher läge noch b‑c‑x: Der Erste geht, die beiden anderen bleiben in ihrer Reihenfolge, ein Neuer kommt hinzu. Das trägt aber nicht. An jedem Paar b‑c kommen drei Geschichten an und gehen drei weiter, und keine darf zu dem zurückführen, der gerade gegangen ist. Dafür gibt es an jedem Paar nur zwei Möglichkeiten, und jede der $2^{20}$ Tabellen vertauscht die sechzig Geschichten untereinander so, dass sich die Vertauschungen paarweise aufheben: Die Umordnung ist \emph{gerade}. Eine einzige Runde durch alle sechzig ist aber ungerade, denn sie besteht aus 59 Vertauschungen. Darum führt keine dieser Tabellen in einer Runde durch das Buch. Auch jedes einzelne Muster von Weg~II, etwa immer c‑b‑x, scheitert; erst beide zusammen tragen, dann aber in sehr vielen Tabellen. Von den vier Fortsetzungen lassen sich sogar alle vier zu je einer Runde ordnen.
+
+Das Buch nennt zwei davon und wählt sie nach den Jahreszeiten. Die meisten Geschichten beginnen und enden zu einer bestimmten Zeit des Jahres. Die Tabelle ist so gewählt, dass die nächste Geschichte möglichst in derselben oder der folgenden Jahreszeit beginnt. Nur \fswegzweizurueck{} Mal führt Weg~II in die Jahreszeit davor zurück, Weg~I dagegen \fswegeinszurueck{} Mal. Von Geschichte~1 aus:
+
+\begin{quote}\small\raggedright
+\textit{Immer die erste:} \fswegzweierste
+
+\smallskip
+\textit{Immer die zweite:} \fswegzweizweite
+\end{quote}
 
 % \addsec{Selbst nachrechnen}
 % Die Tabelle steht in \texttt{daten/fantasy/fortsetzung.yaml} und lässt sich gegen jede andere der $14\,241\,840$ austauschen. Das Programm \texttt{tools/fortsetzung.py} prüft eine Tabelle, sucht neue, zählt und zeichnet die Zifferblätter.

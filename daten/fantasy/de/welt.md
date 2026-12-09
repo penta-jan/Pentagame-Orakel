@@ -85,7 +85,9 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   fällt der Ritter quer über den Platz, die Bäuerin pflanzt eine junge (42). Hier wird beim Herbstfest
   getanzt (48). Das Kloster liegt nicht im Dorf, sondern darüber am Hang.
 - **Die Brücke** über den Bach (41) verbindet den Dorfplatz mit dem Ostufer, wo der Hof der Bäuerin liegt.
-- **Das Wirtshaus** am Dorfplatz, mit Scheune (54); davor sitzen die Burschen (13).
+- **Der Dorfkrug** am Dorfplatz, mit Scheune (54); davor sitzen die Burschen (13), drinnen schenkt der Wirt aus
+  (48, 49, 54). Übernachten kann man im Dorf nicht; ein Wirtshaus mit Pferdewechsel gäbe es erst oben am Pass.
+  Bier und Brot gibt es auch in der Mühlschänke der Müllerin.
 - **Die Kirche** des Dorfes ist die Klosterkirche; eine eigene Dorfkirche gibt es nicht.
 - **Zäune**: Gärten haben Flechtzäune oder Hecken, Weiden und Koppeln Latten- oder Stangenzäune.
 

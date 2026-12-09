@@ -143,7 +143,7 @@ Im Hochsommer wurde er ungeduldig. Er wollte die Sensen endlich im Korn sehen un
 
 Als die Zeit gekommen war, stand das Korn gelb und schwer. Die Mönche mähten es Tag um Tag, banden die Garben, und der Abt gab einen großen Teil davon dem Ritter, der es in die Bergdörfer brachte, wo der Hagel alles zerschlagen hatte.
 
-Der Ritter lud die letzte Garbe auf und betrachtete das Stoppelfeld, auf dem die Mönche seit Sonnenaufgang gearbeitet hatten. Dann sah er hinüber zum Wirtshaus, vor dem ein paar Burschen in der Sonne saßen, und erklärte: »Wer die heißen Tage nur mit Müßiggang verbringt, versäumt die Ernte.«
+Der Ritter lud die letzte Garbe auf und betrachtete das Stoppelfeld, auf dem die Mönche seit Sonnenaufgang gearbeitet hatten. Dann sah er hinüber zum Dorfkrug, vor dem ein paar Burschen in der Sonne saßen, und erklärte: »Wer die heißen Tage nur mit Müßiggang verbringt, versäumt die Ernte.«
 
 ## 14 · Die Scheune
 *Schmied → Abt → Müllerin · II Prüfen · „Der Winter prüft den Sommer.“*
@@ -458,7 +458,7 @@ Am vierten Morgen zog die Müllerin das Schütz. Die Flut schoss herab, hob den 
 
 Die alte Linde am Dorfplatz war innen hohl, und bei jedem Sturm ächzte sie über den Dächern. Der Platz gehörte dem Kloster, und der Abt beschloss, sie fällen zu lassen. Rüdiger, der in seinem Leben schon viele Bäume gefällt hatte, nahm sich die Axt des Abts und zwei Brüder zur Hilfe. Er ging lange um die Linde herum, sah hinauf zu ihrer Krone und hinüber zu den Dächern.
 
-Da kam die Bäuerin gelaufen. Unter dieser Linde habe schon ihre Großmutter getanzt, und sie bat den Abt, das Fällen zu verbieten. Der Abt hörte sie an, doch er ließ sich nicht abbringen; lieber jetzt, sagte er, als im nächsten Sturm auf das Dach des Wirtshauses.
+Da kam die Bäuerin gelaufen. Unter dieser Linde habe schon ihre Großmutter getanzt, und sie bat den Abt, das Fällen zu verbieten. Der Abt hörte sie an, doch er ließ sich nicht abbringen; lieber jetzt, sagte er, als im nächsten Sturm auf das Dach des Dorfkrugs.
 
 Rüdiger schlug die Fallkerbe auf der Seite zum Platz hin. »Wenn etwas enden muss, bestimme, wie«, sagte er, ohne aufzusehen. Und als der Stamm zu knarren begann: »Ein Fall lässt sich nicht immer verhindern, wohl aber lenken: dorthin, wo er niemanden verletzt.«
 
@@ -588,7 +588,7 @@ Im Herbst trug Morganas Baum zwölf Äpfel, groß und rot wie nie. Auch bei der 
 ## 54 · Der Brunnen
 *Müllerin → Ritter → Schmied · VI Beistehen · „Wer sich selbst genügt, braucht Feinde nicht zu fürchten.“*
 
-Als im Sommer die Scheune des Wirts abbrannte, hieß es im Dorf bald, Morgana sei schuld. Der Schmied, dem sie im Frühjahr das Bier verhext haben sollte, schrie es am lautesten. Im Wirtshaus verabredeten sie sich, am Abend mit Fackeln zu ihrer Mühle zu ziehen.
+Als im Sommer die Scheune des Wirts abbrannte, hieß es im Dorf bald, Morgana sei schuld. Der Schmied, dem sie im Frühjahr das Bier verhext haben sollte, schrie es am lautesten. Im Dorfkrug verabredeten sie sich, am Abend mit Fackeln zu ihrer Mühle zu ziehen.
 
 Morgana bekam Wind davon. Sie ging zum Ritter, der in jener Nacht im Dorf gewesen war, und nahm ihn in die Pflicht: Er habe doch mitbekommen, wie das Feuer ausbrach. Der Ritter ging mit ihr zurück und stellte sich vor ihre Tür, noch bevor es dunkel wurde.
 

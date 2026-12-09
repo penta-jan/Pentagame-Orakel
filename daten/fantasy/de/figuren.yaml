@@ -11,7 +11,7 @@ Holz:
   akk: die Bäuerin
   pron: {nom: sie, dat: ihr, akk: sie}
   poss: ihr
-  wesen: jung, führt ihren Hof selbst, sät und pflanzt, voller Pläne
+  wesen: jung, führt den Meierhof des Klosters selbst, den größten Hof im Tal; sät und pflanzt, voller Pläne
 Feuer:
   name: Schmied
   vorname: Sebald
@@ -44,7 +44,7 @@ Metall:
   akk: den Ritter
   pron: {nom: er, dat: ihm, akk: ihn}
   poss: sein
-  wesen: jung und im Grunde unsicher, streng, weil er Vater und Großvater gerecht werden will; sitzt auf einem kleinen Gut oben im Tal mit altem Wehrturm am Weg zum Pass, ein Lehen des Grafen, dem er dient; klar, streng, gerecht, hält sein Wort
+  wesen: jung und im Grunde unsicher, streng, weil er Vater und Großvater gerecht werden will; sitzt auf einem kleinen Gut oben im Tal mit altem Wehrturm am Weg zum Pass, ein Lehen des Grafen; Vogt des Klosters, dem er dient; klar, streng, gerecht, hält sein Wort
 Wasser:
   name: Müllerin
   vorname: Morgana

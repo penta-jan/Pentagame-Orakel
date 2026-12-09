@@ -66,7 +66,7 @@ Am selben Tag kam der Abt. Der Bach gehöre dem Kloster, polterte er, und nieman
 
 Berta steckte die Ruten eine nach der anderen ins Ufer, umsichtig, mit einer Handbreit Abstand. Die Müllerin sah ihr kurz zu. »Halte fest, was dich hält«, flüsterte sie ihr zu. »Gewissheiten gehen verloren, alte Bindungen lösen sich.«
 
-Jahre gingen ins Land. Die Weiden wurden hoch, und ihre Wurzeln hielten das Ufer; drüben wuchs keine Kiesbank mehr. Der Abt kam einmal vorbei und betrachtete den Bach, der noch immer seine Bögen schlug, nun aber zwischen festen Ufern. Reich standen Forellen darin. Da kam ihm der Gedanke: Wer jede Veränderung seiner Heimat abwehrt, erstarrt mit ihr.
+Jahre gingen ins Land. Die Weiden wurden hoch, und ihre Wurzeln hielten das Ufer; drüben wuchs keine Kiesbank mehr. Der Abt kam einmal vorbei und betrachtete den Bach, der noch immer seine Bögen schlug, nun aber zwischen festen Ufern. Unter den Weidenwurzeln standen Forellen, wo früher nur Geröll gelegen hatte. Hätte er seinen Willen bekommen, wäre alles beim Alten geblieben: ein Bach, der frisst, und Kies, der liegt. Da kam ihm der Gedanke: Wer jede Veränderung seiner Heimat abwehrt, erstarrt mit ihr.
 
 ## 7 · Der Eckstein
 *Bäuerin → Abt → Ritter · VII Pflegen · „Feines wird aus Rohem.“*
@@ -82,7 +82,7 @@ Berta war empört. Der Ritter strich schweigend über den Stein. Dann sah er auf
 ## 8 · Der Acker
 *Bäuerin → Abt → Schmied · VIII Erschließen · „Gebrochener Boden nimmt die Wärme auf.“*
 
-Hinter der Klostermauer lag ein Stück Wald, das die Mönche vor Jahren gerodet, aber nie urbar gemacht hatten; überall steckten noch die alten Wurzelstöcke im Boden. Berta forderte, dass der Abt es ihr überlasse, und weil er nicht Nein sagen konnte, gruben ihre Knechte und die Brüder im Frühjahr an den Stöcken, bis ihnen die Hände schmerzten.
+Hinter der Klostermauer lag ein Stück Wald, das die Mönche vor Jahren gerodet, aber nie urbar gemacht hatten; überall steckten noch die alten Wurzelstöcke im Boden. Berta forderte, dass der Abt es ihr überlasse, und weil er nicht Nein sagen konnte, gruben ihre Knechte und die Brüder im Frühjahr an den Stöcken, bis ihnen die Hände schmerzten. Sie trieb sogar ihre Schweine darauf, die zwischen den Stöcken wühlten.
 
 Doch die Stöcke saßen fest, und der Boden blieb kalt. Da ging der Abt zum Schmied und lieh sich seine Glut, einen eisernen Topf voll, den er vorsichtig über das Feld trug. Sie bohrten Löcher in die Stöcke, legten die Glut hinein und ließen sie tagelang schwelen, Stock um Stock, bis das Holz von innen ausgebrannt war. Dann rissen sie die Reste mit den Ochsen heraus und pflügten die Asche unter.
 
@@ -181,7 +181,7 @@ Sebald legte das Scheit vorsichtig in den Ofen. Die Bäuerin sah den Ringen nach
 ## 17 · Das Beet
 *Schmied → Bäuerin → Abt · V Ausholen · „Loslassen gibt Kraft.“*
 
-Den ganzen Winter nahm Sebald von der Bäuerin Holz für seinen Ofen und machte ihr dafür, woran es dem Hof fehlte. Hinter seinem Haus wuchs ein Berg aus Asche, grau und fein.
+Den ganzen Winter nahm Sebald von der Bäuerin Holz für seinen Ofen und machte ihr dafür, woran es dem Meierhof fehlte. Hinter seinem Haus wuchs ein Berg aus Asche, grau und fein.
 
 Im Frühjahr wollte die Bäuerin den Kohl ziehen, den die Mönche aus dem Süden mitgebracht hatten, mit Köpfen so groß wie ein Brotlaib. Sie ging zum Abt und bat ihn um Samen. Der Abt zögerte; davon gab er nicht gern etwas her. Dann legte er ihr eine Handvoll in ein Tuch, nicht mehr.
 
@@ -251,7 +251,7 @@ Im Berg über dem Tal, auf dem Land des Klosters, verlief eine Silberader, doch 
 
 Die Müllerin kam mit einem Eimer kalten Wassers und goss ihn über den glühenden Stein. Sebald fuhr wütend auf, sie verderbe ihm die Arbeit, und widersetzte sich ihr; er heizte nur noch stärker. Erst nach Tagen merkte er, dass es dort, wo ihr Wasser getroffen hatte, im Fels knackte.
 
-Von da an wechselten sie sich ab, Feuer und Wasser, Tag für Tag. Das Wasser holte die Müllerin vom Bach, in zwei Fässern auf dem Pferd des Ritters, das sie sich jeden Morgen bei ihm lieh. Bald kam der Ritter selbst mit hinauf. Am siebten Tag sprang der Fels, und die Ader lag offen. Der Ritter strich über das blanke Erz und sagte zu Sebald: »Bleib dran, auch wenn der Widerstand groß ist. Wo Eifer und Nüchternheit einander abwechseln, Tag für Tag, bekommt selbst das Starrste Risse.«
+Von da an wechselten sie sich ab, Feuer und Wasser, Tag für Tag. Das Wasser holte die Müllerin vom Bach, in zwei Fässern auf dem alten Klepper des Ritters, das sie sich jeden Morgen bei ihm lieh. Bald kam der Ritter selbst mit hinauf. Am siebten Tag sprang der Fels, und die Ader lag offen. Der Ritter strich über das blanke Erz und sagte zu Sebald: »Bleib dran, auch wenn der Widerstand groß ist. Wo Eifer und Nüchternheit einander abwechseln, Tag für Tag, bekommt selbst das Starrste Risse.«
 
 Sebald betrachtete die Müllerin, die ihren Eimer ausschüttelte, und brummte: »Wer nur Druck macht und nie innehält, erreicht nichts.«
 
@@ -557,7 +557,7 @@ Im Herbst brachte die Bäuerin die Schafe zurück, und die Lämmer waren groß g
 
 Im Frühjahr gab Morgana der Bäuerin ein Waisenlamm. Die Bäuerin zog es mit der Flasche auf, trug es im Arm durch den letzten Schnee und ließ es neben dem Herd schlafen.
 
-Im Herbst kam der Ritter, dem der Wind durch den Mantel fuhr. Er wollte die Wolle des Schafs, jetzt gleich, für einen neuen Umhang. Die Bäuerin weigerte sich. Das Schaf solle seine Wolle über den Winter behalten; im Frühjahr könne er sie haben. Der Ritter ritt fröstelnd heim.
+Im Herbst kam der Ritter von der Hirschjagd vorbei, und der Wind fuhr ihm durch den Mantel. Er wollte die Wolle des Schafs, jetzt gleich, für einen neuen Umhang. Die Bäuerin weigerte sich. Das Schaf solle seine Wolle über den Winter behalten; im Frühjahr könne er sie haben. Der Ritter ritt fröstelnd heim.
 
 Im Mai schor die Bäuerin das Schaf zum ersten Mal, vorsichtig, Strich um Strich. Morgana saß dabei und sah zu, wie es danach, mager und nackt, zurück auf die Weide sprang. »Begleite, was du großziehst, durch das ganze Jahr«, sagte sie. »Erst hilfst du ihm auf die Beine, dann nimmst du ihm etwas ab, und es wächst trotzdem weiter. Wer gut begleitet, nimmt nur, was nachwachsen kann.«
 

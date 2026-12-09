@@ -47,7 +47,16 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 - **Der Bach** entspringt am Talschluss im Fels, gleich oberhalb der Mühle, fließt durch ihren Teich (die Klause)
   und über das Mühlrad, durch den Wald des Abts (41), hinüber ans Ostufer durch den Weiher der Bäuerin und
   am Dorf vorbei, schwingt zurück an den Hang unter dem Kloster (59) und wird unterhalb zum **Fluss**.
-  Im Frühjahr führt er Hochwasser, das bis an die Mühle reichen kann (50, 58).
+  Im Frühjahr führt er Hochwasser, das bis an die Mühle reichen kann (50, 58). Forellen stehen unter den
+  Weidenwurzeln (6).
+- **Höhen** (ungefähr, nirgends genannt): Talausgang mit der Schmiede um 500 m, das Dorf um 650 m, die Mühle am
+  Talschluss um 800 m. Darüber Buchen, dann Fichten und Lärchen (41), über der Baumgrenze um 1800 m die
+  **Almen**, der Pass auf gut 2000 m. Wein gedeiht gut nur unten am Südhang der Schmiede; der Hang des Ritters
+  liegt an der Grenze und erfriert leicht.
+- **Die Alm** gehört dem Kloster und wird gemeinsam genutzt. Im Frühsommer treibt man das Jungvieh und die
+  Rinder hinauf (Almauftrieb); ein Hirt oder eine Sennerin hütet sie den Sommer über und macht Käse. Im Herbst
+  kommen sie geschmückt wieder herunter (Almabtrieb), ein Fest im Dorf. Bisher in keiner Geschichte; Stoff
+  für später.
 - **Das Moor** liegt am Fuß des Berges im Talschluss, unterhalb des Teichs der Müllerin, der es speist (24).
   Es ist ein **Niedermoor** (vom Grund- und Quellwasser gespeist), kein Hochmoor. Man sticht dort Torf.
 - **Der Weiher der Bäuerin** liegt in der Talmitte am Ostufer, neben ihrem Hof: ein großer, von ihren
@@ -142,10 +151,13 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 
 ## Wem was gehört
 
-- **Der Ritter** hat sein Gut vom Grafen zu Lehen. Sein Vater forderte einst Frondienst von den Höfen am
-  Bach; der Hof der Bäuerin ist aber frei. Wo das Gut an ihre Äcker grenzt, steht ein Birnbaum am
+- **Das Tal** gehört dem Kloster (eigentlich einer Abtei; für ein so kleines Kloster wäre ein Prior der passende
+  Vorsteher, doch es bleibt beim Abt).
+- **Der Ritter** hat sein Gut vom Grafen zu Lehen und ist **Vogt** des Klosters: Er schützt das Tal und hält
+  Gericht. Ein großer Herr ist er nicht, eher ein Edelfreier oder Schulze mit Pferd, Schwert und Turm (Prolog).
+  Sein Vater forderte einst Frondienst von den Höfen am Bach; der Meierhof der Bäuerin war davon frei. Wo das Gut an ihre Äcker grenzt, steht ein Birnbaum am
   Rain; das Gut reiche bis dorthin, steht in der Grenzbeschreibung des Klosters (11). Zum Burgwerk, der Arbeit am Wehrturm, ist jeder Hof
-  verpflichtet, auch ein freier (45). Der Wald an den Hängen gehört dem Kloster und dem Rittergut, nicht den Bauern.
+  verpflichtet, auch der Meierhof (45). Der Wald an den Hängen gehört dem Kloster und dem Rittergut, nicht den Bauern.
 - **Der Graf** ist Herr des Landes; er erscheint nie selbst. Ihm gehört der Fluss; den Bach beansprucht das Kloster, und wer am Bach wohnt, muss sein
   Ufer halten. Der Bach ist die Grenze zwischen den Wiesen der Bäuerin und dem Klosterland (6). Der Graf
   erhebt Grundzins und Abgaben; den Zehnten bekommt das Kloster. Eine zusätzliche Abgabe des Grafen ist
@@ -153,7 +165,9 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 - **Das Kloster** besitzt den Westhang mit Wald und Steinbruch, den alten Schafpferch am Waldrand (der Müllerin überlassen, 50), die
   Silberader im Berg, Wiesen und Felder in der Aue, ein Brachfeld hinter der Klostermauer (8), den
   Hang über dem Garten der Müllerin, den ihm der Schmied gab (55), und die Mühle, die die Müllerin führt.
-- **Die Bäuerin** besitzt ihren freien Hof mit Garten, Feldern, der Wiese am Bach und dem Weiher.
+- **Die Bäuerin** führt den **Meierhof** des Klosters, den größten Hof im Tal, erblich und auf eigene Rechnung, mit
+  Garten, Feldern, der Wiese am Bach und dem Weiher. Sie ist die Meierin, die erste Bäuerin des Dorfes (Meier
+  und Bürgermeister haben dieselbe Wurzel). Das Wort fällt sparsam; erklärt wird es im Prolog.
 - **Der Schmied** besitzt Schmiede, Haus und den Südhang mit den Reben; ein ererbter, verwilderter Hang weit oben
   über dem Garten der Müllerin geht an das Kloster (55).
 - **Die Müllerin** besitzt Haus mit Stube und Backofen, Schafe, Brunnen, Teich mit Klause, Kräutergarten und den Erlenbruch; die Mühle führt sie für das Kloster.
@@ -161,6 +175,13 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
   strittig (24).
 - **Weitere Leute im Dorf**: der Wirt und sein Sohn (48, 49, 54), der Mühlknecht der Müllerin, Burschen, Kinder, Pilger auf dem
   Weg über den Pass (52).
+
+Müllerin, Meierin, Schmied und Schulze: die alten Ämter jedes Tals, und heute die häufigsten deutschen
+Familiennamen (Müller, Meier, Schmidt, Schulz). Das wird nirgends erklärt; wer es bemerkt, hat seinen Spaß daran.
+
+Abt und Ritter tragen Titel, die größer sind als sie selbst. Agricola heißt schon wie ein Bauer und benimmt
+sich auch so. Rüdiger ist ein wenig Don Quijote: Fast alles an ihm ist alt oder beschädigt, die Rüstung des
+Vaters verbeult (20), die eigene zerschlagen (46), der Wehrturm verfallen (45), das Pferd ein alter Klepper (23).
 
 ## Gerede und Gefühle
 
@@ -195,11 +216,19 @@ wird davon wenig; es zeigt sich in Blicken und kleinen Gesten.
 
 In einem Dorf dieser Zeit gibt es überall Tiere; sie sollen in den Geschichten vorkommen.
 
-- **Bäuerin**: Kühe (6), Ochsen (44), Schweine, Gänse (18), Hühner mit Hahn und Küken, Bienen (28), Hofkatzen, ein Hofhund;
+- **Bäuerin**: Kühe (6), Ochsen (8, 44), Schweine (8), Gänse (18), Hühner mit Hahn und Küken, Bienen (28), Hofkatzen, ein Hofhund;
   das Waisenlamm aus 51 wird ihr Schaf.
 - **Müllerin**: Schafe, die die Kleie fressen (50, 51); Katzen gegen die Mäuse im Mehl.
-- **Ritter**: Pferde (2, 23), Jagdhunde, Tauben im Wehrturm.
+- **Ritter**: Pferde (2), darunter ein alter Klepper (23), Jagdhunde, Tauben im Wehrturm. Er jagt Hirsche (51);
+  die Jagd ist Vorrecht des Adels, den Bauern verboten.
 - **Kloster**: Kühe, Schweine, Bienen für das Wachs.
 - **Schmied**: beschlägt Pferde und Ochsen (18); ein Hund am Haus.
-- **Wild**: Hasen, Igel, Füchse, Rehe im Wald, Forellen im Bach, Raben. Im Spiel kommen Hasen, Igel, Gänse
+- **Wild**: Hasen, Igel, Füchse, Hirsche und Rehe im Wald, Forellen im Bach (6), Raben. Rehe fressen in Gärten
+  und Feldern; die dichte Hecke der Bäuerin hält sie fern (Metall–Holz). Im Spiel kommen Hasen, Igel, Gänse
   und Katzen vor; die sollen auch im Buch auftauchen.
+- **Kühe, Rinder, Ochsen**: Am Haus und auf der Wiese am Bach stehen Kühe, für die Milch. In größeren Herden
+  und auf der Alm spricht man von Rindern. Ochsen ziehen Pflug und Wagen (8, 44); sie sind kräftig und nicht
+  ungefährlich, Stiere noch viel mehr, und kommen nicht nah ans Haus.
+- **Schweine** wühlen gerodetes Land um (8). Im Herbst treibt man sie zur Eichel- und Buchenmast in den Wald.
+  Der Wald gehört dem Kloster und dem Rittergut; für die Mast verlangt der Abt jedes zehnte Schwein. Darüber
+  wird gestritten (Stoff für eine Geschichte).

@@ -112,7 +112,10 @@ def mit_namen(text, X):
         if vor and m.group(1)[0].isupper():
             vor = vor.capitalize()
         return '%s%s %s%s' % (vor + ' ' if vor else '', gen, m.group(2), m.group(3))
-    text = re.sub(r'\b(der|die|das|den|dem|des|Der|Die|Das|Den|Dem|Des|zur|zum|vom|beim|im|am|ins|ans|Zur|Zum|Vom|Beim|Im|Am)\s+((?:[a-zäöüß]+\s+)*?)([A-ZÄÖÜ][\wäöüß]*)\s+' + g + r'\b',
+    # Zwischenwörter dürfen keine Stoppwörter sein; sonst setzt die Suche beim nächsten Artikel neu an
+    # („auf der die Kühe der Bäuerin“ → „auf der Bertas Kühe“, nicht „die Kühe Berta“).
+    zw = r'(?:(?!(?:%s)\s)[a-zäöüß]+\s+)' % '|'.join(sorted(stopp))
+    text = re.sub(r'\b(der|die|das|den|dem|des|Der|Die|Das|Den|Dem|Des|zur|zum|vom|beim|im|am|ins|ans|Zur|Zum|Vom|Beim|Im|Am)\s+(' + zw + r'*?)([A-ZÄÖÜ][\wäöüß]*)\s+' + g + r'\b',
                   gen_ersetzen, text)
     text = re.sub(r'\b' + g + r'\b', 'von ' + n, text) if X['geschlecht'] == 'm' else text
     for a, b in (('vom ' + t, 'von ' + n), ('zum ' + t, 'zu ' + n), ('beim ' + t, 'bei ' + n),

@@ -330,13 +330,21 @@ TEXTE = {
            'dieweil2': 'Was tun %s und %s währenddessen? Lies %s oder %s.',
            'dieweil3': 'Zurück zu %s, %s und %s: Lies %s oder %s.',
            'zuvor': 'Was geschah zuvor? Lies %s oder %s.',
+           'steht': '%s steht für %s',
+           'figur': '%s beginnt die Geschichten %s bis %s und die Begegnungen %s und %s.',
            'weiter': 'Wie geht es weiter? Lies %s oder %s.'},
     'en': {'verb': {1: 'gives to', 4: 'takes from', 2: 'demands of', 3: 'resists'},
            'dieweil2': 'What are %s and %s doing meanwhile? Read %s or %s.',
            'dieweil3': 'Back to %s, %s and %s: read %s or %s.',
            'zuvor': 'What happened before? Read %s or %s.',
+           'steht': '%s stands for %s',
+           'figur': '%s begins the stories %s to %s and the encounters %s and %s.',
            'weiter': 'What happens next? Read %s or %s.'},
 }
+
+
+E_NAME = {'de': {'Holz': 'das Holz', 'Feuer': 'das Feuer', 'Erde': 'die Erde', 'Metall': 'das Metall', 'Wasser': 'das Wasser'},
+          'en': {'Holz': 'wood', 'Feuer': 'fire', 'Erde': 'earth', 'Metall': 'metal', 'Wasser': 'water'}}
 
 
 def mit_namen_en(text, X):
@@ -417,6 +425,26 @@ def einzeln(sprache, basis):
             wer = gross(satz(F[a], F[b], s))
             with open(os.path.join(ziel_dir, 'paar-%s.tex' % k), 'w', encoding='utf-8') as f:
                 f.write('\\orakelgeschichte{%s}{%s}{%s}\n%s\n\\orakelgeschichteende\n' % (p['titel'], wer, verweis, text))
+    # Die fünf Hauptfiguren: einzeln beim Element (Orakel mit Geschichten), gesammelt im Prolog (Fantasy-Ausgabe)
+    pp = d('fantasy', sprache, 'portraets.yaml')
+    if os.path.exists(pp):
+        PO = lade(pp)
+        alle = []
+        for a in EL:
+            text = re.sub(r'^(\S+ \S+)', r'\\textsc{\1}', tex(PO[a]['text'].strip()))
+            alle.append(text)
+            titel = '%s %s' % (F[a]['name'], F[a]['vorname'])
+            eigene = [m for m in sorted(T) if T[m]['elemente'][0] == a]
+            begeg = [buchstabe['%s-%s' % (a, ziel(a, s))] for s in SCHRITTE]
+            paare_von = sorted(('%s-%s' % (a, ziel(a, s)) for s in SCHRITTE), key=lambda k: buchstabe[k])
+            er = (F[a]['pron']['nom'] if sprache == 'de' else {'Holz': 'she', 'Wasser': 'she'}.get(a, 'he')).capitalize()
+            verweis = tx['figur'] % (er, tlink(eigene[0]), tlink(eigene[-1]),
+                                     ', '.join(plink(k) for k in paare_von[:-1]), plink(paare_von[-1]))
+            with open(os.path.join(ziel_dir, 'figur-%s.tex' % a), 'w', encoding='utf-8') as f:
+                f.write('\\orakelgeschichte{\\verz{}{%s}{figur:%s}\\hypertarget{figur:%s}{%s}}{%s}{%s}\n%s\n\\orakelgeschichteende\n'
+                        % (titel, a, a, titel, tx['steht'] % (F[a]['nom'][0].upper() + F[a]['nom'][1:], E_NAME[sprache][a]), verweis, text))
+        with open(os.path.join(basis, 'build', 'fantasy', sprache, 'figuren.tex'), 'w', encoding='utf-8') as f:
+            f.write('\n\n'.join(alle) + '\n\n')
     print('build/fantasy/%s/einzeln/: %d Texte für das Orakel-Buch' % (sprache, zahl))
 
 

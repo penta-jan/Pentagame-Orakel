@@ -1107,6 +1107,12 @@ daten/fantasy/de/kapitel.yaml:
   7.text: 96ebb8a385
   8.text: acd3fb4b55
   9.text: 7091f328eb
+daten/fantasy/de/portraets.yaml:
+  Erde.text: f388ce05e2
+  Feuer.text: ddb21ab05b
+  Holz.text: 42cb7ad504
+  Metall.text: 56d12fc10a
+  Wasser.text: 03df191b3c
 daten/fantasy/de/szenen.yaml:
   Erde-Feuer.ding: 084f04b73a
   Erde-Feuer.text: 9b4b0e37ed
@@ -1341,10 +1347,5 @@ kapitel/fantasy/de/lesen.tex:
 - fb878d0592
 - 86ae882df1
 kapitel/fantasy/de/prolog.tex:
-- f192d379e8
-- c24a6a00dc
-- bc17391773
-- 734a8587be
-- 6058ca5b1c
-- 198409d210
-- 5f813db2f2
+- 6c6dafb2af
+- ac62d74dfa

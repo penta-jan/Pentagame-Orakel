@@ -27,13 +27,13 @@ Es wurde nur ein kleines Fass, aber ein Wein, von dem man im Dorf noch Jahre sp�
 ## 3 · Das Nest
 *Bäuerin → Schmied → Müllerin · III Begleiten · „Wer behütet, lehrt auch fliegen.“*
 
-An einem Morgen im Frühsommer fand Berta unter der alten Eiche einen jungen Falken, der aus dem Nest gefallen war, noch flaumig und zu schwach zum Fliegen. Sie brachte ihn zum Schmied, denn in seiner Schmiede war es Tag und Nacht warm. Der Schmied zischte, er habe für so etwas keine Zeit. Doch endlich baute er doch einen Vogelbauer und fütterte den Falken mit Fleischstückchen von der Spitze seiner Zange.
+An einem Morgen im Frühsommer fand Berta unter der alten Eiche einen jungen Raben, der aus dem Nest gefallen war, noch flaumig und zu schwach zum Fliegen. Sie brachte ihn zum Schmied, denn in seiner Schmiede war es Tag und Nacht warm. Der Schmied zischte, er habe für so etwas keine Zeit. Doch endlich baute er doch einen Vogelbauer und fütterte den Raben mit Fleischstückchen von der Spitze seiner Zange.
 
-Bald darauf kam die Müllerin. Ein Falke gehöre nicht in eine Schmiede, sagte sie; sie wolle ihn zu sich nehmen. Der Schmied verweigerte ihn ihr und schob sie zur Tür hinaus. Am selben Abend ging ein Gewitter nieder, und im Dorf hieß es, die Müllerin habe es geschickt. Der Falke duckte sich bei jedem Donner, und der Schmied blieb die ganze Nacht neben dem Vogelbauer sitzen.
+Bald darauf kam die Müllerin. Ein Rabe gehöre nicht in eine Schmiede, sagte sie; sie wolle ihn zu sich nehmen. Der Schmied verweigerte ihn ihr und schob sie zur Tür hinaus. Am selben Abend ging ein Gewitter nieder, und im Dorf hieß es, die Müllerin habe es geschickt. Der Rabe duckte sich bei jedem Donner, und der Schmied blieb die ganze Nacht neben dem Vogelbauer sitzen.
 
-Der Sommer ging hin. Der Falke wurde groß, und sein Gefieder glänzte, aber er flog nie weiter als bis aufs Dach der Schmiede und kam immer gleich zurück in seinen Vogelbauer. Eines Tages stand die Müllerin wieder in der Tür. Sie betrachtete die beiden eindringlich. »Gib Schutz, solange er gebraucht wird, und nicht länger«, sagte sie zum Schmied. »Was du großziehst, muss bald allein durch das Wetter. Bleib in der Nähe, wenn es stürmt; den Flug selbst kannst du ihm nicht abnehmen.«
+Der Sommer ging hin. Der Rabe wurde groß, und sein schwarzes Gefieder glänzte blau, aber er flog nie weiter als bis aufs Dach der Schmiede und kam immer gleich zurück in seinen Vogelbauer. Eines Tages stand die Müllerin wieder in der Tür. Sie betrachtete die beiden eindringlich. »Gib Schutz, solange er gebraucht wird, und nicht länger«, sagte sie zum Schmied. »Was du großziehst, muss bald allein durch das Wetter. Bleib in der Nähe, wenn es stürmt; den Flug selbst kannst du ihm nicht abnehmen.«
 
-Berta, die dabeistand, dachte: »Wer nie loslässt, hält die Jungen im Nest fest.« Am nächsten Morgen trug der Schmied den Falken auf den Hügel und warf ihn in den Wind. Der Vogel zog einen Kreis über ihm und flog davon.
+Berta, die dabeistand, dachte: »Wer nie loslässt, hält die Jungen im Nest fest.« Am nächsten Morgen trug der Schmied den Raben auf den Hügel und warf ihn in den Wind. Der Vogel zog einen Kreis über ihm und flog davon, das Tal hinauf. Von da an saß er auf dem Dach der Mühle, frei, und wenn der Schmied vorbeikam, krächzte er ihm zu.
 
 ## 4 · Der Reif
 *Bäuerin → Müllerin → Ritter · IV Ergründen · „Erst die Grenze macht dicht.“*

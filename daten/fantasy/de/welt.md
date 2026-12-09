@@ -218,7 +218,9 @@ In einem Dorf dieser Zeit gibt es überall Tiere; sie sollen in den Geschichten 
 
 - **Bäuerin**: Kühe (6), Ochsen (8, 44), Schweine (8), Gänse (18), Hühner mit Hahn und Küken, Bienen (28), Hofkatzen, ein Hofhund;
   das Waisenlamm aus 51 wird ihr Schaf.
-- **Müllerin**: Schafe, die die Kleie fressen (50, 51); Katzen gegen die Mäuse im Mehl.
+- **Müllerin**: Schafe, die die Kleie fressen (50, 51); Katzen gegen die Mäuse im Mehl; ein zahmer Rabe auf dem
+  Dach der Mühle, den der Schmied aufgezogen hat (3). Ein Rabe passt zur „Hexe“; ein Falke wäre ein Jagdvogel und
+  gehörte eher dem Ritter (Beizjagd, Stoff für später).
 - **Ritter**: Pferde (2), darunter ein alter Klepper (23), Jagdhunde, Tauben im Wehrturm. Er jagt Hirsche (51);
   die Jagd ist Vorrecht des Adels, den Bauern verboten.
 - **Kloster**: Kühe, Schweine, Bienen für das Wachs.

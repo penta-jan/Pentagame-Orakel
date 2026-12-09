@@ -36,7 +36,7 @@ Die fünf Orte liegen wie der Kreis der Wandlungsphasen auf einem Kompass mit No
 ```
 
 Im Uhrzeigersinn von oben: Wasser → Holz → Feuer → Erde → Metall → Wasser, der nährende Kreis.
-In der Mitte liegt das Dorf mit dem Anger (siehe unten).
+In der Mitte liegt das Dorf mit dem Dorfplatz (siehe unten).
 Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Kloster und hinaus am Schmied vorbei.
 
 ## Landschaft
@@ -80,12 +80,14 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 Das Dorf liegt in der Talmitte zu beiden Seiten des Bachs; auf der Karte ist es die Mitte des Pentagramms.
 Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein gehört.
 
-- **Der Anger** ist die Mitte des Dorfes, am Fuß des Klosterhangs: Allmende, Weide für Gänse und Kälber,
-  Festplatz. Darauf der **Dorfbrunnen** (25) und die **Tanzlinde** am Rand des Angers, gleich unter der
-  Klostermauer; die alte fällt der Ritter, die Bäuerin pflanzt eine junge (42). Hier wird beim Herbstfest
-  getanzt (48).
-- **Die Brücke** über den Bach (41) verbindet den Anger mit dem Ostufer, wo der Hof der Bäuerin liegt.
-- **Das Wirtshaus** am Anger, mit Scheune (54); davor sitzen die Burschen (13).
+- **Der Dorfplatz** (der alte Anger) ist die Mitte des Dorfes: Allmende, Weide für Gänse und Kälber,
+  Festplatz; er gehört dem Kloster. Darauf der **Dorfbrunnen** (25) und die **Tanzlinde**; die alte, hohle
+  fällt der Ritter quer über den Platz, die Bäuerin pflanzt eine junge (42). Hier wird beim Herbstfest
+  getanzt (48). Das Kloster liegt nicht im Dorf, sondern darüber am Hang.
+- **Die Brücke** über den Bach (41) verbindet den Dorfplatz mit dem Ostufer, wo der Hof der Bäuerin liegt.
+- **Der Dorfkrug** am Dorfplatz, mit Scheune (54); davor sitzen die Burschen (13), drinnen schenkt der Wirt aus
+  (48, 49, 54). Übernachten kann man im Dorf nicht; ein Wirtshaus mit Pferdewechsel gäbe es erst oben am Pass.
+  Bier und Brot gibt es auch in der Mühlschänke der Müllerin.
 - **Die Kirche** des Dorfes ist die Klosterkirche; eine eigene Dorfkirche gibt es nicht.
 - **Zäune**: Gärten haben Flechtzäune oder Hecken, Weiden und Koppeln Latten- oder Stangenzäune.
 
@@ -116,7 +118,7 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   Dorfstraße mit dem Hofhund; in der Mitte der Misthaufen. Das Wohnhaus mit Küche und offenem Herd (15, 51),
   Stube, Kammern für die Mägde und dem Kornboden darüber; darunter der Keller (12). Stall für Kühe und Ochsen,
   ein zweiter Stall, Schweinekoben, Hühnerstall mit Hahn, Küken im Hof, Gänse am Weiher; ein Gänsejunge
-  treibt sie auf den Anger. Scheune mit Tenne, Garten mit Hecke (Begegnung P) und dem alten Eichenstumpf, Bienen (28, Begegnung A),
+  treibt sie auf den Dorfplatz. Scheune mit Tenne, Garten mit Hecke (Begegnung P) und dem alten Eichenstumpf, Bienen (28, Begegnung A),
   Obstbäume (53, Begegnung R), die Wiese am Bach mit den Weiden (6) und den Schobern, Felder bis hinunter in die Aue.
   Ihr Land grenzt an die Klostermauer (Brombeeren, 34).
 - **Das Kloster** an der Westflanke im unteren Tal, auf einer Terrasse über dem Bach, der den Hang darunter
@@ -171,7 +173,7 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 - **Der Schmied** besitzt Schmiede, Haus und den Südhang mit den Reben; ein ererbter, verwilderter Hang weit oben
   über dem Garten der Müllerin geht an das Kloster (55).
 - **Die Müllerin** besitzt Haus mit Stube und Backofen, Schafe, Brunnen, Teich mit Klause, Kräutergarten und den Erlenbruch; die Mühle führt sie für das Kloster.
-- **Das Dorf gemeinsam**: Dorfbrunnen (25), Erntewagen (21), Feuerplatz auf dem Hügel, der Anger mit Linde und Weide; das Moor ist
+- **Das Dorf gemeinsam**: Dorfbrunnen (25), Erntewagen (21), Feuerplatz auf dem Hügel, der Dorfplatz mit Linde und Weide; das Moor ist
   strittig (24).
 - **Weitere Leute im Dorf**: der Wirt und sein Sohn (48, 49, 54), der Mühlknecht der Müllerin, Burschen, Kinder, Pilger auf dem
   Weg über den Pass (52).

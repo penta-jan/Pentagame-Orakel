@@ -95,7 +95,7 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
 
 ## Die fünf Orte der Figuren
 
-- **Die Mühle der Müllerin** ganz oben im Tal, wo der Bach aus dem Berg kommt. Sie führt die Mühle des
+- **Die Mühle der Müllerin** ganz oben im Tal, wo der Bach aus dem Gebirge kommt. Sie führt die Mühle des
   Klosters (Bannmühle; das ganze Tal mahlt dort) und wohnt im Haus daneben. In der Stube schenkt sie Bier aus
   (Mühlschänke; die Gäste warten dort auf ihr Mehl), und im Backofen bäckt sie Brot. Sie kennt Kräuter,
   Wetter und Wasser, und wer Rat braucht, kommt zu ihr. Dazu ein Brunnen am Haus, ihr Teich mit Wehr, der

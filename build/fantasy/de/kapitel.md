@@ -115,13 +115,13 @@ Am Morgen stand der Ritter am Ufer, wo er genächtigt hatte. Berta legte an und 
 ## 11 · Die Narbe
 *Bäuerin → Ritter → Abt · XI Standhalten · „Alle Wunden heilt die Zeit.“*
 
-Schon der Vater des Ritters hatte von allen Höfen am Bach Frondienst gefordert: zur Heuernte, mit Knechten und Gespann. Die Bauern hatten gedient, auch Bertas Vater. Als der Ritter das Gut übernahm, forderte er im ersten Sommer ihre Knechte, wie früher.
+Am Rain zwischen Bertas Acker und dem Land des Ritters stand ein alter Birnbaum. Wem er gehörte, wusste niemand genau; Berta hatte schon als Kind seine Birnen gegessen. Im Frühjahr ließ sich der Ritter vom Abt die alte Grenzbeschreibung des Klosters zeigen, und darin stand, das Gut reiche bis zum Birnbaum. Er schlug ein Eisenschild mit seinem Wappen in den Stamm, mit vier langen Nägeln.
 
-Berta war außer sich und lief zum Abt. Der hörte sie an. »Kämpfe nicht, wachse«, sagte er. »Gegen eine harte Vorschrift oder einen starken Gegner richtest du mit Gewalt nichts aus. Nimm ihn in dein Leben auf, ohne dich ihm zu unterwerfen, und wachse weiter. Mit der Zeit verliert er seine Macht, und der Raum, um den gestritten wurde, gehört dir.«
+Berta war außer sich und wollte das Schild mit der Zange herausreißen. Der Abt hielt sie auf. »Kämpfe nicht, wachse«, sagte er. »Gegen eine harte Vorschrift oder einen starken Gegner richtest du mit Gewalt nichts aus. Nimm ihn in dein Leben auf, ohne dich ihm zu unterwerfen, und wachse weiter. Mit der Zeit verliert er seine Macht, und der Raum, um den gestritten wurde, gehört dir.«
 
-Also stritt sie nicht. Sie schickte ihre Knechte, aber erst, wenn ihr eigenes Heu in der Scheune war, und keinen Tag länger als nötig. Sie klagte nicht; sie wuchs, ein Jahr um einen neuen Acker, das nächste um einen zweiten Stall. Im dritten Sommer fragte der Ritter den Abt, wie er Berta zwingen könne. Der Abt las ihm eine alte Urkunde vor: Bertas Hof war frei, ihre Vorfahren hatten ihn einst vom Kloster gekauft. Der Ritter nahm hin, was darin stand.
+Also stritt sie nicht. Sie ließ das Schild, wo es war, pflügte bis an den Rain wie immer und las im Herbst die Birnen auf, die auf ihre Seite fielen, und es fielen fast alle auf ihre Seite. Der Ritter ritt erst jede Woche vorbei, dann jeden Monat, dann nicht mehr. Jahr um Jahr schob sich die Rinde über das Eisen, erst über die Nägel, dann über den Rand des Schilds, bis nur ein Wulst blieb.
 
-So hatten sie und schon ihr Vater all die Jahre einen Dienst geleistet, den sie nicht schuldig waren. Das tat Berta weh wie eine alte Wunde. Mit der Zeit verheilte es, aber eine Narbe blieb. Auf der Wiese, auf der ihr Vater für den alten Ritter Heu gemacht hatte, dachte sie: »Wer jedes Hindernis in sich aufnimmt, trägt am Ende viel Fremdes mit sich herum.«
+Als viele Jahre später ein Sturm den Birnbaum fällte, stieß die Säge auf Eisen: auf das Schild, auf einen alten Hufnagel, auf eine Öse, an der einmal eine Kuh gehangen hatte. Berta besah die Narben im Holz und dachte: »Wer jedes Hindernis in sich aufnimmt, trägt am Ende viel Fremdes mit sich herum.«
 
 ## 12 · Der Keller
 *Bäuerin → Ritter → Schmied · XII Umwälzen · „Trennung kann bewahren.“*
@@ -181,7 +181,7 @@ Sebald legte das Scheit vorsichtig in den Ofen. Die Bäuerin sah den Ringen nach
 ## 17 · Das Beet
 *Schmied → Bäuerin → Abt · V Ausholen · „Loslassen gibt Kraft.“*
 
-Den ganzen Winter nahm Sebald von der Bäuerin Holz für seinen Ofen und machte ihr dafür, woran es dem Meierhof fehlte. Hinter seinem Haus wuchs ein Berg aus Asche, grau und fein.
+Den ganzen Winter nahm Sebald von der Bäuerin Holz für seinen Ofen und machte ihr dafür, woran es dem Hof fehlte. Hinter seinem Haus wuchs ein Berg aus Asche, grau und fein.
 
 Im Frühjahr wollte die Bäuerin den Kohl ziehen, den die Mönche aus dem Süden mitgebracht hatten, mit Köpfen so groß wie ein Brotlaib. Sie ging zum Abt und bat ihn um Samen. Der Abt zögerte; davon gab er nicht gern etwas her. Dann legte er ihr eine Handvoll in ein Tuch, nicht mehr.
 
@@ -396,7 +396,7 @@ Die Bäuerin räumte ihren alten Schober leer, flickte das Dach mit Brettern vom
 
 Im Winter kam der Ritter im Auftrag des Grafen. Zum Zehnten, den das Kloster bekam, verlangte der Graf in diesem Jahr einen zweiten für sich, und der Ritter sollte ihn eintreiben. Die Bäuerin stellte sich in die Tür, den Dreschflegel in der Hand, und rührte sich nicht. Der Ritter sah erst sie an, dann den Flegel, und zog ab; ganz recht war ihm sein Auftrag ohnehin nicht gewesen.
 
-Am Abend erzählte sie es Agricola. Er stellte sich das vor mit dem Dreschflegel und lachte zum ersten Mal seit Langem. »Aus dem, was du immer schon hattest, machst du das Werkzeug deines Aufstands«, sagte er. Dann wurde er ernst: »Wer jedes Werkzeug zur Waffe macht, hat am Ende nichts mehr, womit er ernten kann.«
+Am Abend erzählte sie es Agricola. Er stellte sie sich mit dem Dreschflegel vor und lachte zum ersten Mal seit Langem. »Aus dem, was du immer schon hattest, machst du das Werkzeug deines Aufstands«, sagte er. Dann wurde er ernst: »Wer jedes Werkzeug zur Waffe macht, hat am Ende nichts mehr, womit er ernten kann.«
 
 ## 37 · Der Speicher
 *Ritter → Müllerin → Bäuerin · I Fortschreiten · „Gute Arbeit trägt mehrfach Frucht.“*

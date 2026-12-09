@@ -157,7 +157,7 @@ Die Hecke im Garten der Bäuerin war über den Weg gewuchert, so dicht, dass kei
 
 Als sie nach einer Woche noch immer nichts getan hatte, nahm Rüdiger selbst die Schere und half ihr. Er schnitt, was über den Weg ragte, und keinen Zweig mehr. »Entscheide klar«, sagte er bei jedem Ast. Und als sie seufzte: »Wo etwas Altes fällt, kann Neues wachsen.«
 
-Im Frühjahr trieb die Hecke dichter aus als je zuvor, und die Vöglein kamen wieder. Die Bäuerin sah es und rief Rüdiger zu: »Wer nie etwas beendet, dem wächst das Leben zu.«
+Im Frühjahr trieb die Hecke dichter aus als je zuvor, und die Vöglein kamen wieder; kein Reh kam mehr in ihren Garten. Die Bäuerin sah es und rief Rüdiger zu: »Wer nie etwas beendet, dem wächst das Leben zu.«
 
 
 ### Q · Die Tür

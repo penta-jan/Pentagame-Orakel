@@ -66,7 +66,7 @@ Am selben Tag kam der Abt. Der Bach gehöre dem Kloster, polterte er, und nieman
 
 Berta steckte die Ruten eine nach der anderen ins Ufer, umsichtig, mit einer Handbreit Abstand. Die Müllerin sah ihr kurz zu. »Halte fest, was dich hält«, flüsterte sie ihr zu. »Gewissheiten gehen verloren, alte Bindungen lösen sich.«
 
-Jahre gingen ins Land. Die Weiden wurden hoch, und ihre Wurzeln hielten das Ufer; drüben wuchs keine Kiesbank mehr. Der Abt kam einmal vorbei und betrachtete den Bach, der noch immer seine Bögen schlug, nun aber zwischen festen Ufern. Reich standen Forellen darin. Da kam ihm der Gedanke: Wer jede Veränderung seiner Heimat abwehrt, erstarrt mit ihr.
+Jahre gingen ins Land. Die Weiden wurden hoch, und ihre Wurzeln hielten das Ufer; drüben wuchs keine Kiesbank mehr. Der Abt kam einmal vorbei und betrachtete den Bach, der noch immer seine Bögen schlug, nun aber zwischen festen Ufern. Unter den Weidenwurzeln standen Forellen, wo früher nur Geröll gelegen hatte. Hätte er seinen Willen bekommen, wäre alles beim Alten geblieben: ein Bach, der frisst, und Kies, der liegt. Da kam ihm der Gedanke: Wer jede Veränderung seiner Heimat abwehrt, erstarrt mit ihr.
 
 ## 7 · Der Eckstein
 *Bäuerin → Abt → Ritter · VII Pflegen · „Feines wird aus Rohem.“*
@@ -82,7 +82,7 @@ Berta war empört. Der Ritter strich schweigend über den Stein. Dann sah er auf
 ## 8 · Der Acker
 *Bäuerin → Abt → Schmied · VIII Erschließen · „Gebrochener Boden nimmt die Wärme auf.“*
 
-Hinter der Klostermauer lag ein Stück Wald, das die Mönche vor Jahren gerodet, aber nie urbar gemacht hatten; überall steckten noch die alten Wurzelstöcke im Boden. Berta forderte, dass der Abt es ihr überlasse, und weil er nicht Nein sagen konnte, gruben ihre Knechte und die Brüder im Frühjahr an den Stöcken, bis ihnen die Hände schmerzten.
+Hinter der Klostermauer lag ein Stück Wald, das die Mönche vor Jahren gerodet, aber nie urbar gemacht hatten; überall steckten noch die alten Wurzelstöcke im Boden. Berta forderte, dass der Abt es ihr überlasse, und weil er nicht Nein sagen konnte, gruben ihre Knechte und die Brüder im Frühjahr an den Stöcken, bis ihnen die Hände schmerzten. Sie trieb sogar ihre Schweine darauf, die zwischen den Stöcken wühlten.
 
 Doch die Stöcke saßen fest, und der Boden blieb kalt. Da ging der Abt zum Schmied und lieh sich seine Glut, einen eisernen Topf voll, den er vorsichtig über das Feld trug. Sie bohrten Löcher in die Stöcke, legten die Glut hinein und ließen sie tagelang schwelen, Stock um Stock, bis das Holz von innen ausgebrannt war. Dann rissen sie die Reste mit den Ochsen heraus und pflügten die Asche unter.
 
@@ -557,7 +557,7 @@ Im Herbst brachte die Bäuerin die Schafe zurück, und die Lämmer waren groß g
 
 Im Frühjahr gab Morgana der Bäuerin ein Waisenlamm. Die Bäuerin zog es mit der Flasche auf, trug es im Arm durch den letzten Schnee und ließ es neben dem Herd schlafen.
 
-Im Herbst kam der Ritter, dem der Wind durch den Mantel fuhr. Er wollte die Wolle des Schafs, jetzt gleich, für einen neuen Umhang. Die Bäuerin weigerte sich. Das Schaf solle seine Wolle über den Winter behalten; im Frühjahr könne er sie haben. Der Ritter ritt fröstelnd heim.
+Im Herbst kam der Ritter von der Hirschjagd vorbei, und der Wind fuhr ihm durch den Mantel. Er wollte die Wolle des Schafs, jetzt gleich, für einen neuen Umhang. Die Bäuerin weigerte sich. Das Schaf solle seine Wolle über den Winter behalten; im Frühjahr könne er sie haben. Der Ritter ritt fröstelnd heim.
 
 Im Mai schor die Bäuerin das Schaf zum ersten Mal, vorsichtig, Strich um Strich. Morgana saß dabei und sah zu, wie es danach, mager und nackt, zurück auf die Weide sprang. »Begleite, was du großziehst, durch das ganze Jahr«, sagte sie. »Erst hilfst du ihm auf die Beine, dann nimmst du ihm etwas ab, und es wächst trotzdem weiter. Wer gut begleitet, nimmt nur, was nachwachsen kann.«
 

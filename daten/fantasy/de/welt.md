@@ -47,7 +47,16 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 - **Der Bach** entspringt am Talschluss im Fels, gleich oberhalb der Mühle, fließt durch ihren Teich (die Klause)
   und über das Mühlrad, durch den Wald des Abts (41), hinüber ans Ostufer durch den Weiher der Bäuerin und
   am Dorf vorbei, schwingt zurück an den Hang unter dem Kloster (59) und wird unterhalb zum **Fluss**.
-  Im Frühjahr führt er Hochwasser, das bis an die Mühle reichen kann (50, 58).
+  Im Frühjahr führt er Hochwasser, das bis an die Mühle reichen kann (50, 58). Forellen stehen unter den
+  Weidenwurzeln (6).
+- **Höhen** (ungefähr, nirgends genannt): Talausgang mit der Schmiede um 500 m, das Dorf um 650 m, die Mühle am
+  Talschluss um 800 m. Darüber Buchen, dann Fichten und Lärchen (41), über der Baumgrenze um 1800 m die
+  **Almen**, der Pass auf gut 2000 m. Wein gedeiht gut nur unten am Südhang der Schmiede; der Hang des Ritters
+  liegt an der Grenze und erfriert leicht.
+- **Die Alm** gehört dem Kloster und wird gemeinsam genutzt. Im Frühsommer treibt man das Jungvieh und die
+  Rinder hinauf (Almauftrieb); ein Hirt oder eine Sennerin hütet sie den Sommer über und macht Käse. Im Herbst
+  kommen sie geschmückt wieder herunter (Almabtrieb), ein Fest im Dorf. Bisher in keiner Geschichte; Stoff
+  für später.
 - **Das Moor** liegt am Fuß des Berges im Talschluss, unterhalb des Teichs der Müllerin, der es speist (24).
   Es ist ein **Niedermoor** (vom Grund- und Quellwasser gespeist), kein Hochmoor. Man sticht dort Torf.
 - **Der Weiher der Bäuerin** liegt in der Talmitte am Ostufer, neben ihrem Hof: ein großer, von ihren
@@ -207,11 +216,19 @@ wird davon wenig; es zeigt sich in Blicken und kleinen Gesten.
 
 In einem Dorf dieser Zeit gibt es überall Tiere; sie sollen in den Geschichten vorkommen.
 
-- **Bäuerin**: Kühe (6), Ochsen (44), Schweine, Gänse (18), Hühner mit Hahn und Küken, Bienen (28), Hofkatzen, ein Hofhund;
+- **Bäuerin**: Kühe (6), Ochsen (8, 44), Schweine (8), Gänse (18), Hühner mit Hahn und Küken, Bienen (28), Hofkatzen, ein Hofhund;
   das Waisenlamm aus 51 wird ihr Schaf.
 - **Müllerin**: Schafe, die die Kleie fressen (50, 51); Katzen gegen die Mäuse im Mehl.
-- **Ritter**: Pferde (2), darunter ein alter Klepper (23), Jagdhunde, Tauben im Wehrturm.
+- **Ritter**: Pferde (2), darunter ein alter Klepper (23), Jagdhunde, Tauben im Wehrturm. Er jagt Hirsche (51);
+  die Jagd ist Vorrecht des Adels, den Bauern verboten.
 - **Kloster**: Kühe, Schweine, Bienen für das Wachs.
 - **Schmied**: beschlägt Pferde und Ochsen (18); ein Hund am Haus.
-- **Wild**: Hasen, Igel, Füchse, Rehe im Wald, Forellen im Bach, Raben. Im Spiel kommen Hasen, Igel, Gänse
+- **Wild**: Hasen, Igel, Füchse, Hirsche und Rehe im Wald, Forellen im Bach (6), Raben. Rehe fressen in Gärten
+  und Feldern; die dichte Hecke der Bäuerin hält sie fern (Metall–Holz). Im Spiel kommen Hasen, Igel, Gänse
   und Katzen vor; die sollen auch im Buch auftauchen.
+- **Kühe, Rinder, Ochsen**: Am Haus und auf der Wiese am Bach stehen Kühe, für die Milch. In größeren Herden
+  und auf der Alm spricht man von Rindern. Ochsen ziehen Pflug und Wagen (8, 44); sie sind kräftig und nicht
+  ungefährlich, Stiere noch viel mehr, und kommen nicht nah ans Haus.
+- **Schweine** wühlen gerodetes Land um (8). Im Herbst treibt man sie zur Eichel- und Buchenmast in den Wald.
+  Der Wald gehört dem Kloster und dem Rittergut; für die Mast verlangt der Abt jedes zehnte Schwein. Darüber
+  wird gestritten (Stoff für eine Geschichte).

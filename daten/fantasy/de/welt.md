@@ -1,4 +1,6 @@
-# Pentadorf – Ort, Wasser, Besitz
+# Das Dorf – Ort, Wasser, Besitz
+
+Das Dorf hat im Buch keinen Namen; es heißt nur „das Dorf“, der Bach „der Bach“.
 
 Verbindliche Angaben für alle Geschichten und Begegnungen der Fantasy-Ausgabe und Grundlage für eine
 spätere Karte und Illustrationen. Wenn eine Geschichte einen neuen Ort braucht, wird er hier eingetragen.
@@ -155,8 +157,13 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 
 - **Das Tal** gehört dem Kloster (eigentlich einer Abtei; für ein so kleines Kloster wäre ein Prior der passende
   Vorsteher, doch es bleibt beim Abt).
-- **Der Ritter** hat sein Gut vom Grafen zu Lehen und ist **Vogt** des Klosters: Er schützt das Tal und hält
-  Gericht. Ein großer Herr ist er nicht, eher ein Edelfreier oder Schulze mit Pferd, Schwert und Turm (Prolog).
+- **Der Ritter**, Rüdiger vom und zum Drudenfuß, ist der jüngste und einzige Spross eines uralten, verarmten
+  Geschlechts (Uradel; „zum“: noch auf dem Stammsitz; der Drudenfuß ist das Pentagramm, hier wohl auch ein Fels
+  oder das Zeichen über dem Tor, im Buch nie erklärt). Mutter bei seiner Geburt gestorben, Vater früh gefallen,
+  keine Brüder; aufgewachsen im Kloster, seine Vorfahren kennt er nur aus den Urkunden des Abts (40). Gut und
+  Vogtei hat er vom Kloster zu Lehen: niedere Gerichtsbarkeit, Schutz von Tal, Pilgern, Witwen und Waisen,
+  Wege und Wacht. Dem Grafen schuldet er Heerfolge. Auf seinem Land sitzen ein paar Hörige, kaum ärmer als er.
+  Ein großer Herr ist er nicht, eher ein Edelfreier oder Schulze mit Pferd, Schwert und Turm (Prolog).
   Sein Vater forderte einst Frondienst von den Höfen am Bach; der Meierhof der Bäuerin war davon frei. Wo das Gut an ihre Äcker grenzt, steht ein Birnbaum am
   Rain; das Gut reiche bis dorthin, steht in der Grenzbeschreibung des Klosters (11). Zum Burgwerk, der Arbeit am Wehrturm, ist jeder Hof
   verpflichtet, auch der Meierhof (45). Der Wald an den Hängen gehört dem Kloster und dem Rittergut, nicht den Bauern.

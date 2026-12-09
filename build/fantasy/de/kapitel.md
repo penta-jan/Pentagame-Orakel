@@ -231,7 +231,7 @@ Ein Rad dazu hatte die Bäuerin: das alte vom Karren ihres Vaters, das Holz noch
 
 Sebald glühte den Reifen in seiner Esse, bis er hell leuchtete; der Ritter zog ihn mit Zangen über das Holz, und die Bäuerin goss Wasser darüber. Das Eisen zischte und schrumpfte fest. Sebald betrachtete das Rad, an dem man seine Arbeit kaum noch sah, und wurde still. Die Bäuerin bemerkte es. »Füg dich ein, ohne dich aufzugeben«, sagte sie sanft. »Eine Gemeinschaft hält nicht, weil alle gleich sind, sondern weil jeder an seinem Platz trägt und ein gemeinsames Band sie umfasst. So wird aus Verschiedenem etwas, das einen langen Weg aushält.«
 
-Zur Ernte fuhr der Wagen hoch beladen durchs Dorf, und Sebald ging nebenher, stolz wie nie. Der Ritter sah ihm eine Weile zu und dachte: »Wer jede feste Form scheut, fällt bei der ersten Last auseinander.«
+Zur Ernte fuhr der Wagen hoch beladen durchs Dorf, und Sebald ging nebenher, stolz wie nie. Der Ritter sah ihm zu und dachte: »Wer jede feste Form scheut, fällt bei der ersten Last auseinander.«
 
 ## 22 · Die Sonnenwende
 *Schmied → Müllerin → Bäuerin · X Umkehren · „Nach der längsten Nacht kehrt das Licht zurück.“*

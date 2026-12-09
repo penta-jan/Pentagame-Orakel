@@ -1,7 +1,7 @@
 \addchap{Appendix: Paths through the Stories}
 \markboth{Appendix: Paths through the Stories}{}
 \input{build/fantasy/en/fortsetzung}
-Under every story it says: “What happens next? Read \dots{} or \dots.” Which two stories these are follows from the content: whoever acted last begins the next one, together with the two who have been watching. Because the two watchers can appear in two orders, there are always exactly two continuations. The only open question is which one is named first. This appendix tells how that choice was made, and why there is no simple rule for it.
+Under every story it says: “What happens next? I.~Read \dots{} or \dots. II.~Read \dots{} or \dots.” On path~I, which two stories these are follows from the content: whoever acted last begins the next one, together with the two who have been watching. Because the two watchers can appear in two orders, there are always exactly two continuations. The only open question is which one is named first. This appendix tells how that choice was made, and why there is no simple rule for it; path~II follows at the end.
 
 \addsec{The aim}
 Whoever always follows the first recommendation should read all sixty stories and then arrive back at the first; likewise whoever always follows the second, by a different path. Starting from story~1, the two rounds look like this:
@@ -37,6 +37,20 @@ At least four switches must be set against such a rule for both recommendations 
 \smallskip
 \parbox{0.92\linewidth}{\footnotesize The sixty stories like minutes on a dial, 1 at the top, clockwise. The colour shows who begins. Every line leads to the first recommendation. Black is the longest round, red the others; dashed grey is what only leads in but never out again. The simple rule names the watchers in the order of the circle; the first recommendation then leads into one of two rounds of six stories each, and half of the stories never appear as a first recommendation.}
 \end{figure}
+
+\addsec{Path II}
+On path~II, too, whoever acted last (c) begins. But the one they last dealt with (b) stays, and only one of the two watchers joins: c‑b‑x or c‑x‑b, with x being d or e. That makes four continuations instead of two, and the stories hang together more closely, because two characters stay.
+
+Closer still would be b‑c‑x: the first one leaves, the other two stay in their order, and a newcomer joins. But that does not work. At every pair b‑c three stories arrive and three go on, and none may lead back to the one who has just left. That leaves only two possibilities at each pair, and each of the $2^{20}$ tables reorders the sixty stories so that the swaps cancel out in pairs: the reordering is \emph{even}. A single round through all sixty, however, is odd, since it consists of 59 swaps. So none of these tables leads through the book in one round. Every single pattern of path~II, such as always c‑b‑x, fails as well; only both together work, and then in a great many tables. Of the four continuations, all four can even be arranged into one round each.
+
+The book names two of them and chooses them by the seasons. Most stories begin and end at a particular time of year. The table is chosen so that the next story begins in the same or the following season wherever possible. Path~II goes back into the previous season only \fswegzweizurueck{} times, path~I \fswegeinszurueck{} times. Starting from story~1:
+
+\begin{quote}\small\raggedright
+\textit{Always the first:} \fswegzweierste
+
+\smallskip
+\textit{Always the second:} \fswegzweizweite
+\end{quote}
 
 % \addsec{Check it yourself}
 % The table is in \texttt{daten/fantasy/fortsetzung.yaml} and can be exchanged for any other of the $14\,241\,840$. The program \texttt{tools/fortsetzung.py} checks a table, searches for new ones, counts and draws the dials.

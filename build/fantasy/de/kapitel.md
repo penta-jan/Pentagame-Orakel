@@ -62,11 +62,11 @@ Berta stapelte das Holz sorgfältig unter das Vordach. Ein Jahr ging hin. Im nä
 
 Der Bach fraß jedes Jahr ein Stück mehr von der Wiese, auf der Bertas Kühe weideten und auf der sie selbst aufgewachsen war. Was er ihr nahm, legte er drüben als Kies und Sand wieder ab, und das Ufer drüben gehörte dem Kloster. Im Spätwinter ging sie zur Müllerin und bat um Weidenruten von ihrem Teich. Die Müllerin schnitt ihr ein Bündel und band es mit einer Schnur zusammen.
 
-Am selben Tag kam der Abt. Der Bach gehöre dem Kloster, polterte er, und niemand dürfe ihn anrühren, solange er es nicht erlaube. Die Müllerin hörte ihn an, ohne eine Miene zu verziehen, und erklärte ihm dann, wer am Bach wohne, müsse sein Ufer auch halten; so sei es immer gewesen, und so halte sie es an ihrem Teich. Er zog murrend ab.
+Am selben Tag kam der Abt. Der Bach gehöre dem Kloster, polterte er, und niemand dürfe ihn anrühren, solange er es nicht erlaube. Die Müllerin hörte ihn an, ohne eine Miene zu verziehen, und erklärte ihm dann, wer am Bach wohne, müsse sein Ufer auch halten; so sei es immer gewesen, und so bleibe es. Er zog murrend ab.
 
 Berta steckte die Ruten eine nach der anderen ins Ufer, umsichtig, mit einer Handbreit Abstand. Die Müllerin sah ihr kurz zu. »Halte fest, was dich hält«, flüsterte sie ihr zu. »Gewissheiten gehen verloren, alte Bindungen lösen sich.«
 
-Jahre gingen ins Land. Die Weiden wurden hoch, und ihre Wurzeln hielten das Ufer; drüben wuchs keine Kiesbank mehr. Der Abt kam einmal vorbei und betrachtete den Bach, der noch immer seine Bögen schlug, nun aber zwischen festen Ufern. Da sah er ein: Wer jede Veränderung seiner Heimat abwehrt, erstarrt mit ihr.
+Jahre gingen ins Land. Die Weiden wurden hoch, und ihre Wurzeln hielten das Ufer; drüben wuchs keine Kiesbank mehr. Der Abt kam einmal vorbei und betrachtete den Bach, der noch immer seine Bögen schlug, nun aber zwischen festen Ufern. Reich standen Forellen darin. Da kam ihm der Gedanke: Wer jede Veränderung seiner Heimat abwehrt, erstarrt mit ihr.
 
 ## 7 · Der Eckstein
 *Bäuerin → Abt → Ritter · VII Pflegen · „Feines wird aus Rohem.“*
@@ -121,7 +121,7 @@ Berta war außer sich und wollte das Schild mit der Zange herausreißen. Der Abt
 
 Also stritt sie nicht. Sie ließ das Schild, wo es war, pflügte bis an den Rain wie immer und las im Herbst die Birnen auf, die auf ihre Seite fielen, und es fielen fast alle auf ihre Seite. Der Ritter ritt erst jede Woche vorbei, dann jeden Monat, dann nicht mehr. Jahr um Jahr schob sich die Rinde über das Eisen, erst über die Nägel, dann über den Rand des Schilds, bis nur ein Wulst blieb.
 
-Als viele Jahre später ein Sturm den Birnbaum fällte, stieß die Säge auf Eisen: auf das Schild, auf einen alten Hufnagel, auf eine Öse, an der einmal eine Kuh gehangen hatte. Berta besah die Narben im Holz und dachte: »Wer jedes Hindernis in sich aufnimmt, trägt am Ende viel Fremdes mit sich herum.«
+Als viele Jahre später ein Sturm den Birnbaum fällte, stieß die Säge auf Eisen: auf das Schild und die Nägel des Ritters. Berta besah die Überwallung und dachte: »Wer jedes Hindernis in sich aufnimmt, trägt am Ende viel Fremdes mit sich herum.«
 
 ## 12 · Der Keller
 *Bäuerin → Ritter → Schmied · XII Umwälzen · „Trennung kann bewahren.“*

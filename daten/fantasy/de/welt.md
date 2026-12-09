@@ -139,7 +139,9 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
 - **Scheune**: Heu und ungedroschenes Korn in Garben. Darin die **Tenne**, auf der im Winter gedroschen wird.
   Darum brennen in 18 „die Scheunen, in denen schon das Korn lag“. Heu liegt lose als Heustock, nicht in
   Ballen (14).
-- **Speicher**: gedroschenes Korn, trocken und vor Mäusen sicher, auf Stelzen oder als Kornboden unterm Dach.
+- **Speicher**: gedroschenes Korn, lose auf einem trockenen Bretterboden (Schüttboden) ausgeschüttet, höchstens
+  kniehoch, und regelmäßig mit der Holzschaufel gewendet. Gegen Mäuse steht ein Speicher auf Stelzen oder
+  Pilzsteinen; Säcke dienen nur zum Tragen.
   Die Bäuerin hat nur einen kleinen Kornboden; ihren großen Vorrat lagert sie im Speicher des Klosters (36).
   Der Ritter hat einen eigenen Speicher (37).
 - **Keller**: Wein, Most, Rüben, Kraut. Die Bäuerin hat ihren Weinkeller (12), im Kloster steht im Keller

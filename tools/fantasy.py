@@ -431,8 +431,9 @@ def einzeln(sprache, basis):
         PO = lade(pp)
         alle = []
         for a in EL:
-            text = re.sub(r'^(\S+ \S+)', r'\\textsc{\1}', tex(PO[a]['text'].strip()))
-            alle.append(text)
+            roh = re.sub(r'\*(.+?)\*', r'\\emph{\1}', tex(PO[a]['text'].strip()))
+            alle.append(re.sub(r'^(\S+ \S+)', r'\\textsc{\1}', roh))
+            text = initiale(roh, a)
             titel = '%s %s' % (F[a]['name'], F[a]['vorname'])
             eigene = [m for m in sorted(T) if T[m]['elemente'][0] == a]
             begeg = [buchstabe['%s-%s' % (a, ziel(a, s))] for s in SCHRITTE]

@@ -142,10 +142,13 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 
 ## Wem was gehört
 
-- **Der Ritter** hat sein Gut vom Grafen zu Lehen. Sein Vater forderte einst Frondienst von den Höfen am
-  Bach; der Hof der Bäuerin ist aber frei. Wo das Gut an ihre Äcker grenzt, steht ein Birnbaum am
+- **Das Tal** gehört dem Kloster (eigentlich einer Abtei; für ein so kleines Kloster wäre ein Prior der passende
+  Vorsteher, doch es bleibt beim Abt).
+- **Der Ritter** hat sein Gut vom Grafen zu Lehen und ist **Vogt** des Klosters: Er schützt das Tal und hält
+  Gericht. Ein großer Herr ist er nicht, eher ein Edelfreier oder Schulze mit Pferd, Schwert und Turm (Prolog).
+  Sein Vater forderte einst Frondienst von den Höfen am Bach; der Meierhof der Bäuerin war davon frei. Wo das Gut an ihre Äcker grenzt, steht ein Birnbaum am
   Rain; das Gut reiche bis dorthin, steht in der Grenzbeschreibung des Klosters (11). Zum Burgwerk, der Arbeit am Wehrturm, ist jeder Hof
-  verpflichtet, auch ein freier (45). Der Wald an den Hängen gehört dem Kloster und dem Rittergut, nicht den Bauern.
+  verpflichtet, auch der Meierhof (45). Der Wald an den Hängen gehört dem Kloster und dem Rittergut, nicht den Bauern.
 - **Der Graf** ist Herr des Landes; er erscheint nie selbst. Ihm gehört der Fluss; den Bach beansprucht das Kloster, und wer am Bach wohnt, muss sein
   Ufer halten. Der Bach ist die Grenze zwischen den Wiesen der Bäuerin und dem Klosterland (6). Der Graf
   erhebt Grundzins und Abgaben; den Zehnten bekommt das Kloster. Eine zusätzliche Abgabe des Grafen ist
@@ -153,7 +156,9 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 - **Das Kloster** besitzt den Westhang mit Wald und Steinbruch, den alten Schafpferch am Waldrand (der Müllerin überlassen, 50), die
   Silberader im Berg, Wiesen und Felder in der Aue, ein Brachfeld hinter der Klostermauer (8), den
   Hang über dem Garten der Müllerin, den ihm der Schmied gab (55), und die Mühle, die die Müllerin führt.
-- **Die Bäuerin** besitzt ihren freien Hof mit Garten, Feldern, der Wiese am Bach und dem Weiher.
+- **Die Bäuerin** führt den **Meierhof** des Klosters, den größten Hof im Tal, erblich und auf eigene Rechnung, mit
+  Garten, Feldern, der Wiese am Bach und dem Weiher. Sie ist die Meierin, die erste Bäuerin des Dorfes (Meier
+  und Bürgermeister haben dieselbe Wurzel). Das Wort fällt sparsam; erklärt wird es im Prolog.
 - **Der Schmied** besitzt Schmiede, Haus und den Südhang mit den Reben; ein ererbter, verwilderter Hang weit oben
   über dem Garten der Müllerin geht an das Kloster (55).
 - **Die Müllerin** besitzt Haus mit Stube und Backofen, Schafe, Brunnen, Teich mit Klause, Kräutergarten und den Erlenbruch; die Mühle führt sie für das Kloster.
@@ -161,6 +166,9 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
   strittig (24).
 - **Weitere Leute im Dorf**: der Wirt und sein Sohn (48, 49, 54), der Mühlknecht der Müllerin, Burschen, Kinder, Pilger auf dem
   Weg über den Pass (52).
+
+Müllerin, Meierin, Schmied und Schulze: die alten Ämter jedes Tals, und heute die häufigsten deutschen
+Familiennamen (Müller, Meier, Schmidt, Schulz). Das wird nirgends erklärt; wer es bemerkt, hat seinen Spaß daran.
 
 ## Gerede und Gefühle
 

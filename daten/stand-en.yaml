@@ -1021,7 +1021,7 @@ daten/fantasy/de/figuren.yaml:
   Holz.pron.dat: 14a1bc80e7
   Holz.pron.nom: 8d78e8e149
   Holz.vorname: e1920fee83
-  Holz.wesen: d22c3255aa
+  Holz.wesen: 612c9609fc
   Metall.akk: 61084eb02a
   Metall.dat: bbd0e4648c
   Metall.gen: a6ad030fbe
@@ -1033,7 +1033,7 @@ daten/fantasy/de/figuren.yaml:
   Metall.pron.dat: d13a0d9e9f
   Metall.pron.nom: 602c57ffb5
   Metall.vorname: 744c3cde6e
-  Metall.wesen: 3ecc502c41
+  Metall.wesen: 0a142d0418
   Wasser.akk: 519961ebbd
   Wasser.dat: 76ba5d4930
   Wasser.gen: 76ba5d4930
@@ -1055,7 +1055,7 @@ daten/fantasy/de/kapitel.yaml:
   14.text: 74be5811b3
   15.text: ca97019ac9
   16.text: db03a234c5
-  17.text: 11a68bc1aa
+  17.text: 661a874f94
   18.text: 5c38259fdf
   19.text: 9f656f62df
   2.text: 0a67d48f80
@@ -1344,9 +1344,9 @@ kapitel/fantasy/de/lesen.tex:
 - 6923def4e4
 kapitel/fantasy/de/prolog.tex:
 - f7e14c9fa2
-- d8b58ef43c
+- c24a6a00dc
 - bc17391773
 - 734a8587be
-- 972e5fb8a2
+- 8bc2f019fb
 - 198409d210
 - 5f813db2f2

@@ -1048,19 +1048,19 @@ daten/fantasy/de/figuren.yaml:
   Wasser.wesen: 7358a64349
 daten/fantasy/de/kapitel.yaml:
   1.text: 09c8c94b27
-  10.text: 2fcd650a6d
+  10.text: 170d2e3c14
   11.text: b65bc99326
   12.text: 1d352f9937
   13.text: 02672a4d72
   14.text: 74be5811b3
   15.text: ca97019ac9
   16.text: db03a234c5
-  17.text: b4b58b0199
+  17.text: 398f2a7860
   18.text: 5c38259fdf
   19.text: 1f8231cc72
   2.text: 0a67d48f80
   20.text: 329991a99f
-  21.text: 66cfb700de
+  21.text: b2ca0e48f4
   22.text: c8468e503c
   23.text: ebfe472085
   24.text: f6c85d7db3
@@ -1069,7 +1069,7 @@ daten/fantasy/de/kapitel.yaml:
   27.text: a4935106ea
   28.text: 91235d064f
   29.text: f1c716784d
-  3.text: 979daad971
+  3.text: 720cec81ef
   30.text: cb54c420d6
   31.text: 9ec5fd0994
   32.text: 1f09bae69f
@@ -1084,26 +1084,26 @@ daten/fantasy/de/kapitel.yaml:
   40.text: b01c2e8297
   41.text: 3384a4e899
   42.text: 7dfb908606
-  43.text: d194a0b035
+  43.text: '9545771142'
   44.text: 9ca171c891
   45.text: 9bc5a7041a
   46.text: f6c11c9a39
   47.text: 2ef143ccd4
   48.text: f5276c1779
-  49.text: 4248fb0b0a
+  49.text: b878a462f5
   5.text: 1a81402fee
   50.text: 8edad093ae
-  51.text: d24b6ab027
+  51.text: 09121f8606
   52.text: dc54cd1255
   53.text: 3b35ce59d8
   54.text: ea502639fd
   55.text: 0a74ce9b31
   56.text: 954f85fa8a
-  57.text: 55c3c23e92
+  57.text: a24fff0dc4
   58.text: a3671d8049
   59.text: 03a215a560
   6.text: 5512f740fe
-  60.text: 16a55feeef
+  60.text: 872fce9d14
   7.text: 14480e0570
   8.text: 56a202c413
   9.text: 14d28ac3f6
@@ -1137,7 +1137,7 @@ daten/fantasy/de/szenen.yaml:
   Metall-Feuer.ding: a66c2a0a42
   Metall-Feuer.text: c81f101534
   Metall-Holz.ding: f456d8c5f5
-  Metall-Holz.text: bfe6e1d578
+  Metall-Holz.text: 566726e1c2
   Metall-Wasser.ding: c127a796bb
   Metall-Wasser.text: fd77af74b1
   Wasser-Erde.ding: e4a16a9c1f
@@ -1314,7 +1314,7 @@ kapitel/de/wendungen.tex:
 - 240e0cbb90
 - b328876e69
 kapitel/fantasy/de/anhang.tex:
-- 2bf118dc10
+- be4f329d63
 - 1fe8582fe9
 - da86c2953e
 - 89060f9a8f
@@ -1326,6 +1326,11 @@ kapitel/fantasy/de/anhang.tex:
 - 6c22c5c9ac
 - '6401427453'
 - ba698dc088
+- 75d6b6a21f
+- 7fcece963c
+- 0566bed312
+- 4d415a2f03
+- 63d60fb367
 kapitel/fantasy/de/lesen.tex:
 - 7064f91cb6
 - aeddce236b
@@ -1335,7 +1340,7 @@ kapitel/fantasy/de/lesen.tex:
 - 5ffbb88ade
 - c3b9de1012
 - bb2592a9d8
-- 120d8d7d5c
+- 28bba9b9fa
 - 6923def4e4
 kapitel/fantasy/de/prolog.tex:
 - f7e14c9fa2

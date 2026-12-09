@@ -240,8 +240,7 @@ def elemente(E, ui):
              '\\linkteil',
              '{\\small %s}\\\\*[0.5ex] %s' % (ui['texte']['DieVierPaare'], ' \\hfill '.join(paarlink(a, ziel(a, s)) for s in SCHRITTE) + '\\par'),
              '\\end{orakelblock}',
-             '\\newpage',
-             '\\figurzu{%s}' % a]
+             '\\newpage']
         bloecke.append('\n'.join(z) + '\n')
     return ''.join(bloecke)
 

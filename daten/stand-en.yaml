@@ -1076,7 +1076,7 @@ daten/fantasy/de/kapitel.yaml:
   33.text: 54663e419e
   34.text: d7dfc59b74
   35.text: 6fb99232a2
-  36.text: c21bca4501
+  36.text: ad7352fb0b
   37.text: 6ef26bfc5a
   38.text: 87df6c643c
   39.text: d0379a2778
@@ -1108,10 +1108,10 @@ daten/fantasy/de/kapitel.yaml:
   8.text: acd3fb4b55
   9.text: 7091f328eb
 daten/fantasy/de/portraets.yaml:
-  Erde.text: f388ce05e2
-  Feuer.text: 050f548a68
+  Erde.text: 12898730c8
+  Feuer.text: 7728132c0b
   Holz.text: 42cb7ad504
-  Metall.text: 56d12fc10a
+  Metall.text: 6183b7fbdd
   Wasser.text: 03df191b3c
 daten/fantasy/de/szenen.yaml:
   Erde-Feuer.ding: 084f04b73a
@@ -1335,17 +1335,22 @@ kapitel/fantasy/de/anhang.tex:
 - 878b700c89
 - '6401427453'
 - ba698dc088
+kapitel/fantasy/de/helden.tex:
+- 8ba3c46bef
+- 4575d63f6f
+- bc92dea1d6
+- a343c5b2b4
 kapitel/fantasy/de/lesen.tex:
 - d5c0e496bc
 - aeddce236b
 - 261f14c3bb
 - fe7306e4c1
 - cedb56f3ff
-- 5ffbb88ade
+- 2818adfa8e
 - c3b9de1012
 - 9411d8e06a
-- fb878d0592
+- 5a5386c540
 - 86ae882df1
 kapitel/fantasy/de/prolog.tex:
-- 6c6dafb2af
-- ac62d74dfa
+- b87b53e884
+- 99d882562d

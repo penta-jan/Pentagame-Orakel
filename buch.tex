@@ -7,11 +7,11 @@
 \input{kapitel/\sprache/vorwort}
 \input{kapitel/\sprache/einfuehrung}
 \ifdefined\mitgeschichten
-  \input{kapitel/fantasy/\sprache/prolog}
   \input{kapitel/fantasy/\sprache/lesen}
 \fi
 \eintraegeanfang
 \input{kapitel/\sprache/elemente}
+\ifdefined\mitgeschichten\input{kapitel/fantasy/\sprache/helden}\fi
 \input{kapitel/\sprache/brett}
 \input{kapitel/\sprache/richtungen}
 \input{kapitel/\sprache/paare}

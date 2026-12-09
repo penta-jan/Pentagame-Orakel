@@ -708,8 +708,6 @@
 % Eingeschaltet mit \def\mitgeschichten{1} (in main.tex / main-en.tex oder beim Aufruf):
 % Nach jedem Paar und jedem Tripel folgt eine Seite mit der Begegnung bzw. Geschichte.
 % Die Texte erzeugt tools/fantasy.py in build/fantasy/<sprache>/einzeln/.
-% \figurzu{Holz}: im Orakel mit Geschichten die Hauptfigur des Elements, auf der Seite nach der Deutung
-\newcommand{\figurzu}[1]{\ifdefined\mitgeschichten\clearpage\input{build/fantasy/\sprache/einzeln/figur-#1}\clearpage\fi}
 \newcommand{\geschichtezu}[1]{\ifdefined\mitgeschichten\clearpage\input{build/fantasy/\sprache/einzeln/#1}\fi}
 % \orakelgeschichte{Titel}{wer an wem}{Verweise} Text \orakelgeschichteende
 % Beginn der Einträge (Elemente bis Tripel): alles zentriert; die Gruppe endet in kapitel/<sprache>/tripel.tex

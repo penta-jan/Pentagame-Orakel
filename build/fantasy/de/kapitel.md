@@ -456,13 +456,13 @@ Am vierten Morgen zog die Müllerin das Schütz. Die Flut schoss herab, hob den 
 ## 42 · Der Fall
 *Ritter → Abt → Bäuerin · VI Beistehen · „Auch Fallen will gelernt sein.“*
 
-Die alte Linde am Rand des Angers, gleich unter der Klostermauer, war innen hohl, und bei jedem Sturm ächzte sie über den Dächern. Rüdiger, der in seinem Leben schon viele Bäume gefällt hatte, nahm sich die Glockenseile und die Axt des Abts. Er ging lange um die Linde herum, sah hinauf zu ihrer Krone und hinüber zu den Dächern, und band die Seile hoch oben fest.
+Die alte Linde am Dorfplatz war innen hohl, und bei jedem Sturm ächzte sie über den Dächern. Der Platz gehörte dem Kloster, und der Abt beschloss, sie fällen zu lassen. Rüdiger, der in seinem Leben schon viele Bäume gefällt hatte, nahm sich die Axt des Abts und zwei Brüder zur Hilfe. Er ging lange um die Linde herum, sah hinauf zu ihrer Krone und hinüber zu den Dächern.
 
-Da kam die Bäuerin gelaufen. Unter dieser Linde habe schon ihre Großmutter getanzt, und sie bat den Abt, das Fällen zu verbieten. Der Abt hörte sie an, doch er ließ sich nicht abbringen; lieber jetzt, sagte er, als im nächsten Sturm auf das Dach der Schule.
+Da kam die Bäuerin gelaufen. Unter dieser Linde habe schon ihre Großmutter getanzt, und sie bat den Abt, das Fällen zu verbieten. Der Abt hörte sie an, doch er ließ sich nicht abbringen; lieber jetzt, sagte er, als im nächsten Sturm auf das Dach des Wirtshauses.
 
-Rüdiger schlug die Fallkerbe auf der Seite zur Wiese hin. »Wenn etwas enden muss, bestimme, wie«, sagte er, ohne aufzusehen. Und während die Männer an den Seilen zogen: »Ein Fall lässt sich nicht immer verhindern, wohl aber lenken: dorthin, wo er niemanden verletzt.«
+Rüdiger schlug die Fallkerbe auf der Seite zum Platz hin. »Wenn etwas enden muss, bestimme, wie«, sagte er, ohne aufzusehen. Und als der Stamm zu knarren begann: »Ein Fall lässt sich nicht immer verhindern, wohl aber lenken: dorthin, wo er niemanden verletzt.«
 
-Die Linde fiel genau auf die Wiese, und kein Dach wurde berührt. Die Bäuerin weinte trotzdem. Im Herbst pflanzte sie an derselben Stelle eine junge Linde, und der Abt half ihr dabei. »Wer jeden Fall verhindern will, wird vom Unvermeidlichen überrollt«, sagte er freundlich zu ihr.
+Die Linde fiel quer über den leeren Platz, und kein Dach wurde berührt. Die Bäuerin weinte trotzdem. Im Herbst pflanzte sie an derselben Stelle eine junge Linde, und der Abt half ihr dabei. »Wer jeden Fall verhindern will, wird vom Unvermeidlichen überrollt«, sagte er freundlich zu ihr.
 
 ## 43 · Die Scheite
 *Ritter → Bäuerin → Schmied · VII Pflegen · „Wer das Holz bereitet, hält das Feuer.“*

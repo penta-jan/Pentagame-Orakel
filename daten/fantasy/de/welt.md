@@ -106,7 +106,7 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
 - **Der Hof der Bäuerin** in der Talmitte am Ostufer, im Dorf, am Bach und an ihrem Weiher. Ein Hoftor zur
   Dorfstraße mit dem Hofhund; in der Mitte der Misthaufen. Das Wohnhaus mit Küche und offenem Herd (15, 51),
   Stube, Kammern für die Mägde und dem Kornboden darüber; darunter der Keller (12). Stall für Kühe und Ochsen,
-  ein zweiter Stall (11), Schweinekoben, Hühnerstall mit Hahn, Küken im Hof, Gänse am Weiher; ein Gänsejunge
+  ein zweiter Stall, Schweinekoben, Hühnerstall mit Hahn, Küken im Hof, Gänse am Weiher; ein Gänsejunge
   treibt sie auf den Anger. Scheune mit Tenne, Garten mit Hecke (Begegnung P) und dem alten Eichenstumpf, Bienen (28, Begegnung A),
   Obstbäume (53, Begegnung R), die Wiese am Bach mit den Weiden (6) und den Schobern, Felder bis hinunter in die Aue.
   Ihr Land grenzt an die Klostermauer (Brombeeren, 34).
@@ -143,10 +143,12 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 ## Wem was gehört
 
 - **Der Ritter** hat sein Gut vom Grafen zu Lehen. Sein Vater forderte einst Frondienst von den Höfen am
-  Bach; der Hof der Bäuerin ist aber frei (11). Zum Burgwerk, der Arbeit am Wehrturm, ist jeder Hof
+  Bach; der Hof der Bäuerin ist aber frei. Wo das Gut an ihre Äcker grenzt, steht ein Birnbaum am
+  Rain; das Gut reiche bis dorthin, steht in der Grenzbeschreibung des Klosters (11). Zum Burgwerk, der Arbeit am Wehrturm, ist jeder Hof
   verpflichtet, auch ein freier (45). Der Wald an den Hängen gehört dem Kloster und dem Rittergut, nicht den Bauern.
-- **Der Graf** ist Herr des Landes; er erscheint nie selbst. Ihm gehören Bach und Fluss (Wasserrecht, 6),
-  und er erhebt Grundzins und Abgaben; den Zehnten bekommt das Kloster. Eine zusätzliche Abgabe des Grafen ist
+- **Der Graf** ist Herr des Landes; er erscheint nie selbst. Ihm gehört der Fluss; den Bach beansprucht das Kloster, und wer am Bach wohnt, muss sein
+  Ufer halten. Der Bach ist die Grenze zwischen den Wiesen der Bäuerin und dem Klosterland (6). Der Graf
+  erhebt Grundzins und Abgaben; den Zehnten bekommt das Kloster. Eine zusätzliche Abgabe des Grafen ist
   unrecht und wird abgewehrt (36). Seine Burg liegt unterhalb des Tals am Fluss.
 - **Das Kloster** besitzt den Westhang mit Wald und Steinbruch, den alten Schafpferch am Waldrand (der Müllerin überlassen, 50), die
   Silberader im Berg, Wiesen und Felder in der Aue, ein Brachfeld hinter der Klostermauer (8), den

@@ -507,6 +507,14 @@
     \fi
   \end{tikzpicture}}
 
+% Titelbild: das Pentagame-Brett mit 50 Feldern auf weißem Grund
+\newcommand{\brettdeckblatt}{{%
+  \boardcoloured
+  \pentcolours[50]{green,red,yellow,white,blue}% Holz oben
+  \setboolean{details}{true}% mit allen 50 Feldern, auch wo pentpack sonst [simple] zeichnet
+  \begin{pentdiag}[stops=50, radius=0.28\textwidth, background=white]
+  \end{pentdiag}}}
+\subtitle{\vspace{2.5em}\brettdeckblatt\vspace{1em}}
 \author{Jan Suchanek}
 \date{2026}
 

@@ -27,11 +27,11 @@ Am nächsten Morgen setzte Berta die Reben und sonst nichts. Als sie der Müller
 ### C · Der Keim
 *Bäuerin → Abt · verlangen · „Der Keim bricht aus der Erde.“*
 
-Seit zwanzig Jahren hatte der Abt das Kloster nicht verlassen, und Berta fand das nicht richtig. Als sie im Herbst mit ihrem Karren zum Markt in die Stadt fahren wollte, stand sie vor der Pforte und forderte von ihm ein Versprechen: dass er mitkomme, nur dieses eine Mal.
+Seit zwanzig Jahren hatte der Abt das Kloster nicht verlassen, und Berta fand das nicht richtig. Als sie im Herbst mit ihrem Wagen zum Markt in die Stadt fahren wollte, stand sie vor der Pforte und forderte von ihm ein Versprechen: dass er mitkomme, nur dieses eine Mal.
 
 Er schüttelte den Kopf. Die Stadt sei laut, und im Garten sei noch so viel zu tun. »Brich auf, was festgefahren ist«, rief sie. »Etwas in dir will wachsen und braucht Raum. Dein Wille ist zart und doch stärker als die Kruste.«
 
-Am nächsten Morgen saß er neben ihr auf dem Karren, steif und schweigsam, die Hände im Schoß. Erst am Abend, auf dem Heimweg, als die Türme der Stadt hinter ihnen lagen, sagte er leise: »Wer vor jedem Widerstand zurückweicht, kommt nie heraus.«
+Am nächsten Morgen saß er neben ihr auf dem Kutschbock, steif und schweigsam, die Hände im Schoß. Erst am Abend, auf dem Heimweg, als die Türme der Stadt hinter ihnen lagen, sagte er leise: »Wer vor jedem Widerstand zurückweicht, kommt nie heraus.«
 
 
 ### D · Der Wurzelstock
@@ -135,7 +135,7 @@ Die Bäuerin zog weiter, zu Fuß durch die Nacht, und zeterte über jeden Stein.
 
 Im Herbst wurde auf Rüdigers Gut zum ersten Mal seit Jahren wieder Wein gelesen, an dem Hang, den sein Großvater bepflanzt hatte. Es gab vier Fässer mehr, als er brauchte. Er hätte sie verkaufen können oder trinken.
 
-Doch er erinnerte sich, was die Müllerin ihm geraten hatte, als er das Gut übernahm. »Teile die Ernte klug«, hatte sie gesagt. »Ein Teil wird verbraucht, ein Teil für das Frühjahr bewahrt, und ein Teil gehört nicht dir: als Dank und Gabe an die, ohne die nichts gewachsen wäre.« Also verkaufte er ein Fass, behielt eins für sich und eins für den Winter, und das vierte brachte er ihr in die Mühlschänke. Sie hatte den Reben im Frühjahr gegen den Frost geholfen; ohne sie wäre nichts zu lesen gewesen.
+Doch er erinnerte sich, was die Müllerin ihm geraten hatte, als er das Gut übernahm. »Teile die Ernte klug«, hatte sie gesagt. »Ein Teil wird verbraucht, ein Teil für das Frühjahr bewahrt, und ein Teil gehört nicht dir: als Dank und Gabe an die, ohne die nichts gewachsen wäre.« Also verkaufte er ein Fass, behielt eins für sich und eins für den Winter, und das vierte rollte er ihr in die Mühlschänke. Sie hatte den Reben im Frühjahr gegen den Frost geholfen; ohne sie wäre nichts zu lesen gewesen.
 
 Die Müllerin zapfte zwei Becher, reichte ihm einen und sagte: »Wer nichts abgibt, dem wird der Vorrat zur Last.«
 

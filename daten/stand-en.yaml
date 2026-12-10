@@ -1047,7 +1047,7 @@ daten/fantasy/de/figuren.yaml:
   Wasser.vorname: 46aed97caf
   Wasser.wesen: 7358a64349
 daten/fantasy/de/kapitel.yaml:
-  1.text: 09c8c94b27
+  1.text: f437aa5308
   10.text: 96a85c8a15
   11.text: 1adc67b996
   12.text: 715b90de8a
@@ -1060,7 +1060,7 @@ daten/fantasy/de/kapitel.yaml:
   19.text: 9f656f62df
   2.text: 0a67d48f80
   20.text: 3f535b887e
-  21.text: '8829764537'
+  21.text: 52bfc09a03
   22.text: ce881b47c5
   23.text: a24f35d866
   24.text: fe4d2d4242
@@ -1076,16 +1076,16 @@ daten/fantasy/de/kapitel.yaml:
   33.text: 54663e419e
   34.text: d7dfc59b74
   35.text: 6fb99232a2
-  36.text: 2490f055dc
+  36.text: 161aa1b3b7
   37.text: 6ef26bfc5a
   38.text: 87df6c643c
   39.text: d0379a2778
-  4.text: f5286b3a89
+  4.text: 347382ddc1
   40.text: 7a280e5ff1
   41.text: 25483ef1e2
   42.text: ba11296986
   43.text: c05980e7a5
-  44.text: 1437fe7be9
+  44.text: 5cb8f474c1
   45.text: 9bc5a7041a
   46.text: f990ba4150
   47.text: 13241252e9
@@ -1131,7 +1131,7 @@ daten/fantasy/de/szenen.yaml:
   Feuer-Wasser.ding: 796737f362
   Feuer-Wasser.text: 468dcb2f98
   Holz-Erde.ding: 0658cc6051
-  Holz-Erde.text: 6596fef735
+  Holz-Erde.text: ca2b97b388
   Holz-Feuer.ding: a2eae7cbf2
   Holz-Feuer.text: f5f6132463
   Holz-Metall.ding: 8f4313380f
@@ -1145,7 +1145,7 @@ daten/fantasy/de/szenen.yaml:
   Metall-Holz.ding: f456d8c5f5
   Metall-Holz.text: dca02deb45
   Metall-Wasser.ding: c127a796bb
-  Metall-Wasser.text: fd77af74b1
+  Metall-Wasser.text: 83d8bcdbf3
   Wasser-Erde.ding: e4a16a9c1f
   Wasser-Erde.text: 32335da126
   Wasser-Feuer.ding: f0608af21f

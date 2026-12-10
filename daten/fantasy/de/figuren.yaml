@@ -1,7 +1,9 @@
 # Die fünf Figuren der Fantasy-Ausgabe, je einem Element zugeordnet.
 # Kasus: nom, gen, dat, akk (mit bestimmtem Artikel); pron: er/sie im Nominativ, Dativ, Akkusativ;
 # poss: Stamm des Possessivpronomens (sein/ihr).
+# motto: lateinischer Wahlspruch auf dem Spruchband unter dem Wappen (Seiten der fünf Helden).
 Holz:
+  motto: Crescit eundo
   name: Bäuerin
   vorname: Berta
   geschlecht: f
@@ -13,6 +15,7 @@ Holz:
   poss: ihr
   wesen: jung, führt den Meierhof des Klosters selbst, den größten Hof im Tal; sät und pflanzt, voller Pläne
 Feuer:
+  motto: Ignis aurum probat
   name: Schmied
   vorname: Sebald
   geschlecht: m
@@ -24,6 +27,7 @@ Feuer:
   poss: sein
   wesen: Handwerker mit Schmiede am unteren Dorfausgang, wo die Straße zur Stadt hinausführt; hitzköpfig, begeisterungsfähig, liebt Glanz und Feste, flirtet mit der Bäuerin
 Erde:
+  motto: Ora et labora
   name: Abt
   vorname: Agricola
   geschlecht: m
@@ -35,6 +39,7 @@ Erde:
   poss: sein
   wesen: leitet das Kloster über dem Dorf; geduldig, verlässlich, gastfreundlich; Klostergarten, Speicher, Brot und Bücher
 Metall:
+  motto: Fiat iustitia
   name: Ritter
   vorname: Rüdiger
   geschlecht: m
@@ -46,6 +51,7 @@ Metall:
   poss: sein
   wesen: jung und im Grunde unsicher, streng, weil er Vater und Großvater gerecht werden will; sitzt auf einem kleinen Gut oben im Tal mit altem Wehrturm am Weg zum Pass, Gut und Vogtei als Lehen des Klosters, dem Grafen zur Heerfolge verpflichtet; jüngster und einziger Spross derer vom und zum Drudenfuß, dem er dient; klar, streng, gerecht, hält sein Wort
 Wasser:
+  motto: Gutta cavat lapidem
   name: Müllerin
   vorname: Morgana
   geschlecht: f

@@ -990,6 +990,7 @@ daten/fantasy/de/figuren.yaml:
   Erde.dat: 6d0a11c070
   Erde.gen: a26441ccac
   Erde.geschlecht: 6b0d31c0d5
+  Erde.motto: b2deddace8
   Erde.name: ddfbf460f1
   Erde.nom: 5a7b7c750b
   Erde.poss: acdc21e7d5
@@ -1002,6 +1003,7 @@ daten/fantasy/de/figuren.yaml:
   Feuer.dat: 786f2a811f
   Feuer.gen: a457386446
   Feuer.geschlecht: 6b0d31c0d5
+  Feuer.motto: a6a5a5d713
   Feuer.name: 8762f69d54
   Feuer.nom: c49ad59658
   Feuer.poss: acdc21e7d5
@@ -1014,6 +1016,7 @@ daten/fantasy/de/figuren.yaml:
   Holz.dat: 69b29eed26
   Holz.gen: 69b29eed26
   Holz.geschlecht: 4a0a19218e
+  Holz.motto: 1b578fee19
   Holz.name: 77932dc865
   Holz.nom: 8f7be28c66
   Holz.poss: 14a1bc80e7
@@ -1026,6 +1029,7 @@ daten/fantasy/de/figuren.yaml:
   Metall.dat: bbd0e4648c
   Metall.gen: a6ad030fbe
   Metall.geschlecht: 6b0d31c0d5
+  Metall.motto: f03e593d9e
   Metall.name: 8af656fa4f
   Metall.nom: 2928ec78dd
   Metall.poss: acdc21e7d5
@@ -1038,6 +1042,7 @@ daten/fantasy/de/figuren.yaml:
   Wasser.dat: 76ba5d4930
   Wasser.gen: 76ba5d4930
   Wasser.geschlecht: 4a0a19218e
+  Wasser.motto: 43bd9a0a6d
   Wasser.name: fbbd7647fe
   Wasser.nom: 519961ebbd
   Wasser.poss: 14a1bc80e7
@@ -1243,7 +1248,7 @@ kapitel/de/paare.tex:
 - b4a0128dc7
 - 67e551a042
 - e94abaa749
-- 9607942f43
+- f1ceefdf44
 - 89e68f66f4
 kapitel/de/quellen.tex:
 - 3b0cbde5f4
@@ -1277,18 +1282,17 @@ kapitel/de/richtungen.tex:
 - f99f94ddd0
 - 3b89e3e2a1
 kapitel/de/titel.tex:
-- b796bbca78
-- db7cc672fd
+- 4e98b3fb83
 kapitel/de/tripel.tex:
 - 4db115c6ab
 - 2c3c84134d
 - 36bb379dec
 - b94eb5a9de
 - 8e52ea3d63
-- 7c7bf94caf
+- b42ca3bb46
 kapitel/de/verzeichnis.tex:
-- 29782f51b7
-- fc68c6a4b1
+- 075b610ad7
+- 5c25cc5b5f
 kapitel/de/vorwort.tex:
 - e50f3069f4
 - a867a4089d
@@ -1327,30 +1331,19 @@ kapitel/fantasy/de/anhang.tex:
 - 60086bb191
 - 68c6b67c23
 - 8c86337dbb
-- b1c7d6178e
-- 67fcb0a542
-- 578734f7e0
-- 24a7c1b92b
-- 1ebfc9c574
-- 878b700c89
-- '6401427453'
-- ba698dc088
+- 9c127c7dcd
 kapitel/fantasy/de/helden.tex:
 - 8ba3c46bef
 - 4575d63f6f
 - bc92dea1d6
+- 904620ec2e
+- b6a18c7f10
 - a343c5b2b4
 kapitel/fantasy/de/lesen.tex:
-- d5c0e496bc
-- aeddce236b
-- 261f14c3bb
-- fe7306e4c1
-- cedb56f3ff
-- 2818adfa8e
-- c3b9de1012
-- 9411d8e06a
-- 5a5386c540
-- 86ae882df1
+- ab43cdd8e4
+- 06736ec9e3
+- b9a72e280c
+- 09e5154504
 kapitel/fantasy/de/prolog.tex:
 - b87b53e884
 - 99d882562d

@@ -1,4 +1,4 @@
-# Pentagame-Orakel – Das Buch der 60 Wandlungen
+# Pentagame-Orakel – Das Buch der 60 Weisheiten
 
 Ein Orakelbuch zu Wu Xing und dem Pentagame-Brett, dazu Karten, eine Schachtel und die Klang-App.
 Die Texte stehen in **`daten/`** (Einträge, YAML) und **`kapitel/`** (Fließtext). Buch, Karten und App werden daraus erzeugt.

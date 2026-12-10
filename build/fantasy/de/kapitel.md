@@ -203,7 +203,7 @@ Bis zum Ende der Ernte stellte sie jeden Abend einen Eimer Wasser neben das Glut
 ## 19 · Der Kessel
 *Schmied → Ritter → Müllerin · VII Pflegen · „Das rechte Maß findet sich im Tun.“*
 
-Sebald wollte zum Neujahrsfest eine Suppe kochen, die das ganze Dorf satt machte. Er borgte sich vom Ritter den großen eisernen Kessel aus der Küche seines Guts. Der Ritter zögerte erst, dann lud er ihn ab.
+Sebald wollte zum Neujahrsfest eine Suppe kochen, die das ganze Dorf satt machte. Er borgte sich vom Ritter den großen eisernen Kessel aus der Gutsküche. Der Ritter zögerte erst, dann lud er ihn ab.
 
 Sebald füllte ihn mit Rüben und Brühe, hängte ihn über seine Esse und trat den Blasebalg. Sofort kochte es über, und die halbe Suppe zischte in die Glut. Er trat schwächer, und sie wurde kalt; er trat stärker, und sie kochte wieder über. Schließlich warf er fluchend den Löffel hin.
 

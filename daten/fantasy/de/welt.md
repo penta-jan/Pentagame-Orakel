@@ -65,6 +65,9 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
   bleibt man diesseits.
   Im Frühjahr führt er Hochwasser, das bis an die Mühle reichen kann (50, 58). Forellen stehen unter den
   Weidenwurzeln (6).
+- **Wege und Zeit.** Das Tal ist nicht klein: Von einer Seite zur anderen braucht man zu Fuß leicht einen halben
+  Tag, darum reitet oder fährt man oft. Bei Nacht geht man viel langsamer und nur bei Mondschein; bei Neumond
+  bleibt man, wo man ist (Erde–Holz).
 - **Höhen** (ungefähr, nirgends genannt): Talausgang mit der Schmiede um 500 m, das Dorf um 650 m, die Mühle am
   Talschluss um 800 m. Darüber Buchen, dann Fichten und Lärchen (41), über der Baumgrenze um 1800 m die
   **Almen**, der Pass auf gut 2000 m. Wein gedeiht gut nur unten am Südhang der Schmiede; der Hang des Ritters

@@ -20,15 +20,14 @@
         to[out=-110, in=10] (0.2,-2.65) to[out=190, in=60] (-0.9,-3.3)
         to[out=-120, in=95] (-0.6,-7.0)}
 
-  %%% Wege: über Kreuz (Pentagramm, Schritt 144°) und am Rand entlang (Schritt 72°)
-  \foreach \a in {18,90,162,234,306} {
+  %%% Wege: über Kreuz (Pentagramm) und am Rand entlang (Kreis durch die Höfe)
+  \draw[weg] (0,0) circle (\R);
+  \foreach \a in {18,90,162,234,306}
     \draw[weg] (\a:\R) -- (\a+144:\R);
-    \draw[weg, dashed] (\a:\R) -- (\a+72:\R);
-  }
 
   %%% Das Dorf ganz im inneren Fünfeck (Inkreis 1,55), rund umgeben vom Etter (Hecke)
   \def\r{1.42}
-  \fill[green!8] (0,0) circle (\r);
+  \fill[white] (0,0) circle (\r);
   \draw[etter] (0,0) circle (\r);
   \node[font=\sffamily\bfseries] at (0,0) {Dorf};
 
@@ -40,11 +39,17 @@
   %%% Brücken: Schnittpunkte der Wege mit dem Bach (außerhalb der Höfe; die Mühle steht selbst am Bach)
   \foreach \a in {18,90,162,234,306}
     \foreach \s in {72,144} {
-      \path[name path=w] ($(\a:\R)!1.45cm!(\a+\s:\R)$) -- ($(\a+\s:\R)!1.45cm!(\a:\R)$);
+      \ifnum\s=72
+        \path[name path=w] (\a+17:\R) arc[start angle=\a+17, end angle=\a+55, radius=\R];
+      \else
+        \path[name path=w] ($(\a:\R)!1.45cm!(\a+\s:\R)$) -- ($(\a+\s:\R)!1.45cm!(\a:\R)$);
+      \fi
       \path[name intersections={of=bach and w, name=x, total=\t}] \pgfextra{\xdef\anzahl{\t}};
       \ifnum\anzahl>0
         \foreach \k in {1,...,\anzahl} {
-          \pgfmathsetmacro\w{\a+\s/2+90+180}  % Richtung des Weges
+          \ifnum\s=72 \pgfmathsetmacro\w{0}\else\pgfmathsetmacro\w{\a+\s/2+90+180}\fi  % Richtung des Weges
+          \path (x-\k); \pgfgetlastxy\bx\by
+          \ifnum\s=72 \pgfmathsetmacro\w{atan2(\by,\bx)+90}\fi
           \draw[black, line width=4pt] ($(x-\k)+(\w:.22)$) -- ($(x-\k)+(\w+180:.22)$);
           \node[klein, anchor=west, fill=white, inner sep=1pt, opacity=.85, text opacity=1] at ($(x-\k)+(.22,-.2)$) {Brücke};
         }
@@ -57,7 +62,7 @@
 
   %%% Tore: der Platz an jeder Kreuzung, in der Farbe des Hofes gegenüber; er reicht bis in den Etter
   \foreach \a/\farbe in {54/yellow!50,126/red!35,198/green!35,270/blue!35,342/gray!25}
-    \node[draw, circle, fill=\farbe, minimum width=1.15cm, inner sep=0pt, font=\sffamily\scriptsize] at (\a:1.91) {Tor};
+    \node[draw, circle, fill=\farbe, minimum width=1.15cm, inner sep=0pt, font=\sffamily\scriptsize] at (\a:1.91) {};
 
   %%% Die fünf Höfe
   \foreach \a/\ort/\farbe/\wer in {90/Mühle/blue!35/Müllerin,162/Gutshof/gray!25/Ritter,234/Kloster/yellow!50/Abt,306/Schmiede/red!35/Schmied,18/Meierhof/green!35/Bäuerin}

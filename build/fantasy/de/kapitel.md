@@ -20,7 +20,7 @@ Im Frühjahr überließ Berta dem Schmied den Weinberg am Südhang hinter seiner
 
 Als die Zeit der Lese gekommen war, hingen an den Stöcken kleine Trauben. Manche Beeren waren eingeschrumpft, manche verdorrt, aber die übrigen waren süß wie Honig. Berta ging mit dem Schmied die Reihen ab, und beide sahen, wie wenig es war. Der Schmied ließ die Schultern hängen. Der Ritter, der vorbeikam, blieb eine Weile bei ihnen stehen, bevor er sprach. »Steh zu dem, was das Jahr dir bringt«, sagte er. »Du hast vorbereitet und gepflegt; dann kam die Hitze, die du nicht in der Hand hattest. Was jetzt in der Kelter liegt, ist dein Jahrgang, mit seinen Stärken und Schwächen. Lies aus, was taugt.«
 
-Der Schmied las Beere um Beere aus, nur die besten, sorgfältiger, als man es ihm zugetraut hätte, und trug die Körbe selbst den Hang hinunter. Die Kelter aber stand im Kloster, drüben am Hang. Der Schmied bat den Ritter um ein Pferd und einen Wagen. Der Ritter zögerte erst, dann ließ er anspannen.
+Der Schmied las Beere um Beere aus, nur die besten, sorgfältiger, als man es ihm zugetraut hätte, und trug die Bütte selbst den Hang hinunter. Die Kelter aber stand im Kloster, drüben am Hang. Der Schmied bat den Ritter um ein Pferd und einen Wagen. Der Ritter zögerte erst, dann ließ er anspannen.
 
 Es wurde nur ein kleines Fass, aber ein Wein, von dem man im Dorf noch Jahre später sprach. Als Berta ihn zum ersten Mal kostete, dachte sie: »Wer nur gute Jahre gelten lässt, verachtet die Hälfte seiner Arbeit.«
 
@@ -621,9 +621,9 @@ Danach rodeten der Schmied und seine Gesellen die verkohlten Wurzelstöcke, eine
 ## 57 · Das Aufscheinen
 *Müllerin → Schmied → Ritter · IX Festigen · „Erkanntes will gefestigt sein.“*
 
-Morgana wünschte sich eine silberne Schöpfkelle für ihre Mühlschänke. Sie bat den Schmied, ihr das Silber zu läutern. Der Schmied bat den Ritter um das Erz, der noch zwei Eimer davon aus dem Berg besaß und sie ihm am Tragejoch in die Schmiede trug. Der Ritter gab es nur gegen das Versprechen, dabei sein zu dürfen.
+Morgana wünschte sich eine silberne Schöpfkelle für ihre Mühlschänke. Sie bat den Schmied, ihr das Silber zu läutern. Der Schmied bat den Ritter um das Erz, der noch zwei Satteltaschen voll davon aus dem Berg besaß. Der Ritter gab es nur gegen das Versprechen, dabei sein zu dürfen.
 
-Der Schmied schmolz das Erz mit Blei in einer flachen Schale aus Asche und blies Luft darüber, Stunde um Stunde. Eine trübe, graue Haut lag auf der Schmelze und wollte nicht weichen. Der Ritter schlief ein, wachte auf und schlief wieder ein. Morgana saß die ganze Zeit dabei und rührte sich nicht.
+Der Schmied pochte das Erz klein, schmolz es mit Blei in seiner Esse und goss das Blei in eine flache Schale aus Asche. Dann blies er Luft darüber, Stunde um Stunde, und zog mit dem Haken die Glätte ab, die obenauf schwamm. Eine trübe, graue Haut lag auf der Schmelze und wollte nicht weichen. Der Ritter schlief ein, wachte auf und schlief wieder ein. Morgana saß die ganze Zeit dabei und rührte sich nicht.
 
 Gegen Morgen riss die Haut auf, und für einen Augenblick lag das Silber blank darunter, hell wie ein Blitz. Morgana sprang auf. »Wenn es aufscheint, ist der Augenblick kurz: Halte fest, was du erkannt hast«, rief sie, und der Schmied zog die Schale aus dem Feuer.
 

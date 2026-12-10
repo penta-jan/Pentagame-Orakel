@@ -34,7 +34,7 @@ Holz-Metall:
 
     Die Bäuerin zögerte. Sie mochte ihn, aber sie wollte nicht das Pfand eines Mannes sein, der morgen fort war. Sie band ihr Tuch fester um das Haar. »{L1}«, sagte sie, mehr zu sich selbst als zu ihm. »{L3}«
 
-    Der Ritter verneigte sich steif und ritt davon. Im Frühjahr kam er wieder, und sie gab ihm Brot und Bier wie jedem anderen. Er nahm es und dachte an jenen Abend: »{S}«
+    Der Ritter verneigte sich steif und ritt davon. Im Frühjahr kam er wieder, und sie gab ihm Brot und eine Maß Bier wie jedem anderen. Er nahm es und dachte an jenen Abend: »{S}«
 Feuer-Erde:
   ding: Asche
   text: |
@@ -106,7 +106,7 @@ Metall-Wasser:
 
     Doch er erinnerte sich, was die Müllerin ihm geraten hatte, als er das Gut übernahm. »{L1}«, hatte sie gesagt. »{L2}« Also verkaufte er ein Fass, behielt eins für sich und eins für den Winter, und das vierte fuhr er auf dem Karren zur Mühle hinauf und rollte es ihr die letzten Schritte in die Schänke. Sie hatte den Reben im Frühjahr gegen den Frost geholfen; ohne sie wäre nichts zu lesen gewesen.
 
-    Die Müllerin zapfte zwei Becher, reichte ihm einen und sagte: »{S1}«
+    Die Müllerin zapfte zwei Viertel, reichte ihm einen und sagte: »{S1}«
 Metall-Erde:
   ding: Laib Brot
   text: |

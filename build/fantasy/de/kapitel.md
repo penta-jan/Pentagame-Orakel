@@ -401,11 +401,11 @@ Am Abend erzählte sie es Agricola. Er stellte sie sich mit dem Dreschflegel vor
 ## 37 · Der Speicher
 *Ritter → Müllerin → Bäuerin · I Fortschreiten · „Gute Arbeit trägt mehrfach Frucht.“*
 
-Nach einer reichen Ernte hatte Rüdiger mehr Korn, als der Speicher seines Guts fasste. Zwölf Säcke brachte er der Müllerin, die unter ihrem Dach einen trockenen, luftigen Boden hatte, und sagte, sie solle davon nehmen, was sie brauche. Dann zog er für den Grafen an die Grenze.
+Nach einer reichen Ernte hatte Rüdiger mehr Korn, als der Speicher seines Guts fasste. Zwölf Säcke karrte er zur Müllerin hinauf, die unter ihrem Dach einen trockenen, luftigen Boden hatte, schüttete das Korn dort aus und sagte, sie solle davon nehmen, was sie brauche. Dann zog er für den Grafen an die Grenze.
 
-Die Müllerin nahm, was sie brauchte, und keinen Scheffel mehr. Im Frühjahr kam die Bäuerin zu ihr, verzweifelt: Der Hagel hatte im Vorjahr ihre Ernte zerschlagen, und sie hatte alles aufgebraucht, auch das Saatkorn. Die Müllerin gab einige der Säcke.
+Die Müllerin nahm, was sie brauchte, und keinen Scheffel mehr. Im Frühjahr kam die Bäuerin zu ihr, verzweifelt: Der Hagel hatte im Vorjahr ihre Ernte zerschlagen, und sie hatte alles aufgebraucht, auch das Saatkorn. Die Müllerin füllte ihr ein paar Säcke davon ab.
 
-Im Sommer kam Rüdiger zurück. Die Müllerin zeigte ihm, was übrig war, und erzählte von der Bäuerin. Er stand eine Weile unter dem niedrigen Dach zwischen den Säcken und sagte nichts. »Gib weiter, was dich genährt hat, aber verbrauche nicht alles«, sagte die Müllerin. »Was du heute zurücklegst, trägt die, die nach dir kommen. Maß zu halten ist kein Geiz, sondern Fürsorge.«
+Im Sommer kam Rüdiger zurück. Die Müllerin zeigte ihm, was übrig war, und erzählte von der Bäuerin. Er stand eine Weile unter dem niedrigen Dach vor dem Rest des Korns und sagte nichts. »Gib weiter, was dich genährt hat, aber verbrauche nicht alles«, sagte die Müllerin. »Was du heute zurücklegst, trägt die, die nach dir kommen. Maß zu halten ist kein Geiz, sondern Fürsorge.«
 
 Im Herbst stand das Korn der Bäuerin dicht und hoch. Sie brachte der Müllerin einen vollen Sack zurück und einen zweiten für Rüdiger. Dann sah sie auf ihre eigene leere Truhe vom letzten Jahr und dachte: »Wer alles aufbraucht, hat im nächsten Frühjahr nichts zu säen.«
 
@@ -555,7 +555,7 @@ Im Herbst brachte die Bäuerin die Schafe zurück, und die Lämmer waren groß g
 ## 51 · Die Schur
 *Müllerin → Bäuerin → Ritter · III Begleiten · „Was nachwächst, darf man teilen.“*
 
-Im Frühjahr gab Morgana der Bäuerin ein Waisenlamm. Die Bäuerin zog es mit der Flasche auf, trug es im Arm durch den letzten Schnee und ließ es neben dem Herd schlafen.
+Im Frühjahr gab Morgana der Bäuerin ein Waisenlamm. Die Bäuerin zog es mit dem Saughorn auf, trug es im Arm durch den letzten Schnee und ließ es neben dem Herd schlafen.
 
 Im Herbst kam der Ritter von der Hirschjagd vorbeigeritten, und der Wind fuhr ihm durch den Mantel. Er wollte die Wolle des Schafs, jetzt gleich, für einen neuen Umhang. Die Bäuerin weigerte sich. Das Schaf solle seine Wolle über den Winter behalten; im Frühjahr könne er sie haben. Der Ritter ritt fröstelnd heim.
 

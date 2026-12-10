@@ -41,7 +41,7 @@ Der Ritter war den ganzen Sommer im Dorf geblieben und hatte Berta bei der Ernte
 
 Berta zögerte. Sie mochte ihn, aber sie wollte nicht das Pfand eines Mannes sein, der morgen fort war. Sie band ihr Tuch fester um das Haar. »Gib nicht jedem Anspruch nach«, sagte sie, mehr zu sich selbst als zu ihm. »Halte dagegen, nicht mit Gewalt, sondern mit deiner eigenen Spannung, mit dem, was in dir gewachsen ist.«
 
-Der Ritter verneigte sich steif und ritt davon. Im Frühjahr kam er wieder, und sie gab ihm Brot und Bier wie jedem anderen. Er nahm es und dachte an jenen Abend: »Wer jeden Anspruch abweist, wird am Ende mit Gewalt gebrochen. Wer jedem nachgibt, wird nach fremdem Maß zurechtgestutzt.«
+Der Ritter verneigte sich steif und ritt davon. Im Frühjahr kam er wieder, und sie gab ihm Brot und eine Maß Bier wie jedem anderen. Er nahm es und dachte an jenen Abend: »Wer jeden Anspruch abweist, wird am Ende mit Gewalt gebrochen. Wer jedem nachgibt, wird nach fremdem Maß zurechtgestutzt.«
 
 
 ## Schmied
@@ -137,7 +137,7 @@ Im Herbst wurde auf Rüdigers Gut zum ersten Mal seit Jahren wieder Wein gelesen
 
 Doch er erinnerte sich, was die Müllerin ihm geraten hatte, als er das Gut übernahm. »Teile die Ernte klug«, hatte sie gesagt. »Ein Teil wird verbraucht, ein Teil für das Frühjahr bewahrt, und ein Teil gehört nicht dir: als Dank und Gabe an die, ohne die nichts gewachsen wäre.« Also verkaufte er ein Fass, behielt eins für sich und eins für den Winter, und das vierte fuhr er auf dem Karren zur Mühle hinauf und rollte es ihr die letzten Schritte in die Schänke. Sie hatte den Reben im Frühjahr gegen den Frost geholfen; ohne sie wäre nichts zu lesen gewesen.
 
-Die Müllerin zapfte zwei Becher, reichte ihm einen und sagte: »Wer nichts abgibt, dem wird der Vorrat zur Last.«
+Die Müllerin zapfte zwei Viertel, reichte ihm einen und sagte: »Wer nichts abgibt, dem wird der Vorrat zur Last.«
 
 
 ### O · Der Berg

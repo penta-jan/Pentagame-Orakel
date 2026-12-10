@@ -127,7 +127,7 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
 ## Die fünf Orte der Figuren
 
 - **Die Mühle der Müllerin** ganz oben im Tal, wo der Bach aus dem Gebirge kommt. Sie führt die Mühle des
-  Klosters (Bannmühle; das ganze Tal mahlt dort) und wohnt im Haus daneben. In der Stube schenkt sie Bier aus
+  Klosters (Bannmühle; das ganze Tal mahlt dort) und wohnt im Haus daneben. In der Stube schenkt sie Bier aus, gebraut mit dem klaren Bachwasser nahe der Quelle
   (Mühlschänke; die Gäste warten dort auf ihr Mehl), und im Backofen bäckt sie Brot. Sie kennt Kräuter,
   Wetter und Wasser, und wer Rat braucht, kommt zu ihr. Dazu ein Brunnen am Haus, ihr Teich mit Wehr, der
   als **Klause** den Bach staut und das Mühlrad treibt (41), ihr Kräutergarten mit Hecke (55), ein alter
@@ -166,7 +166,8 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
 - **Die Schmiede** am unteren Dorfausgang am Talausgang, wo die Straße zur Stadt hinausführt, mit Abstand zu
   den Häusern (Rauch, Funken, Lärm); der Weg dorthin ist für die Bäuerin weit (18). Zum Kloster geht es von
   dort hinauf (1, 46). Hinter der Schmiede der **Brennofen** für Ziegel und Töpferware (1, 33, 59, Erde–Feuer)
-  mit eiserner Tür (Metall–Feuer). Daneben das Haus des Schmieds mit Stube und Ofen. Dahinter ein Südhang mit Reben, die
+  mit eiserner Tür (Metall–Feuer); er wird mit Holz geheizt (43), die Esse mit Holzkohle aus dem Meiler
+  (Feuer–Wasser). Daneben das Haus des Schmieds mit Stube und Ofen. Dahinter ein Südhang mit Reben, die
   die Bäuerin ihm überlassen hat (2).
 
 ## Scheune, Schober, Speicher, Keller
@@ -216,7 +217,7 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
   oder das Zeichen über dem Tor, im Buch nie erklärt). Mutter bei seiner Geburt gestorben, Vater im Feld geblieben,
   keine Geschwister; aufgewachsen im Kloster, seine Vorfahren kennt er nur aus den Urkunden des Abts (40). Gut und
   Vogtei hat er vom Kloster zu Lehen: niedere Gerichtsbarkeit, Schutz von Tal, Pilgern, Witwen und Waisen,
-  Wege und Wacht. Als Vogt verwahrt er die geeichte Metze des Klosters (Wasser–Metall) und verbietet im
+  Wege und Wacht. Als Vogt verwahrt er das geeichte Maß des Klosters, einen Zinnkrug (Wasser–Metall), und verbietet im
   trockenen Sommer das Feuer bei Nacht (Metall–Feuer). Dem Grafen schuldet er Heerfolge. Auf seinem Land sitzen ein paar Hörige, kaum ärmer als er.
   Ein großer Herr ist er nicht, eher ein Edelfreier oder Schulze mit Pferd, Schwert und Turm (Prolog).
   Sein Vater forderte einst Frondienst von den Höfen am Bach; der Meierhof der Bäuerin war davon frei. Wo das Gut an ihre Äcker grenzt, steht ein Birnbaum am
@@ -260,7 +261,7 @@ habe einen Schatz im Turm (32) und baue den Turm aus Angst (45).
 | Schmied | hitzköpfig, großzügig, im Kern weich (3) | Säufer und Raufbold; verschenkt alles und steht beim Wirt in der Kreide. |
 | Abt | geduldig, verlässlich, sorgt vor | Reich und geizig, der Speicher voll vom Zehnten (14); im Kloster gebe es Wein und Fleisch an Fasttagen; das Silber aus dem Berg (23) liege in der Krypta. |
 | Ritter | jung und im Grunde unsicher; streng, weil er Vater und Großvater gerecht werden will (20, 45); im Kloster aufgewachsen (45) | Hochnäsig, ein Junge, der den Herrn spielt; der Graf habe ihn heimgeschickt; er habe einen Schatz (32). |
-| Müllerin | tief, verschwiegen, weise | Hexe, schickt Gewitter (3), verhext Bier (54); und wie allen Müllern sagt man ihr nach, sie nehme mehr Mahlgeld, als ihr zusteht (Wasser–Metall). |
+| Müllerin | tief, verschwiegen, weise | Hexe, schickt Gewitter (3), verhext Bier (54); und wie allen Müllern sagt man ihr nach, sie nehme mehr Mahlgeld, als ihr zusteht; dazu, sie schenke zu knapp ein (Wasser–Metall). |
 
 Wer wen wie sieht (Zeile über Spalte):
 

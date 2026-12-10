@@ -89,7 +89,7 @@ en-druck: $(EINTRAEGE_EN) $(FANTASY)
 # Umschlag (Hardcover, Doppelseite mit Rücken, 15 mm Beschnitt); Rücken 19 mm (Fadenheftung), RUECKEN=18 für Klebebindung
 RUECKEN = 19
 umschlag: umschlag.pdf
-umschlag.pdf: umschlag.tex pentpack.sty
+umschlag.pdf: umschlag.tex umschlag-himmel.jpg umschlag-brett.png
 	$(XELATEX) "\\def\\ruecken{$(RUECKEN)}\\input{umschlag}" >/dev/null
 
 pruefen:

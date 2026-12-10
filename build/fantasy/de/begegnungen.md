@@ -123,7 +123,7 @@ Agricola ging zurück und griff zur Schaufel. Mit den Brüdern schichtete er Erd
 
 Auf dem Heimweg vom Markt geriet die Bäuerin in die Dunkelheit. Spät am Abend klopfte sie an die Klosterpforte und bat um ein Nachtlager. Doch nach dem Abendgebet blieb die Pforte geschlossen; so wollte es die Regel, für jeden, der kam.
 
-Agricola reichte ihr Brot und eine Laterne durch das Gitter. Es fiel ihm schwer. »Lass dich nicht umgraben«, sagte er sich. »Gerade indem du festhältst, gibst du dem Neuen den Halt, den es zum Stehen braucht.«
+Agricola reichte ihr Brot und eine Laterne durch das Gitter. Es fiel ihm schwer. »Lass dich nicht umgraben«, stöhnte er leise. »Gerade indem du festhältst, gibst du dem Neuen den Halt, den es zum Stehen braucht.«
 
 Die Bäuerin zog weiter, zu Fuß durch die Nacht, und zeterte über jeden Stein. Als sie im Morgengrauen ihren Hof erreichte, war sie müde, aber nichts war ihr geschehen. Am nächsten Sonntag brachte sie Agricola die Laterne zurück und sagte: »Wer zu fest ist, lässt nichts Neues ein.«
 
@@ -155,7 +155,7 @@ Drei Tage blieb er, half im Garten und schlief in seiner alten Zelle. Am vierten
 
 Die Hecke im Garten der Bäuerin war über den Weg gewuchert, so dicht, dass kein Karren mehr vorbeikam. Rüdiger verlangte, dass sie geschnitten werde. Die Bäuerin zögerte; ihr Vater hatte die Hecke gepflanzt, und im Frühjahr nisteten Vögel darin.
 
-Als sie nach einer Woche noch immer nichts getan hatte, nahm Rüdiger selbst die Schere und half ihr. Er schnitt, was über den Weg ragte, und keinen Zweig mehr. »Entscheide klar«, sagte er bei jedem Ast. Und als sie seufzte: »Wo etwas Altes fällt, kann Neues wachsen.«
+Als sie nach einer Woche noch immer nichts getan hatte, nahm Rüdiger selbst die Schere und half ihr. Er schnitt, was über den Weg ragte, und keinen Zweig mehr. »Entscheide klar«, sagte er bei jedem Ast. Und als sie stöhnte: »Wo etwas Altes fällt, kann Neues wachsen.«
 
 Im Frühjahr trieb die Hecke dichter aus als je zuvor, und die Vöglein kamen wieder; kein Reh kam mehr in ihren Garten. Die Bäuerin sah es und rief Rüdiger zu: »Wer nie etwas beendet, dem wächst das Leben zu.«
 

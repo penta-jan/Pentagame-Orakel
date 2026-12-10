@@ -1056,7 +1056,7 @@ daten/fantasy/de/kapitel.yaml:
   15.text: ca97019ac9
   16.text: db03a234c5
   17.text: 661a874f94
-  18.text: 5c38259fdf
+  18.text: 3ea826d89e
   19.text: 9f656f62df
   2.text: 0a67d48f80
   20.text: 3f535b887e
@@ -1117,7 +1117,7 @@ daten/fantasy/de/szenen.yaml:
   Erde-Feuer.ding: 084f04b73a
   Erde-Feuer.text: 9b4b0e37ed
   Erde-Holz.ding: 0770198726
-  Erde-Holz.text: 3b96014d7a
+  Erde-Holz.text: a80980e3fc
   Erde-Metall.ding: 8c50fd6632
   Erde-Metall.text: afdaa07a3b
   Erde-Wasser.ding: 34aefad978
@@ -1143,7 +1143,7 @@ daten/fantasy/de/szenen.yaml:
   Metall-Feuer.ding: a66c2a0a42
   Metall-Feuer.text: c81f101534
   Metall-Holz.ding: f456d8c5f5
-  Metall-Holz.text: ee0137e66e
+  Metall-Holz.text: dca02deb45
   Metall-Wasser.ding: c127a796bb
   Metall-Wasser.text: fd77af74b1
   Wasser-Erde.ding: e4a16a9c1f

@@ -11,12 +11,13 @@
 \fi
 \eintraegeanfang
 \input{kapitel/\sprache/elemente}
-\ifdefined\mitgeschichten\input{kapitel/fantasy/\sprache/helden}\fi
 \input{kapitel/\sprache/brett}
 \input{kapitel/\sprache/richtungen}
 % Im Buch mit Geschichten stehen die Wendungen (ohne Geschichten) vor den Paaren,
 % damit alle Kapitel mit Geschichten (Paare, Tripel) zusammen folgen.
 \ifdefined\mitgeschichten\input{kapitel/\sprache/wendungen}\fi
+% Mit den Helden beginnt der erzählende Teil: Helden, Paare und Tripel mit ihren Geschichten
+\ifdefined\mitgeschichten\input{kapitel/fantasy/\sprache/helden}\fi
 \input{kapitel/\sprache/paare}
 \ifdefined\mitgeschichten\else\input{kapitel/\sprache/wendungen}\fi
 \input{kapitel/\sprache/tripel}

@@ -444,9 +444,9 @@ def einzeln(sprache, basis):
                                      ', '.join(plink(k) for k in paare_von[:-1]), plink(paare_von[-1]))
             with open(os.path.join(ziel_dir, 'figur-%s.tex' % a), 'w', encoding='utf-8') as f:
                 # unter dem Text das Wappen: Schild in der Farbe des Elements, Pentagramm, Anfangsbuchstabe des Vornamens
-                f.write('\\orakelgeschichte{\\verz{}{%s}{figur:%s}\\hypertarget{figur:%s}{%s}}{%s}{%s}\n%s\n\n\\vfill{\\centering\\wappen{%s}{%s}\\par}\n\\orakelgeschichteende\n'
+                f.write('\\orakelgeschichte{\\verz{}{%s}{figur:%s}\\hypertarget{figur:%s}{%s}}{%s}{%s}\n%s\n\n\\vfill{\\centering\\wappen{%s}{%s}{%s}\\par}\n\\orakelgeschichteende\n'
                         % (titel, a, a, titel, tx['steht'] % (F[a]['nom'][0].upper() + F[a]['nom'][1:], E_NAME[sprache][a]), verweis, text,
-                           a, F[a]['vorname'][0]))
+                           a, F[a]['vorname'][0], F[a]['motto']))
         with open(os.path.join(basis, 'build', 'fantasy', sprache, 'figuren.tex'), 'w', encoding='utf-8') as f:
             f.write('\n\n'.join(alle) + '\n\n')
     print('build/fantasy/%s/einzeln/: %d Texte für das Orakel-Buch' % (sprache, zahl))

@@ -1,22 +1,27 @@
 # The five figures of the fantasy edition, English. In the stories a figure is "the farmer", "the smith" …;
 # in stories and encounters that a figure begins, tools/fantasy.py replaces that by the first name.
 Holz:
+  motto: Crescit eundo
   name: Farmer
   vorname: Berta
   nom: the farmer
 Feuer:
+  motto: Ignis aurum probat
   name: Smith
   vorname: Sebald
   nom: the smith
 Erde:
+  motto: Ora et labora
   name: Abbot
   vorname: Agricola
   nom: the abbot
 Metall:
+  motto: Fiat iustitia
   name: Knight
   vorname: Rüdiger
   nom: the knight
 Wasser:
+  motto: Gutta cavat lapidem
   name: Miller
   vorname: Morgana
   nom: the miller

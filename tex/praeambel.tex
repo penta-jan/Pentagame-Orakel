@@ -26,7 +26,7 @@
 
 \usepackage{xcolor}
 \usepackage{tikz}
-\usetikzlibrary{arrows.meta,calc,decorations.pathmorphing,intersections}% die letzten für die Skizze des Tals
+\usetikzlibrary{arrows.meta,calc,decorations.pathmorphing,decorations.text,intersections}% die letzten für die Skizze des Tals
 \usepackage[simple]{pentpack}  % github.com/penta-jan/pentpack.sty-2.0
 
 \newcommand{\ra}{\,$\rightarrow$\,\allowbreak}
@@ -732,8 +732,9 @@
   \gdef\geschichtewer{#2}\gdef\geschichteverweis{#3}%
   {\centering\large\bfseries #1\par}\medskip
   \begingroup\small\justifying\setlength{\parindent}{1em}\noindent\ignorespaces}
-% \wappen{Holz}{B}: Schild in der Farbe des Elements mit Pentagramm, der Buchstabe in den drei Ecken (Seiten der fünf Helden)
-\newcommand{\wappen}[2]{\begin{tikzpicture}[x=1.45cm,y=1.45cm]
+% \wappen{Holz}{B}{Crescit eundo}: Schild in der Farbe des Elements mit Pentagramm, der Buchstabe in den drei Ecken,
+% darunter ein Spruchband mit dem Wahlspruch (Seiten der fünf Helden)
+\newcommand{\wappen}[3]{\begin{tikzpicture}[x=1.45cm,y=1.45cm]
   \def\schild{(-1,1.1) -- (1,1.1) -- (1,0.1) .. controls (1,-0.75) and (0.45,-1.1) .. (0,-1.4)
                 .. controls (-0.45,-1.1) and (-1,-0.75) .. (-1,0.1) -- cycle}
   \fill[#1!45] \schild;
@@ -742,6 +743,15 @@
   \draw[#1!65!black, line width=1.4pt, line join=round] \schild;
   \foreach \p in {(-0.66,0.7),(0.66,0.7),(0,-0.92)}
     \node[font=\fontsize{15}{15}\selectfont\bfseries, text=black!80] at \p {#2};
+  % Spruchband mit dem Wahlspruch: hinten die eingeschlagenen Enden, vorn das gebogene Band
+  \foreach \s in {-1,1}
+    \filldraw[fill=#1!30!black!25, draw=#1!65!black, line width=0.8pt, line join=round]
+      (\s*1.05,-1.43) -- (\s*1.55,-1.52) -- (\s*1.38,-1.70) -- (\s*1.55,-1.88) -- (\s*1.05,-1.79) -- cycle;
+  \filldraw[fill=#1!12, draw=#1!65!black, line width=0.8pt, line join=round]
+    (-1.25,-1.33) to[bend right=14] (1.25,-1.33) -- (1.25,-1.67) to[bend left=14] (-1.25,-1.67) -- cycle;
+  \path[decorate, decoration={text along path, text align=center,
+        text={|\fontsize{9.5}{9.5}\selectfont\itshape|#3}}]
+    (-1.2,-1.565) to[bend right=14] (1.2,-1.565);
 \end{tikzpicture}}
 \newcommand{\orakelgeschichteende}{%
   \par\endgroup\vfill

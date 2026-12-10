@@ -190,7 +190,10 @@ def richtungen(R, ui):
              '\\end{orakelblock}',
              '\\newpage',
              '\\begin{orakelblock}',
-             '\\diagbox{\\beziehungsbrett{%d}}\\par' % s,
+             # Leerzeile in Höhe der Nummer links, Brett so groß wie der Kreis links: Mittelpunkte gleich hoch
+             '{\\Large\\bfseries\\strut}\\par',
+             '\\vspace{\\dimexpr\\smallskipamount-1.7mm\\relax}',  # ausgemessen: sonst steht das Brett 1,7 mm tiefer
+             '\\brettbox{\\beziehungsbrett{%d}}\\par' % s,
              '\\medskip',
              '\\textbf{%s}\\par' % r['urteil'],
              '\\gemuetzeile{%s}' % r['gemuet'],

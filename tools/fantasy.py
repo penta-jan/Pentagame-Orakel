@@ -405,7 +405,8 @@ def einzeln(sprache, basis):
         verweis = tx['dieweil2'] % (nenne(de), nenne(e), plink('%s-%s' % (de, e)), plink('%s-%s' % (e, de)))
         if vor:
             verweis += '\\\\ ' + tx['zuvor'] % tuple(map(tlink, vor))
-        verweis += '\\\\ ' + tx['weiter'] % tuple(map(tlink, nach_))
+        # die erste Empfehlung fett: wer ihr immer folgt, liest alle sechzig
+        verweis += '\\\\ ' + tx['weiter'] % ('\\textbf{%s}' % tlink(nach_[0]), tlink(nach_[1]))
         with open(os.path.join(ziel_dir, 'tripel-%d.tex' % nr), 'w', encoding='utf-8') as f:
             f.write('\\orakelgeschichte{%s}{%s}{%s}\n%s\n\\orakelgeschichteende\n' % (t['titel'], wer, verweis, text))
     for a in EL:

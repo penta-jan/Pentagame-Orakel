@@ -15,6 +15,7 @@
 \usepackage{graphicx}
 \usepackage{tikz}
 \pagestyle{empty}
+\hyphenation{Wandlungs-phasen mittel-alter-lichen Unter-hal-tung}% wenn getrennt, dann hier
 % Klappentext auf der Rückseite: \klappentexttrue, sobald er feststeht
 \newif\ifklappentext \klappentexttrue
 % Maße in mm, Ursprung links unten im Datenformat
@@ -49,9 +50,8 @@
     {\textbf{Pentagame-Orakel}\quad Das Buch der 60 Weisheiten\quad Jan Suchanek};
   % --- Rückseite (U4)
   \ifklappentext
-  \node[text width=114mm, align=left, font=\fontsize{10.5}{14}\selectfont, anchor=north,
+  \node[text width=112mm, align=justify, font=\fontsize{10.5}{14}\selectfont, anchor=north,
         fill=white, fill opacity=0.8, text opacity=1, rounded corners=3mm, inner sep=5mm] at (\mh,208) {%
-    \hyphenpenalty=10000 \exhyphenpenalty=10000 \emergencystretch=2em % keine Trennungen im Klappentext
     Die altehrwürdige chinesische Lehre von den fünf Wandlungsphasen, das Wu~Xing, ist der Schlüssel zum
     Pentagame: Fast alles, was im Spiel geschieht, lässt sich mit ihr deuten.\par\medskip
     Doch nicht nur das: Die Kombinationen von drei aus fünf Elementen erzeugen eine ganze Welt von

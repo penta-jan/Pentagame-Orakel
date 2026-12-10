@@ -55,6 +55,11 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 - **Der Bach** entspringt am Talschluss im Fels, gleich oberhalb der Mühle, fließt durch ihren Teich (die Klause)
   und über das Mühlrad, durch den Wald des Abts (41), hinüber ans Ostufer durch den Weiher der Bäuerin und
   am Dorf vorbei, schwingt zurück an den Hang unter dem Kloster (59) und wird unterhalb zum **Fluss**.
+  Auf dem Brett gelesen: vom Wasser zum Holz am Rand entlang, dann an der Seite des inneren Fünfecks am Dorf
+  vorbei hinüber zur Erde, dann wieder am Rand entlang zum Feuer und aus dem Tal hinaus. Mühle, Gut und
+  Kloster liegen am Westufer, der Hof der Bäuerin am Ostufer; die Schmiede steht am Talausgang, wo der Bach
+  hinausfließt. Wer von der Bäuerin zum Abt oder zum Ritter will, muss über den Bach (17); von der Mühle zum
+  Kloster oder zum Gut bleibt man diesseits.
   Im Frühjahr führt er Hochwasser, das bis an die Mühle reichen kann (50, 58). Forellen stehen unter den
   Weidenwurzeln (6).
 - **Höhen** (ungefähr, nirgends genannt): Talausgang mit der Schmiede um 500 m, das Dorf um 650 m, die Mühle am

@@ -26,7 +26,7 @@
 
 \usepackage{xcolor}
 \usepackage{tikz}
-\usetikzlibrary{arrows.meta}
+\usetikzlibrary{arrows.meta,calc,decorations.pathmorphing,intersections}% die letzten für die Skizze des Tals
 \usepackage[simple]{pentpack}  % github.com/penta-jan/pentpack.sty-2.0
 
 \newcommand{\ra}{\,$\rightarrow$\,\allowbreak}
@@ -732,6 +732,17 @@
   \gdef\geschichtewer{#2}\gdef\geschichteverweis{#3}%
   {\centering\large\bfseries #1\par}\medskip
   \begingroup\small\justifying\setlength{\parindent}{1em}\noindent\ignorespaces}
+% \wappen{Holz}{B}: Schild in der Farbe des Elements mit Pentagramm, der Buchstabe in den drei Ecken (Seiten der fünf Helden)
+\newcommand{\wappen}[2]{\begin{tikzpicture}[x=1.45cm,y=1.45cm]
+  \def\schild{(-1,1.1) -- (1,1.1) -- (1,0.1) .. controls (1,-0.75) and (0.45,-1.1) .. (0,-1.4)
+                .. controls (-0.45,-1.1) and (-1,-0.75) .. (-1,0.1) -- cycle}
+  \fill[#1!45] \schild;
+  \draw[#1!65!black, line width=2pt, line join=miter, miter limit=10]
+    (90:0.82) -- (234:0.82) -- (18:0.82) -- (162:0.82) -- (306:0.82) -- cycle;
+  \draw[#1!65!black, line width=1.4pt, line join=round] \schild;
+  \foreach \p in {(-0.66,0.7),(0.66,0.7),(0,-0.92)}
+    \node[font=\fontsize{15}{15}\selectfont\bfseries, text=black!80] at \p {#2};
+\end{tikzpicture}}
 \newcommand{\orakelgeschichteende}{%
   \par\endgroup\vfill
   {\centering\footnotesize{\itshape\geschichtewer.}\par\smallskip\geschichteverweis\par}}

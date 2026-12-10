@@ -11,7 +11,7 @@ Holz-Feuer:
 
 Holz-Wasser:
   text: |
-    In spring the farmer wanted everything at once: to plant new vines, to break up the meadow, to build a second byre. She ran about from morning till night, and one evening she sat exhausted by the brook, not far from the mill.
+    The farmer wanted everything at once that spring: to plant new vines, to break up the meadow, to build a second byre. She ran about from morning till night, and one evening she sat exhausted by the brook, not far from the mill.
 
     The miller came out with her cup and handed it to her. “{L1}” she said. “{L2}” The farmer drank slowly, sip by sip. Then she stayed sitting until it grew dark and told the miller about her mother, whom she had hardly known.
 
@@ -19,7 +19,7 @@ Holz-Wasser:
 
 Holz-Erde:
   text: |
-    For twenty years the abbot had not left the valley, and the farmer did not think that right. When she was about to drive her wagon to the market in town in the autumn, she stood at the gate and demanded a promise from him: that he would come with her, just this once.
+    Close on twenty years the abbot had not left the valley, and the farmer did not think that right. When she was about to drive her wagon to the market in town in the autumn, she stood at the gate and demanded a promise from him: that he would come with her, just this once.
 
     He shook his head. The town was noisy, and there was still so much to do in the garden. “{L1}” she cried. “{L2} {L3}”
 
@@ -27,7 +27,7 @@ Holz-Erde:
 
 Holz-Metall:
   text: |
-    The knight had stayed in the village all summer and helped the farmer with the harvest. On the last evening before he went to war with the count, he hemmed and hawed and at last asked her for a lock of her hair as a token of her favour, as knights do in the songs.
+    During the whole summer the knight had stayed in the village and helped the farmer with the harvest. On the last evening before he went to war with the count, he hemmed and hawed and at last asked her for a lock of her hair as a token of her favour, as knights do in the songs.
 
     The farmer hesitated. She liked him, but she did not want to bind herself to a man who would be gone tomorrow. She tied her headscarf more tightly round her hair. “{L1}” she said, more to herself than to him. “{L3}”
 
@@ -35,7 +35,7 @@ Holz-Metall:
 
 Feuer-Erde:
   text: |
-    After a summer full of orders the smith's forge had gone cold. He had forged all manner of things for half the valley; now he sat sullenly beside the heap of ash and did not know what to do with himself.
+    Empty and cold stood the smith's forge after a summer full of orders. He had forged all manner of things for half the valley; now he sat sullenly beside the heap of ash and did not know what to do with himself.
 
     In the end he shovelled the ash into pails, carried it up to the monastery and tipped it out at the abbot's gate, for the monastery garden. In autumn the abbot had it worked into the beds, spadeful by spadeful. In spring the brothers sowed cabbage and beans on it, and everything grew better than before.
 
@@ -43,7 +43,7 @@ Feuer-Erde:
 
 Feuer-Holz:
   text: |
-    The smith had been working on a grille for the monastery since early morning and had forgotten to eat. In the afternoon the farmer came past his smithy with a basket on her arm: bread, a piece of cheese and a few apples from her first tree of her own, for him and for the next morning.
+    From early morning the smith had been working on a grille for the monastery and had forgotten to eat. In the afternoon the farmer came past his smithy with a basket on her arm: bread, a piece of cheese and a few apples from her first tree of her own, for him and for the next morning.
 
     She handed him the basket over the fence. At first the smith did not want to take it, then he turned red to the tips of his ears. “{L1}” she said cheerfully. “{L3}”
 
@@ -51,7 +51,7 @@ Feuer-Holz:
 
 Feuer-Metall:
   text: |
-    The knight came back from a hard winter, his armour full of notches, and wanted to ride out again like that. The smith saw it and told him to take it off. The knight hesitated, for without it he felt naked; then he unbuckled it.
+    Glad to be back from a hard winter, his armour full of notches, the knight wanted to ride out again just as he was. The smith saw it and told him to take it off. The knight hesitated, for without it he felt naked; then he unbuckled it.
 
     “{L1}” the smith thundered. He laid the iron in the forge and worked the bellows until it glowed red, took it out, hammered, put it back. For three days it went on like this. “{L3}” he growled when the knight asked why it was taking so long.
 
@@ -59,7 +59,7 @@ Feuer-Metall:
 
 Feuer-Wasser:
   text: |
-    All summer the smith made charcoal down in the monastery forest, a little below the mill, for the winter. Every day the smoke from the kiln drifted up the slope over the miller's garden, and the washing she hung out to dry turned black with soot. She demanded that the smith put out the fire, but he would not hear of it.
+    Hidden down in the monastery forest, a little below the mill, the smith made charcoal all summer for the winter. Every day the smoke from the kiln drifted up the slope over the miller's garden, and the washing she hung out to dry turned black with soot. She demanded that the smith put out the fire, but he would not hear of it.
 
     She looked at the sky and said only that he would see. The next day it began to rain, day after day, for a whole week, and the smith was sure she had sent it. The kiln hissed and steamed. “{L1}” the smith told himself. He covered it again with fresh sods and kept watch by it day and night. “{L3}”
 
@@ -67,7 +67,7 @@ Feuer-Wasser:
 
 Erde-Metall:
   text: |
-    When the knight began to speak of bringing home a wife, the abbot went down into the crypt and brought out a small casket sealed with wax. In it lay a few gold pieces that the knight's father had entrusted to the monastery when he brought his son there as a little boy: for his bride's morning gift. The abbot had guarded them all those years and never touched them, not even in the hunger winters.
+    In the summer when the knight began to speak of bringing home a wife, the abbot went down into the crypt and brought out a small casket sealed with wax. In it lay a few gold pieces that the knight's father had entrusted to the monastery when he brought his son there as a little boy: for his bride's morning gift. The abbot had guarded them all those years and never touched them, not even in the hunger winters.
 
     He gave them to him. The knight weighed them in his hand for a long time. “{L2}” he said at last to the abbot. “{L3} {L4}”
 
@@ -75,7 +75,7 @@ Erde-Metall:
 
 Erde-Feuer:
   text: |
-    The monastery needed new jugs for wine and oil, and a brother had thrown them from clay all summer. Now they stood in rows in the shed, grey and soft. They could be fired only in the smith's kiln; so the abbot had them packed in straw, loaded onto the wagon and taken down to the smithy, and asked the smith for his fire.
+    Keen to have new jugs for wine and oil, the monastery had set a brother to throw them from clay all summer. Now they stood in rows in the shed, grey and soft. They could be fired only in the smith's kiln; so the abbot had them packed in straw, loaded onto the wagon and taken down to the smithy, and asked the smith for his fire.
 
     The smith heated the kiln behind his smithy until it glowed bright. The abbot stood in front of it, a jug in his hands, and hesitated to put it in. “{L1}” growled the smith. “{L3}”
 
@@ -83,7 +83,7 @@ Erde-Feuer:
 
 Erde-Wasser:
   text: |
-    In spring the river rose higher than ever before and was already undermining the bank by the monastery meadows down in the water meadows. The abbot went past the village to the miller and asked her for advice; no one in the valley knew as much about water, weirs and banks as she did.
+    Late in spring the river rose higher than ever before and was already undermining the bank by the monastery meadows down in the water meadows. The abbot went past the village to the miller and asked her for advice; no one in the valley knew as much about water, weirs and banks as she did.
 
     She heard him out and nodded. “{L1}” she murmured. “{L4}” Then she explained where he should build the embankment: not at the edge that was already giving way, but a little way back, of earth, with turf on top.
 
@@ -91,15 +91,15 @@ Erde-Wasser:
 
 Erde-Holz:
   text: |
-    On the way home from market the farmer was caught by the dark. Late in the evening she knocked at the monastery gate and asked for a bed for the night. But after evening prayer the gate stayed shut; so the rule required, for everyone who came.
+    Market day was over, and on the way home the farmer was caught by the dark. Late in the evening she knocked at the monastery gate and asked for a bed for the night. But after evening prayer the gate stayed shut; so the rule required, for everyone who came.
 
-    The abbot handed her bread and a lantern through the grille. It was hard for him. “{S2}” he groaned quietly, more to himself than to her. “{L4}”
+    The abbot handed her bread and a lantern through the grille; the full moon stood over the valley. It was hard for him. “{S2}” he groaned quietly, more to himself than to her. “{L4}”
 
-    The farmer went on, on foot through the night, railing at every stick and stone. When she reached her farm at dawn she was tired, but nothing had happened to her. The next Sunday she brought the abbot back his lantern and said: “{S1}”
+    The farmer went on, on foot by moonlight, railing at every stick and stone. When she reached her farm at dawn she was tired, but nothing had happened to her. The next Sunday she brought the abbot back his lantern and said: “{S1}”
 
 Metall-Wasser:
   text: |
-    In autumn the vineyard on the knight's estate, which froze nearly every year, bore as it had not in living memory. There was more wine than he had casks, and what would not fit he filled into skins.
+    Never in living memory had the vineyard on the knight's estate, which froze nearly every year, borne as it did that autumn. There was more wine than he had casks, and what would not fit he filled into skins.
 
     He remembered what the miller had advised him when he took over the estate. “{L1}” she had said. “{L2}” So he sold the skins to the innkeeper in the village, laid one cask in his cellar for himself and one for the spring, and the third he carted up to the mill and rolled the last few paces into her tavern. She had helped the vines against the frost in spring; without her there would have been nothing to harvest.
 
@@ -107,7 +107,7 @@ Metall-Wasser:
 
 Metall-Erde:
   text: |
-    After many months in the count's service the knight came back into the valley from the south. Dusk was already falling as he rode past the monastery where he had grown up, and his estate was still a good way off; so he knocked at the gate.
+    Often in the count's service the knight had thought of the valley; after many months he now came back to it from the south. Dusk was already falling as he rode past the monastery where he had grown up, and his estate was still a good way off; so he knocked at the gate.
 
     The abbot hurried out himself and took him in his arms, dusty as he was. He had the best that kitchen and cellar could offer brought to the table, and the brothers crowded round to hear how things went out in the world. But the knight first wanted to know what news there was in the valley: whether anyone had looked after his estate, how the harvest had been and, quite in passing, how the farmer was. The abbot smiled, broke the bread and handed him the first piece. “{L1}” he said. “{L2} {L3}”
 
@@ -115,7 +115,7 @@ Metall-Erde:
 
 Metall-Holz:
   text: |
-    The hawthorn hedge by the farmer's garden had grown out over the path, so far that no cart could get past any more. It should have been cut in early spring, but the farmer had let it slip, and now blackbirds and sparrows were nesting in it. The neighbours complained that the birds ate the seed from their fields, and the knight, who as advocate had to see to the paths, demanded that the hedge be cut. The farmer hesitated; she liked to hear the blackbirds.
+    Past the farmer's garden the hawthorn hedge had grown out over the path, so far that no cart could get by any more. It should have been cut in early spring, but the farmer had let it slip, and now blackbirds and sparrows were nesting in it. The neighbours complained that the birds ate the seed from their fields, and the knight, who as advocate had to see to the paths, demanded that the hedge be cut. The farmer hesitated; she liked to hear the blackbirds.
 
     When after a week she still had done nothing, the knight took up the billhook himself and helped her. He cut what reached out over the path and not a twig more; where a nest sat, he left the branch. “{L1}” he said at every branch. And when she moaned: “{L5}”
 
@@ -123,7 +123,7 @@ Metall-Holz:
 
 Metall-Feuer:
   text: |
-    It was a hot, dry summer, and the knight as advocate had forbidden anyone to keep a fire burning after sunset, except in the hearth. But the smith had tiles to fire for the monastery, and a firing took two days and two nights. When the knight rode past the smithy in the evening, the smith demanded that the ban should not apply to his kiln. The knight refused.
+    Quiet and parched lay the valley that summer, and the knight as advocate had forbidden anyone to keep a fire burning after sunset, except in the hearth. But the smith had tiles to fire for the monastery, and a firing took two days and two nights. When the knight rode past the smithy in the evening, the smith demanded that the ban should not apply to his kiln. The knight refused.
 
     The smith raged. He shouted, he threatened, he threw his hammer into the corner, and the heat from the kiln and from his anger rose into the knight's face. The knight held his ground. “{L1}” he told himself. “{L3}”
 
@@ -131,7 +131,7 @@ Metall-Feuer:
 
 Wasser-Holz:
   text: |
-    The farmer wanted to graft the trees in her orchard meadow and did not really know how. So she went to the miller. The miller led her to her oldest apple tree, showed her the cut, the scion and the bast and whispered a few words into her ear that she had learned over many winters.
+    Rootstock and scion: the farmer wanted to graft the trees in her orchard meadow and did not really know how. So she went to the miller. The miller led her to her oldest apple tree, showed her the cut, the scion and the bast and whispered a few words into her ear that she had learned over many winters.
 
     “{L1}” she told herself while the farmer tried the first cut. “{L2}” The farmer nodded so eagerly that the miller had to laugh.
 
@@ -139,7 +139,7 @@ Wasser-Holz:
 
 Wasser-Metall:
   text: |
-    In the village it was said that the miller took more multure than was her due. She did not know for certain herself: her measure, with which she took her share from every sack, was old and worn, and no one knew any more how much it held. So she went to the knight, who as advocate kept the stamped measure, bound with iron and branded with the sign of the monastery, and asked him to lend it to her.
+    Some in the village said that the miller took more multure than was her due. She did not know for certain herself: her measure, with which she took her share from every sack, was old and worn, and no one knew any more how much it held. So she went to the knight, who as advocate kept the stamped measure, bound with iron and branded with the sign of the monastery, and asked him to lend it to her.
 
     The knight hesitated; the measure never otherwise left his house. Then he gave it to her. “{L1}” he said gravely.
 
@@ -147,7 +147,7 @@ Wasser-Metall:
 
 Wasser-Feuer:
   text: |
-    At the harvest feast the smith had got blind drunk. The lads of the village teased him about his sooty hands; he fell to quarrelling with them, and soon fists were flying. The music broke off.
+    That harvest feast the smith had got blind drunk. The lads of the village teased him about his sooty hands; he fell to quarrelling with them, and soon fists were flying. The music broke off.
 
     “{L1}” the miller told herself. Boldly she walked right in among the quarrellers and told the smith to sit down. “{L3}” she said quietly to him.
 
@@ -155,7 +155,7 @@ Wasser-Feuer:
 
 Wasser-Erde:
   text: |
-    Beside the monastery a little brook came down the slope, in autumn hardly more than a trickle. But at every thaw it swelled and dug itself a new channel across the monastery meadow, each year in a different place. Each year the abbot had the channel filled in and a dam of turf set up, and each year the water broke through beside it. In the end he asked the miller where it would run this time; no one knew water as well as she did. She gave him no answer.
+    Up on the slope beside the monastery a little brook began, in autumn hardly more than a trickle. But at every thaw it swelled and dug itself a new channel across the monastery meadow, each year in a different place. Each year the abbot had the channel filled in and a dam of turf set up, and each year the water broke through beside it. In the end he asked the miller where it would run this time; no one knew water as well as she did. She gave him no answer.
 
     “{L1}” she whispered. “{L3} {L4}” The abbot did not quite know whether she meant him or the water.
 

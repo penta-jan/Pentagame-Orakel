@@ -39,6 +39,12 @@ Die fünf Orte liegen wie der Kreis der Wandlungsphasen auf einem Kompass mit No
 
 Im Uhrzeigersinn von oben: Wasser → Holz → Feuer → Erde → Metall → Wasser, der nährende Kreis.
 In der Mitte liegt das Dorf mit dem Dorfplatz (siehe unten).
+
+**Wege.** Die Wege zwischen den Fünf folgen dem Brett. Nachbarn im Kreis (+1/−1, Nähren und Annehmen) gehen
+am Rand entlang: den Bach hinauf oder hinunter, am Hang entlang, ohne durchs Dorf zu müssen. Wer über Kreuz
+steht (+2/−2, Bändigen und Sich stellen), geht mitten durchs Dorf: über die Brücke, über den Dorfplatz, wie
+die Linien des Pentagramms durch die Mitte des Brettes. Sparsam einsetzen, nie erklären (5, 8, 10, 14, 20;
+6, 17, 45, 53, Erde–Wasser).
 Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Kloster und hinaus am Schmied vorbei.
 
 ## Landschaft

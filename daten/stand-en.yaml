@@ -1048,11 +1048,11 @@ daten/fantasy/de/figuren.yaml:
   Wasser.wesen: 7358a64349
 daten/fantasy/de/kapitel.yaml:
   1.text: f437aa5308
-  10.text: 96a85c8a15
+  10.text: a7be79b1b0
   11.text: 1adc67b996
   12.text: 715b90de8a
   13.text: b8b5868220
-  14.text: 74be5811b3
+  14.text: 8b9d5770ca
   15.text: ca97019ac9
   16.text: db03a234c5
   17.text: 661a874f94
@@ -1086,26 +1086,26 @@ daten/fantasy/de/kapitel.yaml:
   42.text: ba11296986
   43.text: 3f5dfcd697
   44.text: 5cb8f474c1
-  45.text: 9bc5a7041a
+  45.text: 21aa23c3c2
   46.text: f990ba4150
   47.text: 13241252e9
   48.text: f5276c1779
   49.text: b878a462f5
-  5.text: 8aa0993f4e
+  5.text: 4151a30d8a
   50.text: 8edad093ae
   51.text: b1bb105055
   52.text: 361dfb3682
-  53.text: 7434cda7e2
+  53.text: 92ec8c8e53
   54.text: 78850b29ff
   55.text: 0a74ce9b31
   56.text: 40762e0df9
   57.text: 9f69c88a83
   58.text: a6e6ad067d
   59.text: fdbd0928c1
-  6.text: a8d011c89d
+  6.text: 29f5aa2e57
   60.text: 18b77ee921
   7.text: 96ebb8a385
-  8.text: acd3fb4b55
+  8.text: 5b65f0e593
   9.text: 7091f328eb
 daten/fantasy/de/portraets.yaml:
   Erde.text: 12898730c8
@@ -1121,7 +1121,7 @@ daten/fantasy/de/szenen.yaml:
   Erde-Metall.ding: 8c50fd6632
   Erde-Metall.text: afdaa07a3b
   Erde-Wasser.ding: 34aefad978
-  Erde-Wasser.text: 14dda36af7
+  Erde-Wasser.text: 1b141d0f6c
   Feuer-Erde.ding: 6bdab159bb
   Feuer-Erde.text: 56e07c4229
   Feuer-Holz.ding: 8f436e1490

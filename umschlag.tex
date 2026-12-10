@@ -49,15 +49,16 @@
     {\textbf{Pentagame-Orakel}\quad Das Buch der 60 Weisheiten\quad Jan Suchanek};
   % --- Rückseite (U4)
   \ifklappentext
-  \node[text width=100mm, align=justify, font=\fontsize{10.5}{14}\selectfont, anchor=north,
+  \node[text width=114mm, align=left, font=\fontsize{10.5}{14}\selectfont, anchor=north,
         fill=white, fill opacity=0.8, text opacity=1, rounded corners=3mm, inner sep=5mm] at (\mh,208) {%
+    \hyphenpenalty=10000 \exhyphenpenalty=10000 \emergencystretch=2em % keine Trennungen im Klappentext
     Die altehrwürdige chinesische Lehre von den fünf Wandlungsphasen, das Wu~Xing, ist der Schlüssel zum
     Pentagame: Fast alles, was im Spiel geschieht, lässt sich mit ihr deuten.\par\medskip
     Doch nicht nur das: Die Kombinationen von drei aus fünf Elementen erzeugen eine ganze Welt von
     Bedeutungen, die sich als Orakel lesen lassen.\par\medskip
     Und mehr noch: Sie bilden einen Kranz von 60\,+\,20 kurzen mittelalterlichen Erzählungen voller
     origineller Begegnungen, Ereignisse und Weisheiten, die man in jeder Richtung lesen kann.\par\medskip
-    Das Pentagame-Orakel ist Weisheitsbuch, Orakel und Unterhaltung zugleich.};
+    Das Pentagame-Orakel ist Weisheitsbuch, Orakel und Unterhaltung zugleich.\par};
   \fi
   \hell[font=\fontsize{12}{14}\selectfont\bfseries]{\mh,36}{pentagame.org}
 \end{tikzpicture}

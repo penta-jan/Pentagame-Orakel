@@ -1,6 +1,6 @@
 % Skizze des Tals nach daten/fantasy/de/welt.md (Norden oben).
 % Fünf Höfe auf dem Kreis, Wege am Rand und über Kreuz (Pentagramm); das Dorf im inneren Fünfeck,
-% umgeben vom Etter (Dorfzaun), mit fünf Toren an den Kreuzungen der Wege.
+% umgeben vom Etter (Dorfzaun); fünf Tore, je mit einem kurzen Gang zu einer Kreuzung der Wege.
 \documentclass[border=5mm]{standalone}
 \usepackage[T1]{fontenc}
 \usepackage{tikz}
@@ -10,7 +10,6 @@
     hof/.style={draw, circle, minimum width=2.6cm, align=center, font=\sffamily\bfseries},
     weg/.style={brown!70!black, line width=2.2pt, line cap=round},
     etter/.style={green!45!black, line width=1.4pt, decorate, decoration={zigzag, amplitude=.6pt, segment length=3pt}},
-    tor/.style={fill=brown!70!black, draw=black, minimum width=6pt, minimum height=6pt, inner sep=0pt},
     klein/.style={font=\sffamily\tiny, align=center}]
   \def\R{5}
   % Höfe bei 90 (Mühle), 162 (Gut), 234 (Kloster), 306 (Schmiede), 18 (Meierhof) Grad;
@@ -23,10 +22,14 @@
   }
 
   %%% Das Dorf im inneren Fünfeck, rund umgeben vom Etter (Hecke) zwischen den fünf Toren
-  \def\r{1.91}
+  % Das Dorf liegt ganz im inneren Fünfeck (Inkreis 1,55); die Wege führen am Dorf vorbei,
+  % kurze Gänge von den Kreuzungen (Abstand 1,91) zu den Toren.
+  \def\r{1.2}
+  \foreach \a in {54,126,198,270,342}
+    \draw[weg] (\a:\r) -- (\a:1.91);
   \fill[green!8] (0,0) circle (\r);
   \foreach \a in {54,126,198,270,342}
-    \draw[etter] (\a+9:\r) arc[start angle=\a+9, end angle=\a+63, radius=\r];
+    \draw[etter] (\a+15:\r) arc[start angle=\a+15, end angle=\a+57, radius=\r];
   \node[font=\sffamily\bfseries] at (0,0) {Dorf};
 
   %%% Bach: von der Mühle am Meierhof vorbei, am Dorf entlang hinüber zum Kloster, dann aus dem Tal
@@ -39,9 +42,10 @@
   \node[blue!70!black, font=\sffamily\itshape] at (0.2,-7.2) {zum Fluss};
 
   %%% Brücken, wo Wege den Bach queren
-  \foreach \p/\w in {(2.46,1.55)/-20, (2.05,-1.5)/-35, (1.15,-2.5)/40, (-1.2,-4.05)/30}
+  \foreach \p/\w in {(2.46,1.55)/-20, (2.72,0.07)/36, (2.05,-1.5)/-35, (1.15,-2.5)/40, (-1.2,-4.05)/30}
     \draw[black, line width=4pt, rotate around={\w:\p}] \p ++(-.2,0) -- ++(.4,0);
   \node[klein] at (2.95,1.85) {Brücke};
+  \node[klein] at (3.15,-0.25) {Brücke};
   \node[klein] at (2.55,-1.65) {Brücke};
   \node[klein] at (1.45,-2.9) {Brücke};
   \node[klein] at (-1.2,-4.4) {Brücke};

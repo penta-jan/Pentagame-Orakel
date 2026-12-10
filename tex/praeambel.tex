@@ -765,13 +765,11 @@
   \wappenschild{#1}{#2}{\fontsize{15}{15}\selectfont\bfseries}
   \wappenband{#1}{#3}{-1.53}{1.25}{\fontsize{9.5}{9.5}\selectfont\itshape}
 \end{tikzpicture}}
-% \allianzwappen{Holz}{B}{Spruch}{Feuer}{S}{Spruch}: die Wappen zweier Helden nebeneinander,
-% das Spruchband des ersten darüber, das des zweiten darunter (unter jeder Begegnung)
+% \allianzwappen{Holz}{B}{Spruch}{Feuer}{S}{Spruch}: die Wappen zweier Helden nebeneinander, ohne Spruchband
+% (unter jeder Begegnung; die Sprüche bleiben als Argumente, falls man sie wieder zeigen will)
 \newcommand{\allianzwappen}[6]{{\renewcommand{\wappenlinie}{1.1pt}\begin{tikzpicture}[x=0.85cm,y=0.85cm]
   \begin{scope}[xshift=-1.15cm*0.85]\wappenschild{#1}{#2}{\fontsize{10}{10}\selectfont\bfseries}\end{scope}
   \begin{scope}[xshift=1.15cm*0.85]\wappenschild{#4}{#5}{\fontsize{10}{10}\selectfont\bfseries}\end{scope}
-  \wappenband{#1}{#3}{1.55}{2.2}{\fontsize{8.5}{8.5}\selectfont\itshape}
-  \wappenband{#4}{#6}{-1.62}{2.2}{\fontsize{8.5}{8.5}\selectfont\itshape}
 \end{tikzpicture}}}
 % \dreiwappen{Holz}{Feuer}{Erde}: die drei Schilde klein, ohne Buchstaben und Spruchband (unter jeder Geschichte)
 \newcommand{\dreiwappen}[3]{{\renewcommand{\wappenlinie}{0.6pt}\begin{tikzpicture}[x=0.3cm,y=0.3cm]

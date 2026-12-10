@@ -1115,45 +1115,45 @@ daten/fantasy/de/portraets.yaml:
   Wasser.text: f7a378772e
 daten/fantasy/de/szenen.yaml:
   Erde-Feuer.ding: 084f04b73a
-  Erde-Feuer.text: 0158d97aff
+  Erde-Feuer.text: 405a44288a
   Erde-Holz.ding: 0770198726
-  Erde-Holz.text: 1e7513d58c
+  Erde-Holz.text: ffe8f6c0c8
   Erde-Metall.ding: c57604db58
-  Erde-Metall.text: a196750b27
+  Erde-Metall.text: de23fb18d8
   Erde-Wasser.ding: 34aefad978
-  Erde-Wasser.text: be011ce82f
+  Erde-Wasser.text: 45f2f7792e
   Feuer-Erde.ding: 6bdab159bb
-  Feuer-Erde.text: 246e674d3d
+  Feuer-Erde.text: bb35634873
   Feuer-Holz.ding: db378a0b03
-  Feuer-Holz.text: dda102e405
+  Feuer-Holz.text: 4a35d54066
   Feuer-Metall.ding: 219669d1fc
-  Feuer-Metall.text: 35247daa38
+  Feuer-Metall.text: 8e5eb14a6a
   Feuer-Wasser.ding: 796737f362
-  Feuer-Wasser.text: 3d8ee4806e
+  Feuer-Wasser.text: 204db726b7
   Holz-Erde.ding: 0658cc6051
-  Holz-Erde.text: ec069acb94
+  Holz-Erde.text: ebb15d0a09
   Holz-Feuer.ding: a2eae7cbf2
-  Holz-Feuer.text: d7aeb2639d
+  Holz-Feuer.text: 6046284dda
   Holz-Metall.ding: 8f4313380f
-  Holz-Metall.text: d8ef232034
+  Holz-Metall.text: a8c5a185c3
   Holz-Wasser.ding: 7a3d6768f0
-  Holz-Wasser.text: 46886d8716
+  Holz-Wasser.text: 0d0c231e9d
   Metall-Erde.ding: f942403231
-  Metall-Erde.text: 1c6f2b8a00
+  Metall-Erde.text: 4893f29f14
   Metall-Feuer.ding: cb906476aa
-  Metall-Feuer.text: 43037f3667
+  Metall-Feuer.text: 4faff65f29
   Metall-Holz.ding: f456d8c5f5
-  Metall-Holz.text: 8e6dd34b71
+  Metall-Holz.text: 6ab0791939
   Metall-Wasser.ding: d43054e43b
-  Metall-Wasser.text: 402ec5005f
+  Metall-Wasser.text: 0dda4816be
   Wasser-Erde.ding: 0a67e54d70
-  Wasser-Erde.text: d4bb914df9
+  Wasser-Erde.text: bb9153de0e
   Wasser-Feuer.ding: f0608af21f
-  Wasser-Feuer.text: 63b71da778
+  Wasser-Feuer.text: 75eea44528
   Wasser-Holz.ding: cbcacb69c3
-  Wasser-Holz.text: d4aaf7eb1f
+  Wasser-Holz.text: 2d62554003
   Wasser-Metall.ding: bf1b783f04
-  Wasser-Metall.text: 9218d95e68
+  Wasser-Metall.text: 3532b60ef5
 kapitel/de/brett.tex:
 - 17058539e8
 - 8ffa087472

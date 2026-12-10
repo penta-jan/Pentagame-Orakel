@@ -6,7 +6,7 @@
 Holz-Feuer:
   ding: Modell
   text: |
-    Den ganzen Winter formte die Bäuerin am Herd eine kleine Glocke für den Glockenstuhl auf dem Dorfplatz: über einem Kern aus Lehm, so groß wie ein Melkeimer, aus dem Wachs, das ihre Bienen ihr in vielen Jahren gegeben hatten, mit den Fingern und einem kleinen Messer, Abend für Abend, bis jede Rundung stimmte. Im Frühjahr gab sie sie dem Schmied, damit er sie in Bronze gieße.
+    Am Herd formte die Bäuerin den ganzen Winter eine kleine Glocke für den Glockenstuhl auf dem Dorfplatz: über einem Kern aus Lehm, so groß wie ein Melkeimer, aus dem Wachs, das ihre Bienen ihr in vielen Jahren gegeben hatten, mit den Fingern und einem kleinen Messer, Abend für Abend, bis jede Rundung stimmte. Im Frühjahr gab sie sie dem Schmied, damit er sie in Bronze gieße.
 
     Er umhüllte das Wachs mit einem Mantel aus Lehm und ließ ihn trocknen. Als er die Form ins Feuer schieben wollte, hielt die Bäuerin seinen Arm fest, denn in der Hitze würde ihr Wachs ausschmelzen und verbrennen, und nichts bliebe davon als der leere Raum für die Bronze. Der Schmied wartete, bis sie losließ. »{L1}«, brummte er. »{L3} {L4}«
 
@@ -14,7 +14,7 @@ Holz-Feuer:
 Holz-Wasser:
   ding: Kelch
   text: |
-    Im Frühjahr wollte die Bäuerin alles zugleich: neue Reben setzen, die Wiese umbrechen, einen zweiten Stall bauen. Sie lief von früh bis spät, und eines Abends saß sie erschöpft am Bach, nicht weit von der Mühle.
+    Die Bäuerin wollte im Frühjahr alles zugleich: neue Reben setzen, die Wiese umbrechen, einen zweiten Stall bauen. Sie lief von früh bis spät, und eines Abends saß sie erschöpft am Bach, nicht weit von der Mühle.
 
     Die Müllerin kam mit ihrem Kelch heraus und reichte ihn ihr. »{L1}«, sagte sie. »{L2}« Die Bäuerin trank langsam, Schluck für Schluck. Dann blieb sie sitzen, bis es dunkel wurde, und erzählte der Müllerin von ihrer Mutter, die sie kaum gekannt hatte.
 
@@ -22,7 +22,7 @@ Holz-Wasser:
 Holz-Erde:
   ding: Versprechen
   text: |
-    Seit zwanzig Jahren hatte der Abt das Tal nicht verlassen, und die Bäuerin fand das nicht richtig. Als sie im Herbst mit ihrem Wagen zum Markt in die Stadt fahren wollte, stand sie vor der Pforte und forderte von ihm ein Versprechen: dass er mitkomme, nur dieses eine Mal.
+    Chorgebet, Garten und Speicher: Seit zwanzig Jahren hatte der Abt das Tal nicht verlassen, und die Bäuerin fand das nicht richtig. Als sie im Herbst mit ihrem Wagen zum Markt in die Stadt fahren wollte, stand sie vor der Pforte und forderte von ihm ein Versprechen: dass er mitkomme, nur dieses eine Mal.
 
     Er schüttelte den Kopf. Die Stadt sei laut, und im Garten sei noch so viel zu tun. »{L1}«, rief sie. »{L3} {L4}«
 
@@ -30,7 +30,7 @@ Holz-Erde:
 Holz-Metall:
   ding: Locke
   text: |
-    Der Ritter war den ganzen Sommer im Dorf geblieben und hatte der Bäuerin bei der Ernte geholfen. Am letzten Abend, bevor er mit dem Grafen in den Krieg zog, druckste er herum und bat sie endlich um eine Locke als Zeichen ihrer Gunst, wie es die Ritter in den Liedern tun.
+    Den ganzen Sommer war der Ritter im Dorf geblieben und hatte der Bäuerin bei der Ernte geholfen. Am letzten Abend, bevor er mit dem Grafen in den Krieg zog, druckste er herum und bat sie endlich um eine Locke als Zeichen ihrer Gunst, wie es die Ritter in den Liedern tun.
 
     Die Bäuerin zögerte. Sie mochte ihn, aber sie wollte sich nicht an einen Mann binden, der morgen fort war. Sie band ihr Tuch fester um das Haar. »{L1}«, sagte sie, mehr zu sich selbst als zu ihm. »{L3}«
 
@@ -38,7 +38,7 @@ Holz-Metall:
 Feuer-Erde:
   ding: Asche
   text: |
-    Nach einem Sommer voller Aufträge war die Esse des Schmieds erkaltet. Er hatte allerhand Dinge für das halbe Tal geschmiedet; jetzt saß er missmutig neben dem Aschenhaufen und wusste nichts mit sich anzufangen.
+    Erkaltet war die Esse des Schmieds nach einem Sommer voller Aufträge. Er hatte allerhand Dinge für das halbe Tal geschmiedet; jetzt saß er missmutig neben dem Aschenhaufen und wusste nichts mit sich anzufangen.
 
     Schließlich schaufelte er die Asche in Eimer, trug sie hinauf zum Kloster und schüttete sie dem Abt vor die Pforte, für den Klostergarten. Der Abt ließ sie im Herbst unter die Beete arbeiten, Spaten um Spaten. Im Frühjahr säten die Brüder darauf Kohl und Bohnen, und alles wuchs besser als zuvor.
 
@@ -46,7 +46,7 @@ Feuer-Erde:
 Feuer-Holz:
   ding: Korb
   text: |
-    Der Schmied hatte seit dem frühen Morgen an einem Gitter für das Kloster gearbeitet und darüber das Essen vergessen. Am Nachmittag kam die Bäuerin an seiner Schmiede vorbei, einen Korb auf dem Arm: Brot, ein Stück Käse und ein paar Äpfel vom ersten eigenen Baum, für ihn und für den nächsten Morgen.
+    Für das Kloster hatte der Schmied seit dem frühen Morgen an einem Gitter gearbeitet und darüber das Essen vergessen. Am Nachmittag kam die Bäuerin an seiner Schmiede vorbei, einen Korb auf dem Arm: Brot, ein Stück Käse und ein paar Äpfel vom ersten eigenen Baum, für ihn und für den nächsten Morgen.
 
     Sie reichte ihm den Korb über den Zaun. Der Schmied wollte ihn erst nicht nehmen, dann wurde er rot bis über beide Ohren. »{L1}«, sagte sie fröhlich. »{L4}«
 
@@ -54,7 +54,7 @@ Feuer-Holz:
 Feuer-Metall:
   ding: Rüstung
   text: |
-    Der Ritter kam aus einem harten Winter zurück, die Rüstung voller Scharten, und wollte so wieder ausreiten. Der Schmied sah sie und forderte ihn auf, sie abzulegen. Der Ritter zögerte, denn ohne sie fühlte er sich nackt; dann schnallte er sie ab.
+    Geschunden kam der Ritter aus einem harten Winter zurück, die Rüstung voller Scharten, und wollte so wieder ausreiten. Der Schmied sah sie und forderte ihn auf, sie abzulegen. Der Ritter zögerte, denn ohne sie fühlte er sich nackt; dann schnallte er sie ab.
 
     »{L1}«, polterte der Schmied. Er legte das Eisen in die Esse und trat den Blasebalg, bis es rot glühte, nahm es heraus, schlug, legte es zurück. Drei Tage ging das so. »{L4}«, brummte er, als der Ritter fragte, warum es so lange dauere.
 
@@ -62,7 +62,7 @@ Feuer-Metall:
 Feuer-Wasser:
   ding: Esse
   text: |
-    Den Sommer über machte der Schmied unten im Klosterwald, nicht weit unterhalb der Mühle, Kohle für den Winter. Der Rauch des Meilers zog jeden Tag den Hang herauf über den Garten der Müllerin, und die Wäsche, die sie zum Trocknen aufhängte, wurde schwarz vom Ruß. Sie verlangte vom Schmied, das Feuer zu löschen, doch er dachte nicht daran.
+    Holzkohle machte der Schmied den Sommer über unten im Klosterwald, nicht weit unterhalb der Mühle, für den Winter. Der Rauch des Meilers zog jeden Tag den Hang herauf über den Garten der Müllerin, und die Wäsche, die sie zum Trocknen aufhängte, wurde schwarz vom Ruß. Sie verlangte vom Schmied, das Feuer zu löschen, doch er dachte nicht daran.
 
     Sie sah zum Himmel und sagte nur, er werde schon sehen. Am nächsten Tag begann es zu regnen, Tag um Tag, eine ganze Woche lang, und der Schmied war sicher, dass sie es geschickt hatte. Der Meiler zischte und dampfte. »{L1}«, sagte sich der Schmied. Er deckte ihn mit frischen Soden nach und wachte Tag und Nacht dabei. »{L4}«
 
@@ -70,7 +70,7 @@ Feuer-Wasser:
 Erde-Metall:
   ding: Gold
   text: |
-    Als der Ritter davon sprach, eine Frau heimzuführen, stieg der Abt in die Krypta hinab und holte ein kleines Kästchen hervor, mit Wachs versiegelt. Darin lagen ein paar Goldstücke, die der Vater des Ritters dem Kloster anvertraut hatte, als er seinen Sohn als kleinen Jungen brachte: für die Morgengabe seiner Braut. Der Abt hatte sie all die Jahre gehütet und nie angerührt, auch nicht in den Hungerwintern.
+    In dem Sommer, als der Ritter davon sprach, eine Frau heimzuführen, stieg der Abt in die Krypta hinab und holte ein kleines Kästchen hervor, mit Wachs versiegelt. Darin lagen ein paar Goldstücke, die der Vater des Ritters dem Kloster anvertraut hatte, als er seinen Sohn als kleinen Jungen brachte: für die Morgengabe seiner Braut. Der Abt hatte sie all die Jahre gehütet und nie angerührt, auch nicht in den Hungerwintern.
 
     Er gab sie ihm. Der Ritter wog sie lange in der Hand. »{L2}«, sagte er schließlich zum Abt. »{L3} {L4}«
 
@@ -78,7 +78,7 @@ Erde-Metall:
 Erde-Feuer:
   ding: Feuer
   text: |
-    Das Kloster brauchte neue Krüge für Wein und Öl, und ein Bruder hatte sie den ganzen Sommer über aus Ton gedreht. Nun standen sie in Reihen im Schuppen, grau und weich. Brennen konnte man sie nur im Ofen des Schmieds; also ließ der Abt sie in Stroh packen, auf den Wagen laden und hinunter zur Schmiede fahren und bat den Schmied um sein Feuer.
+    Krüge brauchte das Kloster, neue Krüge für Wein und Öl, und ein Bruder hatte sie den ganzen Sommer über aus Ton gedreht. Nun standen sie in Reihen im Schuppen, grau und weich. Brennen konnte man sie nur im Ofen des Schmieds; also ließ der Abt sie in Stroh packen, auf den Wagen laden und hinunter zur Schmiede fahren und bat den Schmied um sein Feuer.
 
     Der Schmied heizte den Brennofen hinter seiner Schmiede an, bis er hell glühte. Der Abt stand davor, einen Krug in den Händen, und zögerte, ihn hineinzustellen. »{L1}«, brummte der Schmied. »{L3}«
 
@@ -86,7 +86,7 @@ Erde-Feuer:
 Erde-Wasser:
   ding: Rat
   text: |
-    Im Frühjahr stieg der Fluss höher als je zuvor und unterspülte schon das Ufer an den Wiesen des Klosters unten in der Aue. Der Abt ging am Dorf vorbei zur Müllerin und bat sie um Rat; niemand im Tal verstand so viel von Wasser, Wehren und Ufern wie sie.
+    Langsam, aber höher als je zuvor stieg im Frühjahr der Fluss und unterspülte schon das Ufer an den Wiesen des Klosters unten in der Aue. Der Abt ging am Dorf vorbei zur Müllerin und bat sie um Rat; niemand im Tal verstand so viel von Wasser, Wehren und Ufern wie sie.
 
     Sie hörte ihn an und nickte. »{L1}«, murmelte sie. »{L5}« Dann erklärte sie ihm, wo er den Wall ansetzen solle: nicht am Ufer, das schon nachgab, sondern ein Stück dahinter, aus Erde, mit Rasensoden obenauf.
 
@@ -94,7 +94,7 @@ Erde-Wasser:
 Erde-Holz:
   ding: Nachtlager
   text: |
-    Auf dem Heimweg vom Markt geriet die Bäuerin in die Dunkelheit. Spät am Abend klopfte sie an die Klosterpforte und bat um ein Nachtlager. Doch nach dem Abendgebet blieb die Pforte geschlossen; so wollte es die Regel, für jeden, der kam.
+    Mitten auf dem Heimweg vom Markt geriet die Bäuerin in die Dunkelheit. Spät am Abend klopfte sie an die Klosterpforte und bat um ein Nachtlager. Doch nach dem Abendgebet blieb die Pforte geschlossen; so wollte es die Regel, für jeden, der kam.
 
     Der Abt reichte ihr Brot und eine Laterne durch das Gitter; über dem Tal stand der volle Mond. Es fiel ihm schwer. »{S2}«, stöhnte er leise, mehr zu sich als zu ihr. »{L4}«
 
@@ -102,7 +102,7 @@ Erde-Holz:
 Metall-Wasser:
   ding: Fass Wein
   text: |
-    Im Herbst trug der Weinhang auf dem Gut des Ritters, der sonst fast jedes Jahr erfror, so reich wie seit Menschengedenken nicht. Es gab mehr Wein, als er Fässer hatte, und was nicht hineinpasste, füllte er in Schläuche.
+    Noch nie seit Menschengedenken hatte der Weinhang auf dem Gut des Ritters, der sonst fast jedes Jahr erfror, so reich getragen wie in diesem Herbst. Es gab mehr Wein, als er Fässer hatte, und was nicht hineinpasste, füllte er in Schläuche.
 
     Er erinnerte sich, was die Müllerin ihm geraten hatte, als er das Gut übernahm. »{L1}«, hatte sie gesagt. »{L2}« Also verkaufte er die Schläuche dem Krugwirt im Dorf, legte ein Fass für sich in den Keller und eins für das Frühjahr, und das dritte fuhr er auf dem Karren zur Mühle hinauf und rollte es ihr die letzten Schritte in die Schänke. Sie hatte den Reben im Frühjahr gegen den Frost geholfen; ohne sie wäre nichts zu lesen gewesen.
 
@@ -110,7 +110,7 @@ Metall-Wasser:
 Metall-Erde:
   ding: Laib Brot
   text: |
-    Nach vielen Monaten im Dienst des Grafen kam der Ritter von Süden her ins Tal zurück. Es dämmerte schon, als er am Kloster vorbeiritt, in dem er aufgewachsen war, und bis zu seinem Gut war es noch ein gutes Stück; also klopfte er an die Pforte.
+    Oft hatte der Ritter im Dienst des Grafen an das Tal gedacht; nach vielen Monaten kam er nun von Süden her zurück. Es dämmerte schon, als er am Kloster vorbeiritt, in dem er aufgewachsen war, und bis zu seinem Gut war es noch ein gutes Stück; also klopfte er an die Pforte.
 
     Der Abt eilte ihm selbst entgegen und schloss ihn in die Arme, staubig, wie er war. Er ließ auftragen, was Küche und Keller hergaben, und die Brüder drängten sich um den Tisch, um zu hören, wie es draußen in der Welt zuging. Der Ritter aber wollte zuerst wissen, was es im Tal Neues gab: ob jemand nach seinem Gut gesehen habe, wie die Ernte gewesen sei und, ganz beiläufig, wie es der Bäuerin gehe. Der Abt lächelte, brach das Brot und reichte ihm das erste Stück. »{L1}«, sagte er. »{L2} {L3} {L4}«
 
@@ -118,7 +118,7 @@ Metall-Erde:
 Metall-Holz:
   ding: Hecke
   text: |
-    Die Weißdornhecke am Garten der Bäuerin war über den Weg gewuchert, so weit, dass kein Karren mehr vorbeikam. Im zeitigen Frühjahr hätte sie geschnitten werden müssen, doch die Bäuerin hatte es versäumt, und nun nisteten Amseln und Spatzen darin. Die Nachbarn klagten, die Vögel fräßen ihnen die Saat von den Äckern, und der Ritter, der als Vogt für die Wege zu sorgen hatte, verlangte, dass die Hecke geschnitten werde. Die Bäuerin zögerte; sie hörte die Amseln gern.
+    Passieren konnte kein Karren mehr: Die Weißdornhecke am Garten der Bäuerin war weit über den Weg gewuchert. Im zeitigen Frühjahr hätte sie geschnitten werden müssen, doch die Bäuerin hatte es versäumt, und nun nisteten Amseln und Spatzen darin. Die Nachbarn klagten, die Vögel fräßen ihnen die Saat von den Äckern, und der Ritter, der als Vogt für die Wege zu sorgen hatte, verlangte, dass die Hecke geschnitten werde. Die Bäuerin zögerte; sie hörte die Amseln gern.
 
     Als sie nach einer Woche noch immer nichts getan hatte, nahm der Ritter selbst die Hippe und half ihr. Er schnitt, was über den Weg ragte, und keinen Zweig mehr; wo ein Nest saß, ließ er den Ast stehen. »{L1}«, sagte er bei jedem Ast. Und als sie stöhnte: »{L5}«
 
@@ -126,7 +126,7 @@ Metall-Holz:
 Metall-Feuer:
   ding: Verbot
   text: |
-    Es war ein heißer, trockener Sommer, und der Ritter hatte als Vogt verboten, nach Sonnenuntergang noch ein Feuer brennen zu lassen, außer im Herd. Der Schmied aber hatte Ziegel für das Kloster zu brennen, und ein Brand dauerte zwei Tage und zwei Nächte. Als der Ritter am Abend an der Schmiede vorbeiritt, verlangte der Schmied, dass das Verbot für seinen Brennofen nicht gelte. Der Ritter verweigerte es ihm.
+    Quälend heiß und trocken war der Sommer, und der Ritter hatte als Vogt verboten, nach Sonnenuntergang noch ein Feuer brennen zu lassen, außer im Herd. Der Schmied aber hatte Ziegel für das Kloster zu brennen, und ein Brand dauerte zwei Tage und zwei Nächte. Als der Ritter am Abend an der Schmiede vorbeiritt, verlangte der Schmied, dass das Verbot für seinen Brennofen nicht gelte. Der Ritter verweigerte es ihm.
 
     Der Schmied tobte. Er schrie, er drohte, er warf den Hammer in die Ecke, und die Hitze aus dem Ofen und aus seinem Zorn stieg dem Ritter ins Gesicht. Der Ritter blieb stehen. »{L1}«, sagte er sich. »{L4}«
 
@@ -134,7 +134,7 @@ Metall-Feuer:
 Wasser-Holz:
   ding: Weisheit
   text: |
-    Die Bäuerin wollte die Bäume auf ihrer Obstwiese veredeln und wusste nicht recht, wie. Also ging sie zur Müllerin. Die führte sie zu ihrem ältesten Apfelbaum, zeigte ihr den Schnitt, das Reis und den Bast und flüsterte ihr ein paar Worte ins Ohr, die sie in vielen Wintern gelernt hatte.
+    Reiser wollte die Bäuerin auf die Bäume ihrer Obstwiese pfropfen und wusste nicht recht, wie. Also ging sie zur Müllerin. Die führte sie zu ihrem ältesten Apfelbaum, zeigte ihr den Schnitt, das Reis und den Bast und flüsterte ihr ein paar Worte ins Ohr, die sie in vielen Wintern gelernt hatte.
 
     »{L1}«, sagte sie sich, während die Bäuerin den ersten Schnitt versuchte. »{L2}« Die Bäuerin nickte so eifrig, dass die Müllerin lachen musste.
 
@@ -142,7 +142,7 @@ Wasser-Holz:
 Wasser-Metall:
   ding: Metze
   text: |
-    Im Dorf hieß es, die Müllerin nehme mehr Mahlgeld, als ihr zustehe. Sie wusste es selbst nicht genau: Ihre Metze, mit der sie von jedem Sack ihren Teil nahm, war alt und abgegriffen, und keiner wusste mehr, wie viel sie fasste. Also ging sie zum Ritter, der als Vogt die geeichte Metze verwahrte, mit Eisen beschlagen und mit dem Zeichen des Klosters gebrannt, und bat ihn, sie ihr zu leihen.
+    Schon lange hieß es im Dorf, die Müllerin nehme mehr Mahlgeld, als ihr zustehe. Sie wusste es selbst nicht genau: Ihre Metze, mit der sie von jedem Sack ihren Teil nahm, war alt und abgegriffen, und keiner wusste mehr, wie viel sie fasste. Also ging sie zum Ritter, der als Vogt die geeichte Metze verwahrte, mit Eisen beschlagen und mit dem Zeichen des Klosters gebrannt, und bat ihn, sie ihr zu leihen.
 
     Der Ritter zögerte; die Metze verließ sonst nie sein Haus. Dann gab er sie ihr. »{L1}«, sagte er ernst. »{L3}«
 
@@ -150,7 +150,7 @@ Wasser-Metall:
 Wasser-Feuer:
   ding: Streit
   text: |
-    Beim Erntefest hatte der Schmied sich besoffen. Die Burschen aus dem Dorf zogen ihn mit seinen rußigen Händen auf, er geriet mit ihnen in Streit, und bald flogen die Fäuste. Die Musik brach ab.
+    Tief ins Glas geschaut hatte der Schmied beim Erntefest, ja, er hatte sich besoffen. Die Burschen aus dem Dorf zogen ihn mit seinen rußigen Händen auf, er geriet mit ihnen in Streit, und bald flogen die Fäuste. Die Musik brach ab.
 
     »{L1}«, sagte sich die Müllerin. Sie ging beherzt mitten zwischen die Streitenden und forderte den Schmied auf, sich zu setzen. »{L4}«, sagte sie leise zu ihm.
 
@@ -158,7 +158,7 @@ Wasser-Feuer:
 Wasser-Erde:
   ding: Antwort
   text: |
-    Neben dem Kloster kam ein kleiner Bach den Hang herab, im Herbst kaum ein Rinnsal. Doch bei jeder Schneeschmelze schwoll er an und grub sich eine neue Rinne quer durch die Klosterwiese, jedes Jahr an einer anderen Stelle. Jedes Jahr ließ der Abt die Rinne zuschütten und einen Damm aus Rasensoden setzen, und jedes Jahr brach das Wasser daneben durch. Schließlich fragte er die Müllerin, wohin es diesmal laufen werde; keiner kannte das Wasser so gut wie sie. Sie gab ihm keine Antwort.
+    Unweit des Klosters kam ein kleiner Bach den Hang herab, im Herbst kaum ein Rinnsal. Doch bei jeder Schneeschmelze schwoll er an und grub sich eine neue Rinne quer durch die Klosterwiese, jedes Jahr an einer anderen Stelle. Jedes Jahr ließ der Abt die Rinne zuschütten und einen Damm aus Rasensoden setzen, und jedes Jahr brach das Wasser daneben durch. Schließlich fragte er die Müllerin, wohin es diesmal laufen werde; keiner kannte das Wasser so gut wie sie. Sie gab ihm keine Antwort.
 
     »{L1}«, flüsterte sie. »{L3} {L4}« Der Abt wusste nicht recht, ob sie ihn meinte oder das Wasser.
 

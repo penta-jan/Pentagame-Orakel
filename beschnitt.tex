@@ -4,6 +4,11 @@
 \documentclass{article}
 \usepackage[paperwidth=154mm,paperheight=216mm,margin=0pt]{geometry}
 \usepackage{pdfpages}
+% Seitenzahl auf ein Vielfaches von vier auffüllen (leere Seiten am Ende), wie für den Bogendruck nötig
+\newcount\seiten \seiten=\XeTeXpdfpagecount "\quelle.pdf"\relax
+\newcount\rest \rest=\seiten \divide\rest by 4 \multiply\rest by 4 \advance\rest by -\seiten
+\ifnum\rest<0 \advance\rest by 4 \fi
+\def\leer{}\loop\ifnum\rest>0 \edef\leer{\leer,{}}\advance\rest by -1 \repeat
 \begin{document}
-\includepdf[pages=-,noautoscale,fitpaper=false]{\quelle}
+\includepdf[pages={1-\the\seiten\leer},noautoscale,fitpaper=false]{\quelle}
 \end{document}

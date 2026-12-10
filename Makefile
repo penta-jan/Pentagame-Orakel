@@ -10,6 +10,7 @@
 #                   (main-geschichten.pdf, main-en-geschichten.pdf)
 #   make druck / en-druck   Druckvorlage des Buchs mit Geschichten: zweiseitig, 8 mm Bindekorrektur,
 #                   3 mm Beschnitt (main-geschichten-druck.pdf, main-en-geschichten-druck.pdf, 154 x 216 mm)
+#   make umschlag   Umschlag des Hardcovers (umschlag.pdf), RUECKEN=18 (Klebebindung) oder 19 (Fadenheftung)
 #   make pruefen    vergleicht die Sprachfassungen der Daten (fehlende und veraltete Übersetzungen)
 #   make abgleichen nach dem Übersetzen: heutigen deutschen Stand als übersetzt vermerken
 # Voraussetzungen: xelatex (TeX Live), Python 3 mit pyyaml und pypdf (pip install pyyaml pypdf)
@@ -22,7 +23,7 @@ EINTRAEGE = build/de/oberflaeche.tex
 DATEN_EN = $(wildcard daten/en/*.yaml)
 EINTRAEGE_EN = build/en/oberflaeche.tex
 
-.PHONY: all buch en fantasy geschichten en-geschichten druck en-druck karten schachtel klang pruefen abgleichen clean
+.PHONY: all buch en fantasy geschichten en-geschichten druck en-druck umschlag karten schachtel klang pruefen abgleichen clean
 
 all: buch en karten schachtel klang
 
@@ -84,6 +85,12 @@ druck: $(EINTRAEGE) $(FANTASY)
 en-druck: $(EINTRAEGE_EN) $(FANTASY)
 	$(XELATEX) -jobname=main-en-geschichten-a5 "\\def\\druck{1}\\def\\mitgeschichten{1}\\input{main-en}" >/dev/null && python3 tools/register.py main-en-geschichten-a5 en && $(XELATEX) -jobname=main-en-geschichten-a5 "\\def\\druck{1}\\def\\mitgeschichten{1}\\input{main-en}" >/dev/null
 	$(XELATEX) -jobname=main-en-geschichten-druck "\\def\\quelle{main-en-geschichten-a5}\\input{beschnitt}" >/dev/null
+
+# Umschlag (Hardcover, Doppelseite mit Rücken, 15 mm Beschnitt); Rücken: make umschlag RUECKEN=19 für Fadenheftung
+RUECKEN = 18
+umschlag: umschlag.pdf
+umschlag.pdf: umschlag.tex pentpack.sty
+	$(XELATEX) "\\def\\ruecken{$(RUECKEN)}\\input{umschlag}" >/dev/null
 
 pruefen:
 	python3 tools/pruefe.py

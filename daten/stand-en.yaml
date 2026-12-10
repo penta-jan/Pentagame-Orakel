@@ -1047,28 +1047,28 @@ daten/fantasy/de/figuren.yaml:
   Wasser.vorname: 46aed97caf
   Wasser.wesen: 7358a64349
 daten/fantasy/de/kapitel.yaml:
-  1.text: 09c8c94b27
-  10.text: 787c5e3450
+  1.text: f437aa5308
+  10.text: a7be79b1b0
   11.text: 1adc67b996
   12.text: 715b90de8a
   13.text: b8b5868220
-  14.text: 74be5811b3
+  14.text: 8b9d5770ca
   15.text: ca97019ac9
   16.text: db03a234c5
-  17.text: 661a874f94
-  18.text: 3ea826d89e
-  19.text: 9f656f62df
-  2.text: 0a67d48f80
-  20.text: 3f535b887e
-  21.text: b2ca0e48f4
+  17.text: 93697c506e
+  18.text: d5e12b599e
+  19.text: 19024c02e8
+  2.text: a2c244ce0a
+  20.text: 0248a82910
+  21.text: 52bfc09a03
   22.text: ce881b47c5
-  23.text: 18b5935f67
+  23.text: 9d987f70e8
   24.text: fe4d2d4242
   25.text: b0c77777b1
   26.text: 7cabd07634
   27.text: a4935106ea
-  28.text: 91235d064f
-  29.text: 27e867ffb7
+  28.text: 3d6d6c2d9b
+  29.text: 1fe8ceff4d
   3.text: baa4b7eff0
   30.text: cb54c420d6
   31.text: d5c26c4048
@@ -1076,36 +1076,36 @@ daten/fantasy/de/kapitel.yaml:
   33.text: 54663e419e
   34.text: d7dfc59b74
   35.text: 6fb99232a2
-  36.text: 3b32d6f157
-  37.text: 6ef26bfc5a
+  36.text: 161aa1b3b7
+  37.text: 0969610e58
   38.text: 87df6c643c
   39.text: d0379a2778
-  4.text: ebd96daed9
+  4.text: a233b0ca50
   40.text: 7a280e5ff1
   41.text: 25483ef1e2
   42.text: ba11296986
-  43.text: c05980e7a5
-  44.text: 9ca171c891
-  45.text: 9bc5a7041a
+  43.text: 3f5dfcd697
+  44.text: 5cb8f474c1
+  45.text: c3e464dffe
   46.text: f990ba4150
   47.text: 13241252e9
   48.text: f5276c1779
   49.text: b878a462f5
-  5.text: 8aa0993f4e
+  5.text: 4151a30d8a
   50.text: 8edad093ae
-  51.text: 3e0716b816
+  51.text: b1bb105055
   52.text: 361dfb3682
-  53.text: f1d49e6994
+  53.text: b7b8023640
   54.text: 78850b29ff
   55.text: 0a74ce9b31
   56.text: 40762e0df9
-  57.text: a24fff0dc4
+  57.text: 9f69c88a83
   58.text: a6e6ad067d
   59.text: fdbd0928c1
-  6.text: a8d011c89d
+  6.text: 7807ffe008
   60.text: 18b77ee921
   7.text: 96ebb8a385
-  8.text: acd3fb4b55
+  8.text: 5b65f0e593
   9.text: 7091f328eb
 daten/fantasy/de/portraets.yaml:
   Erde.text: 12898730c8
@@ -1121,7 +1121,7 @@ daten/fantasy/de/szenen.yaml:
   Erde-Metall.ding: 8c50fd6632
   Erde-Metall.text: afdaa07a3b
   Erde-Wasser.ding: 34aefad978
-  Erde-Wasser.text: 14dda36af7
+  Erde-Wasser.text: 1e14b12f48
   Feuer-Erde.ding: 6bdab159bb
   Feuer-Erde.text: 56e07c4229
   Feuer-Holz.ding: 8f436e1490
@@ -1131,11 +1131,11 @@ daten/fantasy/de/szenen.yaml:
   Feuer-Wasser.ding: 796737f362
   Feuer-Wasser.text: 468dcb2f98
   Holz-Erde.ding: 0658cc6051
-  Holz-Erde.text: 6596fef735
+  Holz-Erde.text: ca2b97b388
   Holz-Feuer.ding: a2eae7cbf2
   Holz-Feuer.text: f5f6132463
   Holz-Metall.ding: 8f4313380f
-  Holz-Metall.text: 6b5126cc8b
+  Holz-Metall.text: 4ffb1db23c
   Holz-Wasser.ding: 7a3d6768f0
   Holz-Wasser.text: 725fd62a12
   Metall-Erde.ding: f942403231
@@ -1145,7 +1145,7 @@ daten/fantasy/de/szenen.yaml:
   Metall-Holz.ding: f456d8c5f5
   Metall-Holz.text: dca02deb45
   Metall-Wasser.ding: c127a796bb
-  Metall-Wasser.text: fd77af74b1
+  Metall-Wasser.text: d900a8646e
   Wasser-Erde.ding: e4a16a9c1f
   Wasser-Erde.text: 32335da126
   Wasser-Feuer.ding: f0608af21f

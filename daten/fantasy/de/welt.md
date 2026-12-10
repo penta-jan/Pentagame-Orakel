@@ -39,6 +39,12 @@ Die fünf Orte liegen wie der Kreis der Wandlungsphasen auf einem Kompass mit No
 
 Im Uhrzeigersinn von oben: Wasser → Holz → Feuer → Erde → Metall → Wasser, der nährende Kreis.
 In der Mitte liegt das Dorf mit dem Dorfplatz (siehe unten).
+
+**Wege.** Die Wege zwischen den Fünf folgen dem Brett. Nachbarn im Kreis (+1/−1, Nähren und Annehmen) gehen
+am Rand entlang: den Bach hinauf oder hinunter, am Hang entlang, ohne durchs Dorf zu müssen. Wer über Kreuz
+steht (+2/−2, Bändigen und Sich stellen), geht am Dorf vorbei: Das Dorf liegt im inneren Fünfeck, und die
+Linien des Pentagramms laufen an dessen Seiten entlang, nicht durch die Mitte. Sparsam einsetzen, nie erklären (5, 8, 10, 14, 20;
+6, 17, 45, 53, Erde–Wasser).
 Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Kloster und hinaus am Schmied vorbei.
 
 ## Landschaft
@@ -49,6 +55,14 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 - **Der Bach** entspringt am Talschluss im Fels, gleich oberhalb der Mühle, fließt durch ihren Teich (die Klause)
   und über das Mühlrad, durch den Wald des Abts (41), hinüber ans Ostufer durch den Weiher der Bäuerin und
   am Dorf vorbei, schwingt zurück an den Hang unter dem Kloster (59) und wird unterhalb zum **Fluss**.
+  Auf dem Brett gelesen: vom Wasser zum Holz am Rand entlang, dann an der Seite des inneren Fünfecks am Dorf
+  vorbei hinüber zur Erde, dann wieder am Rand entlang zum Feuer und aus dem Tal hinaus. Mühle, Gut und
+  Kloster liegen am Westufer, der Hof der Bäuerin und die Schmiede am Ostufer, die Schmiede am Talausgang,
+  wo der Bach hinausfließt; die Mühle steht unmittelbar am Bach und ist von beiden Seiten zu erreichen.
+  Die Wege am Rand entlang queren den Bach nicht, mit einer Ausnahme: zwischen Kloster und Schmiede, wo der
+  Bach das Tal verlässt. Die Wege über Kreuz queren ihn in der Mitte, an der Brücke beim Dorf: von der
+  Bäuerin zum Abt (17) oder zum Ritter, vom Schmied zum Ritter oder zur Müllerin. Von der Mühle zum Kloster
+  bleibt man diesseits.
   Im Frühjahr führt er Hochwasser, das bis an die Mühle reichen kann (50, 58). Forellen stehen unter den
   Weidenwurzeln (6).
 - **Höhen** (ungefähr, nirgends genannt): Talausgang mit der Schmiede um 500 m, das Dorf um 650 m, die Mühle am
@@ -128,7 +142,7 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   Stallknecht, eine Köchin. Tauben zu halten ist ein Herrenrecht; die Tauben des Ritters fressen auch auf
   den Feldern der Bäuerin (Stoff für eine Geschichte). Im Bach unterhalb wäscht er Gold (32). Ein Lehen des Grafen; der Ritter
   schuldet ihm dafür Dienst und ist deshalb oft im Feld oder im Auftrag des Grafen unterwegs.
-- **Der Hof der Bäuerin** in der Talmitte am Ostufer, im Dorf, am Bach und an ihrem Weiher. Ein Hoftor zur
+- **Der Hof der Bäuerin** in der Talmitte am Ostufer, am Rand des Dorfes, am Bach und an ihrem Weiher. Ein Hoftor zur
   Dorfstraße mit dem Hofhund; in der Mitte der Misthaufen. Das Wohnhaus mit Küche und offenem Herd (15, 51),
   Stube, Kammern für die Mägde und dem Kornboden darüber; darunter der Keller (12). Stall für Kühe und Ochsen,
   ein zweiter Stall, Schweinekoben, Hühnerstall mit Hahn, Küken im Hof, Gänse am Weiher; ein Gänsejunge
@@ -159,6 +173,21 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
 - **Keller**: Wein, Most, Rüben, Kraut. Die Bäuerin hat ihren Weinkeller (12), im Kloster steht im Keller
   die alte Truhe (40).
 
+## Steine und Erz
+
+- **Der Steinbruch** des Klosters liegt am Westhang. Der Abt bricht dort Steine für die Brücke (7), den
+  Wehrturm (45) und den Wall der Bäuerin (60).
+- **Die Silberader** liegt im Berg über dem Tal, auf dem Land des Klosters. Der Schmied hat sie mit Feuer und
+  dem Wasser der Müllerin geöffnet (23), wie man hartes Gestein damals brach (Feuersetzen).
+- **Kein Bergwerk.** Die Ader ist klein; Knappen, Stollen und Pochwerk lohnen sich nicht.
+- **Das Bergregal hat der Graf**: Erz und Silber gehören dem Landesherrn, nicht dem Grundbesitzer. Das
+  Kloster bekommt als Grundherr seinen Anteil (Bergzehnt). Der Ritter wacht als Vogt für den Grafen über die
+  Ader; was nach 23 gebrochen wurde, liegt bei ihm, daher hat er einen Beutel Erz auf Vorrat (57).
+- **Verhüttung** im Kleinen beim Schmied: Erz pochen, mit Blei schmelzen, in der Aschenschale abtreiben,
+  bis der Silberblick kommt (57).
+- **Im Dorf** glaubt man an einen Schatz: im Turm des Ritters (32), in der Krypta des Klosters. In der Krypta
+  liegt tatsächlich Silber, aber Münzen, die der Vater des Ritters für seinen Sohn hinterlegt hat (Erde–Metall).
+
 ## Wer für wen arbeitet
 
 Schwere Arbeit tun die fünf nicht allein, sondern lassen sie tun: die Bäuerin durch ihr Gesinde (einen Großknecht, Knechte, Mägde und einen Hütejungen, die alle an ihrem Tisch essen),
@@ -173,8 +202,8 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
   Vorsteher, doch es bleibt beim Abt).
 - **Der Ritter**, Rüdiger vom und zum Drudenfuß, ist der jüngste und einzige Spross eines uralten, verarmten
   Geschlechts (Uradel; „zum“: noch auf dem Stammsitz; der Drudenfuß ist das Pentagramm, hier wohl auch ein Fels
-  oder das Zeichen über dem Tor, im Buch nie erklärt). Mutter bei seiner Geburt gestorben, Vater früh gefallen,
-  keine Brüder; aufgewachsen im Kloster, seine Vorfahren kennt er nur aus den Urkunden des Abts (40). Gut und
+  oder das Zeichen über dem Tor, im Buch nie erklärt). Mutter bei seiner Geburt gestorben, Vater im Feld geblieben,
+  keine Geschwister; aufgewachsen im Kloster, seine Vorfahren kennt er nur aus den Urkunden des Abts (40). Gut und
   Vogtei hat er vom Kloster zu Lehen: niedere Gerichtsbarkeit, Schutz von Tal, Pilgern, Witwen und Waisen,
   Wege und Wacht. Dem Grafen schuldet er Heerfolge. Auf seinem Land sitzen ein paar Hörige, kaum ärmer als er.
   Ein großer Herr ist er nicht, eher ein Edelfreier oder Schulze mit Pferd, Schwert und Turm (Prolog).

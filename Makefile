@@ -34,7 +34,7 @@ $(EINTRAEGE_EN): $(DATEN_EN) tools/buch.py
 
 en: main-en.pdf
 main-en.pdf: main-en.tex buch.tex tex/praeambel.tex tex/sprache-en.tex $(wildcard kapitel/en/*.tex) pentpack.sty $(EINTRAEGE_EN)
-	$(XELATEX) main-en.tex >/dev/null && $(XELATEX) main-en.tex >/dev/null
+	$(XELATEX) main-en.tex >/dev/null && python3 tools/register.py main-en en && $(XELATEX) main-en.tex >/dev/null
 
 FANTASY = build/fantasy/de/kapitel.tex
 $(FANTASY): $(DATEN) $(DATEN_EN) $(wildcard daten/fantasy/*.yaml daten/fantasy/*/*.yaml) tools/fantasy.py tools/fortsetzung.py
@@ -46,7 +46,7 @@ main-fantasy.pdf: main-fantasy.tex buch-fantasy.tex $(wildcard kapitel/fantasy/d
 
 buch: main.pdf
 main.pdf: main.tex buch.tex tex/praeambel.tex $(wildcard kapitel/de/*.tex) pentpack.sty $(EINTRAEGE)
-	$(XELATEX) main.tex >/dev/null && $(XELATEX) main.tex >/dev/null
+	$(XELATEX) main.tex >/dev/null && python3 tools/register.py main de && $(XELATEX) main.tex >/dev/null
 
 # Vorderseiten, Rückseiten mit QR-Code zur Klang-App, beides abwechselnd für zweiseitigen Druck
 karten: cards.pdf cards-back.pdf cards-duplex.pdf cards-justieren.pdf
@@ -72,17 +72,17 @@ klang/index.html: klang/vorlage.html tools/klang.py $(DATEN)
 	python3 tools/klang.py
 
 geschichten: $(EINTRAEGE) $(FANTASY)
-	$(XELATEX) -jobname=main-geschichten "\\def\\mitgeschichten{1}\\input{main}" >/dev/null && $(XELATEX) -jobname=main-geschichten "\\def\\mitgeschichten{1}\\input{main}" >/dev/null
+	$(XELATEX) -jobname=main-geschichten "\\def\\mitgeschichten{1}\\input{main}" >/dev/null && python3 tools/register.py main-geschichten de && $(XELATEX) -jobname=main-geschichten "\\def\\mitgeschichten{1}\\input{main}" >/dev/null
 
 en-geschichten: $(EINTRAEGE_EN) $(FANTASY)
-	$(XELATEX) -jobname=main-en-geschichten "\\def\\mitgeschichten{1}\\input{main-en}" >/dev/null && $(XELATEX) -jobname=main-en-geschichten "\\def\\mitgeschichten{1}\\input{main-en}" >/dev/null
+	$(XELATEX) -jobname=main-en-geschichten "\\def\\mitgeschichten{1}\\input{main-en}" >/dev/null && python3 tools/register.py main-en-geschichten en && $(XELATEX) -jobname=main-en-geschichten "\\def\\mitgeschichten{1}\\input{main-en}" >/dev/null
 
 druck: $(EINTRAEGE) $(FANTASY)
-	$(XELATEX) -jobname=main-geschichten-a5 "\\def\\druck{1}\\def\\mitgeschichten{1}\\input{main}" >/dev/null && $(XELATEX) -jobname=main-geschichten-a5 "\\def\\druck{1}\\def\\mitgeschichten{1}\\input{main}" >/dev/null
+	$(XELATEX) -jobname=main-geschichten-a5 "\\def\\druck{1}\\def\\mitgeschichten{1}\\input{main}" >/dev/null && python3 tools/register.py main-geschichten-a5 de && $(XELATEX) -jobname=main-geschichten-a5 "\\def\\druck{1}\\def\\mitgeschichten{1}\\input{main}" >/dev/null
 	$(XELATEX) -jobname=main-geschichten-druck "\\def\\quelle{main-geschichten-a5}\\input{beschnitt}" >/dev/null
 
 en-druck: $(EINTRAEGE_EN) $(FANTASY)
-	$(XELATEX) -jobname=main-en-geschichten-a5 "\\def\\druck{1}\\def\\mitgeschichten{1}\\input{main-en}" >/dev/null && $(XELATEX) -jobname=main-en-geschichten-a5 "\\def\\druck{1}\\def\\mitgeschichten{1}\\input{main-en}" >/dev/null
+	$(XELATEX) -jobname=main-en-geschichten-a5 "\\def\\druck{1}\\def\\mitgeschichten{1}\\input{main-en}" >/dev/null && python3 tools/register.py main-en-geschichten-a5 en && $(XELATEX) -jobname=main-en-geschichten-a5 "\\def\\druck{1}\\def\\mitgeschichten{1}\\input{main-en}" >/dev/null
 	$(XELATEX) -jobname=main-en-geschichten-druck "\\def\\quelle{main-en-geschichten-a5}\\input{beschnitt}" >/dev/null
 
 pruefen:

@@ -1,8 +1,8 @@
-\addchap{Verzeichnis der Sprüche}\markboth{Verzeichnis der Sprüche}{\mbox{}}
+\addchap{Register}\markboth{Register}{\mbox{}}
 
 {\footnotesize\setlength{\columnsep}{1.5em}
 \begin{multicols}{2}
 \raggedcolumns
-\spruchverzeichnis
+\IfFileExists{\jobname.reg}{\input{\jobname.reg}}{}
 \end{multicols}}
 

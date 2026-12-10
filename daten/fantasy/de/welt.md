@@ -86,7 +86,19 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   Festplatz; er gehört dem Kloster. Darauf der **Dorfbrunnen** (25) und die **Tanzlinde**; die alte, hohle
   fällt der Ritter quer über den Platz, die Bäuerin pflanzt eine junge (42). Hier wird beim Herbstfest
   getanzt (48). Das Kloster liegt nicht im Dorf, sondern darüber am Hang.
-- **Die Brücke** über den Bach (41) verbindet den Dorfplatz mit dem Ostufer, wo der Hof der Bäuerin liegt.
+- **Etter und Falltore.** Das Dorf liegt im inneren Fünfeck der Wege und ist von einem Etter umgeben, einem
+  Dorfzaun aus Hecke und Flechtwerk. Wo die Wege über Kreuz einander schneiden, an den fünf Ecken, steht je ein
+  **Falltor**; jeder Hof erreicht das Dorf durch das Tor, das ihm gegenüberliegt. (Das ist das Pentagame:
+  Fünf wollen in die Mitte, jeder durch das Tor gegenüber, und räumen dabei weg, was im Weg liegt. Stoff für
+  eine eigene Geschichte, nicht für die sechzig.)
+- **Die Brücken.** Wo die Wege über Kreuz den Bach queren, liegen Brücken beim Dorf (41); eine weitere unten am
+  Weg zwischen Kloster und Schmiede.
+- **Der Glockenstuhl** auf dem Dorfplatz trägt die Glocke, die die Bäuerin gegossen hat (Holz–Feuer).
+- **Die Pilgerherberge** des Klosters im Dorf hat drei Kammern; dort übernachten die Pilger auf dem Weg über
+  den Pass (39, 52). Sonst übernachtet niemand im Dorf.
+- **Der Krugwirt** hört alles und erzählt alles weiter; aus dem Dorfkrug kommen die Gerüchte.
+- **Kinder** gibt es, sie kommen nur selten vor (25); der Gänsejunge und der Hütejunge der Bäuerin.
+- Eine Skizze des Tals liegt in `skizzen/tal.tex`.
 - **Der Dorfkrug** am Dorfplatz, mit Scheune (54); davor sitzen die Burschen (13), drinnen schenkt der Wirt aus
   (48, 49, 54). Übernachten kann man im Dorf nicht; ein Wirtshaus mit Pferdewechsel gäbe es erst oben am Pass.
   Bier und Brot gibt es auch in der Mühlschänke der Müllerin.

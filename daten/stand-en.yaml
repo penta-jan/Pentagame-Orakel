@@ -171,7 +171,7 @@ daten/de/paare.yaml:
   Holz-Wasser.titel: d2d36bc06a
   Holz-Wasser.urteil: 235d885f45
   Metall-Erde.gemuet: 979cde7a04
-  Metall-Erde.licht: 9e7724af0c
+  Metall-Erde.licht: 933653efa6
   Metall-Erde.schatten: 1f3bc58982
   Metall-Erde.sinn: 2b291f49f5
   Metall-Erde.titel: e9d00f606f
@@ -1084,7 +1084,7 @@ daten/fantasy/de/kapitel.yaml:
   40.text: 7a280e5ff1
   41.text: 25483ef1e2
   42.text: ba11296986
-  43.text: 3f5dfcd697
+  43.text: 0627a50ac6
   44.text: 5cb8f474c1
   45.text: c3e464dffe
   46.text: f990ba4150
@@ -1117,43 +1117,43 @@ daten/fantasy/de/szenen.yaml:
   Erde-Feuer.ding: 084f04b73a
   Erde-Feuer.text: 405a44288a
   Erde-Holz.ding: 0770198726
-  Erde-Holz.text: ffe8f6c0c8
+  Erde-Holz.text: 00db0430b7
   Erde-Metall.ding: c57604db58
   Erde-Metall.text: de23fb18d8
   Erde-Wasser.ding: 34aefad978
-  Erde-Wasser.text: 45f2f7792e
+  Erde-Wasser.text: f5c6d5e386
   Feuer-Erde.ding: 6bdab159bb
-  Feuer-Erde.text: bb35634873
+  Feuer-Erde.text: 7cd4fa632b
   Feuer-Holz.ding: db378a0b03
-  Feuer-Holz.text: 4a35d54066
+  Feuer-Holz.text: ca6ed2dfb5
   Feuer-Metall.ding: 219669d1fc
-  Feuer-Metall.text: 8e5eb14a6a
+  Feuer-Metall.text: 2d2c250aab
   Feuer-Wasser.ding: 796737f362
-  Feuer-Wasser.text: 204db726b7
+  Feuer-Wasser.text: 12c9167b59
   Holz-Erde.ding: 0658cc6051
   Holz-Erde.text: ebb15d0a09
   Holz-Feuer.ding: a2eae7cbf2
-  Holz-Feuer.text: 6046284dda
+  Holz-Feuer.text: ae46645670
   Holz-Metall.ding: 8f4313380f
-  Holz-Metall.text: a8c5a185c3
+  Holz-Metall.text: d39880f676
   Holz-Wasser.ding: 7a3d6768f0
-  Holz-Wasser.text: 0d0c231e9d
+  Holz-Wasser.text: f2555549bf
   Metall-Erde.ding: f942403231
-  Metall-Erde.text: 4893f29f14
+  Metall-Erde.text: 28143e5fa5
   Metall-Feuer.ding: cb906476aa
-  Metall-Feuer.text: 4faff65f29
+  Metall-Feuer.text: b4da28d085
   Metall-Holz.ding: f456d8c5f5
-  Metall-Holz.text: 6ab0791939
+  Metall-Holz.text: 897899b3ed
   Metall-Wasser.ding: d43054e43b
-  Metall-Wasser.text: 0dda4816be
+  Metall-Wasser.text: 8d2f049169
   Wasser-Erde.ding: 0a67e54d70
-  Wasser-Erde.text: bb9153de0e
+  Wasser-Erde.text: 88f777b91d
   Wasser-Feuer.ding: f0608af21f
   Wasser-Feuer.text: 75eea44528
   Wasser-Holz.ding: cbcacb69c3
-  Wasser-Holz.text: 2d62554003
-  Wasser-Metall.ding: bf1b783f04
-  Wasser-Metall.text: 3532b60ef5
+  Wasser-Holz.text: d250065a80
+  Wasser-Metall.ding: 8b4e300e05
+  Wasser-Metall.text: f6fc4f2e29
 kapitel/de/brett.tex:
 - 17058539e8
 - 8ffa087472

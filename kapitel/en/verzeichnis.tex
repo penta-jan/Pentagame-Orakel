@@ -1,8 +1,8 @@
-\addchap{Index of Sayings}\markboth{Index of Sayings}{\mbox{}}
+\addchap{Index}\markboth{Index}{\mbox{}}
 
 {\footnotesize\setlength{\columnsep}{1.5em}
 \begin{multicols}{2}
 \raggedcolumns
-\spruchverzeichnis
+\IfFileExists{\jobname.reg}{\input{\jobname.reg}}{}
 \end{multicols}}
 

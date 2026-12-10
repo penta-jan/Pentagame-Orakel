@@ -131,7 +131,7 @@
 
 % \beziehungsbrett{Schritte}: dieselbe Beziehung zweimal, ab Ecke 0 (schwarz) und ab Kreuzung 0a (rot)
 \newcommand{\beziehungsbrett}[1]{{%
-  \expandafter\def\csname pp@lw\endcsname{1.0pt}% nach dem Verkleinern mit \diagbox rund 1.3pt, wie im Wandlungskreis daneben
+  \expandafter\def\csname pp@lw\endcsname{1.12pt}% nach dem Verkleinern mit \brettbox rund 1.3pt, wie im Wandlungskreis daneben
   \boardwhite
   \renewcommand{\mywhite}{\mustergrau}\renewcommand{\myblue}{\mustergrau}%
   \renewcommand{\mygreen}{\mustergrau}\renewcommand{\myred}{\mustergrau}%
@@ -448,6 +448,9 @@
 % \rzeichen{生}{shēng}: Zeichen groß, Umschrift klein darunter (erste Spalte der Richtungstabellen)
 \newcommand{\rzeichen}[2]{\begin{tabular}[t]{@{}c@{}}\raisebox{-0.35ex}{\Large\cjk #1}\\[-0.1ex]{\scriptsize #2}\end{tabular}}
 \newcommand{\diagbox}[1]{\resizebox{0.4\textwidth}{!}{#1}}
+% \brettbox: das Brett der Richtungsseite so groß, dass sein Ring den Kreis von \richtungskreis in \diagbox deckt
+% (Brett: Breite = 2,19 × Eckradius; Kreis: Breite = 2,45 × Radius), in einem gleich hohen Kasten
+\newcommand{\brettbox}[1]{\parbox[c][0.4\textwidth][c]{0.4\textwidth}{\centering\resizebox{0.357\textwidth}{!}{#1}}}
 % \richtungskreis{1..4}: Wandlungskreis mit allen fünf Pfeilen einer Richtung (s = 1 nährt, 2 bändigt, 3 stellt sich, 4 nimmt an)
 % Pfeile 1.36pt: nach dem Verkleinern mit \diagbox rund 1.3pt, wie in allen Schaubildern des Richtungen-Kapitels
 \newcommand{\richtungskreis}[1]{{%
@@ -520,6 +523,8 @@
 \date{2026}
 
 % \linkeseite: neue Seite, die eine gerade (linke) Seitenzahl hat; fügt nötigenfalls eine leere Seite ein
+% \rechteseite: neue Seite mit ungerader (rechter) Seitenzahl; fügt nötigenfalls eine leere Seite ein
+\newcommand{\rechteseite}{\clearpage\ifodd\value{page}\else\hbox{}\thispagestyle{empty}\clearpage\fi}
 \newcommand{\linkeseite}{\clearpage\ifodd\value{page}\hbox{}\thispagestyle{empty}\clearpage\fi}
 \makeatletter\renewcommand\@pnumwidth{2em}\makeatother % Platz für dreistellige Seitenzahlen im Inhaltsverzeichnis
 
@@ -732,27 +737,47 @@
   \gdef\geschichtewer{#2}\gdef\geschichteverweis{#3}%
   {\centering\large\bfseries #1\par}\medskip
   \begingroup\small\justifying\setlength{\parindent}{1em}\noindent\ignorespaces}
-% \wappen{Holz}{B}{Crescit eundo}: Schild in der Farbe des Elements mit Pentagramm, der Buchstabe in den drei Ecken,
-% darunter ein Spruchband mit dem Wahlspruch (Seiten der fünf Helden)
-\newcommand{\wappen}[3]{\begin{tikzpicture}[x=1.45cm,y=1.45cm]
+% Wappen der fünf Helden. Bausteine (in einer tikzpicture, Einheit = halbe Schildbreite):
+% \wappenschild{Holz}{B}{Schrift}: Schild in der Farbe des Elements, Pentagramm, Buchstabe in den drei Ecken (leer: keiner)
+% \wappenband{Holz}{Spruch}{y}{halbe Breite}{Schrift}: gebogenes Spruchband mit eingeschlagenen Enden
+\newcommand{\wappenschild}[3]{%
   \def\schild{(-1,1.1) -- (1,1.1) -- (1,0.1) .. controls (1,-0.75) and (0.45,-1.1) .. (0,-1.4)
-                .. controls (-0.45,-1.1) and (-1,-0.75) .. (-1,0.1) -- cycle}
+                .. controls (-0.45,-1.1) and (-1,-0.75) .. (-1,0.1) -- cycle}%
   \fill[#1!45] \schild;
-  \draw[#1!65!black, line width=2pt, line join=miter, miter limit=10]
+  \draw[#1!65!black, line width=\wappenlinie*1.45pt, line join=miter, miter limit=10]
     (90:0.82) -- (234:0.82) -- (18:0.82) -- (162:0.82) -- (306:0.82) -- cycle;
-  \draw[#1!65!black, line width=1.4pt, line join=round] \schild;
-  \foreach \p in {(-0.66,0.7),(0.66,0.7),(0,-0.92)}
-    \node[font=\fontsize{15}{15}\selectfont\bfseries, text=black!80] at \p {#2};
-  % Spruchband mit dem Wahlspruch: hinten die eingeschlagenen Enden, vorn das gebogene Band
+  \draw[#1!65!black, line width=\wappenlinie, line join=round] \schild;
+  \ifx\relax#2\relax\else
+    \foreach \p in {(-0.66,0.7),(0.66,0.7),(0,-0.92)}
+      \node[font=#3, text=black!80, inner sep=0pt] at \p {#2};
+  \fi}
+\newcommand{\wappenband}[5]{%
   \foreach \s in {-1,1}
     \filldraw[fill=#1!30!black!25, draw=#1!65!black, line width=0.8pt, line join=round]
-      (\s*1.05,-1.43) -- (\s*1.55,-1.52) -- (\s*1.38,-1.70) -- (\s*1.55,-1.88) -- (\s*1.05,-1.79) -- cycle;
+      (\s*#4-\s*0.2,#3+0.1) -- (\s*#4+\s*0.3,#3+0.01) -- (\s*#4+\s*0.13,#3-0.17) -- (\s*#4+\s*0.3,#3-0.35) -- (\s*#4-\s*0.2,#3-0.26) -- cycle;
   \filldraw[fill=#1!12, draw=#1!65!black, line width=0.8pt, line join=round]
-    (-1.25,-1.33) to[bend right=14] (1.25,-1.33) -- (1.25,-1.67) to[bend left=14] (-1.25,-1.67) -- cycle;
-  \path[decorate, decoration={text along path, text align=center,
-        text={|\fontsize{9.5}{9.5}\selectfont\itshape|#3}}]
-    (-1.2,-1.565) to[bend right=14] (1.2,-1.565);
+    (-#4,#3+0.2) to[bend right=14] (#4,#3+0.2) -- (#4,#3-0.14) to[bend left=14] (-#4,#3-0.14) -- cycle;
+  \path[decorate, decoration={text along path, text align=center, text={|#5|#2}}]
+    (-#4+0.05,#3-0.035) to[bend right=14] (#4-0.05,#3-0.035);}
+\newcommand{\wappenlinie}{1.4pt}
+% \wappen{Holz}{B}{Crescit eundo}: Wappen eines Helden mit Spruchband (Seiten der fünf Helden)
+\newcommand{\wappen}[3]{\begin{tikzpicture}[x=1.45cm,y=1.45cm]
+  \wappenschild{#1}{#2}{\fontsize{15}{15}\selectfont\bfseries}
+  \wappenband{#1}{#3}{-1.53}{1.25}{\fontsize{9.5}{9.5}\selectfont\itshape}
 \end{tikzpicture}}
+% \allianzwappen{Holz}{B}{Spruch}{Feuer}{S}{Spruch}: die Wappen zweier Helden nebeneinander,
+% das Spruchband des ersten darüber, das des zweiten darunter (unter jeder Begegnung)
+\newcommand{\allianzwappen}[6]{{\renewcommand{\wappenlinie}{1.1pt}\begin{tikzpicture}[x=0.85cm,y=0.85cm]
+  \begin{scope}[xshift=-1.15cm*0.85]\wappenschild{#1}{#2}{\fontsize{10}{10}\selectfont\bfseries}\end{scope}
+  \begin{scope}[xshift=1.15cm*0.85]\wappenschild{#4}{#5}{\fontsize{10}{10}\selectfont\bfseries}\end{scope}
+  \wappenband{#1}{#3}{1.55}{2.2}{\fontsize{8.5}{8.5}\selectfont\itshape}
+  \wappenband{#4}{#6}{-1.62}{2.2}{\fontsize{8.5}{8.5}\selectfont\itshape}
+\end{tikzpicture}}}
+% \dreiwappen{Holz}{Feuer}{Erde}: die drei Schilde klein, ohne Buchstaben und Spruchband (unter jeder Geschichte)
+\newcommand{\dreiwappen}[3]{{\renewcommand{\wappenlinie}{0.6pt}\begin{tikzpicture}[x=0.3cm,y=0.3cm]
+  \foreach \e [count=\i from -1] in {#1,#2,#3}
+    {\begin{scope}[xshift=\i*2.6*0.3cm]\wappenschild{\e}{}{}\end{scope}}
+\end{tikzpicture}}}
 \newcommand{\orakelgeschichteende}{%
   \par\endgroup\vfill
-  {\centering\footnotesize{\itshape\geschichtewer.}\par\smallskip\geschichteverweis\par}}
+  {\centering\footnotesize\ifx\geschichtewer\empty\else{\itshape\geschichtewer.}\par\smallskip\fi\geschichteverweis\par}}

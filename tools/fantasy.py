@@ -408,7 +408,9 @@ def einzeln(sprache, basis):
         # die erste Empfehlung fett: wer ihr immer folgt, liest alle sechzig
         verweis += '\\\\ ' + tx['weiter'] % ('\\textbf{%s}' % tlink(nach_[0]), tlink(nach_[1]))
         with open(os.path.join(ziel_dir, 'tripel-%d.tex' % nr), 'w', encoding='utf-8') as f:
-            f.write('\\orakelgeschichte{%s}{%s}{%s}\n%s\n\\orakelgeschichteende\n' % (t['titel'], wer, verweis, text))
+            # unter der Geschichte die drei Wappen, klein; die Zeile „wer an wem“ entfällt im Buch
+            f.write('\\orakelgeschichte{%s}{}{%s}\n%s\n\n\\vfill{\\centering\\dreiwappen{%s}{%s}{%s}\\par}\n\\orakelgeschichteende\n'
+                    % (t['titel'], verweis, text, a, b, c))
     for a in EL:
         for s in SCHRITTE:
             b = ziel(a, s)
@@ -425,7 +427,9 @@ def einzeln(sprache, basis):
             verweis = tx['dieweil3'] % (*(nenne(x) for x in rest), ', '.join(links[:-1]), links[-1])
             wer = gross(satz(F[a], F[b], s))
             with open(os.path.join(ziel_dir, 'paar-%s.tex' % k), 'w', encoding='utf-8') as f:
-                f.write('\\orakelgeschichte{%s}{%s}{%s}\n%s\n\\orakelgeschichteende\n' % (p['titel'], wer, verweis, text))
+                # unter der Begegnung das Allianzwappen der beiden; die Zeile „wer an wem“ entfällt im Buch
+                f.write('\\orakelgeschichte{%s}{}{%s}\n%s\n\n\\vfill{\\centering\\allianzwappen{%s}{%s}{%s}{%s}{%s}{%s}\\par}\n\\orakelgeschichteende\n'
+                        % (p['titel'], verweis, text, a, F[a]['vorname'][0], F[a]['motto'], b, F[b]['vorname'][0], F[b]['motto']))
     # Die fünf Hauptfiguren: einzeln beim Element (Orakel mit Geschichten), gesammelt im Prolog (Fantasy-Ausgabe)
     pp = d('fantasy', sprache, 'portraets.yaml')
     if os.path.exists(pp):

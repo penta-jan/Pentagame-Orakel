@@ -1167,7 +1167,7 @@ kapitel/de/brett.tex:
 - a03691d69e
 - c2af388875
 - 6873276c55
-- cbf71dd305
+- da48e68e77
 - ceb5fbb460
 - f2ab89621b
 - cf0f946383
@@ -1198,26 +1198,24 @@ kapitel/de/einfuehrung.tex:
 - 2a3c3a3f35
 - 88c73fa2c1
 - db91f74632
-- '5723165873'
+- cba6a05436
 - ad23d42753
 - dbb626cdac
 - f68fe227b9
 - 17088cad7a
 - 0bed47cfab
-- 64365a7f6f
-- 831e77f05e
 kapitel/de/elemente.tex:
-- b5e4d9f47f
+- 669427fa77
 - 506db4e68c
 - cca73a2532
 - a1d6f7ee02
 - 307a80b234
 - 26fa628652
 - 670988a31d
-- 628d726f62
+- 89a2adb464
 - b9d5e1e212
 - 8db8449d9c
-- d66ccecbba
+- 2afd8bb6c4
 - f207e34e1d
 - 4b4b314278
 - 3cd12f3a5c
@@ -1238,7 +1236,7 @@ kapitel/de/nachwort.tex:
 - 4f0c0f5cf1
 - 89e68f66f4
 kapitel/de/paare.tex:
-- aa54011346
+- c86d93e559
 - 27254a7d54
 - 8ea67f7aae
 - ad3018508f
@@ -1263,15 +1261,15 @@ kapitel/de/register.tex:
 - 631fdf99b4
 - 89e68f66f4
 kapitel/de/richtungen.tex:
-- 101e50987a
+- b99e9b45b9
 - 7a5fc65e79
 - 4079d1c65f
-- 043d765907
-- 9a25921e28
-- 729e779867
-- 03170aa54f
-- 1ac0b61525
-- 6842f70f37
+- 459de23759
+- 4c36428569
+- 482ada699c
+- ed97a782e7
+- c450ccd813
+- fb00d937e0
 - 1e0f96f655
 - a3a652efe9
 - 8e495f8bba
@@ -1284,7 +1282,7 @@ kapitel/de/richtungen.tex:
 kapitel/de/titel.tex:
 - 4e98b3fb83
 kapitel/de/tripel.tex:
-- 4db115c6ab
+- c1e8fdf253
 - 2c3c84134d
 - 36bb379dec
 - b94eb5a9de
@@ -1342,8 +1340,8 @@ kapitel/fantasy/de/helden.tex:
 kapitel/fantasy/de/lesen.tex:
 - ab43cdd8e4
 - 06736ec9e3
-- b9a72e280c
-- 09e5154504
+- 8b35d9a083
+- 455a455640
 kapitel/fantasy/de/prolog.tex:
 - b87b53e884
 - 99d882562d

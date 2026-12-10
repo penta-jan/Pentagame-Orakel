@@ -16,7 +16,7 @@
 \usepackage{tikz}
 \pagestyle{empty}
 % Klappentext auf der Rückseite: \klappentexttrue, sobald er feststeht
-\newif\ifklappentext \klappentextfalse
+\newif\ifklappentext \klappentexttrue
 % Maße in mm, Ursprung links unten im Datenformat
 \pgfmathsetmacro{\R}{\ruecken}
 \pgfmathsetmacro{\xr}{15+153}                         % Rücken beginnt (Endformat hinten 153 mm breit)
@@ -49,17 +49,16 @@
     {\textbf{Pentagame-Orakel}\quad Das Buch der 60 Weisheiten\quad Jan Suchanek};
   % --- Rückseite (U4)
   \ifklappentext
-  \fill[white, opacity=0.8, rounded corners=3mm] (\mh-62,95) rectangle (\mh+62,205);
-  \node[text width=113mm, align=justify, font=\fontsize{11}{15}\selectfont, anchor=north] at (\mh,198) {%
-    Pentagame wird auf einem Fünfstern gespielt, und man gewinnt mit drei Farben. Dieses Buch erweckt das
-    abstrakte Brettspiel zum Leben. Es ist kein dunkles Orakel, sondern ein Weisheitsbuch: ein in sich
-    stimmiges System nach dem chinesischen Wu~Xing, der Lehre von den fünf Wandlungsphasen Holz, Feuer,
-    Erde, Metall und Wasser.\par\medskip
-    Jede Verbindung und jede Reihenfolge von Farben, die im Spiel vorkommen kann, ergibt eine Beziehung,
-    einen Spruch und eine Geschichte, und alle passen zueinander. Die Geschichten spielen in einem Tal in
-    Pentagonien: Die Bäuerin Berta, der Schmied Sebald, der Abt Agricola, der Ritter Rüdiger und die
-    Müllerin Morgana geben einander, nehmen voneinander, verlangen und widersetzen sich. Wer den Verweisen
-    folgt, liest sich durch alle sechzig Geschichten und durch den Lauf des Jahres.};
+  \node[text width=113mm, align=justify, font=\fontsize{11.5}{15.5}\selectfont, anchor=center,
+        fill=white, fill opacity=0.8, text opacity=1, rounded corners=3mm, inner sep=6mm] at (\mh,135) {%
+    Die altehrwürdige chinesische Lehre von den fünf Wandlungsphasen (Wu~Xing) ist der Schlüssel zum
+    Pentagame. So ziemlich alles, was im Spiel geschieht, kann damit interpretiert werden.\par\medskip
+    Doch nicht nur das: die Gesamtheit der Kombinationen aus drei Elementen im Wu~Xing erzeugt eine ganze
+    Welt von Bedeutungen. Diese können als Orakel gelesen werden.\par\medskip
+    Doch nicht nur das: Sie bilden außerdem einen Kranz von 60\,+\,20 kurzen, mittelalterlichen
+    Erzählungen voll von originellen Begegnungen, Ereignissen und Weisheit, die in jeder Richtung gelesen
+    werden können.\par\medskip
+    Das Pentagame-Orakel ist Weisheitsbuch, Orakel und Unterhaltung zugleich.};
   \fi
   \hell[font=\fontsize{12}{14}\selectfont\bfseries]{\mh,36}{pentagame.org}
 \end{tikzpicture}

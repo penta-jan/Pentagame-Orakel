@@ -44,9 +44,9 @@
   \hell[font=\fontsize{16}{19}\selectfont]{\mv,188}{Das Buch der 60 Weisheiten}
   \node[inner sep=0pt] at (\mv,113) {\includegraphics[width=122mm]{umschlag-brett.png}};
   \hell[font=\fontsize{15}{18}\selectfont\bfseries]{\mv,36}{Jan Suchanek}
-  % --- Rücken: von oben nach unten lesbar, mittig
-  \hell[rotate=-90, font=\fontsize{12}{14}\selectfont]{\xr+\R/2,122.5}
-    {\textbf{Pentagame-Orakel}\quad Das Buch der 60 Weisheiten\quad Jan Suchanek}
+  % --- Rücken: von oben nach unten lesbar, mittig, schwarz
+  \node[rotate=-90, font=\fontsize{17}{20}\selectfont, text=black] at (\xr+\R/2,122.5)
+    {\textbf{Pentagame-Orakel}\quad Das Buch der 60 Weisheiten\quad Jan Suchanek};
   % --- Rückseite (U4)
   \ifklappentext
   \fill[white, opacity=0.8, rounded corners=3mm] (\mh-62,95) rectangle (\mh+62,205);

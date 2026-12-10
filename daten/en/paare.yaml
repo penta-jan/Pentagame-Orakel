@@ -40,7 +40,7 @@ Feuer-Holz:
   gemuet: Joy always wants more, and grows impatient.
   urteil: The flame reaches for the wood.
   licht: 'Take what nourishes you. Your passion needs fuel: plans, ideas, people and undertakings that once set you alight. Reach for them without shame.'
-  schatten: Whoever devours everything they meet soon stands in emptiness. Whoever does not reach out withers, though enough is offered.
+  schatten: Whoever devours everything has nothing in time of need. Whoever does not reach out withers, though enough is offered.
 Feuer-Metall:
   titel: The Heat
   sinn: Love loosens what has grown rigid.
@@ -103,7 +103,7 @@ Metall-Holz:
   gemuet: Insight trims drive and stirs displeasure.
   urteil: The blade cuts the wood.
   licht: 'Decide clearly. Something has grown too big, too wild, too branched. See it and act: a no, an ending, a farewell. That is not cold. Where something old falls, something new can grow.'
-  schatten: Whoever ends everything ends up alone. Whoever never ends anything has their life overgrown.
+  schatten: Whoever ends everything ends up alone. Whoever never ends anything is overgrown by the old.
 Metall-Feuer:
   titel: The Door
   sinn: Temperance withstands every passion.
@@ -121,7 +121,7 @@ Wasser-Holz:
 Wasser-Metall:
   titel: The Spring
   sinn: Wisdom draws on clear principles.
-  gemuet: Calm leans on knowledge until it grows cool.
+  gemuet: Fear seeks a hold in certainties and stirs wistfulness.
   urteil: The spring rises from the rock.
   licht: 'Return to what you know clearly. In the unrest you look for something firm, and you find it in yourself: principles, certainties, a clear yes and a clear no. From there your actions can spring fresh.'
   schatten: Whoever clings to their principles too long grows hard. Whoever has none loses themselves.

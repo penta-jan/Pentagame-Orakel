@@ -130,7 +130,7 @@ daten/de/paare.yaml:
   Feuer-Erde.urteil: 201cba41a1
   Feuer-Holz.gemuet: c369212c56
   Feuer-Holz.licht: b8320bb0fb
-  Feuer-Holz.schatten: acef11cf97
+  Feuer-Holz.schatten: 13db7c69a7
   Feuer-Holz.sinn: f362ed7e61
   Feuer-Holz.titel: d8eab5fb1e
   Feuer-Holz.urteil: ee3758c433
@@ -184,7 +184,7 @@ daten/de/paare.yaml:
   Metall-Feuer.urteil: af29c63196
   Metall-Holz.gemuet: bab125fef8
   Metall-Holz.licht: c50f82de08
-  Metall-Holz.schatten: afc39e1cc5
+  Metall-Holz.schatten: 340ab3d943
   Metall-Holz.sinn: e59ce29a81
   Metall-Holz.titel: 80db429e4c
   Metall-Holz.urteil: f015207dbc
@@ -212,7 +212,7 @@ daten/de/paare.yaml:
   Wasser-Holz.sinn: 7ccd66cc7b
   Wasser-Holz.titel: 2d5e2c9d00
   Wasser-Holz.urteil: bdda543081
-  Wasser-Metall.gemuet: 006fa1ec13
+  Wasser-Metall.gemuet: 9edd95b5f3
   Wasser-Metall.licht: e18d97cfeb
   Wasser-Metall.schatten: 92516cd399
   Wasser-Metall.sinn: d90fc0a891
@@ -1115,45 +1115,45 @@ daten/fantasy/de/portraets.yaml:
   Wasser.text: f7a378772e
 daten/fantasy/de/szenen.yaml:
   Erde-Feuer.ding: 084f04b73a
-  Erde-Feuer.text: 9b4b0e37ed
+  Erde-Feuer.text: 0158d97aff
   Erde-Holz.ding: 0770198726
-  Erde-Holz.text: a80980e3fc
-  Erde-Metall.ding: 8c50fd6632
-  Erde-Metall.text: afdaa07a3b
+  Erde-Holz.text: 248c81a9ea
+  Erde-Metall.ding: c57604db58
+  Erde-Metall.text: a196750b27
   Erde-Wasser.ding: 34aefad978
-  Erde-Wasser.text: 1e14b12f48
+  Erde-Wasser.text: be011ce82f
   Feuer-Erde.ding: 6bdab159bb
-  Feuer-Erde.text: 56e07c4229
-  Feuer-Holz.ding: 8f436e1490
-  Feuer-Holz.text: c6d2ff7bd5
+  Feuer-Erde.text: 246e674d3d
+  Feuer-Holz.ding: db378a0b03
+  Feuer-Holz.text: dda102e405
   Feuer-Metall.ding: 219669d1fc
-  Feuer-Metall.text: 400f362d42
+  Feuer-Metall.text: 35247daa38
   Feuer-Wasser.ding: 796737f362
-  Feuer-Wasser.text: 468dcb2f98
+  Feuer-Wasser.text: 3d8ee4806e
   Holz-Erde.ding: 0658cc6051
-  Holz-Erde.text: ca2b97b388
+  Holz-Erde.text: ec069acb94
   Holz-Feuer.ding: a2eae7cbf2
-  Holz-Feuer.text: f5f6132463
+  Holz-Feuer.text: d7aeb2639d
   Holz-Metall.ding: 8f4313380f
-  Holz-Metall.text: 4ffb1db23c
+  Holz-Metall.text: d8ef232034
   Holz-Wasser.ding: 7a3d6768f0
-  Holz-Wasser.text: 725fd62a12
+  Holz-Wasser.text: 46886d8716
   Metall-Erde.ding: f942403231
-  Metall-Erde.text: ff41aafc64
-  Metall-Feuer.ding: a66c2a0a42
-  Metall-Feuer.text: c81f101534
+  Metall-Erde.text: 1c6f2b8a00
+  Metall-Feuer.ding: cb906476aa
+  Metall-Feuer.text: 43037f3667
   Metall-Holz.ding: f456d8c5f5
-  Metall-Holz.text: dca02deb45
-  Metall-Wasser.ding: c127a796bb
-  Metall-Wasser.text: d900a8646e
-  Wasser-Erde.ding: e4a16a9c1f
-  Wasser-Erde.text: 32335da126
+  Metall-Holz.text: 8e6dd34b71
+  Metall-Wasser.ding: d43054e43b
+  Metall-Wasser.text: 402ec5005f
+  Wasser-Erde.ding: 0a67e54d70
+  Wasser-Erde.text: d4bb914df9
   Wasser-Feuer.ding: f0608af21f
-  Wasser-Feuer.text: 6897778d9d
+  Wasser-Feuer.text: 63b71da778
   Wasser-Holz.ding: cbcacb69c3
-  Wasser-Holz.text: b9ef2f0ba2
-  Wasser-Metall.ding: 96ddaccf58
-  Wasser-Metall.text: 3cd4d146f6
+  Wasser-Holz.text: d4aaf7eb1f
+  Wasser-Metall.ding: bf1b783f04
+  Wasser-Metall.text: 9218d95e68
 kapitel/de/brett.tex:
 - 17058539e8
 - 8ffa087472
@@ -1307,7 +1307,7 @@ kapitel/de/wendungen.tex:
 - 123122411b
 - 5d670849f4
 - 0d1eaa330b
-- b43c62469d
+- 4e6f7d75f9
 - 685eecd31f
 - 93a079ca8f
 - d988de0cd6

@@ -13,7 +13,7 @@ denn sie hält mit ihrer Klause den Bach in der Hand (9, 24, 41, 58) und ihr Tei
 
 Es gibt nur einen Bach. Jede Quelle wäre ein eigener Wasserlauf; wer Wasser holt, holt es darum aus dem
 Bach, einem Teich oder einem Brunnen. Eine weitere Quelle darf erst vorkommen, wenn hier ein zweiter Bach
-eingetragen ist. Ein Ort an einer Talflanke kann höher liegen als einer, der weiter bachaufwärts auf dem Talboden
+eingetragen ist. Eingetragen ist bisher nur ein kleiner Seitenbach am Kloster (siehe Kloster). Ein Ort an einer Talflanke kann höher liegen als einer, der weiter bachaufwärts auf dem Talboden
 liegt (das Kloster liegt über dem Dorf, obwohl es bachabwärts davon steht).
 
 ## Anordnung nach den Wandlungsphasen
@@ -107,7 +107,9 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   eine eigene Geschichte, nicht für die sechzig.)
 - **Die Brücken.** Wo die Wege über Kreuz den Bach queren, liegen Brücken beim Dorf (41); eine weitere unten am
   Weg zwischen Kloster und Schmiede.
-- **Der Glockenstuhl** auf dem Dorfplatz trägt die Glocke, die die Bäuerin gegossen hat (Holz–Feuer).
+- **Der Glockenstuhl** auf dem Dorfplatz trägt eine kleine Glocke, etwa so groß wie ein Melkeimer: Die Bäuerin hat
+  sie aus Wachs über einem Lehmkern geformt, der Schmied hat sie in Bronze gegossen (Holz–Feuer). So beschreibt
+  schon Theophilus im 12. Jahrhundert den Glockenguss.
 - **Die Pilgerherberge** des Klosters im Dorf hat drei Kammern; dort übernachten die Pilger auf dem Weg über
   den Pass (39, 52). Sonst übernachtet niemand im Dorf.
 - **Der Krugwirt** hört alles und erzählt alles weiter; aus dem Dorfkrug kommen die Gerüchte.
@@ -146,17 +148,22 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   Dorfstraße mit dem Hofhund; in der Mitte der Misthaufen. Das Wohnhaus mit Küche und offenem Herd (15, 51),
   Stube, Kammern für die Mägde und dem Kornboden darüber; darunter der Keller (12). Stall für Kühe und Ochsen,
   ein zweiter Stall, Schweinekoben, Hühnerstall mit Hahn, Küken im Hof, Gänse am Weiher; ein Gänsejunge
-  treibt sie auf den Dorfplatz. Scheune mit Tenne, Garten mit Hecke (Begegnung P) und dem alten Eichenstumpf, Bienen (28, Begegnung A),
+  treibt sie auf den Dorfplatz. Scheune mit Tenne, Garten mit Weißdornhecke (Begegnung P) und dem alten Eichenstumpf, Bienen (28, Begegnung A),
   Obstbäume (53, Begegnung R), die Wiese am Bach mit den Weiden (6) und den Schobern, Felder bis hinunter in die Aue.
   Ihr Land grenzt an die Klostermauer (Brombeeren, 34).
 - **Das Kloster** an der Westflanke im unteren Tal, auf einer Terrasse über dem Bach, der den Hang darunter
   annagt (59), gegenüber dem Dorf; man geht vom Dorf „den Hang herauf“ (36, 46). Kirche, Kreuzgang,
-  Schreibstube, Speicher, Stall, Scheune, Klostergarten an der Klostermauer, gewässert über einen Graben vom
+  Schreibstube, Speicher, Stall, Scheune, Klostergarten an der Klostermauer, die Klosterwiese, gewässert über einen Graben vom
   Teich der Müllerin (31), Krypta, flacher Brunnen (25), die Kelter für das ganze Dorf (2).
-  Der Abt leitet es; es gibt weitere Mönche.
+  Der Abt leitet es; es gibt weitere Mönche. Neben dem Kloster kommt ein **kleiner Seitenbach** den Hang
+  herab und mündet unterhalb in den Bach; im Herbst ein Rinnsal, bei der Schneeschmelze ein Sturzbach, der
+  sich durch die Klosterwiese eine Rinne gräbt, bis der Abt sie mit Steinen fasst (Wasser–Erde). Ein Ufer
+  mit Damm hat das Kloster am Bach nicht; seine Wiesen in der Aue schützt ein Wall aus Erde und Soden (Erde–Wasser).
+  Brennen kann man im Kloster nicht; Krüge und Ziegel brennt der Schmied (Erde–Feuer, 33, 59).
 - **Die Schmiede** am unteren Dorfausgang am Talausgang, wo die Straße zur Stadt hinausführt, mit Abstand zu
   den Häusern (Rauch, Funken, Lärm); der Weg dorthin ist für die Bäuerin weit (18). Zum Kloster geht es von
-  dort hinauf (1, 46). Daneben das Haus des Schmieds mit Stube und Ofen. Dahinter ein Südhang mit Reben, die
+  dort hinauf (1, 46). Hinter der Schmiede der **Brennofen** für Ziegel und Töpferware (1, 33, 59, Erde–Feuer)
+  mit eiserner Tür (Metall–Feuer). Daneben das Haus des Schmieds mit Stube und Ofen. Dahinter ein Südhang mit Reben, die
   die Bäuerin ihm überlassen hat (2).
 
 ## Scheune, Schober, Speicher, Keller
@@ -186,7 +193,8 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
 - **Verhüttung** im Kleinen beim Schmied: Erz pochen, mit Blei schmelzen, in der Aschenschale abtreiben,
   bis der Silberblick kommt (57).
 - **Im Dorf** glaubt man an einen Schatz: im Turm des Ritters (32), in der Krypta des Klosters. In der Krypta
-  liegt tatsächlich Silber, aber Münzen, die der Vater des Ritters für seinen Sohn hinterlegt hat (Erde–Metall).
+  lag tatsächlich ein Schatz, aber nur ein paar Goldstücke, die der Vater des Ritters für die Morgengabe der Braut
+  seines Sohnes hinterlegt hatte (Erde–Metall).
 
 ## Wer für wen arbeitet
 
@@ -205,7 +213,8 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
   oder das Zeichen über dem Tor, im Buch nie erklärt). Mutter bei seiner Geburt gestorben, Vater im Feld geblieben,
   keine Geschwister; aufgewachsen im Kloster, seine Vorfahren kennt er nur aus den Urkunden des Abts (40). Gut und
   Vogtei hat er vom Kloster zu Lehen: niedere Gerichtsbarkeit, Schutz von Tal, Pilgern, Witwen und Waisen,
-  Wege und Wacht. Dem Grafen schuldet er Heerfolge. Auf seinem Land sitzen ein paar Hörige, kaum ärmer als er.
+  Wege und Wacht. Als Vogt verwahrt er die geeichte Metze des Klosters (Wasser–Metall) und verbietet im
+  trockenen Sommer das Feuer bei Nacht (Metall–Feuer). Dem Grafen schuldet er Heerfolge. Auf seinem Land sitzen ein paar Hörige, kaum ärmer als er.
   Ein großer Herr ist er nicht, eher ein Edelfreier oder Schulze mit Pferd, Schwert und Turm (Prolog).
   Sein Vater forderte einst Frondienst von den Höfen am Bach; der Meierhof der Bäuerin war davon frei. Wo das Gut an ihre Äcker grenzt, steht ein Birnbaum am
   Rain; das Gut reiche bis dorthin, steht in der Grenzbeschreibung des Klosters (11). Zum Burgwerk, der Arbeit am Wehrturm, ist jeder Hof
@@ -248,7 +257,7 @@ habe einen Schatz im Turm (32) und baue den Turm aus Angst (45).
 | Schmied | hitzköpfig, großzügig, im Kern weich (3) | Säufer und Raufbold; verschenkt alles und steht beim Wirt in der Kreide. |
 | Abt | geduldig, verlässlich, sorgt vor | Reich und geizig, der Speicher voll vom Zehnten (14); im Kloster gebe es Wein und Fleisch an Fasttagen; das Silber aus dem Berg (23) liege in der Krypta. |
 | Ritter | jung und im Grunde unsicher; streng, weil er Vater und Großvater gerecht werden will (20, 45); im Kloster aufgewachsen (45) | Hochnäsig, ein Junge, der den Herrn spielt; der Graf habe ihn heimgeschickt; er habe einen Schatz (32). |
-| Müllerin | tief, verschwiegen, weise | Hexe, schickt Gewitter (3), verhext Bier (54); und wie allen Müllern sagt man ihr nach, sie nehme mehr Mahlgeld, als ihr zusteht. |
+| Müllerin | tief, verschwiegen, weise | Hexe, schickt Gewitter (3), verhext Bier (54); und wie allen Müllern sagt man ihr nach, sie nehme mehr Mahlgeld, als ihr zusteht (Wasser–Metall). |
 
 Wer wen wie sieht (Zeile über Spalte):
 
@@ -278,7 +287,8 @@ In einem Dorf dieser Zeit gibt es überall Tiere; sie sollen in den Geschichten 
 - **Kloster**: Kühe, Schweine, Bienen für das Wachs.
 - **Schmied**: beschlägt Pferde und Ochsen (18); ein Hund am Haus.
 - **Wild**: Hasen, Igel, Füchse, Hirsche und Rehe im Wald, Forellen im Bach (6), Raben. Rehe fressen in Gärten
-  und Feldern; die dichte Hecke der Bäuerin hält sie fern (Metall–Holz). Im Spiel kommen Hasen, Igel, Gänse
+  und Feldern. Amseln und Spatzen nisten in der Weißdornhecke der Bäuerin; die Nachbarn sehen sie ungern,
+  weil sie die Saat fressen. Hecken schneidet man im zeitigen Frühjahr, vor der Brut (Metall–Holz). Im Spiel kommen Hasen, Igel, Gänse
   und Katzen vor; die sollen auch im Buch auftauchen.
 - **Kühe, Rinder, Ochsen**: Am Haus und auf der Wiese am Bach stehen Kühe, für die Milch. In größeren Herden
   und auf der Alm spricht man von Rindern. Ochsen ziehen Pflug und Wagen (8, 44); sie sind kräftig und nicht

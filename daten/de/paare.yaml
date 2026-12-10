@@ -40,7 +40,7 @@ Feuer-Holz:
   gemuet: Freude will immer Neues und macht ungeduldig.
   urteil: Die Flamme greift nach dem Holz.
   licht: 'Nimm, was dich nährt. Deine Leidenschaft braucht Stoff: Pläne, Ideen, Menschen und Vorhaben, die dich einmal entzündet haben. Greif zu, ohne dich zu schämen.'
-  schatten: Wer alles verschlingt, was ihm begegnet, steht bald im Leeren. Wer nicht zugreift, verkümmert, obwohl ihm genug angeboten wird.
+  schatten: Wer alles verschlingt, hat nichts in der Not. Wer nicht zugreift, verkümmert, obwohl ihm genug angeboten wird.
 Feuer-Metall:
   titel: Die Hitze
   sinn: Liebe löst, was erstarrt ist.
@@ -103,7 +103,7 @@ Metall-Holz:
   gemuet: Einsicht stutzt den Tatendrang und weckt Unmut.
   urteil: Die Klinge schneidet das Holz.
   licht: 'Entscheide klar. Etwas ist zu groß geworden, zu wild, zu verzweigt. Sieh es und handle: ein Nein, ein Ende, ein Abschied. Das ist nicht kalt. Wo etwas Altes fällt, kann Neues wachsen.'
-  schatten: Wer alles beendet, steht am Ende allein. Wer nie etwas beendet, dem wächst das Leben zu.
+  schatten: Wer alles beendet, steht am Ende allein. Wer nie etwas beendet, wird vom Alten überwuchert.
 Metall-Feuer:
   titel: Die Tür
   sinn: Mäßigung widersteht jeder Leidenschaft.
@@ -121,7 +121,7 @@ Wasser-Holz:
 Wasser-Metall:
   titel: Die Quelle
   sinn: Weisheit schöpft aus klaren Grundsätzen.
-  gemuet: Zu viel Erkenntnis macht die Gelassenheit kühl.
+  gemuet: Furcht sucht Halt in Gewissheiten und weckt Wehmut.
   urteil: Die Quelle entspringt dem Fels.
   licht: 'Kehr zu dem zurück, was du klar weißt. In der Unruhe suchst du etwas Festes, und du findest es in dir: Grundsätze, Gewissheiten, ein klares Ja und ein klares Nein. Daraus kann dein Handeln frisch hervorgehen.'
   schatten: Wer zu lange an seinen Grundsätzen festhält, wird hart. Wer keine hat, verliert sich.

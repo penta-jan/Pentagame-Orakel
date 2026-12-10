@@ -4,6 +4,7 @@
 % Print version, two-sided, 8 mm binding correction: xelatex "\def\druck{1}\input{main-en}" (with bleed: make en-druck)
 % In beiden Fassungen sind ungerade Seiten rechte Seiten.
 \ifdefined\druck
+  \PassOptionsToPackage{cmyk}{xcolor}% Druckerei verlangt CMYK
   \documentclass[12pt,paper=a5,DIV=15,BCOR=8mm,headings=small,twoside=true,open=any]{scrbook}
 \else
   \documentclass[12pt,paper=a5,DIV=13,headings=small,twoside=false]{scrbook}

@@ -1,0 +1,57 @@
+% Umschlag des Hardcovers (DIN A5 hoch, runder Rücken), als Doppelseite mit Rücken und 15 mm Beschnitt.
+% Datenformat (336 mm + Rücken) x 245 mm, Endformat (306 mm + Rücken) x 215 mm.
+% Rückenstärke laut Druckerei: Klebebindung 18 mm, Fadenheftung 19 mm (252 Seiten, 80 g/m²).
+% Aufruf: make umschlag   bzw.  xelatex "\def\ruecken{19}\input{umschlag}"
+\providecommand{\ruecken}{18}
+\PassOptionsToPackage{cmyk}{xcolor}
+\documentclass{article}
+\usepackage{fontspec}
+\usepackage{calc}
+\newlength{\umbreite}\setlength{\umbreite}{336mm+\ruecken mm}
+\usepackage[paperwidth=\umbreite,paperheight=245mm,margin=0pt]{geometry}
+\usepackage[simple]{pentpack}
+\pagestyle{empty}
+% Maße in mm, Ursprung links unten im Datenformat
+\newcommand{\B}{15}                                   % Beschnitt
+\pgfmathsetmacro{\R}{\ruecken}
+\pgfmathsetmacro{\xr}{15+153}                         % Rücken beginnt (Endformat hinten 153 mm breit)
+\pgfmathsetmacro{\xv}{\xr+\R}                         % Vorderseite beginnt
+\pgfmathsetmacro{\W}{336+\R}
+\pgfmathsetmacro{\mv}{\xv+153/2}                      % Mitte der Vorderseite
+\pgfmathsetmacro{\mh}{15+153/2}                       % Mitte der Rückseite
+\newsavebox{\brett}
+\sbox{\brett}{%
+  \boardcoloured
+  \pentcolours[50]{green,red,yellow,white,blue}%
+  \setboolean{details}{true}%
+  \begin{pentdiag}[stops=50, radius=46mm, background=white]\end{pentdiag}}
+\newcommand{\punkt}[1]{\tikz[baseline=-0.6ex]\fill[#1] circle (1.6mm);}
+\begin{document}
+\noindent\begin{tikzpicture}[x=1mm,y=1mm]
+  \path[use as bounding box] (0,0) rectangle (\W,245);
+  \fill[white] (0,0) rectangle (\W,245);
+  % Rücken, leicht getönt, bis in den Beschnitt
+  \fill[black!6] (\xr,0) rectangle (\xv,245);
+  % --- Vorderseite (U1)
+  \node[font=\fontsize{30}{34}\selectfont\bfseries] at (\mv,196) {Pentagame-Orakel};
+  \node[font=\fontsize{15}{18}\selectfont] at (\mv,182) {Das Buch der 60 Wandlungen};
+  \node at (\mv,116) {\usebox{\brett}};
+  \node[font=\fontsize{14}{17}\selectfont] at (\mv,44) {Jan Suchanek};
+  % --- Rücken: von oben nach unten lesbar, mittig
+  \node[rotate=-90, font=\fontsize{12}{14}\selectfont] at (\xr+\R/2,122.5)
+    {\textbf{Pentagame-Orakel}\quad Das Buch der 60 Wandlungen\quad Jan Suchanek};
+  % --- Rückseite (U4)
+  \node[text width=113mm, align=justify, font=\fontsize{11.5}{15.5}\selectfont, anchor=north] at (\mh,198) {%
+    Pentagame wird auf einem Fünfstern gespielt, und man gewinnt mit drei Farben. Dieses Buch liest die
+    drei Farben, die man am Ende in der Hand hält, als Orakel, nach dem chinesischen Wu~Xing, der Lehre von
+    den fünf Wandlungsphasen Holz, Feuer, Erde, Metall und Wasser.\par\medskip
+    Fünf Elemente, vier Richtungen, zwölf Wendungen, zwanzig Paare und sechzig Tripel ergeben ein Orakel aus
+    Bildern und Sprüchen. Zu jedem Paar und jedem Tripel gehört eine Geschichte aus einem Tal am Fuß des
+    Gebirges: Die Bäuerin Berta, der Schmied Sebald, der Abt Agricola, der Ritter Rüdiger und die Müllerin
+    Morgana geben einander, nehmen voneinander, verlangen und widersetzen sich. Wer den Verweisen folgt,
+    liest sich durch alle sechzig Geschichten und durch den Lauf des Jahres.};
+  \node at (\mh,62) {\punkt{my_green}\enspace\punkt{my_red}\enspace\punkt{my_yellow}\enspace
+    \tikz[baseline=-0.6ex]\draw[black!50, fill=white] circle (1.6mm);\enspace\punkt{my_blue}};
+  \node[font=\fontsize{11}{13}\selectfont] at (\mh,44) {pentagame.org};
+\end{tikzpicture}
+\end{document}

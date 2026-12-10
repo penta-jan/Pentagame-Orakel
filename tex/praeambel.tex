@@ -732,17 +732,16 @@
   \gdef\geschichtewer{#2}\gdef\geschichteverweis{#3}%
   {\centering\large\bfseries #1\par}\medskip
   \begingroup\small\justifying\setlength{\parindent}{1em}\noindent\ignorespaces}
-% \wappen{Holz}{B}: Schild in der Farbe des Elements mit Pentagramm und Buchstabe (Seiten der fünf Helden)
+% \wappen{Holz}{B}: Schild in der Farbe des Elements mit Pentagramm, der Buchstabe in den drei Ecken (Seiten der fünf Helden)
 \newcommand{\wappen}[2]{\begin{tikzpicture}[x=1.45cm,y=1.45cm]
   \def\schild{(-1,1.1) -- (1,1.1) -- (1,0.1) .. controls (1,-0.75) and (0.45,-1.1) .. (0,-1.4)
                 .. controls (-0.45,-1.1) and (-1,-0.75) .. (-1,0.1) -- cycle}
   \fill[#1!45] \schild;
-  \begin{scope}\clip \schild;
-    \draw[#1!65!black, line width=1.1pt, opacity=0.45, line join=round]
-      (90:0.92) -- (234:0.92) -- (18:0.92) -- (162:0.92) -- (306:0.92) -- cycle;
-  \end{scope}
+  \draw[#1!65!black, line width=2pt, line join=miter, miter limit=10]
+    (90:0.82) -- (234:0.82) -- (18:0.82) -- (162:0.82) -- (306:0.82) -- cycle;
   \draw[#1!65!black, line width=1.4pt, line join=round] \schild;
-  \node[font=\fontsize{34}{34}\selectfont\bfseries, text=black!80] at (0,0.02) {#2};
+  \foreach \p in {(-0.66,0.7),(0.66,0.7),(0,-0.92)}
+    \node[font=\fontsize{15}{15}\selectfont\bfseries, text=black!80] at \p {#2};
 \end{tikzpicture}}
 \newcommand{\orakelgeschichteende}{%
   \par\endgroup\vfill

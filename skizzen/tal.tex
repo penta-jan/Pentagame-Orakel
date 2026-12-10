@@ -1,58 +1,68 @@
 % Skizze des Tals nach daten/fantasy/de/welt.md (Norden oben).
 % Fünf Höfe auf dem Kreis, Wege am Rand und über Kreuz (Pentagramm); das Dorf im inneren Fünfeck,
-% umgeben vom Etter (Dorfzaun), mit fünf Toren an den Kreuzungen der Wege.
+% umgeben vom Etter (Dorfzaun); die fünf Kreuzungen der Wege sind die Plätze vor den Toren.
 \documentclass[border=5mm]{standalone}
 \usepackage[T1]{fontenc}
 \usepackage{tikz}
-\usetikzlibrary{decorations.pathmorphing,calc}
+\usetikzlibrary{decorations.pathmorphing,calc,intersections}
 \begin{document}
 \begin{tikzpicture}[font=\sffamily\small,
     hof/.style={draw, circle, minimum width=2.6cm, align=center, font=\sffamily\bfseries},
     weg/.style={brown!70!black, line width=2.2pt, line cap=round},
     etter/.style={green!45!black, line width=1.4pt, decorate, decoration={zigzag, amplitude=.6pt, segment length=3pt}},
-    tor/.style={fill=brown!70!black, draw=black, minimum width=6pt, minimum height=6pt, inner sep=0pt},
     klein/.style={font=\sffamily\tiny, align=center}]
   \def\R{5}
   % Höfe bei 90 (Mühle), 162 (Gut), 234 (Kloster), 306 (Schmiede), 18 (Meierhof) Grad;
-  % die Kreuzungen (Tore) im Abstand 0,382 R bei 54, 126, 198, 270, 342 Grad.
-
-  %%% Wege: über Kreuz (Pentagramm) und am Rand entlang
-  \foreach \a in {18,90,162,234,306} {
-    \draw[weg] (\a:\R) -- (\a+144:\R);
-    \draw[weg, dashed] (\a:\R) -- (\a+72:\R);
-  }
-
-  %%% Das Dorf im inneren Fünfeck, rund umgeben vom Etter (Hecke) zwischen den fünf Toren
-  \def\r{1.91}
-  \fill[green!8] (0,0) circle (\r);
-  \foreach \a in {54,126,198,270,342}
-    \draw[etter] (\a+9:\r) arc[start angle=\a+9, end angle=\a+63, radius=\r];
-  \node[font=\sffamily\bfseries] at (0,0) {Dorf};
+  % die Kreuzungen (Plätze vor den Toren) im Abstand 0,382 R bei 54, 126, 198, 270, 342 Grad.
 
   %%% Bach: von der Mühle am Meierhof vorbei, am Dorf entlang hinüber zum Kloster, dann aus dem Tal
-  \begin{scope}[blue!70!black, line width=3pt, line cap=round]
-    \draw (90:\R+1.7) to[out=-90, in=105] (2.15,2.3) to[out=-75, in=70] (2.75,-0.2)
-          to[out=-110, in=10] (0.2,-2.65) to[out=190, in=60] (-1.25,-3.35)
-          to[out=-120, in=95] (-0.9,-7.0);
-  \end{scope}
-  \node[blue!70!black, font=\sffamily\itshape, rotate=-58] at (1.55,3.35) {Bach};
-  \node[blue!70!black, font=\sffamily\itshape] at (0.2,-7.2) {zum Fluss};
+  \def\bachweg{(90:\R+1.7) to[out=-90, in=105] (2.15,2.3) to[out=-75, in=70] (2.75,-0.2)
+        to[out=-110, in=10] (0.2,-2.65) to[out=190, in=60] (-0.9,-3.3)
+        to[out=-120, in=95] (-0.6,-7.0)}
 
-  %%% Brücken, wo Wege den Bach queren
-  \foreach \p/\w in {(2.46,1.55)/-20, (2.05,-1.5)/-35, (1.15,-2.5)/40, (-1.2,-4.05)/30}
-    \draw[black, line width=4pt, rotate around={\w:\p}] \p ++(-.2,0) -- ++(.4,0);
-  \node[klein] at (2.95,1.85) {Brücke};
-  \node[klein] at (2.55,-1.65) {Brücke};
-  \node[klein] at (1.45,-2.9) {Brücke};
-  \node[klein] at (-1.2,-4.4) {Brücke};
+  %%% Wege: über Kreuz (Pentagramm) und am Rand entlang (Kreis durch die Höfe)
+  \draw[weg] (0,0) circle (\R);
+  \foreach \a in {18,90,162,234,306}
+    \draw[weg] (\a:\R) -- (\a+144:\R);
+
+  %%% Das Dorf ganz im inneren Fünfeck (Inkreis 1,55), rund umgeben vom Etter (Hecke)
+  \def\r{1.42}
+  \fill[white] (0,0) circle (\r);
+  \draw[etter] (0,0) circle (\r);
+  \node[font=\sffamily\bfseries] at (0,0) {Dorf};
+
+  %%% Bach zeichnen
+  \draw[blue!70!black, line width=3pt, line cap=round, name path global=bach] \bachweg;
+  \node[blue!70!black, font=\sffamily\itshape, rotate=-58] at (1.55,3.35) {Bach};
+  \node[blue!70!black, font=\sffamily\itshape] at (0.5,-7.2) {zum Fluss};
+
+  %%% Brücken: Schnittpunkte der Wege mit dem Bach (außerhalb der Höfe; die Mühle steht selbst am Bach)
+  \foreach \a in {18,90,162,234,306}
+    \foreach \s in {72,144} {
+      \ifnum\s=72
+        \path[name path=w] (\a+17:\R) arc[start angle=\a+17, end angle=\a+55, radius=\R];
+      \else
+        \path[name path=w] ($(\a:\R)!1.45cm!(\a+\s:\R)$) -- ($(\a+\s:\R)!1.45cm!(\a:\R)$);
+      \fi
+      \path[name intersections={of=bach and w, name=x, total=\t}] \pgfextra{\xdef\anzahl{\t}};
+      \ifnum\anzahl>0
+        \foreach \k in {1,...,\anzahl} {
+          \ifnum\s=72 \pgfmathsetmacro\w{0}\else\pgfmathsetmacro\w{\a+\s/2+90+180}\fi  % Richtung des Weges
+          \path (x-\k); \pgfgetlastxy\bx\by
+          \ifnum\s=72 \pgfmathsetmacro\w{atan2(\by,\bx)+90}\fi
+          \draw[black, line width=4pt] ($(x-\k)+(\w:.22)$) -- ($(x-\k)+(\w+180:.22)$);
+          \node[klein, anchor=west, fill=white, inner sep=1pt, opacity=.85, text opacity=1] at ($(x-\k)+(.22,-.2)$) {Brücke};
+        }
+      \fi
+    }
 
   %%% Weiher (am Bach, abseits der Wege) und Teich
-  \fill[blue!25] (2.33,1.97) ellipse (.36 and .24);  \node[klein] at (2.95,2.3) {Weiher};
+  \fill[blue!25] (2.2,2.45) ellipse (.36 and .24);  \node[klein, anchor=west] at (2.58,2.5) {Weiher};
   \fill[blue!25] (0,7.05) ellipse (.95 and .42);     \node[klein] at (0,7.05) {Teich (Klause)};
 
-  %%% Tore an den Kreuzungen, in der Farbe des Hofes gegenüber
+  %%% Tore: der Platz an jeder Kreuzung, in der Farbe des Hofes gegenüber; er reicht bis in den Etter
   \foreach \a/\farbe in {54/yellow!50,126/red!35,198/green!35,270/blue!35,342/gray!25}
-    \node[draw, circle, fill=\farbe, minimum width=.62cm, inner sep=0pt, font=\sffamily\tiny] at (\a:\r) {Tor};
+    \node[draw, circle, fill=\farbe, minimum width=1.15cm, inner sep=0pt, font=\sffamily\scriptsize] at (\a:1.91) {};
 
   %%% Die fünf Höfe
   \foreach \a/\ort/\farbe/\wer in {90/Mühle/blue!35/Müllerin,162/Gutshof/gray!25/Ritter,234/Kloster/yellow!50/Abt,306/Schmiede/red!35/Schmied,18/Meierhof/green!35/Bäuerin}

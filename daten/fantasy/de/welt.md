@@ -58,8 +58,11 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
   Auf dem Brett gelesen: vom Wasser zum Holz am Rand entlang, dann an der Seite des inneren Fünfecks am Dorf
   vorbei hinüber zur Erde, dann wieder am Rand entlang zum Feuer und aus dem Tal hinaus. Mühle, Gut und
   Kloster liegen am Westufer, der Hof der Bäuerin und die Schmiede am Ostufer, die Schmiede am Talausgang,
-  wo der Bach hinausfließt. Über den Bach muss also, wer von der Bäuerin oder vom Schmied zum Abt, zum Ritter
-  oder zur Müllerin will (17); Mühle, Gut und Kloster erreichen einander diesseits, ebenso Hof und Schmiede.
+  wo der Bach hinausfließt; die Mühle steht unmittelbar am Bach und ist von beiden Seiten zu erreichen.
+  Die Wege am Rand entlang queren den Bach nicht, mit einer Ausnahme: zwischen Kloster und Schmiede, wo der
+  Bach das Tal verlässt. Die Wege über Kreuz queren ihn in der Mitte, an der Brücke beim Dorf: von der
+  Bäuerin zum Abt (17) oder zum Ritter, vom Schmied zum Ritter oder zur Müllerin. Von der Mühle zum Kloster
+  bleibt man diesseits.
   Im Frühjahr führt er Hochwasser, das bis an die Mühle reichen kann (50, 58). Forellen stehen unter den
   Weidenwurzeln (6).
 - **Höhen** (ungefähr, nirgends genannt): Talausgang mit der Schmiede um 500 m, das Dorf um 650 m, die Mühle am

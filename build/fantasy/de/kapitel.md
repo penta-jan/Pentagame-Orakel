@@ -315,7 +315,7 @@ Agricola trug seinen Tisch hinaus in den Kreuzgang und schrieb von da an im Lich
 
 Der Sturm hatte das Bleidach der Klosterkirche aufgerissen. Agricola wollte das Blei für die neuen Platten im Kloster gießen lassen, lieh sich vom Schmied einen Tiegel, und die Brüder stellten ihn, kalt wie er war, mitten in die Glut. Mit einem Knall sprang er entzwei, und das Blei lief in die Asche.
 
-Der Schmied polterte, als er die Scherben sah. Einen neuen Tiegel könne er nur aus dem weißen Ton machen, der drei Tagesreisen entfernt vom Tal liege. Er bat den Ritter um sein Pferd, um ihn zu holen. Der Ritter wollte nicht, doch er gab es ihm, und eine Woche später kam der Schmied mit zwei Säcken zurück.
+Der Schmied polterte, als er die Scherben sah. Einen neuen Tiegel könne er nur aus dem weißen Ton machen, der drei Tagesreisen entfernt vom Tal liege. Er bat den Ritter um sein Pferd, um ihn zu holen. Der Ritter wollte nicht, doch er gab es ihm, und eine Woche später kam der Schmied zurück, zwei Tragkörbe voll Ton auf dem Pferd.
 
 Den neuen Tiegel ließ er langsam trocknen, erst im Schatten, dann am Rand der Esse, und wärmte ihn an, bevor er ihn in die Glut setzte. Agricola sah ihm dabei zu, müde von den Nächten, in denen er mit den Brüdern das Loch im Dach notdürftig mit Brettern und Tüchern abgedeckt hatte. »Bereite den Grund, bevor du dich dem Schwierigen aussetzt«, sagte der Schmied, ohne aufzusehen. »Was gut vorbereitet ist, hält große Hitze aus. Du gibst dann aus der Fülle, nicht aus der Erschöpfung.«
 
@@ -621,7 +621,7 @@ Danach rodeten der Schmied und seine Gesellen die verkohlten Wurzelstöcke, eine
 ## 57 · Das Aufscheinen
 *Müllerin → Schmied → Ritter · IX Festigen · „Erkanntes will gefestigt sein.“*
 
-Morgana wünschte sich eine silberne Schöpfkelle für ihre Mühlschänke. Sie bat den Schmied, ihr das Silber zu läutern. Der Schmied bat den Ritter um das Erz, der noch einen Sack davon aus dem Berg besaß. Der Ritter gab es nur gegen das Versprechen, dabei sein zu dürfen.
+Morgana wünschte sich eine silberne Schöpfkelle für ihre Mühlschänke. Sie bat den Schmied, ihr das Silber zu läutern. Der Schmied bat den Ritter um das Erz, der noch eine Kiepe voll davon aus dem Berg besaß. Der Ritter gab es nur gegen das Versprechen, dabei sein zu dürfen.
 
 Der Schmied schmolz das Erz mit Blei in einer flachen Schale aus Asche und blies Luft darüber, Stunde um Stunde. Eine trübe, graue Haut lag auf der Schmelze und wollte nicht weichen. Der Ritter schlief ein, wachte auf und schlief wieder ein. Morgana saß die ganze Zeit dabei und rührte sich nicht.
 

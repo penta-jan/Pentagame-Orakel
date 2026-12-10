@@ -173,6 +173,21 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
 - **Keller**: Wein, Most, Rüben, Kraut. Die Bäuerin hat ihren Weinkeller (12), im Kloster steht im Keller
   die alte Truhe (40).
 
+## Steine und Erz
+
+- **Der Steinbruch** des Klosters liegt am Westhang. Der Abt bricht dort Steine für die Brücke (7), den
+  Wehrturm (45) und den Wall der Bäuerin (60).
+- **Die Silberader** liegt im Berg über dem Tal, auf dem Land des Klosters. Der Schmied hat sie mit Feuer und
+  dem Wasser der Müllerin geöffnet (23), wie man hartes Gestein damals brach (Feuersetzen).
+- **Kein Bergwerk.** Die Ader ist klein; Knappen, Stollen und Pochwerk lohnen sich nicht.
+- **Das Bergregal hat der Graf**: Erz und Silber gehören dem Landesherrn, nicht dem Grundbesitzer. Das
+  Kloster bekommt als Grundherr seinen Anteil (Bergzehnt). Der Ritter wacht als Vogt für den Grafen über die
+  Ader; was nach 23 gebrochen wurde, liegt bei ihm, daher hat er einen Beutel Erz auf Vorrat (57).
+- **Verhüttung** im Kleinen beim Schmied: Erz pochen, mit Blei schmelzen, in der Aschenschale abtreiben,
+  bis der Silberblick kommt (57).
+- **Im Dorf** glaubt man an einen Schatz: im Turm des Ritters (32), in der Krypta des Klosters. In der Krypta
+  liegt tatsächlich Silber, aber Münzen, die der Vater des Ritters für seinen Sohn hinterlegt hat (Erde–Metall).
+
 ## Wer für wen arbeitet
 
 Schwere Arbeit tun die fünf nicht allein, sondern lassen sie tun: die Bäuerin durch ihr Gesinde (einen Großknecht, Knechte, Mägde und einen Hütejungen, die alle an ihrem Tisch essen),
@@ -187,8 +202,8 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
   Vorsteher, doch es bleibt beim Abt).
 - **Der Ritter**, Rüdiger vom und zum Drudenfuß, ist der jüngste und einzige Spross eines uralten, verarmten
   Geschlechts (Uradel; „zum“: noch auf dem Stammsitz; der Drudenfuß ist das Pentagramm, hier wohl auch ein Fels
-  oder das Zeichen über dem Tor, im Buch nie erklärt). Mutter bei seiner Geburt gestorben, Vater früh gefallen,
-  keine Brüder; aufgewachsen im Kloster, seine Vorfahren kennt er nur aus den Urkunden des Abts (40). Gut und
+  oder das Zeichen über dem Tor, im Buch nie erklärt). Mutter bei seiner Geburt gestorben, Vater im Feld geblieben,
+  keine Geschwister; aufgewachsen im Kloster, seine Vorfahren kennt er nur aus den Urkunden des Abts (40). Gut und
   Vogtei hat er vom Kloster zu Lehen: niedere Gerichtsbarkeit, Schutz von Tal, Pilgern, Witwen und Waisen,
   Wege und Wacht. Dem Grafen schuldet er Heerfolge. Auf seinem Land sitzen ein paar Hörige, kaum ärmer als er.
   Ein großer Herr ist er nicht, eher ein Edelfreier oder Schulze mit Pferd, Schwert und Turm (Prolog).

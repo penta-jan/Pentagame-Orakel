@@ -1,8 +1,6 @@
 \title{The Pentagame Oracle\\[0.3em]\large The Book of 60 Changes}
-\maketitle
-% Back of the title page: KOMA omits it in one-sided mode, so it is set by hand
-\thispagestyle{empty}
-\null\vfill
+% Back of the title page (page ii)
+\newcommand{\titelrueckseite}{%
 {\centering
   \copyright\ 2026 Jan Suchanek\\
   All rights reserved.\\
@@ -12,8 +10,11 @@
   Concept, structure and selection: Jan Suchanek.\\
   The AI model Claude (Anthropic) helped with drafting the texts,\\
   the translations and the typesetting.\\
-  All texts were reviewed by the author, who is responsible for them.\par}
-\clearpage
+  All texts were reviewed by the author, who is responsible for them.\par}}
+\lowertitleback{\titelrueckseite}
+\maketitle
+% KOMA sets the back only two-sided; one-sided by hand, without page number either way
+\makeatletter\if@twoside\else\thispagestyle{empty}\null\vfill\titelrueckseite\clearpage\fi\makeatother
 \tableofcontents
 % Pad the front matter to an even page count so that page 1 is a right-hand page
 \clearpage\ifodd\value{page}\else\hbox{}\thispagestyle{empty}\clearpage\fi

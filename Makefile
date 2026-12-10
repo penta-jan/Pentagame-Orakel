@@ -8,6 +8,8 @@
 #   make fantasy    Fantasy-Ausgabe main-fantasy.pdf
 #   make geschichten / en-geschichten   Orakel mit den Geschichten nach jedem Paar und Tripel
 #                   (main-geschichten.pdf, main-en-geschichten.pdf)
+#   make druck / en-druck   Druckvorlage des Buchs mit Geschichten: zweiseitig, 8 mm Bindekorrektur,
+#                   3 mm Beschnitt (main-geschichten-druck.pdf, main-en-geschichten-druck.pdf, 154 x 216 mm)
 #   make pruefen    vergleicht die Sprachfassungen der Daten (fehlende und veraltete Übersetzungen)
 #   make abgleichen nach dem Übersetzen: heutigen deutschen Stand als übersetzt vermerken
 # Voraussetzungen: xelatex (TeX Live), Python 3 mit pyyaml und pypdf (pip install pyyaml pypdf)
@@ -20,7 +22,7 @@ EINTRAEGE = build/de/oberflaeche.tex
 DATEN_EN = $(wildcard daten/en/*.yaml)
 EINTRAEGE_EN = build/en/oberflaeche.tex
 
-.PHONY: all buch en fantasy geschichten en-geschichten karten schachtel klang pruefen abgleichen clean
+.PHONY: all buch en fantasy geschichten en-geschichten druck en-druck karten schachtel klang pruefen abgleichen clean
 
 all: buch en karten schachtel klang
 
@@ -74,6 +76,14 @@ geschichten: $(EINTRAEGE) $(FANTASY)
 
 en-geschichten: $(EINTRAEGE_EN) $(FANTASY)
 	$(XELATEX) -jobname=main-en-geschichten "\\def\\mitgeschichten{1}\\input{main-en}" >/dev/null && $(XELATEX) -jobname=main-en-geschichten "\\def\\mitgeschichten{1}\\input{main-en}" >/dev/null
+
+druck: $(EINTRAEGE) $(FANTASY)
+	$(XELATEX) -jobname=main-geschichten-a5 "\\def\\druck{1}\\def\\mitgeschichten{1}\\input{main}" >/dev/null && $(XELATEX) -jobname=main-geschichten-a5 "\\def\\druck{1}\\def\\mitgeschichten{1}\\input{main}" >/dev/null
+	$(XELATEX) -jobname=main-geschichten-druck "\\def\\quelle{main-geschichten-a5}\\input{beschnitt}" >/dev/null
+
+en-druck: $(EINTRAEGE_EN) $(FANTASY)
+	$(XELATEX) -jobname=main-en-geschichten-a5 "\\def\\druck{1}\\def\\mitgeschichten{1}\\input{main-en}" >/dev/null && $(XELATEX) -jobname=main-en-geschichten-a5 "\\def\\druck{1}\\def\\mitgeschichten{1}\\input{main-en}" >/dev/null
+	$(XELATEX) -jobname=main-en-geschichten-druck "\\def\\quelle{main-en-geschichten-a5}\\input{beschnitt}" >/dev/null
 
 pruefen:
 	python3 tools/pruefe.py

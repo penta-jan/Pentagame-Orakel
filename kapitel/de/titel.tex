@@ -1,9 +1,6 @@
 \title{Pentagame-Orakel\\[0.3em]\large Das Buch der 60 Wandlungen}
-\maketitle
-
-% Rückseite des Titels: KOMA lässt sie einseitig weg, daher von Hand
-\thispagestyle{empty}
-\null\vfill
+% Rückseite des Titels (Seite ii)
+\newcommand{\titelrueckseite}{%
 {\centering
   \copyright\ 2026 Jan Suchanek\\
   Alle Rechte vorbehalten.\\
@@ -13,8 +10,11 @@
   Konzept, Aufbau und Auswahl: Jan Suchanek.\\
   Bei der Ausarbeitung der Texte, der Übersetzungen\\
   und des Satzes half das KI-Modell Claude (Anthropic).\\
-  Alle Texte wurden vom Autor geprüft und verantwortet.\par}
-\clearpage
+  Alle Texte wurden vom Autor geprüft und verantwortet.\par}}
+\lowertitleback{\titelrueckseite}
+\maketitle
+% KOMA setzt die Rückseite nur zweiseitig; einseitig von Hand, beide Male ohne Seitenzahl
+\makeatletter\if@twoside\else\thispagestyle{empty}\null\vfill\titelrueckseite\clearpage\fi\makeatother
 \tableofcontents
 % Vorspann auf gerade Seitenzahl auffüllen, damit Seite 1 eine rechte Seite ist
 \clearpage\ifodd\value{page}\else\hbox{}\thispagestyle{empty}\clearpage\fi

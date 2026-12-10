@@ -1,0 +1,9 @@
+% Druckvorlage mit Beschnitt: legt jede Seite eines A5-PDFs (148 x 210 mm) mittig auf 154 x 216 mm,
+% also 3 mm Beschnitt ringsum, wie es die Druckerei verlangt. Aufruf (siehe make druck):
+%   xelatex -jobname=<ziel> "\def\quelle{<a5-pdf ohne .pdf>}\input{beschnitt}"
+\documentclass{article}
+\usepackage[paperwidth=154mm,paperheight=216mm,margin=0pt]{geometry}
+\usepackage{pdfpages}
+\begin{document}
+\includepdf[pages=-,noautoscale,fitpaper=false]{\quelle}
+\end{document}

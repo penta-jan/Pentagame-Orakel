@@ -2,7 +2,7 @@
 % Datenformat (336 mm + Rücken) x 245 mm, Endformat (306 mm + Rücken) x 215 mm.
 % Rückenstärke laut Druckerei: Klebebindung 18 mm, Fadenheftung 19 mm (252 Seiten, 80 g/m²).
 % Aufruf: make umschlag   bzw.  xelatex "\def\ruecken{19}\input{umschlag}"
-\providecommand{\ruecken}{18}
+\providecommand{\ruecken}{19}% Fadenheftung
 \PassOptionsToPackage{cmyk}{xcolor}
 \documentclass{article}
 \usepackage{fontspec}
@@ -34,22 +34,23 @@
   \fill[black!6] (\xr,0) rectangle (\xv,245);
   % --- Vorderseite (U1)
   \node[font=\fontsize{30}{34}\selectfont\bfseries] at (\mv,196) {Pentagame-Orakel};
-  \node[font=\fontsize{15}{18}\selectfont] at (\mv,182) {Das Buch der 60 Wandlungen};
+  \node[font=\fontsize{15}{18}\selectfont] at (\mv,182) {Das Buch der 60 Weisheiten};
   \node at (\mv,116) {\usebox{\brett}};
   \node[font=\fontsize{14}{17}\selectfont] at (\mv,44) {Jan Suchanek};
   % --- Rücken: von oben nach unten lesbar, mittig
   \node[rotate=-90, font=\fontsize{12}{14}\selectfont] at (\xr+\R/2,122.5)
-    {\textbf{Pentagame-Orakel}\quad Das Buch der 60 Wandlungen\quad Jan Suchanek};
+    {\textbf{Pentagame-Orakel}\quad Das Buch der 60 Weisheiten\quad Jan Suchanek};
   % --- Rückseite (U4)
   \node[text width=113mm, align=justify, font=\fontsize{11.5}{15.5}\selectfont, anchor=north] at (\mh,198) {%
-    Pentagame wird auf einem Fünfstern gespielt, und man gewinnt mit drei Farben. Dieses Buch liest die
-    drei Farben, die man am Ende in der Hand hält, als Orakel, nach dem chinesischen Wu~Xing, der Lehre von
-    den fünf Wandlungsphasen Holz, Feuer, Erde, Metall und Wasser.\par\medskip
-    Fünf Elemente, vier Richtungen, zwölf Wendungen, zwanzig Paare und sechzig Tripel ergeben ein Orakel aus
-    Bildern und Sprüchen. Zu jedem Paar und jedem Tripel gehört eine Geschichte aus einem Tal am Fuß des
-    Gebirges: Die Bäuerin Berta, der Schmied Sebald, der Abt Agricola, der Ritter Rüdiger und die Müllerin
-    Morgana geben einander, nehmen voneinander, verlangen und widersetzen sich. Wer den Verweisen folgt,
-    liest sich durch alle sechzig Geschichten und durch den Lauf des Jahres.};
+    Pentagame wird auf einem Fünfstern gespielt, und man gewinnt mit drei Farben. Dieses Buch erweckt das
+    abstrakte Brettspiel zum Leben. Es ist kein dunkles Orakel, sondern ein Weisheitsbuch: ein in sich
+    stimmiges System nach dem chinesischen Wu~Xing, der Lehre von den fünf Wandlungsphasen Holz, Feuer,
+    Erde, Metall und Wasser.\par\medskip
+    Jede Verbindung und jede Reihenfolge von Farben, die im Spiel vorkommen kann, ergibt eine Beziehung,
+    einen Spruch und eine Geschichte, und alle passen zueinander. Die Geschichten spielen in einem Tal in
+    Pentagonien: Die Bäuerin Berta, der Schmied Sebald, der Abt Agricola, der Ritter Rüdiger und die
+    Müllerin Morgana geben einander, nehmen voneinander, verlangen und widersetzen sich. Wer den Verweisen
+    folgt, liest sich durch alle sechzig Geschichten und durch den Lauf des Jahres.};
   \node at (\mh,62) {\punkt{my_green}\enspace\punkt{my_red}\enspace\punkt{my_yellow}\enspace
     \tikz[baseline=-0.6ex]\draw[black!50, fill=white] circle (1.6mm);\enspace\punkt{my_blue}};
   \node[font=\fontsize{11}{13}\selectfont] at (\mh,44) {pentagame.org};

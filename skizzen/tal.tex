@@ -1,6 +1,6 @@
 % Skizze des Tals nach daten/fantasy/de/welt.md (Norden oben).
 % Fünf Höfe auf dem Kreis, Wege am Rand und über Kreuz (Pentagramm); das Dorf im inneren Fünfeck,
-% umgeben vom Etter (Dorfzaun), mit fünf Falltoren an den Kreuzungen der Wege.
+% umgeben vom Etter (Dorfzaun), mit fünf Toren an den Kreuzungen der Wege.
 \documentclass[border=5mm]{standalone}
 \usepackage[T1]{fontenc}
 \usepackage{tikz}
@@ -14,7 +14,7 @@
     klein/.style={font=\sffamily\tiny, align=center}]
   \def\R{5}
   % Höfe bei 90 (Mühle), 162 (Gut), 234 (Kloster), 306 (Schmiede), 18 (Meierhof) Grad;
-  % die Kreuzungen (Falltore) im Abstand 0,382 R bei 54, 126, 198, 270, 342 Grad.
+  % die Kreuzungen (Tore) im Abstand 0,382 R bei 54, 126, 198, 270, 342 Grad.
 
   %%% Wege: über Kreuz (Pentagramm) und am Rand entlang
   \foreach \a in {18,90,162,234,306} {
@@ -22,11 +22,12 @@
     \draw[weg, dashed] (\a:\R) -- (\a+72:\R);
   }
 
-  %%% Das Dorf im inneren Fünfeck, mit Etter und fünf Falltoren
+  %%% Das Dorf im inneren Fünfeck, rund umgeben vom Etter (Hecke) zwischen den fünf Toren
   \def\r{1.91}
-  \fill[green!8] (54:\r) -- (126:\r) -- (198:\r) -- (270:\r) -- (342:\r) -- cycle;
+  \fill[green!8] (0,0) circle (\r);
   \foreach \a in {54,126,198,270,342}
-    \draw[etter] ($(\a:\r)!.13!(\a+72:\r)$) -- ($(\a:\r)!.87!(\a+72:\r)$);
+    \draw[etter] (\a+9:\r) arc[start angle=\a+9, end angle=\a+63, radius=\r];
+  \node[font=\sffamily\bfseries] at (0,0) {Dorf};
 
   %%% Bach: von der Mühle am Meierhof vorbei, am Dorf entlang hinüber zum Kloster, dann aus dem Tal
   \begin{scope}[blue!70!black, line width=3pt, line cap=round]
@@ -37,27 +38,21 @@
   \node[blue!70!black, font=\sffamily\itshape, rotate=-58] at (1.55,3.35) {Bach};
   \node[blue!70!black, font=\sffamily\itshape] at (0.2,-7.2) {zum Fluss};
 
-  %%% Brücken, wo die Wege über Kreuz den Bach queren (an den Toren beim Dorf)
-  \foreach \p in {(2.46,1.55), (2.05,-1.5), (1.15,-2.5), (-1.2,-4.05)}
-    \draw[black, line width=4pt] \p ++(-.18,.1) -- ++(.36,-.2);
-  \node[klein] at (3.05,1.15) {Brücke};
+  %%% Brücken, wo Wege den Bach queren
+  \foreach \p/\w in {(2.46,1.55)/-20, (2.05,-1.5)/-35, (1.15,-2.5)/40, (-1.2,-4.05)/30}
+    \draw[black, line width=4pt, rotate around={\w:\p}] \p ++(-.2,0) -- ++(.4,0);
+  \node[klein] at (2.95,1.85) {Brücke};
+  \node[klein] at (2.55,-1.65) {Brücke};
+  \node[klein] at (1.45,-2.9) {Brücke};
+  \node[klein] at (-1.2,-4.4) {Brücke};
 
-  %%% Falltore
-  \foreach \a in {54,126,198,270,342} \node[tor] at (\a:\r) {};
-  \node[klein] at (0,-2.15) {Falltor};
-
-  %%% Weiher und Teich
-  \fill[blue!25] (2.78,0.25) ellipse (.42 and .62);  \node[klein] at (3.55,0.15) {Weiher};
+  %%% Weiher (am Bach, abseits der Wege) und Teich
+  \fill[blue!25] (2.33,1.97) ellipse (.36 and .24);  \node[klein] at (2.95,2.3) {Weiher};
   \fill[blue!25] (0,7.05) ellipse (.95 and .42);     \node[klein] at (0,7.05) {Teich (Klause)};
 
-  %%% Im Dorf: Dorfplatz mit Linde, Brunnen, Glockenstuhl; Dorfkrug und Pilgerherberge
-  \fill[brown!20] (0,0) circle (.6);
-  \node[klein, font=\sffamily\scriptsize] at (0,0) {Dorf-\\platz};
-  \fill[green!55!black] (0,.85) circle (.17);       \node[klein] at (0,1.18) {Linde};
-  \draw[blue!60!black, fill=blue!20] (-.85,.2) circle (.11); \node[klein] at (-.95,.48) {Brunnen};
-  \draw (-.75,-.75) rectangle ++(.2,.26);          \node[klein] at (-.65,-1.05) {Glockenstuhl};
-  \draw[fill=orange!30] (.55,-.95) rectangle ++(.38,.24); \node[klein] at (.74,-1.2) {Dorfkrug};
-  \draw[fill=yellow!25] (.7,.45) rectangle ++(.38,.24);   \node[klein] at (.89,.95) {Pilger-\\herberge};
+  %%% Tore an den Kreuzungen, in der Farbe des Hofes gegenüber
+  \foreach \a/\farbe in {54/yellow!50,126/red!35,198/green!35,270/blue!35,342/gray!25}
+    \node[draw, circle, fill=\farbe, minimum width=.62cm, inner sep=0pt, font=\sffamily\tiny] at (\a:\r) {Tor};
 
   %%% Die fünf Höfe
   \foreach \a/\ort/\farbe/\wer in {90/Mühle/blue!35/Müllerin,162/Gutshof/gray!25/Ritter,234/Kloster/yellow!50/Abt,306/Schmiede/red!35/Schmied,18/Meierhof/green!35/Bäuerin}

@@ -42,8 +42,8 @@ In der Mitte liegt das Dorf mit dem Dorfplatz (siehe unten).
 
 **Wege.** Die Wege zwischen den Fünf folgen dem Brett. Nachbarn im Kreis (+1/−1, Nähren und Annehmen) gehen
 am Rand entlang: den Bach hinauf oder hinunter, am Hang entlang, ohne durchs Dorf zu müssen. Wer über Kreuz
-steht (+2/−2, Bändigen und Sich stellen), geht mitten durchs Dorf: über die Brücke, über den Dorfplatz, wie
-die Linien des Pentagramms durch die Mitte des Brettes. Sparsam einsetzen, nie erklären (5, 8, 10, 14, 20;
+steht (+2/−2, Bändigen und Sich stellen), geht am Dorf vorbei: Das Dorf liegt im inneren Fünfeck, und die
+Linien des Pentagramms laufen an dessen Seiten entlang, nicht durch die Mitte. Sparsam einsetzen, nie erklären (5, 8, 10, 14, 20;
 6, 17, 45, 53, Erde–Wasser).
 Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Kloster und hinaus am Schmied vorbei.
 
@@ -134,7 +134,7 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   Stallknecht, eine Köchin. Tauben zu halten ist ein Herrenrecht; die Tauben des Ritters fressen auch auf
   den Feldern der Bäuerin (Stoff für eine Geschichte). Im Bach unterhalb wäscht er Gold (32). Ein Lehen des Grafen; der Ritter
   schuldet ihm dafür Dienst und ist deshalb oft im Feld oder im Auftrag des Grafen unterwegs.
-- **Der Hof der Bäuerin** in der Talmitte am Ostufer, im Dorf, am Bach und an ihrem Weiher. Ein Hoftor zur
+- **Der Hof der Bäuerin** in der Talmitte am Ostufer, am Rand des Dorfes, am Bach und an ihrem Weiher. Ein Hoftor zur
   Dorfstraße mit dem Hofhund; in der Mitte der Misthaufen. Das Wohnhaus mit Küche und offenem Herd (15, 51),
   Stube, Kammern für die Mägde und dem Kornboden darüber; darunter der Keller (12). Stall für Kühe und Ochsen,
   ein zweiter Stall, Schweinekoben, Hühnerstall mit Hahn, Küken im Hof, Gänse am Weiher; ein Gänsejunge

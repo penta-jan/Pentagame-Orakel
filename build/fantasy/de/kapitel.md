@@ -64,7 +64,7 @@ Der Bach fraß jedes Jahr ein Stück mehr von der Wiese, auf der Bertas Kühe we
 
 Berta steckte die Ruten eine nach der anderen ins Ufer, umsichtig, mit einer Handbreit Abstand. Die Müllerin, die mitgekommen war, sah ihr kurz zu. »Halte fest, was dich hält«, flüsterte sie ihr zu. »Gewissheiten gehen verloren, alte Bindungen lösen sich.«
 
-Als der Abt die Ruten im Ufer stecken sah, ging er quer durchs Dorf hinauf zur Mühle und schimpfte mit der Müllerin, die sie hergegeben hatte. Der Bach gehöre dem Kloster, polterte er, und niemand dürfe ihn anrühren, solange er es nicht erlaube. Die Müllerin hörte ihn an, ohne eine Miene zu verziehen, und erklärte ihm dann, wer am Bach wohne, müsse sein Ufer auch halten; so sei es immer gewesen, und so bleibe es. Er zog murrend ab.
+Als der Abt die Ruten im Ufer stecken sah, ging er am Dorf vorbei hinauf zur Mühle und schimpfte mit der Müllerin, die sie hergegeben hatte. Der Bach gehöre dem Kloster, polterte er, und niemand dürfe ihn anrühren, solange er es nicht erlaube. Die Müllerin hörte ihn an, ohne eine Miene zu verziehen, und erklärte ihm dann, wer am Bach wohne, müsse sein Ufer auch halten; so sei es immer gewesen, und so bleibe es. Er zog murrend ab.
 
 Jahre gingen ins Land. Die Weiden wurden hoch, und ihre Wurzeln hielten das Ufer; drüben wuchs keine Kiesbank mehr. Der Abt kam einmal vorbei und betrachtete den Bach, der noch immer seine Bögen schlug, nun aber zwischen festen Ufern. Unter den Weidenwurzeln standen Forellen, wo früher nur Geröll gelegen hatte. Hätte er seinen Willen bekommen, wäre alles beim Alten geblieben: ein Bach, der frisst, und Kies, der liegt. Da kam ihm der Gedanke: Wer jede Veränderung seiner Heimat abwehrt, erstarrt mit ihr.
 
@@ -183,7 +183,7 @@ Sebald legte das Scheit vorsichtig in den Ofen. Die Bäuerin sah den Ringen nach
 
 Den ganzen Winter nahm Sebald von der Bäuerin Holz für seinen Ofen und machte ihr dafür, woran es dem Meierhof fehlte. Hinter seinem Haus wuchs ein Berg aus Asche, grau und fein.
 
-Im Frühjahr wollte die Bäuerin den Kohl ziehen, den die Mönche aus dem Süden mitgebracht hatten, mit Köpfen so groß wie ein Brotlaib. Sie ging über die Brücke zum Abt und bat ihn um Samen. Der Abt zögerte; davon gab er nicht gern etwas her. Dann legte er ihr eine Handvoll in ein Tuch, nicht mehr.
+Im Frühjahr wollte die Bäuerin den Kohl ziehen, den die Mönche aus dem Süden mitgebracht hatten, mit Köpfen so groß wie ein Brotlaib. Sie ging am Dorf vorbei über den Bach zum Abt und bat ihn um Samen. Der Abt zögerte; davon gab er nicht gern etwas her. Dann legte er ihr eine Handvoll in ein Tuch, nicht mehr.
 
 Das Beet vor ihrem Fenster aber war hart und ausgelaugt. Sebald kam mit Säcken voller Asche und wollte alles sofort auf den gefrorenen Boden werfen. Die Bäuerin hielt ihn zurück. »Sammle dich, bevor du gibst. Erst dann gib weiter«, rief sie ernst. Sebald setzte sich murrend auf den Zaun. Zwei Wochen später, als der Boden aufgetaut und gelockert war, holte die Bäuerin ihn. »Deine Wärme fällt jetzt auf vorbereiteten Boden und macht ihn fruchtbar«, sagte sie, und er arbeitete die Asche in das Beet ein. Dann säte sie.
 
@@ -491,7 +491,7 @@ Den alten Einbaum hatte die Bäuerin ans Ufer gezogen und dort liegen lassen. Im
 
 Nach vielen Jahren im Dienst des Grafen wollte Rüdiger auf seinem Gut bleiben. Der alte Wehrturm, den sein Großvater gebaut hatte, war halb verfallen, und ohne ihn waren das Gut, das obere Tal und der Weg zum Pass schutzlos. Zum Burgwerk war jeder Hof im Tal verpflichtet, auch ein freier, und so forderte er von der Bäuerin Knechte für den Bau. Sie schickte ihm zwei. Im Dorf sagte man, er baue den Turm nur, weil er sich fürchte.
 
-Doch Steine hatte Rüdiger keine, und bauen konnte er nicht. Da ging die Bäuerin über den Dorfplatz zum Abt: Der Turm schütze auch das Dorf, und sie bat ihn um Steine aus dem Klosterbruch und um seine Hilfe. Der Abt kam, aber er legte keinen Stein. Er zeigte Rüdiger und seinen Knechten, wie man den Grund gräbt, wie man den Mörtel anrührt und wie man jede Lage richtet, bevor die nächste kommt.
+Doch Steine hatte Rüdiger keine, und bauen konnte er nicht. Da ging die Bäuerin am Dorfrand entlang zum Abt: Der Turm schütze auch das Dorf, und sie bat ihn um Steine aus dem Klosterbruch und um seine Hilfe. Der Abt kam, aber er legte keinen Stein. Er zeigte Rüdiger und seinen Knechten, wie man den Grund gräbt, wie man den Mörtel anrührt und wie man jede Lage richtet, bevor die nächste kommt.
 
 Den ganzen Sommer stand Rüdiger beim ersten Hahnenschrei auf, ließ Mörtel mischen, setzte mit den Knechten Stein auf Stein und prüfte jede Lage mit dem Lot. Es war wie damals im Kloster, als er ein Junge war. Abends saß er müde auf der halben Mauer. Der Abt setzte sich zu ihm. »Bau Schicht für Schicht«, sagte er. »Eine Ordnung folgt auf die andere, Tag für Tag, und für Eigenes bleibt wenig Raum. Doch was so entsteht, trägt und schützt dich, und du bist heimgekehrt zu dem, woraus du kommst.«
 
@@ -581,7 +581,7 @@ Im Mai kam ein später Frost und nahm Morgana fast alle Blüten ihres alten Apfe
 
 Der Ritter sah ihr dabei zu. Als sie zögerte, den nächsten Zweig abzuschneiden, sagte er: »Nimm hin, was dir genommen wird.« Und nach einer Weile: »Ein Rückschlag zur Unzeit trifft dich, und manches, das du begonnen hast, geht verloren. Sammle deine Kraft auf das, was bleibt; es wird dafür umso besser gedeihen.«
 
-Im Juni ritt der Ritter mitten durchs Dorf zur Bäuerin, deren Bäume der Frost verschont hatte; sie hingen so voll, dass die Äste sich bogen. Er drängte sie, die Hälfte der kleinen Früchte abzunehmen. Sie wehrte sich lange, dann tat sie es widerwillig.
+Im Juni ritt der Ritter am Dorf vorbei hinüber zur Bäuerin, deren Bäume der Frost verschont hatte; sie hingen so voll, dass die Äste sich bogen. Er drängte sie, die Hälfte der kleinen Früchte abzunehmen. Sie wehrte sich lange, dann tat sie es widerwillig.
 
 Im Herbst trug Morganas Baum zwölf Äpfel, groß und rot wie nie. Auch bei der Bäuerin waren die Äpfel größer als sonst, und kein Ast war gebrochen. Die Bäuerin wog einen in der Hand und sagte zu Morgana: »Wer dem Verlust nachtrauert, übersieht manchmal, was ihm geblieben ist.«
 

@@ -37,11 +37,11 @@ Am nächsten Morgen saß er neben ihr auf dem Karren, steif und schweigsam, die 
 ### D · Der Wurzelstock
 *Bäuerin → Ritter · sich auflehnen · „Zähe Wurzelstöcke machen die Sense stumpf.“*
 
-Der Ritter war den ganzen Sommer im Dorf geblieben und hatte Berta bei der Ernte geholfen. Am letzten Abend, bevor er mit dem Grafen in den Krieg zog, bat er sie um eine Locke als Zeichen ihrer Gunst, wie es die Ritter in den Liedern tun.
+Der Ritter war den ganzen Sommer im Dorf geblieben und hatte Berta bei der Ernte geholfen. Am letzten Abend, bevor er mit dem Grafen in den Krieg zog, druckste er herum und bat sie endlich um eine Locke als Zeichen ihrer Gunst, wie es die Ritter in den Liedern tun.
 
 Berta zögerte. Sie mochte ihn, aber sie wollte nicht das Pfand eines Mannes sein, der morgen fort war. Sie band ihr Tuch fester um das Haar. »Gib nicht jedem Anspruch nach«, sagte sie, mehr zu sich selbst als zu ihm. »Halte dagegen, nicht mit Gewalt, sondern mit deiner eigenen Spannung, mit dem, was in dir gewachsen ist.«
 
-Der Ritter verneigte sich steif und ging. Im Frühjahr kam er wieder, und sie gab ihm Brot und Bier wie jedem anderen. Er nahm es und dachte an jenen Abend: »Wer jeden Anspruch abweist, wird am Ende mit Gewalt gebrochen. Wer jedem nachgibt, wird nach fremdem Maß zurechtgestutzt.«
+Der Ritter verneigte sich steif und ritt davon. Im Frühjahr kam er wieder, und sie gab ihm Brot und Bier wie jedem anderen. Er nahm es und dachte an jenen Abend: »Wer jeden Anspruch abweist, wird am Ende mit Gewalt gebrochen. Wer jedem nachgibt, wird nach fremdem Maß zurechtgestutzt.«
 
 
 ## Schmied

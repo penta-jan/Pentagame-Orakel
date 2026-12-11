@@ -54,7 +54,7 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
   (Buchen, weiter oben Fichten), der Steinbruch des Klosters und, im Fels über dem Tal, eine Silberader (23).
 - **Der Bach** entspringt am Talschluss im Fels, gleich oberhalb der Mühle, fließt durch ihren Teich (die Klause)
   und über das Mühlrad, durch den Wald des Abts (41), hinüber ans Ostufer durch den Weiher der Bäuerin und
-  am Dorf vorbei, schwingt zurück an den Hang unter dem Kloster (59) und wird unterhalb zum **Fluss**.
+  am Dorf vorbei, schwingt zurück an den Hang unter dem Kloster (59) und wird unterhalb zum **Fluss**, der **Drude**.
   Auf dem Brett gelesen: vom Wasser zum Holz am Rand entlang, dann an der Seite des inneren Fünfecks am Dorf
   vorbei hinüber zur Erde, dann wieder am Rand entlang zum Feuer und aus dem Tal hinaus. Mühle, Gut und
   Kloster liegen am Westufer, der Hof der Bäuerin und die Schmiede am Ostufer, die Schmiede am Talausgang,
@@ -81,7 +81,9 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 - **Der Weiher der Bäuerin** liegt in der Talmitte am Ostufer, neben ihrem Hof: ein großer, von ihren
   Vorfahren aufgestauter Weiher mit altem Damm (9), auf dem sie ein Boot hat (10). Er ist ihr Eigentum;
   einen natürlichen See gibt es im Tal nicht.
-- **Die Aue** liegt im unteren Tal am Fluss: Wiesen des Klosters, Felder der Bäuerin.
+- **Die Aue** liegt im unteren Tal an der Drude: Wiesen des Klosters, Felder der Bäuerin. Oben ums Dorf ist der
+  Boden steinig und felsig; darum laufen die Wege nicht geradewegs zu den Toren, sondern über Kreuz am Dorf vorbei.
+  Der Name „Drudenfuß“ (Ritter Rüdiger vom und zum Drudenfuß) spielt auf die Drude und auf das Fünfeck der Wege an.
   Im Frühjahr tritt der Fluss über die Ufer (60, Begegnungen L und Erde–Wasser). Der Fluss
   fließt aus dem Tal zur Burg des Grafen, zur Stadt und bis ans Meer (39).
 - **Der Hügel** am Osthang über dem Dorf mit dem Feuerplatz für die Sonnenwende (3, 22).

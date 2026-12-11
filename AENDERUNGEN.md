@@ -9,6 +9,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 11.12.2026
 
+- **Der Fluss heißt die Drude** (nur `welt.md`): Der Bach wird unterhalb des Klosters zur Drude; die Aue liegt dort unten,
+  ums Dorf ist der Boden steinig, darum führen die Wege über Kreuz am Dorf vorbei und nicht geradewegs zu den Toren.
 - **Kapelle und Kirchhof im Dorf** (nur `welt.md`, kein gedruckter Text betroffen): Fachwerkkapelle mit Dachreiter am
   Dorfplatz, Pfarrei des Klosters (ein Mönch liest sonntags die Messe), Kirchhof mit Mauer für die Dorfleute,
   Mönche im Kloster begraben; Bertas Glocke im frei stehenden Glockenstuhl neben der Kapelle. Bisher hieß es,

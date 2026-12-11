@@ -112,7 +112,7 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   eine eigene Geschichte, nicht für die sechzig.)
 - **Die Brücken.** Wo die Wege über Kreuz den Bach queren, liegen Brücken beim Dorf (41); eine weitere unten am
   Weg zwischen Kloster und Schmiede.
-- **Der Glockenstuhl** neben der Kapelle, frei stehend wie oft bei kleinen Holzkirchen, trägt eine kleine Glocke, etwa so groß wie ein Melkeimer: Die Bäuerin hat
+- **Der Glockenstuhl** auf dem Dorfplatz trägt eine kleine Glocke, etwa so groß wie ein Melkeimer: Die Bäuerin hat
   sie aus Wachs über einem Lehmkern geformt, der Schmied hat sie in Bronze gegossen (Holz–Feuer). So beschreibt
   schon Theophilus im 12. Jahrhundert den Glockenguss.
 - **Die Pilgerherberge** des Klosters im Dorf hat drei Kammern; dort übernachten die Pilger auf dem Weg über
@@ -123,11 +123,11 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
 - **Der Dorfkrug** am Dorfplatz, mit Scheune (54); davor sitzen die Burschen (13), drinnen schenkt der Krüger aus
   (48, 49, 54). Ein Wirtshaus ist der Krug nicht: Übernachten kann man im Dorf nicht; ein Wirtshaus mit Pferdewechsel gäbe es erst oben am Pass.
   Bier und Brot gibt es auch in der Mühlschänke der Müllerin.
-- **Die Kapelle** (seit 11.12.2026): Am Dorfplatz steht eine kleine Kapelle aus Fachwerk, mit Dachreiter.
-  Die Pfarrei gehört dem Kloster; an Sonn- und Feiertagen schickt der Abt einen Mönch hinunter, der die Messe liest.
-  Um die Kapelle liegt der **Kirchhof** mit niedriger Mauer; dort werden die Dorfleute begraben, die Mönche im
-  Kloster am Kreuzgang. (Im Mittelalter „Kirchhof“ oder „Friedhof“, ursprünglich „eingefriedeter Hof“;
-  „Gottesacker“ ist jünger.)
+- **Keine Dorfkirche, mit Absicht.** Das Religiöse bleibt so allgemein, dass es sich übertragen lässt: Ein Kloster
+  mit Abt und Mönchen könnte ebenso ein buddhistisches sein, und dazu passt das Wu Xing. Darum keine Kirche, keine
+  Messe, keine Heiligen, keine christlichen Feste. Was es gibt: den **Friedhof** des Dorfes mit niedriger Mauer
+  (ursprünglich „eingefriedeter Hof“); die Mönche liegen im Kloster. Zu Begräbnissen und Festen kommt ein Mönch
+  herunter. Die Glocke im Glockenstuhl passt in beide Welten.
 - **Zäune**: Gärten haben Flechtzäune oder Hecken, Weiden und Koppeln Latten- oder Stangenzäune.
 
 ## Die fünf Orte der Figuren

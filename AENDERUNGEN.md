@@ -11,10 +11,10 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 - **Der Fluss heißt die Drude** (nur `welt.md`): Der Bach wird unterhalb des Klosters zur Drude; die Aue liegt dort unten,
   ums Dorf ist der Boden steinig, darum führen die Wege über Kreuz am Dorf vorbei und nicht geradewegs zu den Toren.
-- **Kapelle und Kirchhof im Dorf** (nur `welt.md`, kein gedruckter Text betroffen): Fachwerkkapelle mit Dachreiter am
-  Dorfplatz, Pfarrei des Klosters (ein Mönch liest sonntags die Messe), Kirchhof mit Mauer für die Dorfleute,
-  Mönche im Kloster begraben; Bertas Glocke im frei stehenden Glockenstuhl neben der Kapelle. Bisher hieß es,
-  das Dorf habe keine eigene Kirche.
+- **Friedhof, aber keine Dorfkirche** (nur `welt.md`): Das Religiöse bleibt mit Absicht übertragbar (das Kloster könnte
+  auch ein buddhistisches sein). Das Dorf hat einen ummauerten Friedhof, die Mönche liegen im Kloster; keine Kirche,
+  keine Messe, keine Heiligen, keine christlichen Feste. (Ein Eintrag „Kapelle und Kirchhof“ vom selben Tag ist
+  damit zurückgenommen.)
 - **Kräuterkundig** (PR #126): Geschichte 25 (S. 163) „Die kräuterkundige Müllerin brauchte für ihren Trank reines Wasser“
   (englisch „The miller, who knew her herbs, …“).
 - **Die beiden Frauen besser unterscheidbar** (PR #126; englisch „the old woman“, „the fair one“):

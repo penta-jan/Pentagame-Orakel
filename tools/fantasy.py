@@ -301,7 +301,8 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
         for nr in sorted(T):
             t = T[nr]
             if t['elemente'][0] == a:
-                n1, n2, n3 = (F[x]['name'] for x in t['elemente'])
+                # im Verzeichnis der kleine Schild der Figur statt ihres Namens
+                n1, n2, n3 = ('\\figur{%s}' % x for x in t['elemente'])
                 z1 = '\\dito' if n1 == vorher[0] else n1
                 z2 = '\\dito' if (n1, n2) == tuple(vorher) else n2
                 vorher = [n1, n2]
@@ -314,7 +315,7 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
         for i, s in enumerate(SCHRITTE):
             b = ziel(a, s)
             k = '%s-%s' % (a, b)
-            out.append('%s & %s & \\begegnungslink{%s}{%s}\\\\' % ('\\dito' if i else F[a]['name'], F[b]['name'], buchstabe[k], P[k]['titel']))
+            out.append('%s & %s & \\begegnungslink{%s}{%s}\\\\' % ('\\dito' if i else '\\figur{%s}' % a, '\\figur{%s}' % b, buchstabe[k], P[k]['titel']))
     out.append('\\verzeichnisende')
     with open(os.path.join(ziel_dir, 'verzeichnis.tex'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(out) + '\n')

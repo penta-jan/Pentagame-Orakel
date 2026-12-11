@@ -20,6 +20,10 @@
 \input{tex/kreise}
 \usetikzlibrary{decorations.text}
 \input{tex/wappen}
+% \kleinschild{Holz}: der Schild einer Figur in Zeilenhöhe, ohne Buchstaben (Kopfzeile, Verzeichnis)
+\DeclareRobustCommand{\kleinschild}[1]{{\renewcommand{\wappenlinie}{0.35pt}\begin{tikzpicture}[x=0.42em,y=0.42em,baseline=-0.25em]\wappenschild{#1}{}{}\end{tikzpicture}}}
+% Im Verzeichnis steht für jede Figur ihr Schild
+\newcommand{\figur}[1]{\kleinschild{#1}}
 \usepackage{ragged2e}
 % Die fünf Helden: je eine Seite mit Porträt und Wappen (build/fantasy/<sprache>/held/), wie im Orakel mit Geschichten
 \newcommand{\verz}[3]{\phantomsection\addcontentsline{toc}{section}{#2}}
@@ -33,8 +37,9 @@
   {\centering\footnotesize\ifx\geschichtewer\empty\else{\itshape\geschichtewer.}\par\smallskip\fi\geschichteverweis\par}}
 % Im Kopf statt „Geschichten“ / „Begegnungen“: die Elemente als Kreise
 \newcommand{\kopfradius}{0.6em}
-\DeclareRobustCommand{\kopfkreise}[3]{\normalfont\raisebox{2pt}{\mycombination[\kopfradius]{#1}{#2}{#3}}}
-\DeclareRobustCommand{\kopfpaar}[2]{\normalfont\raisebox{2pt}{\tikz[baseline=-0.6ex]{\elementkreis{\kopfradius}{0}{#1}\elementkreis{\kopfradius}{2.3*\kopfradius}{#2}}}}
+% Statt der Kreise mit den chinesischen Zeichen: die kleinen Wappenschilde der Figuren (\kleinschild, nach \input{tex/wappen})
+\DeclareRobustCommand{\kopfkreise}[3]{\normalfont\kleinschild{#1}\,\kleinschild{#2}\,\kleinschild{#3}}
+\DeclareRobustCommand{\kopfpaar}[2]{\normalfont\kleinschild{#1}\,\kleinschild{#2}}
 \newcommand{\elemente}[3]{\gdef\elA{#1}\gdef\elB{#2}\gdef\elC{#3}}
 % Texte, die in der Fantasy-Ausgabe und im Orakel mit Geschichten verschieden lauten (kapitel/fantasy/*/lesen.tex)
 \newcommand{\jenachbuch}[2]{#2}
@@ -101,12 +106,12 @@
 % Darüber, rein technisch: wer an wem handelt; dann der Hinweis auf die ergänzenden Begegnungen
 \newcommand{\ergaenzend}[1]{\par\vfill{\centering\footnotesize{\itshape\wer.}\par\smallskip #1\par}}
 % Unterführungszeichen im Verzeichnis
-\newcommand{\dito}{\hspace{1.4em}″}
+\newcommand{\dito}{″}% in zentrierter Spalte unter dem Schild
 
 % Verzeichnis: wer mit wem
-\newcommand{\verzeichnisgruppe}[1]{\par\medskip\needspace{15\baselineskip}\noindent{\scshape #1}\par\smallskip\noindent\begin{tabular}{@{}p{0.17\linewidth}p{0.17\linewidth}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.4\linewidth}@{}}}
+\newcommand{\verzeichnisgruppe}[1]{\par\medskip\needspace{15\baselineskip}\noindent{\scshape #1}\par\smallskip\noindent\begin{tabular}{@{}*{3}{>{\centering\arraybackslash}p{1.6em}}@{\hspace{1.2em}}>{\raggedright\arraybackslash}p{0.6\linewidth}@{}}}
 \newcommand{\verzeichnisende}{\end{tabular}\par}
-\newcommand{\begegnungsverzeichnis}{\par\bigskip\needspace{23\baselineskip}\noindent{\scshape Die Begegnungen}\par\smallskip\noindent\begin{tabular}{@{}p{0.17\linewidth}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.58\linewidth}@{}}}
+\newcommand{\begegnungsverzeichnis}{\par\bigskip\needspace{23\baselineskip}\noindent{\scshape Die Begegnungen}\par\smallskip\noindent\begin{tabular}{@{}*{2}{>{\centering\arraybackslash}p{1.6em}}@{\hspace{1.2em}}>{\raggedright\arraybackslash}p{0.6\linewidth}@{}}}
 
 \begin{document}
 \frontmatter

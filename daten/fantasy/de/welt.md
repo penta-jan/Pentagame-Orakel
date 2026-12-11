@@ -82,7 +82,8 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
   Vorfahren aufgestauter Weiher mit altem Damm (9), auf dem sie ein Boot hat (10). Er ist ihr Eigentum;
   einen natürlichen See gibt es im Tal nicht.
 - **Die Aue** liegt im unteren Tal an der Drude: Wiesen des Klosters, Felder der Bäuerin. Oben ums Dorf ist der
-  Boden steinig und felsig; darum laufen die Wege nicht geradewegs zu den Toren, sondern über Kreuz am Dorf vorbei.
+  Boden steinig und felsig. Warum die Wege über Kreuz am Dorf vorbeilaufen statt geradewegs zu den Toren, ist offen;
+  die Steinigkeit allein ist keine gute Begründung (11.12.2026). Im Text vorerst keine Begründung.
   Der Name „Drudenfuß“ (Ritter Rüdiger vom und zum Drudenfuß) spielt auf die Drude und auf das Fünfeck der Wege an.
   Im Frühjahr tritt der Fluss über die Ufer (60, Begegnungen L und Erde–Wasser). Der Fluss
   fließt aus dem Tal zur Burg des Grafen, zur Stadt und bis ans Meer (39).
@@ -105,9 +106,12 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   Festplatz; er gehört dem Kloster. Darauf der **Dorfbrunnen** (25) und die **Tanzlinde**; die alte, hohle
   fällt der Ritter quer über den Platz, die Bäuerin pflanzt eine junge (42). Hier wird beim Herbstfest
   getanzt (48). Das Kloster liegt nicht im Dorf, sondern darüber am Hang.
-- **Etter und Falltore.** Das Dorf liegt im inneren Fünfeck der Wege und ist von einem Etter umgeben, einem
-  Dorfzaun aus Hecke und Flechtwerk. Wo die Wege über Kreuz einander schneiden, an den fünf Ecken, steht je ein
-  **Falltor**; jeder Hof erreicht das Dorf durch das Tor, das ihm gegenüberliegt. (Das ist das Pentagame:
+  Am Anger stehen die **Dorfkirche** und der Dorfkrug. Neben der Kirche steht, als rätselhafte Mitte des Ganzen, ein
+  **uralter Stein mit eingehauenen Zeichen**, die niemand deuten kann (11.12.2026). Man könnte ihn den Drudenfuß nennen;
+  im Buch bleibt er ohne Namen und unerklärt.
+- **Der Ring und die fünf Tore.** Das Dorf liegt im inneren Fünfeck der Wege. Eine Mauer oder einen Zaun hat es nicht:
+  Die Häuser stehen dicht an dicht im Ring und kehren dem Land ihre Rückseiten zu, wie in Eguisheim im Elsass
+  (11.12.2026). Hinein führen nur fünf Eingänge, die **Tore** (nicht „Etter“ und „Falltor“). Jeder Hof erreicht das Dorf durch das Tor, das ihm gegenüberliegt. (Das ist das Pentagame:
   Fünf wollen in die Mitte, jeder durch das Tor gegenüber, und räumen dabei weg, was im Weg liegt. Stoff für
   eine eigene Geschichte, nicht für die sechzig.)
   Idee (11.12.2026, noch nicht in den Geschichten): Ein alter Brauch: Im Frühjahr laufen die Leute jedes Hofes
@@ -119,7 +123,7 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   - **Blaues Tor** (Süden, Wasser): Tränke und Furt; hier fließt der Bach am Dorf entlang, das Vieh wird getränkt,
     die Frauen waschen.
   - **Weißes Tor** (Ostsüdost, Metall): die Bleiche, die Wiese am Bach, auf der das Leinen in der Sonne weiß wird.
-  - **Grünes Tor** (Westsüdwest, Holz): die Krautgärten gleich vor dem Etter.
+  - **Grünes Tor** (Westsüdwest, Holz): die Krautgärten gleich vor dem Ring der Häuser.
   - **Rotes Tor** (Nordwest, Feuer): das Backhaus des Dorfes, wegen der Feuergefahr am Rand. Gleich dahinter beginnt
     der Wald Richtung Wehrturm und Mühle, wo man das Holz für den Ofen holt; die Felsen dort sind rötlich und
     erzhaltig.
@@ -135,20 +139,21 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
 - **Der Glockenstuhl** auf dem Dorfplatz trägt eine kleine Glocke, etwa so groß wie ein Melkeimer: Die Bäuerin hat
   sie aus Wachs über einem Lehmkern geformt, der Schmied hat sie in Bronze gegossen (Holz–Feuer). So beschreibt
   schon Theophilus im 12. Jahrhundert den Glockenguss.
-- **Die Pilgerherberge** des Klosters im Dorf hat drei Kammern; dort übernachten die Pilger auf dem Weg über
-  den Pass (39, 52). Sonst übernachtet niemand im Dorf.
+- **Die Pilger** übernachten im Kloster, auf dem Weg über den Pass (39, 52); im Dorf übernachtet niemand.
+  (Eine Pilgerherberge im Dorf gibt es nicht, 11.12.2026.)
 - **Der Krüger**, der Wirt des Dorfkrugs, hört alles und erzählt alles weiter; aus dem Dorfkrug kommen die Gerüchte.
 - **Kinder** gibt es, sie kommen nur selten vor (25); der Gänsejunge und der Hütejunge der Bäuerin.
 - Eine Skizze des Tals liegt in `skizzen/tal.tex`.
 - **Der Dorfkrug** am Dorfplatz, mit Scheune (54); davor sitzen die Burschen (13), drinnen schenkt der Krüger aus
   (48, 49, 54). Ein Wirtshaus ist der Krug nicht: Übernachten kann man im Dorf nicht; ein Wirtshaus mit Pferdewechsel gäbe es erst oben am Pass.
   Bier und Brot gibt es auch in der Mühlschänke der Müllerin.
-- **Keine Dorfkirche, mit Absicht.** Das Religiöse bleibt so allgemein, dass es sich übertragen lässt: Ein Kloster
-  mit Abt und Mönchen könnte ebenso ein buddhistisches sein, und dazu passt das Wu Xing. Darum keine Kirche, keine
+- **Das Religiöse bleibt allgemein.** Es soll sich übertragen lassen: Ein Kloster mit Abt und Mönchen könnte ebenso
+  ein buddhistisches sein, und dazu passt das Wu Xing. Die **Dorfkirche** am Anger gibt es (seit 11.12.2026; vorher
+  „keine Dorfkirche, mit Absicht“), sie steht da und wird genannt; was darin geschieht, bleibt ungesagt: keine
   Messe, keine Heiligen, keine christlichen Feste. Was es gibt: den **Friedhof** des Dorfes mit niedriger Mauer
   (ursprünglich „eingefriedeter Hof“); die Mönche liegen im Kloster. Zu Begräbnissen und Festen kommt ein Mönch
-  herunter. Die Glocke im Glockenstuhl passt in beide Welten. Eine kleine Kapelle, eher ein Schrein, gibt es im
-  Dorf wohl; sie wird aber nie erwähnt.
+  herunter. Offen: Die Glocke aus Begegnung A hängt im Glockenstuhl auf dem Dorfplatz; mit der Dorfkirche
+  hinge sie eher in deren Dachreiter. (Die Kapelle von früher ist mit der Kirche hinfällig.)
 - **Zäune**: Gärten haben Flechtzäune oder Hecken, Weiden und Koppeln Latten- oder Stangenzäune.
 
 ## Die fünf Orte der Figuren

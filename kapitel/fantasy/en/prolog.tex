@@ -1,5 +1,22 @@
 \fkapitel{The Five Heroes}
-In a fair land at the foot of a mountain, a brook winds through lush water meadows. Whoever lives in the village there knows the five main characters of the stories gathered here: the farmer Berta, the smith Sebald, the abbot Agricola, the knight Rüdiger and the miller Morgana. Each of them belongs to one of the five elements.
+\input{kapitel/fantasy/\sprache/land}
 
-\input{build/fantasy/en/figuren}\medskip
-The Five give to one another, take from one another, demand something and resist; that is what the stories in this book tell of. In the village people talk a great deal about them, and not all of it is true.
+\clearpage
+% Structure as in kapitel/fantasy/*/helden.tex in the oracle with stories: land, map, the Five, reading, the five portraits with arms
+% Map of the valley (orakel-map.png, after skizzen/tal.tex), north at the top
+\vspace*{\fill}
+{\centering\includegraphics[width=\linewidth,height=0.95\textheight,keepaspectratio]{orakel-map.png}\par}
+\vspace*{\fill}
+\clearpage
+\input{kapitel/fantasy/\sprache/fuenf}
+
+% hier ein Abschnitt des Kapitels, wie im Orakel
+{\renewcommand{\fkapitel}[1]{\addsec{#1}\markright{#1}}\input{kapitel/fantasy/\sprache/lesen}\par}
+\markright{}
+
+\clearpage\input{build/fantasy/\sprache/held/figur-Holz}
+\clearpage\input{build/fantasy/\sprache/held/figur-Feuer}
+\clearpage\input{build/fantasy/\sprache/held/figur-Erde}
+\clearpage\input{build/fantasy/\sprache/held/figur-Metall}
+\clearpage\input{build/fantasy/\sprache/held/figur-Wasser}
+\clearpage

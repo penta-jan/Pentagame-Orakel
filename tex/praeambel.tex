@@ -737,45 +737,7 @@
   \gdef\geschichtewer{#2}\gdef\geschichteverweis{#3}%
   {\centering\large\bfseries #1\par}\medskip
   \begingroup\small\justifying\setlength{\parindent}{1em}\noindent\ignorespaces}
-% Wappen der fünf Helden. Bausteine (in einer tikzpicture, Einheit = halbe Schildbreite):
-% \wappenschild{Holz}{B}{Schrift}: Schild in der Farbe des Elements, Pentagramm, Buchstabe in den drei Ecken (leer: keiner)
-% \wappenband{Holz}{Spruch}{y}{halbe Breite}{Schrift}: gebogenes Spruchband mit eingeschlagenen Enden
-\newcommand{\wappenschild}[3]{%
-  \def\schild{(-1,1.1) -- (1,1.1) -- (1,0.1) .. controls (1,-0.75) and (0.45,-1.1) .. (0,-1.4)
-                .. controls (-0.45,-1.1) and (-1,-0.75) .. (-1,0.1) -- cycle}%
-  \fill[#1!45] \schild;
-  \draw[#1!65!black, line width=\wappenlinie*1.45pt, line join=miter, miter limit=10]
-    (90:0.82) -- (234:0.82) -- (18:0.82) -- (162:0.82) -- (306:0.82) -- cycle;
-  \draw[#1!65!black, line width=\wappenlinie, line join=round] \schild;
-  \ifx\relax#2\relax\else
-    \foreach \p in {(-0.66,0.7),(0.66,0.7),(0,-0.92)}
-      \node[font=#3, text=black!80, inner sep=0pt] at \p {#2};
-  \fi}
-\newcommand{\wappenband}[5]{%
-  \foreach \s in {-1,1}
-    \filldraw[fill=#1!30!black!25, draw=#1!65!black, line width=0.8pt, line join=round]
-      (\s*#4-\s*0.2,#3+0.1) -- (\s*#4+\s*0.3,#3+0.01) -- (\s*#4+\s*0.13,#3-0.17) -- (\s*#4+\s*0.3,#3-0.35) -- (\s*#4-\s*0.2,#3-0.26) -- cycle;
-  \filldraw[fill=#1!12, draw=#1!65!black, line width=0.8pt, line join=round]
-    (-#4,#3+0.2) to[bend right=14] (#4,#3+0.2) -- (#4,#3-0.14) to[bend left=14] (-#4,#3-0.14) -- cycle;
-  \path[decorate, decoration={text along path, text align=center, text={|#5|#2}}]
-    (-#4+0.05,#3-0.035) to[bend right=14] (#4-0.05,#3-0.035);}
-\newcommand{\wappenlinie}{1.4pt}
-% \wappen{Holz}{B}{Crescit eundo}: Wappen eines Helden mit Spruchband (Seiten der fünf Helden)
-\newcommand{\wappen}[3]{\begin{tikzpicture}[x=1.45cm,y=1.45cm]
-  \wappenschild{#1}{#2}{\fontsize{15}{15}\selectfont\bfseries}
-  \wappenband{#1}{#3}{-1.53}{1.25}{\fontsize{9.5}{9.5}\selectfont\itshape}
-\end{tikzpicture}}
-% \allianzwappen{Holz}{B}{Spruch}{Feuer}{S}{Spruch}: die Wappen zweier Helden nebeneinander, ohne Spruchband
-% (unter jeder Begegnung; die Sprüche bleiben als Argumente, falls man sie wieder zeigen will)
-\newcommand{\allianzwappen}[6]{{\renewcommand{\wappenlinie}{1.1pt}\begin{tikzpicture}[x=0.85cm,y=0.85cm]
-  \begin{scope}[xshift=-1.15cm*0.85]\wappenschild{#1}{#2}{\fontsize{10}{10}\selectfont\bfseries}\end{scope}
-  \begin{scope}[xshift=1.15cm*0.85]\wappenschild{#4}{#5}{\fontsize{10}{10}\selectfont\bfseries}\end{scope}
-\end{tikzpicture}}}
-% \dreiwappen{Holz}{Feuer}{Erde}: die drei Schilde klein, ohne Buchstaben und Spruchband (unter jeder Geschichte)
-\newcommand{\dreiwappen}[3]{{\renewcommand{\wappenlinie}{0.6pt}\begin{tikzpicture}[x=0.3cm,y=0.3cm]
-  \foreach \e [count=\i from -1] in {#1,#2,#3}
-    {\begin{scope}[xshift=\i*2.6*0.3cm]\wappenschild{\e}{}{}\end{scope}}
-\end{tikzpicture}}}
+\input{tex/wappen}
 \newcommand{\orakelgeschichteende}{%
   \par\endgroup\vfill
   {\centering\footnotesize\ifx\geschichtewer\empty\else{\itshape\geschichtewer.}\par\smallskip\fi\geschichteverweis\par}}

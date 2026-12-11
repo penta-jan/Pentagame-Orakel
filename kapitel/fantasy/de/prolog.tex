@@ -1,5 +1,22 @@
 \fkapitel{Die fünf Helden}
-In einem schönen Land am Fuß eines Berges schlängelt sich ein Bach durch saftige Auen. Wer im Dorf dort wohnt, kennt die fünf Hauptfiguren der hier versammelten Geschichten: die Bäuerin Berta, den Schmied Sebald, den Abt Agricola, den Ritter Rüdiger und die Müllerin Morgana. Jede von ihnen gehört zu einem der fünf Elemente.
+\input{kapitel/fantasy/\sprache/land}
 
-\input{build/fantasy/de/figuren}\medskip
-Die Fünf geben einander, nehmen voneinander, verlangen etwas und widersetzen sich; davon erzählen die Geschichten in diesem Buch. Im Dorf redet man viel über sie, und nicht alles davon stimmt.
+\clearpage
+% Aufbau wie kapitel/fantasy/*/helden.tex im Orakel mit Geschichten: Land, Karte, die Fünf, Lesen, die fünf Porträts mit Wappen
+% Karte des Tals (orakel-map.png, nach skizzen/tal.tex), Norden oben
+\vspace*{\fill}
+{\centering\includegraphics[width=\linewidth,height=0.95\textheight,keepaspectratio]{orakel-map.png}\par}
+\vspace*{\fill}
+\clearpage
+\input{kapitel/fantasy/\sprache/fuenf}
+
+% hier ein Abschnitt des Kapitels, wie im Orakel
+{\renewcommand{\fkapitel}[1]{\addsec{#1}\markright{#1}}\input{kapitel/fantasy/\sprache/lesen}\par}
+\markright{}
+
+\clearpage\input{build/fantasy/\sprache/held/figur-Holz}
+\clearpage\input{build/fantasy/\sprache/held/figur-Feuer}
+\clearpage\input{build/fantasy/\sprache/held/figur-Erde}
+\clearpage\input{build/fantasy/\sprache/held/figur-Metall}
+\clearpage\input{build/fantasy/\sprache/held/figur-Wasser}
+\clearpage

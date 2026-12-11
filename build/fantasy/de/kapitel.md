@@ -269,7 +269,7 @@ Die Müllerin aber öffnete noch immer manche Nacht ihr Wehr, und am Morgen lie�
 ## 25 · Der Schacht
 *Abt → Ritter → Müllerin · I Fortschreiten · „In der Tiefe ist Klarheit.“*
 
-Im Hochsommer wurde das Wasser im Dorfbrunnen trüb, und die Kinder bekamen Fieber. Die Müllerin brauchte für ihren Trank reines Wasser, doch auch der Brunnen des Klosters war flach und schmeckte nach Erde.
+Im Hochsommer wurde das Wasser im Dorfbrunnen trüb, und die Kinder bekamen Fieber. Die kräuterkundige Müllerin brauchte für ihren Trank reines Wasser, doch auch der Brunnen des Klosters war flach und schmeckte nach Erde.
 
 Agricola ließ den Eimer hinab und zog ihn halb voll Schlamm herauf. Er stand lange am Rand. Die Müllerin trat neben ihn und sah hinunter in das trübe Wasser. »Geh in die Tiefe, wenn du Klarheit suchst«, sagte sie. »Was nah an der Oberfläche liegt, ist vermischt mit allem, was von oben hineinsickert. Weiter unten ist es durch viele Schichten gegangen und rein geworden; daraus kannst du schöpfen.«
 

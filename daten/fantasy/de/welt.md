@@ -110,12 +110,9 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   **Falltor**; jeder Hof erreicht das Dorf durch das Tor, das ihm gegenüberliegt. (Das ist das Pentagame:
   Fünf wollen in die Mitte, jeder durch das Tor gegenüber, und räumen dabei weg, was im Weg liegt. Stoff für
   eine eigene Geschichte, nicht für die sechzig.)
-  Idee (11.12.2026, noch nicht in den Geschichten): Vor jedem Tor steht ein **Torstein**, uralt, aus der Zeit vor
-  Kloster und Dorf, mit eingeritzten Zeichen, die keiner mehr lesen kann; das Dorf mit seinem Ring aus Steinen hat
-  etwas von Stonehenge. Jeder Hof hält das Tor gegenüber instand und bemalt dessen Stein in seiner Farbe; die nahen
-  Tore teilt er mit den Nachbarn, das ferne gehört ihm allein. Ein alter Brauch, vielleicht aus heidnischer Zeit:
-  Im Frühjahr laufen die Leute jedes Hofes durch ihr Tor zum Tanzplatz unter der Linde; wer zuerst ankommt, eröffnet
-  den Tanz. Unter der Linde wurde früher auch Gericht gehalten (Thing, Gerichtslinde).
+  Idee (11.12.2026, noch nicht in den Geschichten): Ein alter Brauch: Im Frühjahr laufen die Leute jedes Hofes
+  durch das Tor gegenüber zum Tanzplatz unter der Linde; wer zuerst ankommt, eröffnet den Tanz. Unter der Linde
+  wurde früher auch Gericht gehalten (Gerichtslinde).
 - **Die Brücken.** Wo die Wege über Kreuz den Bach queren, liegen Brücken beim Dorf (41); eine weitere unten am
   Weg zwischen Kloster und Schmiede.
 - **Der Glockenstuhl** auf dem Dorfplatz trägt eine kleine Glocke, etwa so groß wie ein Melkeimer: Die Bäuerin hat

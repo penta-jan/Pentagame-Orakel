@@ -40,7 +40,7 @@ Berta, die dabeistand, dachte: »Wer nie loslässt, hält die Jungen im Nest fes
 
 Berta wollte ihren Most in einem alten Fass vergären, doch es war über den Sommer ausgetrocknet, und als sie es füllte, rann der Most aus allen Fugen. Sie holte die Müllerin und bat um Hilfe. Die Müllerin goss Wasser hinein, doch es lief nur durch. Sie wiegte nachdenklich den Kopf und sagte, das Fass brauche neue Reifen.
 
-Sie ging zum Ritter. Auf seinem Gut lagen zwei alte Fassreifen in der Scheune, die er dem Schmied verkaufen wollte. Die Müllerin erbat sie sich, und nach langem Hin und Her gab er sie ihr. Sie zog sie um das Fass, und Berta goss es voll Wasser. Das Holz quoll gegen das Eisen, und am dritten Morgen war das Fass dicht.
+Die Müllerin ging zum Ritter. Auf seinem Gut lagen zwei alte Fassreifen in der Scheune, die er dem Schmied verkaufen wollte. Die Müllerin erbat sie sich, und nach langem Hin und Her gab er sie ihr. Sie zog sie um das Fass, und Berta goss es voll Wasser. Das Holz quoll gegen das Eisen, und am dritten Morgen war das Fass dicht.
 
 Der Ritter ritt vorbei, um nach seinen Reifen zu sehen, und fand sie eng um das Fass gezogen. Er klopfte mit dem Knöchel gegen das Holz und dachte eine Weile nach. »Lass dich von deinen Grenzen halten«, sagte er dann zu Berta. »Unter seinem Druck wirst du nicht kleiner, sondern fest.«
 
@@ -544,7 +544,7 @@ Morgana sah das Beet voller Blüten und lächelte. »Was den Winter über in dir
 ## 50 · Der Aufbruch
 *Müllerin → Bäuerin → Abt · II Prüfen · „Wer gehen kann, der findet einen Ort.“*
 
-In einer Frühjahrsnacht riss das Hochwasser den Stall neben der Mühle fort. Morgana hatte ihre Schafe noch im Dunkeln den Hang hinaufgetrieben; am Morgen stand sie mit ihnen am leeren Ufer. Sie gab sie der Bäuerin, die herbeigelaufen war: Sie solle sie in ihren Stall nehmen, sie selbst wisse nicht, wohin mit ihnen.
+In einer Frühjahrsnacht riss das Hochwasser den Stall neben der Mühle fort. Morgana hatte ihre Schafe noch im Dunkeln den Hang hinaufgetrieben; am Morgen stand sie mit ihnen am leeren Ufer. Sie gab die Schafe der Bäuerin, die herbeigelaufen war: Die solle sie in ihren Stall nehmen; sie selbst wisse nicht, wohin mit ihnen.
 
 Die Bäuerin ging zum Abt und bat ihn, Morgana Land des Klosters zu geben, oben am Hang über der Mühle, wo kein Wasser hinkam. Der Abt zögerte; eine Frau, über die im Dorf so viel geredet wurde, auf Klosterland. Dann gab er ihr den alten Schafpferch am Waldrand.
 
@@ -610,7 +610,7 @@ Im Sommer stand der Hafer am Hang dicht und grün, und in Morganas Garten wuchse
 ## 56 · Die Rodung
 *Müllerin → Schmied → Bäuerin · VIII Erschließen · „Wer Land gewinnen will, muss das Feuer im Zaum halten.“*
 
-Hinter der Mühle wucherte ein Dickicht aus Schlehen und Brombeeren, so dicht, dass kein Mensch hindurchkam. Früher, das wusste sie, war dort eine Wiese gewesen, auf der Arnika blühte. Sie bat den Schmied um sein Feuer, um das Dickicht niederzubrennen, und der Schmied war sofort Feuer und Flamme.
+Hinter der Mühle wucherte ein Dickicht aus Schlehen und Brombeeren, so dicht, dass kein Mensch hindurchkam. Früher, das wusste Morgana noch, war dort eine Wiese gewesen, auf der Arnika blühte. Sie bat den Schmied um sein Feuer, um das Dickicht niederzubrennen, und der Schmied war sofort Feuer und Flamme.
 
 Doch bevor er anzünden durfte, schickte Morgana ihn zur Bäuerin. Er nahm sich Ochs und Pflug, ohne viel zu fragen, und zog damit rings um das Dickicht drei Furchen in den Boden, bis nichts Brennbares mehr darüber reichte.
 

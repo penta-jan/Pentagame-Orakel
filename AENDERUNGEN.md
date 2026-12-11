@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 11.12.2026
 
-- **Kräuterkundig** (PR #126): Geschichte 25 (S. 179) „Die kräuterkundige Müllerin brauchte für ihren Trank reines Wasser“
+- **Kräuterkundig** (PR #126): Geschichte 25 (S. 163) „Die kräuterkundige Müllerin brauchte für ihren Trank reines Wasser“
   (englisch „The miller, who knew her herbs, …“).
 - **Die beiden Frauen besser unterscheidbar** (PR #126; englisch „the old woman“, „the fair one“):
   - Müllerin als „die alte Frau“, wo sie schon eingeführt ist: 5 (S. 123), 6 (S. 125), 16 (S. 145).

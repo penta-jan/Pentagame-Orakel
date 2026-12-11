@@ -9,6 +9,12 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 11.12.2026
 
+- **Die beiden Frauen besser unterscheidbar** (PR #126; englisch „the old woman“, „the fair one“):
+  - Müllerin als „die alte Frau“, wo sie schon eingeführt ist: 5 (S. 123), 6 (S. 125), 16 (S. 145).
+  - Müllerin „knirschte sie“: 3 (S. 119).
+  - Bäuerin als „die Schöne“ bzw. „die schöne Bäuerin“, wo der Ritter im Spiel ist: 10 (S. 133), 36 (S. 185),
+    44 (S. 201), 51 (S. 215), 53 (S. 219).
+  - Klares Subjekt: 49 (S. 211) „Die Bäuerin konnte sie nicht vergessen.“; Begegnung R (S. 105) „sagte sich Morgana“.
 - **Eindeutige Subjekte** (PR #126), wo „sie“ Bäuerin oder Müllerin meinen konnte:
   Geschichte 4 (S. 121) „Die Müllerin ging zum Ritter.“; 50 (S. 213) „Sie gab die Schafe der Bäuerin, …:
   Die solle sie in ihren Stall nehmen; …“; 56 (S. 225) „Früher, das wusste Morgana noch, …“ (englisch entsprechend).

@@ -113,6 +113,19 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   Idee (11.12.2026, noch nicht in den Geschichten): Ein alter Brauch: Im Frühjahr laufen die Leute jedes Hofes
   durch das Tor gegenüber zum Tanzplatz unter der Linde; wer zuerst ankommt, eröffnet den Tanz. Unter der Linde
   wurde früher auch Gericht gehalten (Gerichtslinde).
+- **Die fünf Tore und ihre Plätze** (11.12.2026): Jedes Tor hat die Farbe des Hofes gegenüber, aber niemand streicht
+  es an; man erkennt es an seinem Platz davor, und der gehört zum Element. Das Dorf spiegelt das Tal im Kleinen
+  („quod est inferius est sicut quod est superius“).
+  - **Blaues Tor** (Süden, Wasser): Tränke und Furt; hier fließt der Bach am Dorf entlang, das Vieh wird getränkt,
+    die Frauen waschen.
+  - **Weißes Tor** (Ostsüdost, Metall): die Bleiche, die Wiese am Bach, auf der das Leinen in der Sonne weiß wird.
+  - **Grünes Tor** (Westsüdwest, Holz): die Krautgärten gleich vor dem Etter.
+  - **Rotes Tor** (Nordwest, Feuer): das Backhaus des Dorfes, wegen der Feuergefahr am Rand. Gleich dahinter beginnt
+    der Wald Richtung Wehrturm und Mühle, wo man das Holz für den Ofen holt; die Felsen dort sind rötlich und
+    erzhaltig.
+  - **Gelbes Tor** (Nordost, Erde): die Lehmgrube, gelber Lehm für Wände und Ziegel, steiniger Grund.
+  Gebacken wird im Backhaus am roten Tor, in der Mühle (die Müllerin hat ihren eigenen Backofen) und im Kloster;
+  Krüge und Ziegel brennt der Schmied in seinem Brennofen.
 - **Die Brücken.** Wo die Wege über Kreuz den Bach queren, liegen Brücken beim Dorf (41); eine weitere unten am
   Weg zwischen Kloster und Schmiede.
 - **Der Glockenstuhl** auf dem Dorfplatz trägt eine kleine Glocke, etwa so groß wie ein Melkeimer: Die Bäuerin hat

@@ -15,6 +15,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Mühle statt südwestlich, Rittergut im Nordwesten statt Nordosten); „aus dem Tal.“ statt „, aus dem Tal heraus.“,
   damit die Seite im Orakel nicht überläuft. Englische Fassung neu.
   Die Drude ist ein Bach, kein Fluss: „Ein Bach, die Drude, …“, „Lehmgrube am Bach“.
+- **welt.md**: Druweiler liegt auf einer Kuppe, früher Thingplatz, Fluchtburg oder Heiligtum (Hintergrund, nie erklärt).
 - **„Die fünf Helden“ neu gefasst** (S. 61–63, PR #127): Statt eines Absatzes mit den „saftigen Auen“ und der Karte
   darunter jetzt eine ganze Seite über das Tal (Bach, Drude, Graf und Stadt; die fünf Anwesen im Kreis; die Wege über
   Kreuz, das Dorf in der Mitte mit Hecke und fünf Toren und den Plätzen davor; Anger, Dorfkrug, Pilgerherberge), dann die

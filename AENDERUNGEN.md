@@ -9,6 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 11.12.2026
 
+- **Das Tal** (S. 61, Jan über Overleaf): Druweiler liegt „in seiner Mitte auf einer Anhöhe“; die Drude fließt „aus dem Tal in die Ebene“. Englisch nachgezogen.
 - **12, Plünderer als Gerücht** (S. 137, PR #129): „Im heißesten Sommer seit Menschengedenken hieß es, Plünderer zögen
   durchs Land“ (statt „zogen Plünderer durchs Land“); englisch „there was talk of plunderers roaming the land“.
   welt.md: Durchs Tal zieht außer Pilgern niemand; die Plünderer tauchen nie auf und werden nie erklärt.

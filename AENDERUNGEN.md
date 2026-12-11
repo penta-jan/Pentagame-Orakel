@@ -17,7 +17,13 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 - **Fantasy-Ausgabe wie das Orakel gegliedert** (PR #127): Die fünf Helden dort ebenfalls mit Tal, ganzseitiger Karte,
   „Wie man die Geschichten liest“ als Abschnitt, dann jede Figur auf eigener Seite mit Initiale, Wappen und Verweisen
   auf ihre Geschichten und Begegnungen (`build/fantasy/<sprache>/held/`; Wappen jetzt in `tex/wappen.tex`).
-- **„Tore“ statt „Etter“** (nur `welt.md`).
+- **Das Tal, zweite Fassung** (S. 61, PR #127): Pilgerherberge gestrichen (die Pilger übernachten im Kloster);
+  „Die Wege zwischen diesen Höfen“; keine Begründung mehr, warum die Wege am Dorf vorbeiführen; statt Hecke mit Toren
+  ein Ring aus Häusern mit fünf Eingängen (wie Eguisheim); der Satz, dass jeder durch das Tor gegenüber kommt, entfällt
+  (gehört in die Fortsetzungsgeschichte); am Anger statt Glockenstuhl die Dorfkirche und daneben ein alter Stein mit
+  rätselhaften Zeichen.
+- **welt.md**: „Tore“ statt „Etter“; Ring der Häuser; Dorfkirche und Stein am Anger (die frühere Regel „keine Dorfkirche“
+  ist damit aufgehoben; Messe, Heilige und Feste weiterhin nicht); Pilger im Kloster. Offen: Glockenstuhl in Begegnung A.
 - **33 Die Ziegel** (S. 179, PR #126): Der Abt formt die Ziegel „drüben an der Lehmgrube vor dem Dorf“ und legt sie
   „auf das Brachfeld daneben“ (statt „auf die Wiese“); „am Feldrand“ statt „am Wiesenrand“; der Schmied „klopfte auf
   die Ziegel“ statt „klopfte an“. welt.md: woher Lehm und Ton kommen.

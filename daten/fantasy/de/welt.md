@@ -115,11 +115,11 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   schon Theophilus im 12. Jahrhundert den Glockenguss.
 - **Die Pilgerherberge** des Klosters im Dorf hat drei Kammern; dort übernachten die Pilger auf dem Weg über
   den Pass (39, 52). Sonst übernachtet niemand im Dorf.
-- **Der Krugwirt** hört alles und erzählt alles weiter; aus dem Dorfkrug kommen die Gerüchte.
+- **Der Krüger**, der Wirt des Dorfkrugs, hört alles und erzählt alles weiter; aus dem Dorfkrug kommen die Gerüchte.
 - **Kinder** gibt es, sie kommen nur selten vor (25); der Gänsejunge und der Hütejunge der Bäuerin.
 - Eine Skizze des Tals liegt in `skizzen/tal.tex`.
-- **Der Dorfkrug** am Dorfplatz, mit Scheune (54); davor sitzen die Burschen (13), drinnen schenkt der Wirt aus
-  (48, 49, 54). Übernachten kann man im Dorf nicht; ein Wirtshaus mit Pferdewechsel gäbe es erst oben am Pass.
+- **Der Dorfkrug** am Dorfplatz, mit Scheune (54); davor sitzen die Burschen (13), drinnen schenkt der Krüger aus
+  (48, 49, 54). Ein Wirtshaus ist der Krug nicht: Übernachten kann man im Dorf nicht; ein Wirtshaus mit Pferdewechsel gäbe es erst oben am Pass.
   Bier und Brot gibt es auch in der Mühlschänke der Müllerin.
 - **Die Kirche** des Dorfes ist die Klosterkirche; eine eigene Dorfkirche gibt es nicht.
 - **Zäune**: Gärten haben Flechtzäune oder Hecken, Weiden und Koppeln Latten- oder Stangenzäune.
@@ -238,7 +238,7 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 - **Die Müllerin** besitzt Haus mit Stube und Backofen, Schafe, Brunnen, Teich mit Klause, Kräutergarten und den Erlenbruch; die Mühle führt sie für das Kloster.
 - **Das Dorf gemeinsam**: Dorfbrunnen (25), Erntewagen (21), Feuerplatz auf dem Hügel, der Dorfplatz mit Linde und Weide; das Moor ist
   strittig (24).
-- **Weitere Leute im Dorf**: der Wirt und sein Sohn (48, 49, 54), der Mühlknecht der Müllerin, Burschen, Kinder, Pilger auf dem
+- **Weitere Leute im Dorf**: der Krüger und sein Sohn (48, 49, 54), der Mühlknecht der Müllerin, Burschen, Kinder, Pilger auf dem
   Weg über den Pass (52).
 
 Müllerin, Meierin, Schmied und Schulze: die alten Ämter jedes Tals, und heute die häufigsten deutschen
@@ -258,7 +258,7 @@ habe einen Schatz im Turm (32) und baue den Turm aus Angst (45).
 | Figur | Wie sie wirklich ist | Was das Dorf über sie redet |
 |---|---|---|
 | Bäuerin | jung, voller Pläne, ungeduldig, warmherzig | Keiner ist ihr gut genug; zu stolz für einen Bauern; sie habe es auf das Gut des Ritters abgesehen. |
-| Schmied | hitzköpfig, großzügig, im Kern weich (3) | Säufer und Raufbold; verschenkt alles und steht beim Wirt in der Kreide. |
+| Schmied | hitzköpfig, großzügig, im Kern weich (3) | Säufer und Raufbold; verschenkt alles und steht beim Krüger in der Kreide. |
 | Abt | geduldig, verlässlich, sorgt vor | Reich und geizig, der Speicher voll vom Zehnten (14); im Kloster gebe es Wein und Fleisch an Fasttagen; das Silber aus dem Berg (23) liege in der Krypta. |
 | Ritter | jung und im Grunde unsicher; streng, weil er Vater und Großvater gerecht werden will (20, 45); im Kloster aufgewachsen (45) | Hochnäsig, ein Junge, der den Herrn spielt; der Graf habe ihn heimgeschickt; er habe einen Schatz (32). |
 | Müllerin | tief, verschwiegen, weise | Hexe, schickt Gewitter (3), verhext Bier (54); und wie allen Müllern sagt man ihr nach, sie nehme mehr Mahlgeld, als ihr zusteht; dazu, sie schenke zu knapp ein (Wasser–Metall). |

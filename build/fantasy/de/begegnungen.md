@@ -133,7 +133,7 @@ Die Bäuerin zog weiter, zu Fuß im Mondschein, und zeterte über Stock und Stei
 ### N · Der Vorrat
 *Ritter → Müllerin · geben · „Nach der Ernte füllt sich der Speicher für den Winter.“*
 
-Nach vielen mageren Jahren trug der Weinhang auf Rüdigers Gut, der sonst fast jedes Jahr erfror, in diesem Herbst endlich wieder reich. Es gab mehr Most, als er Fässer hatte; der Krugwirt aus dem Dorf kam mit leeren Fässern und kaufte ihm ab, was nicht hineinpasste.
+Nach vielen mageren Jahren trug der Weinhang auf Rüdigers Gut, der sonst fast jedes Jahr erfror, in diesem Herbst endlich wieder reich. Es gab mehr Most, als er Fässer hatte; der Krüger aus dem Dorf kam mit leeren Fässern und kaufte ihm ab, was nicht hineinpasste.
 
 Er erinnerte sich, was die Müllerin ihm geraten hatte, als er das Gut übernahm. »Teile die Ernte klug«, hatte sie gesagt. »Ein Teil wird verbraucht, ein Teil für das Frühjahr bewahrt, und ein Teil gehört nicht dir: als Dank und Gabe an die, ohne die nichts gewachsen wäre.« Also legte er ein Fass für sich in den Keller und eins für das Frühjahr, und das dritte fuhr er auf dem Karren zur Mühle hinauf und rollte es ihr die letzten Schritte in den Keller, damit es dort zu Wein werde. Sie hatte den Reben im Frühjahr gegen den Frost geholfen; ohne sie wäre nichts zu lesen gewesen.
 

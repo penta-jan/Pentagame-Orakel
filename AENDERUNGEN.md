@@ -9,6 +9,13 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 11.12.2026
 
+- **Das Tal, Jans Fassung** (S. 61): Drudental, Druweiler, Drudenberge; Dorf mit fünf engen Eingängen; Platz mit
+  Kirchlein, Brunnen, Linde und Runenstein; die fünf Tore mit ihren Plätzen; die fünf Güter; die Drude. Durchgesehen
+  (PR #128): Tippfehler „aneinander“; Himmelsrichtungen an Karte und welt.md angeglichen (Meierhof östlich der
+  Mühle statt südwestlich, Rittergut im Nordwesten statt Nordosten); „aus dem Tal.“ statt „, aus dem Tal heraus.“,
+  damit die Seite im Orakel nicht überläuft. Englische Fassung neu.
+  Die Drude ist ein Bach, kein Fluss: „Ein Bach, die Drude, …“, „Lehmgrube am Bach“.
+- **welt.md**: Druweiler liegt auf einer Kuppe, früher Thingplatz, Fluchtburg oder Heiligtum (Hintergrund, nie erklärt).
 - **„Die fünf Helden“ neu gefasst** (S. 61–63, PR #127): Statt eines Absatzes mit den „saftigen Auen“ und der Karte
   darunter jetzt eine ganze Seite über das Tal (Bach, Drude, Graf und Stadt; die fünf Anwesen im Kreis; die Wege über
   Kreuz, das Dorf in der Mitte mit Hecke und fünf Toren und den Plätzen davor; Anger, Dorfkrug, Pilgerherberge), dann die
@@ -23,7 +30,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   (gehört in die Fortsetzungsgeschichte); am Anger statt Glockenstuhl die Dorfkirche und daneben ein alter Stein mit
   rätselhaften Zeichen.
 - **welt.md**: „Tore“ statt „Etter“; Ring der Häuser; Dorfkirche und Stein am Anger (die frühere Regel „keine Dorfkirche“
-  ist damit aufgehoben; Messe, Heilige und Feste weiterhin nicht); Pilger im Kloster. Offen: Glockenstuhl in Begegnung A.
+  ist damit aufgehoben; Messe, Heilige und Feste weiterhin nicht); Pilger im Kloster. Glockenstuhl in Begegnung A bleibt (Kirchen haben einen); die Kirche in den Geschichten möglichst gar nicht.
 - **33 Die Ziegel** (S. 179, PR #126): Der Abt formt die Ziegel „drüben an der Lehmgrube vor dem Dorf“ und legt sie
   „auf das Brachfeld daneben“ (statt „auf die Wiese“); „am Feldrand“ statt „am Wiesenrand“; der Schmied „klopfte auf
   die Ziegel“ statt „klopfte an“. welt.md: woher Lehm und Ton kommen.

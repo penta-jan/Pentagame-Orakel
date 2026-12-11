@@ -49,6 +49,11 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 
 ## Landschaft
 
+- **Namen** (Jans Fassung von `land.tex`, 11.12.2026): das **Drudental** in den südlichen Ausläufern der
+  **Drudenberge**, das Dorf **Druweiler**. **Drude** heißt jetzt der Bach selbst, von der Mühle an. Im Tal ist er ein **Bach**, kein Fluss
+  (nicht schiffbar); in den Geschichten bleibt er „der Bach“. In der Dorfmitte ein Platz mit Kirchlein, Brunnen und Linde,
+  an ihrer Wurzel ein uralter **Runenstein**. Vor dem blauen Tor bildet der Bach einen Teich; am roten Tor wird Holz
+  geschlagen. Gilt `land.tex`, wo es dem Folgenden widerspricht.
 - **Das Tal** läuft von Norden nach Süden und hat Berge an drei Seiten. Im Norden **der Berg** mit dem
   **Pass** (27, 52) und den **Bergdörfern** (13); dort zieht das Wetter auf (14). An den Hängen Wald
   (Buchen, weiter oben Fichten), der Steinbruch des Klosters und, im Fels über dem Tal, eine Silberader (23).
@@ -84,6 +89,11 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 - **Die Aue** liegt im unteren Tal an der Drude: Wiesen des Klosters, Felder der Bäuerin. Oben ums Dorf ist der
   Boden steinig und felsig. Warum die Wege über Kreuz am Dorf vorbeilaufen statt geradewegs zu den Toren, ist offen;
   die Steinigkeit allein ist keine gute Begründung (11.12.2026). Im Text vorerst keine Begründung.
+  **Hintergrund, nie erklärt** (11.12.2026): Druweiler liegt in der Talmitte auf einer kleinen Kuppe. Solche runden
+  Dörfer liegen meist auf einer Anhöhe; diese war vor dem Dorf ein Thingplatz, eine frühe Fluchtburg oder ein
+  Heiligtum, daher der Ring der Häuser und der alte Runenstein in der Mitte. Die Wege laufen unten um die Kuppe
+  herum, über Kreuz am Dorf vorbei; hinauf führen nur die fünf Eingänge. (Vorbilder für die Form: Eguisheim,
+  die fünfeckige Festung Drusenheim, beide im Elsass.)
   Der Name „Drudenfuß“ (Ritter Rüdiger vom und zum Drudenfuß) spielt auf die Drude und auf das Fünfeck der Wege an.
   Im Frühjahr tritt der Fluss über die Ufer (60, Begegnungen L und Erde–Wasser). Der Fluss
   fließt aus dem Tal zur Burg des Grafen, zur Stadt und bis ans Meer (39).
@@ -152,8 +162,8 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   „keine Dorfkirche, mit Absicht“), sie steht da und wird genannt; was darin geschieht, bleibt ungesagt: keine
   Messe, keine Heiligen, keine christlichen Feste. Was es gibt: den **Friedhof** des Dorfes mit niedriger Mauer
   (ursprünglich „eingefriedeter Hof“); die Mönche liegen im Kloster. Zu Begräbnissen und Festen kommt ein Mönch
-  herunter. Offen: Die Glocke aus Begegnung A hängt im Glockenstuhl auf dem Dorfplatz; mit der Dorfkirche
-  hinge sie eher in deren Dachreiter. (Die Kapelle von früher ist mit der Kirche hinfällig.)
+  herunter. Die Glocke aus Begegnung A hängt im Glockenstuhl auf dem Dorfplatz; das passt auch zur Kirche (Kirchen
+  haben ihren Glockenstuhl). Die Dorfkirche wird selten erwähnt, in den Geschichten möglichst gar nicht. (Die Kapelle von früher ist mit der Kirche hinfällig.)
 - **Zäune**: Gärten haben Flechtzäune oder Hecken, Weiden und Koppeln Latten- oder Stangenzäune.
 
 ## Die fünf Orte der Figuren

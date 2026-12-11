@@ -110,6 +110,12 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   **Falltor**; jeder Hof erreicht das Dorf durch das Tor, das ihm gegenüberliegt. (Das ist das Pentagame:
   Fünf wollen in die Mitte, jeder durch das Tor gegenüber, und räumen dabei weg, was im Weg liegt. Stoff für
   eine eigene Geschichte, nicht für die sechzig.)
+  Idee (11.12.2026, noch nicht in den Geschichten): Vor jedem Tor steht ein **Torstein**, uralt, aus der Zeit vor
+  Kloster und Dorf, mit eingeritzten Zeichen, die keiner mehr lesen kann; das Dorf mit seinem Ring aus Steinen hat
+  etwas von Stonehenge. Jeder Hof hält das Tor gegenüber instand und bemalt dessen Stein in seiner Farbe; die nahen
+  Tore teilt er mit den Nachbarn, das ferne gehört ihm allein. Ein alter Brauch, vielleicht aus heidnischer Zeit:
+  Im Frühjahr laufen die Leute jedes Hofes durch ihr Tor zum Tanzplatz unter der Linde; wer zuerst ankommt, eröffnet
+  den Tanz. Unter der Linde wurde früher auch Gericht gehalten (Thing, Gerichtslinde).
 - **Die Brücken.** Wo die Wege über Kreuz den Bach queren, liegen Brücken beim Dorf (41); eine weitere unten am
   Weg zwischen Kloster und Schmiede.
 - **Der Glockenstuhl** auf dem Dorfplatz trägt eine kleine Glocke, etwa so groß wie ein Melkeimer: Die Bäuerin hat
@@ -127,7 +133,8 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   mit Abt und Mönchen könnte ebenso ein buddhistisches sein, und dazu passt das Wu Xing. Darum keine Kirche, keine
   Messe, keine Heiligen, keine christlichen Feste. Was es gibt: den **Friedhof** des Dorfes mit niedriger Mauer
   (ursprünglich „eingefriedeter Hof“); die Mönche liegen im Kloster. Zu Begräbnissen und Festen kommt ein Mönch
-  herunter. Die Glocke im Glockenstuhl passt in beide Welten.
+  herunter. Die Glocke im Glockenstuhl passt in beide Welten. Eine kleine Kapelle, eher ein Schrein, gibt es im
+  Dorf wohl; sie wird aber nie erwähnt.
 - **Zäune**: Gärten haben Flechtzäune oder Hecken, Weiden und Koppeln Latten- oder Stangenzäune.
 
 ## Die fünf Orte der Figuren

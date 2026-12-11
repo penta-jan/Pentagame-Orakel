@@ -357,11 +357,11 @@ Der Ritter kniete nieder. Am Abend kam Agricola vorbei, und der Ritter hielt ihm
 ## 33 · Der Ton
 *Abt → Müllerin → Schmied · IX Festigen · „Was trocknen durfte, besteht das Feuer.“*
 
-Das Dach der Klosterkirche brauchte neue Ziegel, Tausende. Agricola formte sie mit den Brüdern den ganzen Frühsommer, einen nach dem anderen, und legte sie in Reihen auf die Wiese. Dann wollte er von der Müllerin wissen, wann drei trockene Wochen kämen. Sie murrte, die Felder bräuchten Regen; doch sie sah prüfend zum Himmel und sagte: Ja, in drei Wochen, nicht später, nicht früher.
+Das Dach der Klosterkirche brauchte neue Ziegel, Tausende. Agricola formte sie mit den Brüdern den ganzen Frühsommer drüben an der Lehmgrube vor dem Dorf, einen nach dem anderen, und legte sie in Reihen auf das Brachfeld daneben. Dann wollte er von der Müllerin wissen, wann drei trockene Wochen kämen. Sie murrte, die Felder bräuchten Regen; doch sie sah prüfend zum Himmel und sagte: Ja, in drei Wochen, nicht später, nicht früher.
 
-Der Schmied, der die Ziegel brennen sollte, kam jeden zweiten Tag, klopfte an und wollte den Ofen anheizen. Die Müllerin bestand darauf, dass er warte, und schickte ihn zurück in seine Schmiede. Er ging polternd.
+Der Schmied, der die Ziegel brennen sollte, kam jeden zweiten Tag, klopfte auf die Ziegel und wollte den Ofen anheizen. Die Müllerin bestand darauf, dass er warte, und schickte ihn zurück in seine Schmiede. Er ging polternd.
 
-Agricola wendete die Ziegel jeden Morgen, damit sie gleichmäßig trockneten. Die Müllerin stand am Wiesenrand und sah zu, wie er sich mühsam aufrichtete. »Sorgfalt geht jetzt vor Begeisterung«, sagte sie. »Formen, trocknen lassen, warten: Schritt für Schritt, und jede Abkürzung würde sich rächen. Das ist mühsam.« Er lächelte und wendete weiter. Nach einer Weile setzte sie hinzu: »Doch wenn alles bereit ist, kommt die Wärme zu dir, und du wirst, was du werden sollst.«
+Agricola wendete die Ziegel jeden Morgen, damit sie gleichmäßig trockneten. Die Müllerin stand am Feldrand und sah zu, wie er sich mühsam aufrichtete. »Sorgfalt geht jetzt vor Begeisterung«, sagte sie. »Formen, trocknen lassen, warten: Schritt für Schritt, und jede Abkürzung würde sich rächen. Das ist mühsam.« Er lächelte und wendete weiter. Nach einer Weile setzte sie hinzu: »Doch wenn alles bereit ist, kommt die Wärme zu dir, und du wirst, was du werden sollst.«
 
 Als der Schmied endlich anheizen durfte, sprang kein einziger Ziegel. Er betrachtete die Reihen, rot und hart, klopfte Agricola auf den Rücken und knurrte, halb anerkennend: »Wer sich nie ins Feuer wagt, bleibt ungeformt.«
 

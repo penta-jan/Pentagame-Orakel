@@ -124,6 +124,10 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
     der Wald Richtung Wehrturm und Mühle, wo man das Holz für den Ofen holt; die Felsen dort sind rötlich und
     erzhaltig.
   - **Gelbes Tor** (Nordost, Erde): die Lehmgrube, gelber Lehm für Wände und Ziegel, steiniger Grund.
+  **Lehm** für Ziegel, Wände und Dämme kommt aus der Lehmgrube am gelben Tor, nahe am Bach und an der Bäuerin
+  (1, 9, 33; die Ziegel trocknen auf dem Brachfeld daneben). Feinen **Töpferton** gibt es seit dem Hochwasser am Hang
+  unter dem Kloster (59); ein Bruder dreht daraus Krüge (Erde–Feuer). Weißen Ton für Tiegel holt der Schmied von
+  außerhalb des Tals (29).
   Gebacken wird im Backhaus am roten Tor, in der Mühle (die Müllerin hat ihren eigenen Backofen) und im Kloster;
   Krüge und Ziegel brennt der Schmied in seinem Brennofen.
 - **Die Brücken.** Wo die Wege über Kreuz den Bach queren, liegen Brücken beim Dorf (41); eine weitere unten am

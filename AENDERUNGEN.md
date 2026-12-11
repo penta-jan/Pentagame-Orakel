@@ -9,6 +9,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 11.12.2026
 
+- **33 Die Ziegel** (S. 179, PR #126): Der Abt formt die Ziegel „drüben an der Lehmgrube vor dem Dorf“ und legt sie
+  „auf das Brachfeld daneben“ (statt „auf die Wiese“); „am Feldrand“ statt „am Wiesenrand“; der Schmied „klopfte auf
+  die Ziegel“ statt „klopfte an“. welt.md: woher Lehm und Ton kommen.
 - **welt.md: die fünf Tore und ihre Plätze**: Tränke und Furt (blau, Süden), Bleiche (weiß), Krautgärten (grün),
   Backhaus am Wald mit rötlichen, erzhaltigen Felsen (rot, Nordwest), Lehmgrube (gelb); wo gebacken und gebrannt wird.
 - **Wahlspruch des Abts** (PR #126): „Ara et labora“ („Pflüge und arbeite“) statt „Ora et labora“; S. 65 (de/en).

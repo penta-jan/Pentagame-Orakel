@@ -49,6 +49,11 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 
 ## Landschaft
 
+- **Namen** (Jans Fassung von `land.tex`, 11.12.2026): das **Drudental** in den südlichen Ausläufern der
+  **Drudenberge**, das Dorf **Druweiler**. **Drude** heißt jetzt der Bach selbst, von der Mühle an („ein kleiner Fluss
+  oder Bach“); in den Geschichten bleibt er „der Bach“. In der Dorfmitte ein Platz mit Kirchlein, Brunnen und Linde,
+  an ihrer Wurzel ein uralter **Runenstein**. Vor dem blauen Tor bildet der Bach einen Teich; am roten Tor wird Holz
+  geschlagen. Gilt `land.tex`, wo es dem Folgenden widerspricht.
 - **Das Tal** läuft von Norden nach Süden und hat Berge an drei Seiten. Im Norden **der Berg** mit dem
   **Pass** (27, 52) und den **Bergdörfern** (13); dort zieht das Wetter auf (14). An den Hängen Wald
   (Buchen, weiter oben Fichten), der Steinbruch des Klosters und, im Fels über dem Tal, eine Silberader (23).

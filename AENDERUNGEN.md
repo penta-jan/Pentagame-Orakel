@@ -9,6 +9,11 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 11.12.2026
 
+- **Das Tal, Jans Fassung** (S. 61): Drudental, Druweiler, Drudenberge; Dorf mit fünf engen Eingängen; Platz mit
+  Kirchlein, Brunnen, Linde und Runenstein; die fünf Tore mit ihren Plätzen; die fünf Güter; die Drude. Durchgesehen
+  (PR #128): Tippfehler „aneinander“; Himmelsrichtungen an Karte und welt.md angeglichen (Meierhof östlich der
+  Mühle statt südwestlich, Rittergut im Nordwesten statt Nordosten); „aus dem Tal.“ statt „, aus dem Tal heraus.“,
+  damit die Seite im Orakel nicht überläuft. Englische Fassung neu.
 - **„Die fünf Helden“ neu gefasst** (S. 61–63, PR #127): Statt eines Absatzes mit den „saftigen Auen“ und der Karte
   darunter jetzt eine ganze Seite über das Tal (Bach, Drude, Graf und Stadt; die fünf Anwesen im Kreis; die Wege über
   Kreuz, das Dorf in der Mitte mit Hecke und fünf Toren und den Plätzen davor; Anger, Dorfkrug, Pilgerherberge), dann die

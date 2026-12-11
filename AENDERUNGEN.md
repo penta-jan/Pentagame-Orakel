@@ -9,6 +9,11 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 11.12.2026
 
+- **3 Das Nest gekürzt** (S. 119, PR #133): Der Rabe ist nicht mehr „noch flaumig und zu schwach zum Fliegen“, bekommt keine
+  „Fleischstückchen“ mehr, duckt sich nicht bei jedem Donner, und sein Gefieder glänzt nicht mehr blau; „frei“ am Schluss
+  gestrichen. Handlung und Sprüche unverändert, de und en.
+- **Fantasy-Ausgabe: weniger Platz nach dem Spruch** (PR #133): Der Spruch unter der Überschrift steht ohne `\epigraph`
+  (dessen leere Quellenzeile kostete eine Zeile). Seither läuft keine Geschichte mehr über (vorher 3, 6, 45, 56).
 - **Initialen für „Pentagonien“ und „Die fünf Helden“** (S. 61 und 63, PR #132): „W“ in der Farbe der Erde (das Land, die Mitte), „I“ in Dunkelgrau (gehört keiner Figur). Damit das Tal auf eine Seite passt, ist diese Seite im Orakel um eine Zeile verlängert.
 - **Fantasy-Ausgabe: Wappenschilde statt Kreise** (PR #131, nicht in der Vorabfassung): Im Verzeichnis stehen statt der Namen die kleinen Schilde der Figuren, in der Kopfzeile statt der Kreise mit den chinesischen Zeichen ebenfalls die Schilde.
 - **Neues Kapitel „Pentagonien“** (S. 61–62, PR #130): Das Tal und die Karte stehen jetzt unter „Pentagonien“ (englisch „Pentagonia“); „Die fünf Helden“ beginnt danach als eigenes Kapitel (S. 63) mit den Fünf, „Wie man die Geschichten liest“ und den Porträts. Auch in der Fantasy-Ausgabe. Das Orakel wird dadurch 2 Seiten länger (253 statt 251).

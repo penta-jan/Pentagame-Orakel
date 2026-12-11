@@ -9,11 +9,12 @@
 \setlength{\epigraphwidth}{0.62\textwidth}
 \setlength{\epigraphrule}{0pt}
 \setlength{\beforeepigraphskip}{0.2\baselineskip}
-\setlength{\afterepigraphskip}{1.2\baselineskip}
+\setlength{\afterepigraphskip}{0.5\baselineskip}% knapp: der Spruch gehört zur Geschichte
 \renewcommand{\epigraphsize}{\small}
 \renewcommand{\textflush}{flushright}
 % Urteil als Motto rechts oben
-\newcommand{\motto}[1]{\epigraph{\itshape #1}{}}
+% (ohne \epigraph: dessen leere Quellenzeile kostete eine Zeile)
+\newcommand{\motto}[1]{\par\vspace{0.2\baselineskip}{\raggedleft\small\itshape #1\par}\vspace{0.6\baselineskip}}
 \usepackage{xcolor}
 \usepackage{tikz}
 \newfontfamily\cjk{Noto Serif CJK TC}

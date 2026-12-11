@@ -92,8 +92,14 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
   **Hintergrund, nie erklärt** (11.12.2026): Druweiler liegt in der Talmitte auf einer kleinen Kuppe. Solche runden
   Dörfer liegen meist auf einer Anhöhe; diese war vor dem Dorf ein Thingplatz, eine frühe Fluchtburg oder ein
   Heiligtum, daher der Ring der Häuser und der alte Runenstein in der Mitte. Die Wege laufen unten um die Kuppe
-  herum, über Kreuz am Dorf vorbei; hinauf führen nur die fünf Eingänge. (Vorbilder für die Form: Eguisheim,
-  die fünfeckige Festung Drusenheim, beide im Elsass.)
+  herum, über Kreuz am Dorf vorbei; hinauf führen nur die fünf Eingänge. Vorbilder für die Form:
+  - Eguisheim im Elsass: Ringe von Häusern um die Burg in der Mitte.
+  - Die Circulades im Languedoc, Dörfer in Ringen um Kirche oder Burg, aus dem Mittelalter; etwa
+    Saint-Pons-de-Mauchiens (auf einem Felssporn, um eine Burgkapelle des 12. Jh.), Alairac, Bram.
+  - Lucignano in der Toskana: auf der Kuppe eines Hügels, Gassen in ellipsenförmigen Ringen, oben Kirche und
+    Rathaus, wo früher die Burg stand.
+  - Die Rundlinge im Wendland: Höfe strahlenförmig um einen runden Dorfplatz, die Giebel zur Mitte, ein Zugang;
+    allerdings im flachen Land.
   Der Name „Drudenfuß“ (Ritter Rüdiger vom und zum Drudenfuß) spielt auf die Drude und auf das Fünfeck der Wege an.
   Im Frühjahr tritt der Fluss über die Ufer (60, Begegnungen L und Erde–Wasser). Der Fluss
   fließt aus dem Tal zur Burg des Grafen, zur Stadt und bis ans Meer (39).

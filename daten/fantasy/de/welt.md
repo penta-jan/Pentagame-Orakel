@@ -54,7 +54,7 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
   (Buchen, weiter oben Fichten), der Steinbruch des Klosters und, im Fels über dem Tal, eine Silberader (23).
 - **Der Bach** entspringt am Talschluss im Fels, gleich oberhalb der Mühle, fließt durch ihren Teich (die Klause)
   und über das Mühlrad, durch den Wald des Abts (41), hinüber ans Ostufer durch den Weiher der Bäuerin und
-  am Dorf vorbei, schwingt zurück an den Hang unter dem Kloster (59) und wird unterhalb zum **Fluss**.
+  am Dorf vorbei, schwingt zurück an den Hang unter dem Kloster (59) und wird unterhalb zum **Fluss**, der **Drude**.
   Auf dem Brett gelesen: vom Wasser zum Holz am Rand entlang, dann an der Seite des inneren Fünfecks am Dorf
   vorbei hinüber zur Erde, dann wieder am Rand entlang zum Feuer und aus dem Tal hinaus. Mühle, Gut und
   Kloster liegen am Westufer, der Hof der Bäuerin und die Schmiede am Ostufer, die Schmiede am Talausgang,
@@ -81,7 +81,9 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 - **Der Weiher der Bäuerin** liegt in der Talmitte am Ostufer, neben ihrem Hof: ein großer, von ihren
   Vorfahren aufgestauter Weiher mit altem Damm (9), auf dem sie ein Boot hat (10). Er ist ihr Eigentum;
   einen natürlichen See gibt es im Tal nicht.
-- **Die Aue** liegt im unteren Tal am Fluss: Wiesen des Klosters, Felder der Bäuerin.
+- **Die Aue** liegt im unteren Tal an der Drude: Wiesen des Klosters, Felder der Bäuerin. Oben ums Dorf ist der
+  Boden steinig und felsig; darum laufen die Wege nicht geradewegs zu den Toren, sondern über Kreuz am Dorf vorbei.
+  Der Name „Drudenfuß“ (Ritter Rüdiger vom und zum Drudenfuß) spielt auf die Drude und auf das Fünfeck der Wege an.
   Im Frühjahr tritt der Fluss über die Ufer (60, Begegnungen L und Erde–Wasser). Der Fluss
   fließt aus dem Tal zur Burg des Grafen, zur Stadt und bis ans Meer (39).
 - **Der Hügel** am Osthang über dem Dorf mit dem Feuerplatz für die Sonnenwende (3, 22).
@@ -108,6 +110,26 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   **Falltor**; jeder Hof erreicht das Dorf durch das Tor, das ihm gegenüberliegt. (Das ist das Pentagame:
   Fünf wollen in die Mitte, jeder durch das Tor gegenüber, und räumen dabei weg, was im Weg liegt. Stoff für
   eine eigene Geschichte, nicht für die sechzig.)
+  Idee (11.12.2026, noch nicht in den Geschichten): Ein alter Brauch: Im Frühjahr laufen die Leute jedes Hofes
+  durch das Tor gegenüber zum Tanzplatz unter der Linde; wer zuerst ankommt, eröffnet den Tanz. Unter der Linde
+  wurde früher auch Gericht gehalten (Gerichtslinde).
+- **Die fünf Tore und ihre Plätze** (11.12.2026): Jedes Tor hat die Farbe des Hofes gegenüber, aber niemand streicht
+  es an; man erkennt es an seinem Platz davor, und der gehört zum Element. Das Dorf spiegelt das Tal im Kleinen
+  („quod est inferius est sicut quod est superius“).
+  - **Blaues Tor** (Süden, Wasser): Tränke und Furt; hier fließt der Bach am Dorf entlang, das Vieh wird getränkt,
+    die Frauen waschen.
+  - **Weißes Tor** (Ostsüdost, Metall): die Bleiche, die Wiese am Bach, auf der das Leinen in der Sonne weiß wird.
+  - **Grünes Tor** (Westsüdwest, Holz): die Krautgärten gleich vor dem Etter.
+  - **Rotes Tor** (Nordwest, Feuer): das Backhaus des Dorfes, wegen der Feuergefahr am Rand. Gleich dahinter beginnt
+    der Wald Richtung Wehrturm und Mühle, wo man das Holz für den Ofen holt; die Felsen dort sind rötlich und
+    erzhaltig.
+  - **Gelbes Tor** (Nordost, Erde): die Lehmgrube, gelber Lehm für Wände und Ziegel, steiniger Grund.
+  **Lehm** für Ziegel, Wände und Dämme kommt aus der Lehmgrube am gelben Tor, nahe am Bach und an der Bäuerin
+  (1, 9, 33; die Ziegel trocknen auf dem Brachfeld daneben). Feinen **Töpferton** gibt es seit dem Hochwasser am Hang
+  unter dem Kloster (59); ein Bruder dreht daraus Krüge (Erde–Feuer). Weißen Ton für Tiegel holt der Schmied von
+  außerhalb des Tals (29).
+  Gebacken wird im Backhaus am roten Tor, in der Mühle (die Müllerin hat ihren eigenen Backofen) und im Kloster;
+  Krüge und Ziegel brennt der Schmied in seinem Brennofen.
 - **Die Brücken.** Wo die Wege über Kreuz den Bach queren, liegen Brücken beim Dorf (41); eine weitere unten am
   Weg zwischen Kloster und Schmiede.
 - **Der Glockenstuhl** auf dem Dorfplatz trägt eine kleine Glocke, etwa so groß wie ein Melkeimer: Die Bäuerin hat
@@ -115,13 +137,18 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   schon Theophilus im 12. Jahrhundert den Glockenguss.
 - **Die Pilgerherberge** des Klosters im Dorf hat drei Kammern; dort übernachten die Pilger auf dem Weg über
   den Pass (39, 52). Sonst übernachtet niemand im Dorf.
-- **Der Krugwirt** hört alles und erzählt alles weiter; aus dem Dorfkrug kommen die Gerüchte.
+- **Der Krüger**, der Wirt des Dorfkrugs, hört alles und erzählt alles weiter; aus dem Dorfkrug kommen die Gerüchte.
 - **Kinder** gibt es, sie kommen nur selten vor (25); der Gänsejunge und der Hütejunge der Bäuerin.
 - Eine Skizze des Tals liegt in `skizzen/tal.tex`.
-- **Der Dorfkrug** am Dorfplatz, mit Scheune (54); davor sitzen die Burschen (13), drinnen schenkt der Wirt aus
-  (48, 49, 54). Übernachten kann man im Dorf nicht; ein Wirtshaus mit Pferdewechsel gäbe es erst oben am Pass.
+- **Der Dorfkrug** am Dorfplatz, mit Scheune (54); davor sitzen die Burschen (13), drinnen schenkt der Krüger aus
+  (48, 49, 54). Ein Wirtshaus ist der Krug nicht: Übernachten kann man im Dorf nicht; ein Wirtshaus mit Pferdewechsel gäbe es erst oben am Pass.
   Bier und Brot gibt es auch in der Mühlschänke der Müllerin.
-- **Die Kirche** des Dorfes ist die Klosterkirche; eine eigene Dorfkirche gibt es nicht.
+- **Keine Dorfkirche, mit Absicht.** Das Religiöse bleibt so allgemein, dass es sich übertragen lässt: Ein Kloster
+  mit Abt und Mönchen könnte ebenso ein buddhistisches sein, und dazu passt das Wu Xing. Darum keine Kirche, keine
+  Messe, keine Heiligen, keine christlichen Feste. Was es gibt: den **Friedhof** des Dorfes mit niedriger Mauer
+  (ursprünglich „eingefriedeter Hof“); die Mönche liegen im Kloster. Zu Begräbnissen und Festen kommt ein Mönch
+  herunter. Die Glocke im Glockenstuhl passt in beide Welten. Eine kleine Kapelle, eher ein Schrein, gibt es im
+  Dorf wohl; sie wird aber nie erwähnt.
 - **Zäune**: Gärten haben Flechtzäune oder Hecken, Weiden und Koppeln Latten- oder Stangenzäune.
 
 ## Die fünf Orte der Figuren
@@ -238,7 +265,7 @@ fünf nebenher aus; im Kloster gibt es Brüder, die töpfern oder schreiben.
 - **Die Müllerin** besitzt Haus mit Stube und Backofen, Schafe, Brunnen, Teich mit Klause, Kräutergarten und den Erlenbruch; die Mühle führt sie für das Kloster.
 - **Das Dorf gemeinsam**: Dorfbrunnen (25), Erntewagen (21), Feuerplatz auf dem Hügel, der Dorfplatz mit Linde und Weide; das Moor ist
   strittig (24).
-- **Weitere Leute im Dorf**: der Wirt und sein Sohn (48, 49, 54), der Mühlknecht der Müllerin, Burschen, Kinder, Pilger auf dem
+- **Weitere Leute im Dorf**: der Krüger und sein Sohn (48, 49, 54), der Mühlknecht der Müllerin, Burschen, Kinder, Pilger auf dem
   Weg über den Pass (52).
 
 Müllerin, Meierin, Schmied und Schulze: die alten Ämter jedes Tals, und heute die häufigsten deutschen
@@ -258,7 +285,7 @@ habe einen Schatz im Turm (32) und baue den Turm aus Angst (45).
 | Figur | Wie sie wirklich ist | Was das Dorf über sie redet |
 |---|---|---|
 | Bäuerin | jung, voller Pläne, ungeduldig, warmherzig | Keiner ist ihr gut genug; zu stolz für einen Bauern; sie habe es auf das Gut des Ritters abgesehen. |
-| Schmied | hitzköpfig, großzügig, im Kern weich (3) | Säufer und Raufbold; verschenkt alles und steht beim Wirt in der Kreide. |
+| Schmied | hitzköpfig, großzügig, im Kern weich (3) | Säufer und Raufbold; verschenkt alles und steht beim Krüger in der Kreide. |
 | Abt | geduldig, verlässlich, sorgt vor | Reich und geizig, der Speicher voll vom Zehnten (14); im Kloster gebe es Wein und Fleisch an Fasttagen; das Silber aus dem Berg (23) liege in der Krypta. |
 | Ritter | jung und im Grunde unsicher; streng, weil er Vater und Großvater gerecht werden will (20, 45); im Kloster aufgewachsen (45) | Hochnäsig, ein Junge, der den Herrn spielt; der Graf habe ihn heimgeschickt; er habe einen Schatz (32). |
 | Müllerin | tief, verschwiegen, weise | Hexe, schickt Gewitter (3), verhext Bier (54); und wie allen Müllern sagt man ihr nach, sie nehme mehr Mahlgeld, als ihr zusteht; dazu, sie schenke zu knapp ein (Wasser–Metall). |

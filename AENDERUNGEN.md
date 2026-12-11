@@ -1,0 +1,39 @@
+# Änderungen seit der Vorabfassung
+
+Die Vorabfassung (5 Exemplare, Hardcover A5, WIRmachenDRUCK, Auftrag 755152) wurde am 10.12.2026 in Druck
+gegeben: Inhalt `main-geschichten-druck.pdf` (252 Seiten), Umschlag `umschlag.pdf` (Stand von `main` nach
+PR #125; Umschlag auf Wunsch der Druckerei mit 18 mm Rücken, `make umschlag RUECKEN=18`).
+
+Hier steht jede Änderung danach, damit man sie in den gedruckten Exemplaren nachschlagen kann.
+Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
+
+## 11.12.2026
+
+- **33 Die Ziegel** (S. 179, PR #126): Der Abt formt die Ziegel „drüben an der Lehmgrube vor dem Dorf“ und legt sie
+  „auf das Brachfeld daneben“ (statt „auf die Wiese“); „am Feldrand“ statt „am Wiesenrand“; der Schmied „klopfte auf
+  die Ziegel“ statt „klopfte an“. welt.md: woher Lehm und Ton kommen.
+- **welt.md: die fünf Tore und ihre Plätze**: Tränke und Furt (blau, Süden), Bleiche (weiß), Krautgärten (grün),
+  Backhaus am Wald mit rötlichen, erzhaltigen Felsen (rot, Nordwest), Lehmgrube (gelb); wo gebacken und gebrannt wird.
+- **Wahlspruch des Abts** (PR #126): „Ara et labora“ („Pflüge und arbeite“) statt „Ora et labora“; S. 65 (de/en).
+- **welt.md**: Eine Kapelle (eher ein Schrein) gibt es, sie wird nie erwähnt. Idee des Laufs zum Tanzplatz unter der Linde
+  vermerkt (noch nicht in den Geschichten); Torsteine wieder verworfen.
+- **Der Fluss heißt die Drude** (nur `welt.md`): Der Bach wird unterhalb des Klosters zur Drude; die Aue liegt dort unten,
+  ums Dorf ist der Boden steinig, darum führen die Wege über Kreuz am Dorf vorbei und nicht geradewegs zu den Toren.
+- **Friedhof, aber keine Dorfkirche** (nur `welt.md`): Das Religiöse bleibt mit Absicht übertragbar (das Kloster könnte
+  auch ein buddhistisches sein). Das Dorf hat einen ummauerten Friedhof, die Mönche liegen im Kloster; keine Kirche,
+  keine Messe, keine Heiligen, keine christlichen Feste. (Ein Eintrag „Kapelle und Kirchhof“ vom selben Tag ist
+  damit zurückgenommen.)
+- **Kräuterkundig** (PR #126): Geschichte 25 (S. 163) „Die kräuterkundige Müllerin brauchte für ihren Trank reines Wasser“
+  (englisch „The miller, who knew her herbs, …“).
+- **Die beiden Frauen besser unterscheidbar** (PR #126; englisch „the old woman“, „the fair one“):
+  - Müllerin als „die alte Frau“, wo sie schon eingeführt ist: 5 (S. 123), 6 (S. 125), 16 (S. 145).
+  - Müllerin „knirschte sie“: 3 (S. 119).
+  - Bäuerin als „die Schöne“ bzw. „die schöne Bäuerin“, wo der Ritter im Spiel ist: 10 (S. 133), 36 (S. 185),
+    44 (S. 201), 51 (S. 215), 53 (S. 219).
+  - Klares Subjekt: 49 (S. 211) „Die Bäuerin konnte sie nicht vergessen.“; Begegnung R (S. 105) „sagte sich Morgana“.
+- **Eindeutige Subjekte** (PR #126), wo „sie“ Bäuerin oder Müllerin meinen konnte:
+  Geschichte 4 (S. 121) „Die Müllerin ging zum Ritter.“; 50 (S. 213) „Sie gab die Schafe der Bäuerin, …:
+  Die solle sie in ihren Stall nehmen; …“; 56 (S. 225) „Früher, das wusste Morgana noch, …“ (englisch entsprechend).
+- **Krüger statt Wirt** (PR #126): Der Wirt des Dorfkrugs heißt jetzt „der Krüger“, englisch „the taverner“.
+  Geändert in Begegnung N (S. 97, „der Krüger aus dem Dorf“), Geschichte 48 (S. 209, „Sohn des Krügers“),
+  49 (S. 211, „Fenster des Krügers“), 54 (S. 221, „Scheune des Krügers“) und in `daten/fantasy/de/welt.md`.

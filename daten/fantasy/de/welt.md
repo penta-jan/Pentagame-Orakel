@@ -89,7 +89,9 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 - **Die Aue** liegt im unteren Tal an der Drude: Wiesen des Klosters, Felder der Bäuerin. Oben ums Dorf ist der
   Boden steinig und felsig. Warum die Wege über Kreuz am Dorf vorbeilaufen statt geradewegs zu den Toren, ist offen;
   die Steinigkeit allein ist keine gute Begründung (11.12.2026). Im Text vorerst keine Begründung.
-  **Hintergrund, nie erklärt** (11.12.2026): Druweiler liegt in der Talmitte auf einer kleinen Kuppe. Solche runden
+  **Hintergrund, nie erklärt** (11.12.2026): Druweiler liegt in der Talmitte auf einer kleinen Kuppe. Sie ist nicht hoch, kaum mehr als eine
+  Erhebung: Die Drude fließt unten vorbei, das Grundwasser steht nicht tief, und so konnte man oben in der Mitte den
+  Brunnen graben, damit sich das Dorf wie eine Burg verteidigen ließ (11.12.2026). Solche runden
   Dörfer liegen meist auf einer Anhöhe; diese war vor dem Dorf ein Thingplatz, eine frühe Fluchtburg oder ein
   Heiligtum, daher der Ring der Häuser und der alte Runenstein in der Mitte. Die Wege laufen unten um die Kuppe
   herum, über Kreuz am Dorf vorbei; hinauf führen nur die fünf Eingänge. Vorbilder für die Form:

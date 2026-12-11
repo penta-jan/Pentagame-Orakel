@@ -105,8 +105,8 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   Festplatz; er gehört dem Kloster. Darauf der **Dorfbrunnen** (25) und die **Tanzlinde**; die alte, hohle
   fällt der Ritter quer über den Platz, die Bäuerin pflanzt eine junge (42). Hier wird beim Herbstfest
   getanzt (48). Das Kloster liegt nicht im Dorf, sondern darüber am Hang.
-- **Etter und Falltore.** Das Dorf liegt im inneren Fünfeck der Wege und ist von einem Etter umgeben, einem
-  Dorfzaun aus Hecke und Flechtwerk. Wo die Wege über Kreuz einander schneiden, an den fünf Ecken, steht je ein
+- **Dorfzaun und Tore.** Das Dorf liegt im inneren Fünfeck der Wege und ist von einem Dorfzaun aus Hecke und
+  Flechtwerk umgeben (früher hieß er Etter; wir schreiben „Hecke“, „Zaun“ und „Tore“). Wo die Wege über Kreuz einander schneiden, an den fünf Ecken, steht je ein
   **Falltor**; jeder Hof erreicht das Dorf durch das Tor, das ihm gegenüberliegt. (Das ist das Pentagame:
   Fünf wollen in die Mitte, jeder durch das Tor gegenüber, und räumen dabei weg, was im Weg liegt. Stoff für
   eine eigene Geschichte, nicht für die sechzig.)
@@ -119,7 +119,7 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   - **Blaues Tor** (Süden, Wasser): Tränke und Furt; hier fließt der Bach am Dorf entlang, das Vieh wird getränkt,
     die Frauen waschen.
   - **Weißes Tor** (Ostsüdost, Metall): die Bleiche, die Wiese am Bach, auf der das Leinen in der Sonne weiß wird.
-  - **Grünes Tor** (Westsüdwest, Holz): die Krautgärten gleich vor dem Etter.
+  - **Grünes Tor** (Westsüdwest, Holz): die Krautgärten gleich vor dem Zaun.
   - **Rotes Tor** (Nordwest, Feuer): das Backhaus des Dorfes, wegen der Feuergefahr am Rand. Gleich dahinter beginnt
     der Wald Richtung Wehrturm und Mühle, wo man das Holz für den Ofen holt; die Felsen dort sind rötlich und
     erzhaltig.

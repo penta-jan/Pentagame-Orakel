@@ -444,9 +444,15 @@ def einzeln(sprache, basis):
             begeg = [buchstabe['%s-%s' % (a, ziel(a, s))] for s in SCHRITTE]
             paare_von = sorted(('%s-%s' % (a, ziel(a, s)) for s in SCHRITTE), key=lambda k: buchstabe[k])
             er = (F[a]['pron']['nom'] if sprache == 'de' else {'Holz': 'she', 'Wasser': 'she'}.get(a, 'he')).capitalize()
-            verweis = tx['figur'] % (er, tlink(eigene[0]), tlink(eigene[-1]),
-                                     ', '.join(plink(k) for k in paare_von[:-1]), plink(paare_von[-1]))
-            with open(os.path.join(ziel_dir, 'figur-%s.tex' % a), 'w', encoding='utf-8') as f:
+            # zwei Fassungen: einzeln/ fürs Orakel (Verweise auf Tripel und Paare),
+            # held/ für die Fantasy-Ausgabe (Verweise auf Geschichten und Begegnungen)
+            flink = lambda k: '\\hyperlink{begegnung:%s}{%s}' % (buchstabe[k], buchstabe[k])
+            glink = lambda m: '\\hyperlink{geschichte:%d}{%d}' % (m, m)
+            for ordner, tl, pl in (('einzeln', tlink, plink), ('held', glink, flink)):
+              verweis = tx['figur'] % (er, tl(eigene[0]), tl(eigene[-1]),
+                                       ', '.join(pl(k) for k in paare_von[:-1]), pl(paare_von[-1]))
+              os.makedirs(os.path.join(basis, 'build', 'fantasy', sprache, ordner), exist_ok=True)
+              with open(os.path.join(basis, 'build', 'fantasy', sprache, ordner, 'figur-%s.tex' % a), 'w', encoding='utf-8') as f:
                 # unter dem Text das Wappen: Schild in der Farbe des Elements, Pentagramm, Anfangsbuchstabe des Vornamens
                 f.write('\\orakelgeschichte{\\verz{}{%s}{figur:%s}\\hypertarget{figur:%s}{%s}}{%s}{%s}\n%s\n\n\\vfill{\\centering\\wappen{%s}{%s}{%s}\\par}\n\\orakelgeschichteende\n'
                         % (titel, a, a, titel, tx['steht'] % (F[a]['nom'][0].upper() + F[a]['nom'][1:], E_NAME[sprache][a]), verweis, text,

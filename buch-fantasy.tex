@@ -18,6 +18,19 @@
 \usepackage{tikz}
 \newfontfamily\cjk{Noto Serif CJK TC}
 \input{tex/kreise}
+\usetikzlibrary{decorations.text}
+\input{tex/wappen}
+\usepackage{ragged2e}
+% Die fünf Helden: je eine Seite mit Porträt und Wappen (build/fantasy/<sprache>/held/), wie im Orakel mit Geschichten
+\newcommand{\verz}[3]{\phantomsection\addcontentsline{toc}{section}{#2}}
+\newcommand{\geschichtewer}{}\newcommand{\geschichteverweis}{}
+\newcommand{\orakelgeschichte}[3]{%
+  \gdef\geschichtewer{#2}\gdef\geschichteverweis{#3}%
+  {\centering\large\bfseries #1\par}\medskip
+  \begingroup\small\justifying\setlength{\parindent}{1em}\noindent\ignorespaces}
+\newcommand{\orakelgeschichteende}{%
+  \par\endgroup\vfill
+  {\centering\footnotesize\ifx\geschichtewer\empty\else{\itshape\geschichtewer.}\par\smallskip\fi\geschichteverweis\par}}
 % Im Kopf statt „Geschichten“ / „Begegnungen“: die Elemente als Kreise
 \newcommand{\kopfradius}{0.6em}
 \DeclareRobustCommand{\kopfkreise}[3]{\normalfont\raisebox{2pt}{\mycombination[\kopfradius]{#1}{#2}{#3}}}
@@ -99,8 +112,7 @@
 \frontmatter
 \input{kapitel/fantasy/\sprache/titel}
 \mainmatter
-\input{kapitel/fantasy/\sprache/prolog}
-\input{kapitel/fantasy/\sprache/lesen}
+\input{kapitel/fantasy/\sprache/prolog}% mit „Wie man die Geschichten liest“ vor den fünf Helden, wie im Orakel
 \addchap{Verzeichnis}
 \markboth{Verzeichnis}{}
 Wer zuerst handelt, steht links; dann die zweite und die dritte Figur.

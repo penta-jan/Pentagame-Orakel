@@ -50,8 +50,8 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 ## Landschaft
 
 - **Namen** (Jans Fassung von `land.tex`, 11.12.2026): das **Drudental** in den südlichen Ausläufern der
-  **Drudenberge**, das Dorf **Druweiler**. **Drude** heißt jetzt der Bach selbst, von der Mühle an („ein kleiner Fluss
-  oder Bach“); in den Geschichten bleibt er „der Bach“. In der Dorfmitte ein Platz mit Kirchlein, Brunnen und Linde,
+  **Drudenberge**, das Dorf **Druweiler**. **Drude** heißt jetzt der Bach selbst, von der Mühle an. Im Tal ist er ein **Bach**, kein Fluss
+  (nicht schiffbar); in den Geschichten bleibt er „der Bach“. In der Dorfmitte ein Platz mit Kirchlein, Brunnen und Linde,
   an ihrer Wurzel ein uralter **Runenstein**. Vor dem blauen Tor bildet der Bach einen Teich; am roten Tor wird Holz
   geschlagen. Gilt `land.tex`, wo es dem Folgenden widerspricht.
 - **Das Tal** läuft von Norden nach Süden und hat Berge an drei Seiten. Im Norden **der Berg** mit dem
@@ -157,8 +157,8 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   „keine Dorfkirche, mit Absicht“), sie steht da und wird genannt; was darin geschieht, bleibt ungesagt: keine
   Messe, keine Heiligen, keine christlichen Feste. Was es gibt: den **Friedhof** des Dorfes mit niedriger Mauer
   (ursprünglich „eingefriedeter Hof“); die Mönche liegen im Kloster. Zu Begräbnissen und Festen kommt ein Mönch
-  herunter. Offen: Die Glocke aus Begegnung A hängt im Glockenstuhl auf dem Dorfplatz; mit der Dorfkirche
-  hinge sie eher in deren Dachreiter. (Die Kapelle von früher ist mit der Kirche hinfällig.)
+  herunter. Die Glocke aus Begegnung A hängt im Glockenstuhl auf dem Dorfplatz; das passt auch zur Kirche (Kirchen
+  haben ihren Glockenstuhl). Die Dorfkirche wird selten erwähnt, in den Geschichten möglichst gar nicht. (Die Kapelle von früher ist mit der Kirche hinfällig.)
 - **Zäune**: Gärten haben Flechtzäune oder Hecken, Weiden und Koppeln Latten- oder Stangenzäune.
 
 ## Die fünf Orte der Figuren

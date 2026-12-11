@@ -9,6 +9,11 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 11.12.2026
 
+- **12, Plünderer als Gerücht** (S. 137, PR #129): „Im heißesten Sommer seit Menschengedenken hieß es, Plünderer zögen
+  durchs Land“ (statt „zogen Plünderer durchs Land“); englisch „there was talk of plunderers roaming the land“.
+  welt.md: Durchs Tal zieht außer Pilgern niemand; die Plünderer tauchen nie auf und werden nie erklärt.
+- **welt.md**: Vorbilder runder Dörfer (Eguisheim, Circulades, Lucignano, Rundlinge) statt Drusenheim; die Kuppe ist
+  niedrig, der Brunnen in der Mitte macht das Dorf verteidigbar.
 - **Das Tal, Jans Fassung** (S. 61): Drudental, Druweiler, Drudenberge; Dorf mit fünf engen Eingängen; Platz mit
   Kirchlein, Brunnen, Linde und Runenstein; die fünf Tore mit ihren Plätzen; die fünf Güter; die Drude. Durchgesehen
   (PR #128): Tippfehler „aneinander“; Himmelsrichtungen an Karte und welt.md angeglichen (Meierhof östlich der

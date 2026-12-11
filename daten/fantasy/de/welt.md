@@ -89,11 +89,23 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 - **Die Aue** liegt im unteren Tal an der Drude: Wiesen des Klosters, Felder der Bäuerin. Oben ums Dorf ist der
   Boden steinig und felsig. Warum die Wege über Kreuz am Dorf vorbeilaufen statt geradewegs zu den Toren, ist offen;
   die Steinigkeit allein ist keine gute Begründung (11.12.2026). Im Text vorerst keine Begründung.
-  **Hintergrund, nie erklärt** (11.12.2026): Druweiler liegt in der Talmitte auf einer kleinen Kuppe. Solche runden
+  **Hintergrund, nie erklärt** (11.12.2026): Druweiler liegt in der Talmitte auf einer kleinen Kuppe. Sie ist nicht hoch, kaum mehr als eine
+  Erhebung: Die Drude fließt unten vorbei, das Grundwasser steht nicht tief, und so konnte man oben in der Mitte den
+  Brunnen graben, damit sich das Dorf wie eine Burg verteidigen ließ (11.12.2026).
+- **Niemand zieht durch** (11.12.2026): Pass und Berge schützen das Tal; außer Pilgern zieht hier niemand durch,
+  keine Heere, keine Söldner. Die Plünderer in 12 sind ein Gerücht („hieß es, Plünderer zögen durchs Land“):
+  Man fürchtet sie, gesehen hat sie niemand, und sie tauchen nie auf. Nie erklären, wer sie sind. Kämen sie doch,
+  wäre das Dorf auf seiner Kuppe die Zuflucht des Tals. Solche runden
   Dörfer liegen meist auf einer Anhöhe; diese war vor dem Dorf ein Thingplatz, eine frühe Fluchtburg oder ein
   Heiligtum, daher der Ring der Häuser und der alte Runenstein in der Mitte. Die Wege laufen unten um die Kuppe
-  herum, über Kreuz am Dorf vorbei; hinauf führen nur die fünf Eingänge. (Vorbilder für die Form: Eguisheim,
-  die fünfeckige Festung Drusenheim, beide im Elsass.)
+  herum, über Kreuz am Dorf vorbei; hinauf führen nur die fünf Eingänge. Vorbilder für die Form:
+  - Eguisheim im Elsass: Ringe von Häusern um die Burg in der Mitte.
+  - Die Circulades im Languedoc, Dörfer in Ringen um Kirche oder Burg, aus dem Mittelalter; etwa
+    Saint-Pons-de-Mauchiens (auf einem Felssporn, um eine Burgkapelle des 12. Jh.), Alairac, Bram.
+  - Lucignano in der Toskana: auf der Kuppe eines Hügels, Gassen in ellipsenförmigen Ringen, oben Kirche und
+    Rathaus, wo früher die Burg stand.
+  - Die Rundlinge im Wendland: Höfe strahlenförmig um einen runden Dorfplatz, die Giebel zur Mitte, ein Zugang;
+    allerdings im flachen Land.
   Der Name „Drudenfuß“ (Ritter Rüdiger vom und zum Drudenfuß) spielt auf die Drude und auf das Fünfeck der Wege an.
   Im Frühjahr tritt der Fluss über die Ufer (60, Begegnungen L und Erde–Wasser). Der Fluss
   fließt aus dem Tal zur Burg des Grafen, zur Stadt und bis ans Meer (39).

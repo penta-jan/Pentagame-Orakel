@@ -9,6 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 11.12.2026
 
+- **Fantasy-Ausgabe: Wappenschilde statt Kreise** (PR #131, nicht in der Vorabfassung): Im Verzeichnis stehen statt der Namen die kleinen Schilde der Figuren, in der Kopfzeile statt der Kreise mit den chinesischen Zeichen ebenfalls die Schilde.
 - **Neues Kapitel „Pentagonien“** (S. 61–62, PR #130): Das Tal und die Karte stehen jetzt unter „Pentagonien“ (englisch „Pentagonia“); „Die fünf Helden“ beginnt danach als eigenes Kapitel (S. 63) mit den Fünf, „Wie man die Geschichten liest“ und den Porträts. Auch in der Fantasy-Ausgabe. Das Orakel wird dadurch 2 Seiten länger (253 statt 251).
 - **Das Tal** (S. 61, Jan über Overleaf): Druweiler liegt „in seiner Mitte auf einer Anhöhe“; die Drude fließt „aus dem Tal in die Ebene“. Englisch nachgezogen.
 - **12, Plünderer als Gerücht** (S. 137, PR #129): „Im heißesten Sommer seit Menschengedenken hieß es, Plünderer zögen

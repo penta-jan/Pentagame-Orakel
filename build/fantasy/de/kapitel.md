@@ -524,7 +524,7 @@ Der Schmied nickte, zum ersten Mal ohne Widerspruch. Doch als Rüdiger im Herbst
 
 Beim Herbstfest wollte der Schmied den ersten Tanz mit der Bäuerin, und Rüdiger auch. Der Schmied plusterte sich auf, prahlte mit seinem Gold und forderte Rüdiger heraus, im Armdrücken, im Steinstoßen, im Trinken. Rüdiger wich nicht zurück. Er stellte sich ihm, Runde um Runde, bis tief in die Nacht.
 
-Der Schmied verlor, und weil er nicht verlieren konnte, legte er sich gleich noch mit der Müllerin an, die über ihn lachte. Sie stritten bis zum Morgen, und keiner gab nach. Den ersten Tanz hatte die Bäuerin da längst mit dem Sohn des Wirts getanzt.
+Der Schmied verlor, und weil er nicht verlieren konnte, legte er sich gleich noch mit der Müllerin an, die über ihn lachte. Sie stritten bis zum Morgen, und keiner gab nach. Den ersten Tanz hatte die Bäuerin da längst mit dem Sohn des Krügers getanzt.
 
 Rüdiger saß erschöpft am Brunnen, die Hände wund. Die Müllerin setzte sich zu ihm. »Steh für das ein, was dir gehört. Es gibt Zeiten, in denen du dich behaupten musst, laut und sichtbar, gegen jeden, der dir den Platz streitig macht«, sagte sie. Dann, nach einer Weile: »Doch miss deine Kräfte: Auf jeden Kampf folgt ein Winter.«
 

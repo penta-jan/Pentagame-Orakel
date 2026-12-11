@@ -9,6 +9,10 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 11.12.2026
 
+- **Kapelle und Kirchhof im Dorf** (nur `welt.md`, kein gedruckter Text betroffen): Fachwerkkapelle mit Dachreiter am
+  Dorfplatz, Pfarrei des Klosters (ein Mönch liest sonntags die Messe), Kirchhof mit Mauer für die Dorfleute,
+  Mönche im Kloster begraben; Bertas Glocke im frei stehenden Glockenstuhl neben der Kapelle. Bisher hieß es,
+  das Dorf habe keine eigene Kirche.
 - **Kräuterkundig** (PR #126): Geschichte 25 (S. 163) „Die kräuterkundige Müllerin brauchte für ihren Trank reines Wasser“
   (englisch „The miller, who knew her herbs, …“).
 - **Die beiden Frauen besser unterscheidbar** (PR #126; englisch „the old woman“, „the fair one“):

@@ -7,6 +7,12 @@ PR #125; Umschlag auf Wunsch der Druckerei mit 18 mm Rücken, `make umschlag RUE
 Hier steht jede Änderung danach, damit man sie in den gedruckten Exemplaren nachschlagen kann.
 Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
+## 12.12.2026
+
+- **Porträt des Ritters gekürzt** (S. 66 der Vorabfassung, PR #136): von 205 auf 141 Wörter, so lang wie die anderen
+  (117–147). Gestrichen: Geschwister, Urkunden des Abts, die Pferde und die Hörigen „auf kargem Land, deren Abgaben kaum
+  für den Hafer reichen“; die Pflichten des Vogts auf das Wesentliche verkürzt. de und en.
+
 ## 11.12.2026
 
 - **3 Das Nest gekürzt** (S. 119, PR #133): Der Rabe ist nicht mehr „noch flaumig und zu schwach zum Fliegen“, bekommt keine

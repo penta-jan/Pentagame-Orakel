@@ -148,13 +148,13 @@ Der Ritter lud die letzte Garbe auf und betrachtete das Stoppelfeld, auf dem die
 ## 14 · Die Scheune
 *Schmied → Abt → Müllerin · II Prüfen · „Der Winter prüft den Sommer.“*
 
-Im Frühjahr hatte Sebald mehr gearbeitet als je zuvor, und den Sommer über lebte er davon, als würde es nie Winter. Er feierte, lud das halbe Dorf ein und verschenkte, was er hatte: den Nachbarn seine Kohle, den Burschen sein Bier und dem Kloster Nägel und Beschläge, mehr, als es brauchte.
+Im Frühjahr hatte Sebald mehr gearbeitet als je zuvor, und den Sommer über lebte er davon, als würde es nie Winter. Er feierte und verschenkte, was er hatte: den Nachbarn seine Kohle, den Burschen sein Bier und dem Kloster Nägel und Beschläge, mehr, als es brauchte.
 
-Der Abt aber dachte an den Winter. Als über den Bergen dunkle Wolken aufzogen und das Heu noch auf den Wiesen lag, ging er zur Müllerin und wollte von ihr wissen, wann der Regen komme. Die Müllerin sah lange zum Himmel und auf die Schwalben und sagte: in drei Tagen, nicht später. Also mähten sie und fuhren ein, Tag und Nacht.
+Der Abt aber dachte an den Winter. Als über den Bergen dunkle Wolken aufzogen und das Heu noch auf den Wiesen lag, wollte er von der Müllerin wissen, wann der Regen komme. Sie sah lange zum Himmel und auf die Schwalben und sagte: in drei Tagen, nicht später. Also mähten sie und fuhren ein, Tag und Nacht.
 
-Am dritten Abend war die Scheune voll bis unters Dach. Sebald, der den Sommer über nichts beiseitegelegt hatte, lachte: Bis zum Winter sei es noch weit. Der Abt setzte sich zu ihm und schwieg eine Weile. »Sorge vor, solange es warm ist«, sagte er dann nachdenklich. »Was du in guten Tagen zusammenträgst, muss dich durch die kargen tragen. Erst der Winter zeigt, ob du genug gesammelt hast.«
+Am dritten Abend war die Scheune voll bis unters Dach. Sebald lachte: Bis zum Winter sei es noch weit. Der Abt setzte sich zu ihm und schwieg eine Weile. »Sorge vor, solange es warm ist«, sagte er dann. »Was du in guten Tagen zusammenträgst, muss dich durch die kargen tragen. Erst der Winter zeigt, ob du genug gesammelt hast.«
 
-Im Winter kam Sebald frierend den Hang herauf ans Kloster, ohne Kohle für seine Esse und ohne Mehl, und der Abt gab ihm aus seinen Vorräten. Er selbst aber ging jede Woche in die Scheune und sah nach, wie weit der Heustock gesunken war, auch als längst klar war, dass das Heu reichte. Im Dorf hieß es bald, der Abt zähle sein Heu wie ein Geizhals sein Geld. Die Müllerin sah es und sprach: »Wer nie genug zu haben glaubt, kommt nie zur Ruhe.«
+Im Winter kam Sebald frierend ans Kloster, ohne Kohle für seine Esse und ohne Mehl, und der Abt gab ihm aus seinen Vorräten. Er selbst aber ging jede Woche in die Scheune und sah nach, wie weit der Heustock gesunken war, auch als längst klar war, dass das Heu reichte. Im Dorf hieß es bald, der Abt zähle sein Heu wie ein Geizhals sein Geld. Die Müllerin sah es und sprach: »Wer nie genug zu haben glaubt, kommt nie zur Ruhe.«
 
 ## 15 · Der Meiler
 *Schmied → Abt → Bäuerin · III Begleiten · „Durch Verminderung gewinnen.“*

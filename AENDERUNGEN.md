@@ -9,7 +9,10 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 12.12.2026
 
-- **45 Die Wand gekürzt und neu begründet** (S. 203, PR #136): von 237 auf 181 Wörter. Der Graf befiehlt den Turmbau
+- **14 Die Scheune gekürzt** (S. 141, PR #136): von 233 auf 213 Wörter. Gestrichen: „lud das halbe Dorf ein“, „ging er zur
+  Müllerin“ (jetzt „wollte er von der Müllerin wissen“), „der den Sommer über nichts beiseitegelegt hatte“, „nachdenklich“,
+  „den Hang herauf“. de und en.
+- **45 Die Wand gekürzt und neu begründet** (S. 203, PR #136): von 237 auf 182 Wörter. Der Graf befiehlt den Turmbau
   wegen möglicher Plünderer über den Pass (statt „nach vielen Jahren im Dienst des Grafen wollte der Ritter auf seinem Gut
   bleiben“); der Abt schickt Quader und lässt dem Ritter zeigen, wie man baut, statt selbst zu kommen; abends kommt er
   vorbei. Gestrichen: der Großvater, „das obere Tal“, „auch ein freier“, die Dorfrede von der Furcht, „am Dorfrand

@@ -9,9 +9,47 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 12.12.2026
 
+- **21 Die Gemeinschaft gekürzt** (S. 155, PR #136): „und ein neues war so schnell nicht zu bekommen“, „angetrabt“,
+  „denn nur beides zusammen ergab ein Rad“, „bis er hell leuchtete“ gestrichen; „der sonst oft nur von ferne zusah“ statt
+  „der draußen am Dorfausgang …“ (die Schmiede liegt am Talausgang). de und en.
+- **Nur ein Extrem „seit Menschengedenken“** (PR #136): Es bleibt der heißeste Sommer in 12. Sonst: 2 (S. 117) „eine Dürre,
+  wie man sie lange nicht erlebt hatte“ (statt „wie sie keiner erlebt hatte“); 59 (S. 231) „so viel Wasser wie lange nicht“;
+  60 (S. 233) Gras „so hoch wie seit Jahren nicht“; Begegnung Abt–Müllerin (S. 93) „höher als sonst“.
+- **Bach statt Fluss** im Tal (PR #136): 60 (S. 233) zweimal, Begegnung Abt–Müllerin (S. 93); in 39 (S. 191) „die das Wasser
+  kannte wie keiner“ und „nicht ins Wasser“. „Wo der Fluss ins Meer geht“ bleibt (das ist weit draußen).
+- **11**: „nagelte er ein Hufeisen an den Stamm“.
+- **11 Die Narbe** (S. 135, PR #136): Statt eines Eisenschilds mit Wappen schlägt der Ritter ein Hufeisen in den Birnbaum,
+  zum Zeichen, dass der Baum ihm gehöre (ein Schild wäre teuer gewesen, lesen konnte kaum jemand, und es geht nur die
+  beiden an). Der Abt sagt ohne „Mit der Zeit verliert er seine Macht …“ (L4); das erzählt die Geschichte selbst. de und en.
+- **2 Die Auslese gekürzt** (S. 117, PR #136): „nichts so sehr wie“, „schnitt und erzog sie“, „und dagegen half kein
+  Gießen“, „und beide sahen, wie wenig es war“, „bevor er sprach“, „und trug die Bütte selbst den Hang hinunter“
+  gestrichen; der Ritter sagt ohne „Was jetzt in der Kelter liegt, ist dein Jahrgang …“ (L3), denn die Kelter kommt erst
+  danach. de und en.
+- **24 Das Land gekürzt** (S. 161, PR #136): Sonnentau und Bitterklee („ihre Kräuter“), „trockenen“, „an ihrem Teich“,
+  „und Dämme bauen“ gestrichen; der Abt sagt nur noch drei Sätze aus dem Orakel, ohne „Wer danach Geduld hat, erntet
+  reicher als zuvor“. de und en.
+- **36 Der Behelf gekürzt** (S. 185, PR #136): von 232 auf 205 Wörter. Gestrichen: „auch“, „auf dem Speicherboden
+  ausschütten“, „achtete auf Mäuse und Feuchtigkeit“, „stand er an der Speichertür“, „mit Brettern vom alten Wagen“,
+  „kniehoch“, „im Auftrag des Grafen“. de und en.
+- **14 Die Scheune gekürzt** (S. 141, PR #136): von 233 auf 213 Wörter. Gestrichen: „lud das halbe Dorf ein“, „ging er zur
+  Müllerin“ (jetzt „wollte er von der Müllerin wissen“), „der den Sommer über nichts beiseitegelegt hatte“, „nachdenklich“,
+  „den Hang herauf“. de und en.
+- **45 Die Wand gekürzt und neu begründet** (S. 203, PR #136): von 237 auf 182 Wörter. Der Graf befiehlt den Turmbau
+  wegen möglicher Plünderer über den Pass (statt „nach vielen Jahren im Dienst des Grafen wollte der Ritter auf seinem Gut
+  bleiben“); der Abt schickt Quader und lässt dem Ritter zeigen, wie man baut, statt selbst zu kommen; abends kommt er
+  vorbei. Gestrichen: der Großvater, „das obere Tal“, „auch ein freier“, die Dorfrede von der Furcht, „am Dorfrand
+  entlang“, „ließ Mörtel mischen“, „Es war wie damals im Kloster“. de und en.
+- **18 Der Amboss gekürzt** (S. 149, PR #136): von 237 auf 199 Wörter. Gestrichen: „am Dorfausgang“, „mitten zwischen die
+  Felder“, die Gänse, „seit Jahren“, „als der Ritter fort war“, „und sah ihn eindringlich an“, „die er ausgebessert haben
+  wollte“, „sorgfältig“. de und en.
+- **6 Das Ufer gekürzt** (S. 125, PR #136): von 256 auf 201 Wörter. Gestrichen: die Kühe, „und Sand“, die Schnur um das
+  Bündel, „umsichtig“, „ging am Dorf vorbei“, „und so bleibe es“, „wo früher nur Geröll gelegen hatte“. de und en.
+- **Porträt des Ritters gekürzt** (S. 66 der Vorabfassung, PR #136): von 205 auf 141 Wörter, so lang wie die anderen
+  (117–147). Gestrichen: Geschwister, Urkunden des Abts, die Pferde und die Hörigen „auf kargem Land, deren Abgaben kaum
+  für den Hafer reichen“; die Pflichten des Vogts auf das Wesentliche verkürzt. de und en.
 - **Wappen der fünf Helden von unten verankert** (S. 65–69 der jetzigen Zählung, PR #135): Das Wappen steht auf allen
   fünf Personenseiten in derselben Höhe über der Fußzeile, in beiden Büchern. Ausgemessen: über dem Wappen auf der
-  längsten Seite (Ritter) weniger Platz als darunter; im Orakel das Wappen dafür auf 80 % verkleinert.
+  längsten Seite (Ritter) weniger Platz als darunter; seit dem gekürzten Ritter-Porträt in beiden Büchern in voller Größe.
 - **Fantasy-Ausgabe: Verzeichnisse in den Anhang** (PR #135): Die Tabelle steht nicht mehr vorn, sondern als „Anhang:
   Verzeichnis nach Figuren“ hinten; dazu neu „Anhang: Verzeichnis nach Titeln“, alphabetisch ohne Artikel („Nest, Das“),
   Geschichten mit Zahl, Begegnungen mit Buchstabe.

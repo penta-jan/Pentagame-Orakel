@@ -1054,21 +1054,21 @@ daten/fantasy/de/figuren.yaml:
 daten/fantasy/de/kapitel.yaml:
   1.text: f437aa5308
   10.text: 52cdd2e43b
-  11.text: 1adc67b996
+  11.text: 15fd908946
   12.text: bb7a52735a
   13.text: b8b5868220
-  14.text: 8b9d5770ca
+  14.text: 94c0d3da9c
   15.text: ca97019ac9
   16.text: 065efe1061
   17.text: 93697c506e
-  18.text: d5e12b599e
+  18.text: ed67c7a271
   19.text: 19024c02e8
-  2.text: a2c244ce0a
+  2.text: 1eeb7b0b2b
   20.text: 0248a82910
-  21.text: 52bfc09a03
+  21.text: 4f4274ea32
   22.text: ce881b47c5
   23.text: 9d987f70e8
-  24.text: fe4d2d4242
+  24.text: 2495f6202f
   25.text: 0ef08ba4a3
   26.text: 7cabd07634
   27.text: a4935106ea
@@ -1081,17 +1081,17 @@ daten/fantasy/de/kapitel.yaml:
   33.text: cd0157744c
   34.text: d7dfc59b74
   35.text: 6fb99232a2
-  36.text: 21239213ba
+  36.text: fb01511f5f
   37.text: 0969610e58
   38.text: 87df6c643c
-  39.text: d0379a2778
+  39.text: 818f5bc42f
   4.text: 7ce3ea98d9
   40.text: 7a280e5ff1
   41.text: 25483ef1e2
   42.text: ba11296986
   43.text: 0627a50ac6
   44.text: 3095529aff
-  45.text: c3e464dffe
+  45.text: 08e2749879
   46.text: f990ba4150
   47.text: 13241252e9
   48.text: 830baa2edd
@@ -1106,9 +1106,9 @@ daten/fantasy/de/kapitel.yaml:
   56.text: 0f9a3c0bfb
   57.text: 9f69c88a83
   58.text: a6e6ad067d
-  59.text: fdbd0928c1
-  6.text: 6457642d1d
-  60.text: 18b77ee921
+  59.text: 2c6c9f28fc
+  6.text: 1063a66bb0
+  60.text: 78e5854318
   7.text: 96ebb8a385
   8.text: 5b65f0e593
   9.text: 7091f328eb
@@ -1116,7 +1116,7 @@ daten/fantasy/de/portraets.yaml:
   Erde.text: 12898730c8
   Feuer.text: 7728132c0b
   Holz.text: 53fe01bccf
-  Metall.text: 79d74713ec
+  Metall.text: 2c14fd32d6
   Wasser.text: bf6cbb7006
 daten/fantasy/de/szenen.yaml:
   Erde-Feuer.ding: 084f04b73a
@@ -1126,7 +1126,7 @@ daten/fantasy/de/szenen.yaml:
   Erde-Metall.ding: c57604db58
   Erde-Metall.text: de23fb18d8
   Erde-Wasser.ding: 34aefad978
-  Erde-Wasser.text: f5c6d5e386
+  Erde-Wasser.text: 05e7c87204
   Feuer-Erde.ding: 6bdab159bb
   Feuer-Erde.text: 7cd4fa632b
   Feuer-Holz.ding: db378a0b03

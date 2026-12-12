@@ -181,8 +181,9 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
 
 ## Beiwörter der Fünf
 
-Aus dem Titel der Fantasy-Ausgabe (12.12.2026): **die schöne Bäuerin, der starke Schmied, der arbeitsame Abt, der
-rechtschaffene Ritter und die weise Müllerin.** Sie können hier und dort in den Geschichten passen, sparsam. Bisher gilt
+Aus dem Titel der Fantasy-Ausgabe (12.12.2026): **die schlaue Bäuerin, der starke Schmied, der arbeitsame Abt, der
+rechtschaffene Ritter und die weise Müllerin.** „Schlau“ wie bauernschlau, damit die Bäuerin nicht aufs
+Schönsein beschränkt ist. Sie können hier und dort in den Geschichten passen, sparsam. Bisher gilt
 dort: die Müllerin nach ihrer Einführung „die alte Frau“, „kräuterkundig“ nur in 25; die Bäuerin „die Schöne“, vor
 allem, wo der Ritter dabei ist; Abt, Schmied und Ritter ohne Beiwort.
 

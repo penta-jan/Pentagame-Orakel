@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 12.12.2026
 
-- **Fantasy-Ausgabe: neuer Titel** (PR #139): „Geschichten aus Pentagonien“, Untertitel „Die schöne Bäuerin, der starke
+- **Fantasy-Ausgabe: neuer Titel** (PR #139): „Geschichten aus Pentagonien“, Untertitel „Die schlaue Bäuerin, der starke
   Schmied, der arbeitsame Abt, der rechtschaffene Ritter und die weise Müllerin“ (vorher „Die Bäuerin, der Schmied, der Abt,
   der Ritter und die Müllerin. Geschichten aus dem Pentagame-Orakel“). Die Beiwörter stehen auch in welt.md.
 - **Fantasy-Ausgabe: kleine Schilde mit Anfangsbuchstaben** (PR #138): In Kopfzeile und Verzeichnis zeigen die kleinen

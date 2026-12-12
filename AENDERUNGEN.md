@@ -9,6 +9,12 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 12.12.2026
 
+- **„Wie man die Geschichten liest“: nicht „im Lauf eines Jahres“** (S. 61, PR #140): Wer allen Empfehlungen folgt, erlebt
+  fast 33 Jahre; jetzt „Jahreszeit um Jahreszeit“ (en „season after season“). Auch in der neuen Fassung der Fantasy-Ausgabe.
+- **Fantasy-Ausgabe: Einleitung neu** (PR #140, nicht in der Vorabfassung): „Wie man die Geschichten liest“ ohne Orakel und
+  Wu Xing (eigener Text `lesen-allein.tex`): irgendwo aufschlagen und den Empfehlungen folgen, oder eine Folge von Figuren
+  im Verzeichnis nachschlagen. „Dieses Buch folgt dem Pentagame-Orakel …“ und „Mit dem Orakel“ entfallen. Neu im Anhang:
+  „Die fünf Elemente und das Orakel“ (die Ordnung der Fünf, das Orakel, wie die Geschichten entstanden sind).
 - **Fantasy-Ausgabe: neuer Titel** (PR #139): „Geschichten aus Pentagonien“, Untertitel „Die schlaue Bäuerin, der starke
   Schmied, der arbeitsame Abt, der rechtschaffene Ritter und die weise Müllerin“ (vorher „Die Bäuerin, der Schmied, der Abt,
   der Ritter und die Müllerin. Geschichten aus dem Pentagame-Orakel“). Die Beiwörter stehen auch in welt.md.

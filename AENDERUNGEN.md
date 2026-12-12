@@ -9,6 +9,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 12.12.2026
 
+- **36 Der Behelf gekürzt** (S. 185, PR #136): von 232 auf 205 Wörter. Gestrichen: „auch“, „auf dem Speicherboden
+  ausschütten“, „achtete auf Mäuse und Feuchtigkeit“, „stand er an der Speichertür“, „mit Brettern vom alten Wagen“,
+  „kniehoch“, „im Auftrag des Grafen“. de und en.
 - **14 Die Scheune gekürzt** (S. 141, PR #136): von 233 auf 213 Wörter. Gestrichen: „lud das halbe Dorf ein“, „ging er zur
   Müllerin“ (jetzt „wollte er von der Müllerin wissen“), „der den Sommer über nichts beiseitegelegt hatte“, „nachdenklich“,
   „den Hang herauf“. de und en.

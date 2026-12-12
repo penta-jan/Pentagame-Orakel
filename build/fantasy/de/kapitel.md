@@ -192,13 +192,13 @@ Bald standen die jungen Pflanzen dicht in ihren Reihen. Der Abt kam vorbei, sah 
 ## 18 · Der Amboss
 *Schmied → Bäuerin → Ritter · VI Beistehen · „Widerstand ist Stärke.“*
 
-In der Erntezeit verloren die Pferde und Ochsen fast jeden Tag ein Eisen, und der Weg zur Schmiede am Dorfausgang war weit. Also trug Sebald Amboss, Blasebalg und ein Becken voll Glut für ein paar Wochen auf den Hof der Bäuerin, mitten zwischen die Felder, und die Gänse zogen sich schnatternd hinter die Scheune zurück. Als Ambossstock nahm er sich den alten Eichenstumpf, an dem sie seit Jahren ihr Holz hackte. Sie ächzte, aber sie ließ es zu.
+In der Erntezeit verloren die Pferde und Ochsen fast jeden Tag ein Eisen, und der Weg zur Schmiede war weit. Also trug Sebald Amboss, Blasebalg und ein Becken voll Glut für ein paar Wochen auf den Hof der Bäuerin. Als Ambossstock nahm er den alten Eichenstumpf, an dem sie ihr Holz hackte. Sie ächzte, aber sie ließ es zu.
 
-Der Stumpf hielt. Funken fielen darauf und versengten ihn, doch er trug den Amboss und fing jeden Schlag ab. Bald kam der Ritter angaloppiert: Die Funken flögen bis zu den Scheunen, in denen schon das Korn lag, und das Feuer müsse fort. Die Bäuerin stellte sich vor den Stumpf und lehnte sich gegen ihn auf. Solange die Ernte draußen sei, brauche sie Sebald hier. Sie wich nicht.
+Der Stumpf hielt. Funken fielen darauf und versengten ihn, doch er trug den Amboss und fing jeden Schlag ab. Bald kam der Ritter angaloppiert: Die Funken flögen bis zu den Scheunen, in denen schon das Korn lag; das Feuer müsse fort. Die Bäuerin stellte sich vor den Stumpf und lehnte sich gegen ihn auf. Solange die Ernte draußen sei, brauche sie Sebald hier. Sie wich nicht.
 
-Am Abend, als der Ritter fort war, setzte sie sich zu Sebald. Er war zum ersten Mal verzagt. Sie legte die Hand auf das versengte Holz und sah ihn eindringlich an. »Verlass dich auf die, die hinter dir stehen«, sagte sie. »Wenn du strauchelst, fangen sie dich auf. So hältst du stand, auch wenn die Schläge hart werden, und an deiner Festigkeit kann vieles Gestalt annehmen.«
+Am Abend setzte sie sich zu Sebald, der zum ersten Mal verzagt war. Sie legte die Hand auf das versengte Holz. »Verlass dich auf die, die hinter dir stehen«, sagte sie. »Wenn du strauchelst, fangen sie dich auf. So hältst du stand, auch wenn die Schläge hart werden, und an deiner Festigkeit kann vieles Gestalt annehmen.«
 
-Bis zum Ende der Ernte stellte sie jeden Abend einen Eimer Wasser neben das Glutbecken, und keine Scheune fing Feuer. Nach der Ernte kam der Ritter in die Schmiede, diesmal mit einer schartigen Klinge, die er ausgebessert haben wollte. Er sah zu, wie Sebald sie sorgfältig schliff, und dachte nach einer Weile: »Wer bei jedem Schlag nachgibt, an dem kann nichts Gestalt annehmen.«
+Bis zum Ende der Ernte stellte sie jeden Abend einen Eimer Wasser neben das Glutbecken, und keine Scheune fing Feuer. Danach kam der Ritter in die Schmiede, diesmal mit einer schartigen Klinge. Er sah zu, wie Sebald sie schliff, und dachte nach einer Weile: »Wer bei jedem Schlag nachgibt, an dem kann nichts Gestalt annehmen.«
 
 ## 19 · Der Kessel
 *Schmied → Ritter → Müllerin · VII Pflegen · „Das rechte Maß findet sich im Tun.“*

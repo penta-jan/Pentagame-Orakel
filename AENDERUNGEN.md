@@ -12,6 +12,13 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 - **Porträt des Ritters gekürzt** (S. 66 der Vorabfassung, PR #136): von 205 auf 141 Wörter, so lang wie die anderen
   (117–147). Gestrichen: Geschwister, Urkunden des Abts, die Pferde und die Hörigen „auf kargem Land, deren Abgaben kaum
   für den Hafer reichen“; die Pflichten des Vogts auf das Wesentliche verkürzt. de und en.
+- **Wappen der fünf Helden von unten verankert** (S. 65–69 der jetzigen Zählung, PR #135): Das Wappen steht auf allen
+  fünf Personenseiten in derselben Höhe über der Fußzeile, in beiden Büchern. Ausgemessen: über dem Wappen auf der
+  längsten Seite (Ritter) weniger Platz als darunter; im Orakel das Wappen dafür auf 80 % verkleinert.
+- **Fantasy-Ausgabe: Verzeichnisse in den Anhang** (PR #135): Die Tabelle steht nicht mehr vorn, sondern als „Anhang:
+  Verzeichnis nach Figuren“ hinten; dazu neu „Anhang: Verzeichnis nach Titeln“, alphabetisch ohne Artikel („Nest, Das“),
+  Geschichten mit Zahl, Begegnungen mit Buchstabe.
+- **Fantasy-Ausgabe: Enden wie im Orakel** (PR #134, nicht in der Vorabfassung): unter Geschichten und Begegnungen keine kursive Zeile „wer an wem“ mehr; die erste Empfehlung „Wie geht es weiter?“ fett, wie die Einleitung sagt.
 
 ## 11.12.2026
 

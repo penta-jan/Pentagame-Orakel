@@ -741,3 +741,13 @@
 \newcommand{\orakelgeschichteende}{%
   \par\endgroup\vfill
   {\centering\footnotesize\ifx\geschichtewer\empty\else{\itshape\geschichtewer.}\par\smallskip\fi\geschichteverweis\par}}
+% Ende einer Personenseite: das Wappen von unten verankert, damit es auf allen fünf Seiten gleich hoch steht
+% (darunter die Fußzeile in einem Kasten fester Höhe)
+% Größe und Abstand nach unten ausgemessen (12.12.2026): über dem Wappen bleibt auf der längsten Seite (Ritter)
+% etwas weniger Platz als darunter bis zur Fußzeile
+\newcommand{\wappengroesse}{0.8}\newcommand{\wappenabstand}{2\baselineskip}
+\newcommand{\figurende}[1]{%
+  \par\endgroup\vfill
+  {\centering\scalebox{\wappengroesse}{#1}\par}\vspace{\wappenabstand}
+  {\centering\footnotesize\parbox[t][4\baselineskip][t]{\linewidth}{\centering
+    \ifx\geschichtewer\empty\else{\itshape\geschichtewer.}\par\smallskip\fi\geschichteverweis}\par}}

@@ -282,7 +282,8 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
         vor, nach_ = wege(nr, nach[(c, d, e)], nach[(c, e, d)])
         if vor:
             ergaenzung += '\\\\ Was geschah zuvor? Lies \\geschichtennr{%d} oder \\geschichtennr{%d}.' % vor
-        ergaenzung += '\\\\ Wie geht es weiter? Lies \\geschichtennr{%d} oder \\geschichtennr{%d}.' % nach_
+        # die erste Empfehlung fett, wie im Orakel: wer ihr immer folgt, liest alle sechzig
+        ergaenzung += '\\\\ Wie geht es weiter? Lies \\textbf{\\geschichtennr{%d}} oder \\geschichtennr{%d}.' % nach_
         wer = '%s, %s' % (gross(satz_handlung(F[a], F[b], schritt(a, b))), satz_handlung(F[b], F[c], schritt(b, c)))
         out.append('\\elemente{%s}{%s}{%s}' % (a, b, c))
         out.append('\\geschichte{%d}{%s}{%s}{%s %s}{%s}' % (nr, t['titel'], wer, t['wendung'], W[t['wendung']]['name'], t['urteil']))
@@ -318,6 +319,29 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
             out.append('%s & %s & \\begegnungslink{%s}{%s}\\\\' % ('\\dito' if i else '\\figur{%s}' % a, '\\figur{%s}' % b, buchstabe[k], P[k]['titel']))
     out.append('\\verzeichnisende')
     with open(os.path.join(ziel_dir, 'verzeichnis.tex'), 'w', encoding='utf-8') as f:
+        f.write('\n'.join(out) + '\n')
+    # Alphabetisches Verzeichnis aller Titel (Anhang): „Nest, Das“, sortiert ohne Artikel und ohne Umlaute
+    def schluessel(titel):
+        teile = titel.split(' ', 1)
+        if len(teile) == 2 and teile[0] in ('Der', 'Die', 'Das'):
+            return teile[1], '%s, %s' % (teile[1], teile[0])
+        return titel, titel
+    eintraege = []
+    for nr in T:
+        s, anzeige = schluessel(T[nr]['titel'])
+        eintraege.append((s, anzeige, '\\geschichtennr{%d}' % nr))
+    for k, l in buchstabe.items():
+        s, anzeige = schluessel(P[k]['titel'])
+        eintraege.append((s, anzeige, '\\begegnungsnr{%s}' % l))
+    norm = lambda s: s.lower().translate(str.maketrans('äöüß', 'aous'))
+    out, zuletzt = [], None
+    for s, anzeige, link in sorted(eintraege, key=lambda e: norm(e[0])):
+        anfang = norm(s)[0].upper()
+        if anfang != zuletzt:
+            out.append('\\alphabetbuchstabe{%s}' % anfang)
+            zuletzt = anfang
+        out.append('\\alphabeteintrag{%s}{%s}' % (anzeige, link))
+    with open(os.path.join(ziel_dir, 'alphabet.tex'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(out) + '\n')
     print('build/fantasy/de/*.tex: Begegnungen, Geschichten, Verzeichnis')
 
@@ -455,7 +479,7 @@ def einzeln(sprache, basis):
               os.makedirs(os.path.join(basis, 'build', 'fantasy', sprache, ordner), exist_ok=True)
               with open(os.path.join(basis, 'build', 'fantasy', sprache, ordner, 'figur-%s.tex' % a), 'w', encoding='utf-8') as f:
                 # unter dem Text das Wappen: Schild in der Farbe des Elements, Pentagramm, Anfangsbuchstabe des Vornamens
-                f.write('\\orakelgeschichte{\\verz{}{%s}{figur:%s}\\hypertarget{figur:%s}{%s}}{%s}{%s}\n%s\n\n\\vfill{\\centering\\wappen{%s}{%s}{%s}\\par}\n\\orakelgeschichteende\n'
+                f.write('\\orakelgeschichte{\\verz{}{%s}{figur:%s}\\hypertarget{figur:%s}{%s}}{%s}{%s}\n%s\n\n\\figurende{\\wappen{%s}{%s}{%s}}\n'
                         % (titel, a, a, titel, tx['steht'] % (F[a]['nom'][0].upper() + F[a]['nom'][1:], E_NAME[sprache][a]), verweis, text,
                            a, F[a]['vorname'][0], F[a]['motto']))
         with open(os.path.join(basis, 'build', 'fantasy', sprache, 'figuren.tex'), 'w', encoding='utf-8') as f:

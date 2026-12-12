@@ -489,11 +489,13 @@ Den alten Einbaum hatte die Bäuerin ans Ufer gezogen und dort liegen lassen. Im
 ## 45 · Die Wand
 *Ritter → Bäuerin → Abt · IX Festigen · „Wo Heimat ist, herrscht Ordnung.“*
 
-Nach vielen Jahren im Dienst des Grafen wollte Rüdiger auf seinem Gut bleiben. Der alte Wehrturm, den sein Großvater gebaut hatte, war halb verfallen, und ohne ihn waren das Gut, das obere Tal und der Weg zum Pass schutzlos. Zum Burgwerk war jeder Hof im Tal verpflichtet, auch ein freier, und so forderte er von der Bäuerin Knechte für den Bau. Sie schickte ihm zwei. Im Dorf sagte man, er baue den Turm nur, weil er sich fürchte.
+Der Graf befahl Rüdiger, den alten Wehrturm instand zu setzen, denn über den Pass könnten Plünderer kommen. Der Turm war halb verfallen. Zum Burgwerk war jeder Hof im Tal verpflichtet, und so forderte Rüdiger von der Bäuerin Knechte für den Bau. Sie schickte ihm zwei.
 
-Doch Steine hatte Rüdiger keine, und bauen konnte er nicht. Da ging die Bäuerin am Dorfrand entlang zum Abt: Der Turm schütze auch das Dorf, und sie bat ihn um Steine aus dem Klosterbruch und um seine Hilfe. Der Abt kam, aber er legte keinen Stein. Er zeigte Rüdiger und seinen Knechten, wie man den Grund gräbt, wie man den Mörtel anrührt und wie man jede Lage richtet, bevor die nächste kommt.
+Doch Steine hatte Rüdiger keine, und bauen konnte er nicht. Da ging die Bäuerin zum Abt: Der Turm schütze auch das Dorf, und sie bat ihn um Steine aus dem Klosterbruch und um seine Hilfe. Der Abt schickte Quader und ließ Rüdiger zeigen, wie man den Grund gräbt, den Mörtel anrührt und jede Lage richtet, bevor die nächste kommt.
 
-Den ganzen Sommer stand Rüdiger beim ersten Hahnenschrei auf, ließ Mörtel mischen, setzte mit den Knechten Stein auf Stein und prüfte jede Lage mit dem Lot. Es war wie damals im Kloster, als er ein Junge war. Abends saß er müde auf der halben Mauer. Der Abt setzte sich zu ihm. »Bau Schicht für Schicht«, sagte er. »Eine Ordnung folgt auf die andere, Tag für Tag, und für Eigenes bleibt wenig Raum. Doch was so entsteht, trägt und schützt dich, und du bist heimgekehrt zu dem, woraus du kommst.«
+Den ganzen Sommer stand Rüdiger beim ersten Hahnenschrei auf, setzte mit den Knechten Stein auf Stein und prüfte jede Lage mit dem Lot.
+
+Eines Abends saß er müde auf der halben Mauer, als der Abt vorbeikam und sich zu ihm setzte. »Bau Schicht für Schicht«, sagte er. »Eine Ordnung folgt auf die andere, Tag für Tag, und für Eigenes bleibt wenig Raum. Doch was so entsteht, trägt und schützt dich, und du bist heimgekehrt zu dem, woraus du kommst.«
 
 Einmal wollte Rüdiger an einem Tag zwei Lagen setzen. Am Morgen danach war die Ecke abgerutscht. Die Bäuerin stand davor und sagte mit einem Lächeln: »Wer zu viel auf einmal will, baut schief.«
 

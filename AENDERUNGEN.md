@@ -9,6 +9,11 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 12.12.2026
 
+- **45 Die Wand gekürzt und neu begründet** (S. 203, PR #136): von 237 auf 181 Wörter. Der Graf befiehlt den Turmbau
+  wegen möglicher Plünderer über den Pass (statt „nach vielen Jahren im Dienst des Grafen wollte der Ritter auf seinem Gut
+  bleiben“); der Abt schickt Quader und lässt dem Ritter zeigen, wie man baut, statt selbst zu kommen; abends kommt er
+  vorbei. Gestrichen: der Großvater, „das obere Tal“, „auch ein freier“, die Dorfrede von der Furcht, „am Dorfrand
+  entlang“, „ließ Mörtel mischen“, „Es war wie damals im Kloster“. de und en.
 - **18 Der Amboss gekürzt** (S. 149, PR #136): von 237 auf 199 Wörter. Gestrichen: „am Dorfausgang“, „mitten zwischen die
   Felder“, die Gänse, „seit Jahren“, „als der Ritter fort war“, „und sah ihn eindringlich an“, „die er ausgebessert haben
   wollte“, „sorgfältig“. de und en.

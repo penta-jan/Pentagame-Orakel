@@ -94,7 +94,8 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
   Brunnen graben, damit sich das Dorf wie eine Burg verteidigen ließ (11.12.2026).
 - **Niemand zieht durch** (11.12.2026): Pass und Berge schützen das Tal; außer Pilgern zieht hier niemand durch,
   keine Heere, keine Söldner. Die Plünderer in 12 sind ein Gerücht („hieß es, Plünderer zögen durchs Land“):
-  Man fürchtet sie, gesehen hat sie niemand, und sie tauchen nie auf. Nie erklären, wer sie sind. Kämen sie doch,
+  Man fürchtet sie, gesehen hat sie niemand, und sie tauchen nie auf. Ihretwegen befiehlt der Graf dem Ritter, den Wehrturm
+  instand zu setzen (45, 12.12.2026). Nie erklären, wer sie sind. Kämen sie doch,
   wäre das Dorf auf seiner Kuppe die Zuflucht des Tals. Solche runden
   Dörfer liegen meist auf einer Anhöhe; diese war vor dem Dorf ein Thingplatz, eine frühe Fluchtburg oder ein
   Heiligtum, daher der Ring der Häuser und der alte Runenstein in der Mitte. Die Wege laufen unten um die Kuppe

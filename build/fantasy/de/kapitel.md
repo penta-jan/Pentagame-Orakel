@@ -60,13 +60,13 @@ Berta stapelte das Holz sorgfältig unter das Vordach. Ein Jahr ging hin. Im nä
 ## 6 · Das Ufer
 *Bäuerin → Müllerin → Abt · VI Beistehen · „Was Wurzeln hat, hält auch anderes fest.“*
 
-Der Bach fraß jedes Jahr ein Stück mehr von der Wiese, auf der Bertas Kühe weideten und auf der sie selbst aufgewachsen war. Was er ihr nahm, legte er drüben als Kies und Sand wieder ab, und das Ufer drüben gehörte dem Kloster. Im Spätwinter ging sie zur Müllerin und bat um Weidenruten von ihrem Teich. Die Müllerin schnitt ihr ein Bündel und band es mit einer Schnur zusammen.
+Der Bach fraß jedes Jahr ein Stück mehr von Bertas Wiese, auf der sie aufgewachsen war, und legte es drüben am Ufer des Klosters als Kies wieder ab. Im Spätwinter bat sie die Müllerin um Weidenruten von ihrem Teich, und die Müllerin schnitt ihr ein Bündel.
 
-Berta steckte die Ruten eine nach der anderen ins Ufer, umsichtig, mit einer Handbreit Abstand. Die Müllerin, die mitgekommen war, sah ihr kurz zu. »Halte fest, was dich hält«, flüsterte sie ihr zu. »Gewissheiten gehen verloren, alte Bindungen lösen sich.«
+Berta steckte die Ruten eine nach der anderen ins Ufer, eine Handbreit voneinander. Die Müllerin, die mitgekommen war, sah ihr zu. »Halte fest, was dich hält«, flüsterte sie ihr zu. »Gewissheiten gehen verloren, alte Bindungen lösen sich.«
 
-Als der Abt die Ruten im Ufer stecken sah, ging er am Dorf vorbei hinauf zur Mühle und schimpfte mit der Müllerin, die sie hergegeben hatte. Der Bach gehöre dem Kloster, polterte er, und niemand dürfe ihn anrühren, solange er es nicht erlaube. Die alte Frau hörte ihn an, ohne eine Miene zu verziehen, und erklärte ihm dann, wer am Bach wohne, müsse sein Ufer auch halten; so sei es immer gewesen, und so bleibe es. Er zog murrend ab.
+Als der Abt die Ruten sah, stieg er hinauf zur Mühle und schimpfte mit der Müllerin. Der Bach gehöre dem Kloster, polterte er, und niemand dürfe ihn ohne seine Erlaubnis anrühren. Die alte Frau hörte ihn an, ohne eine Miene zu verziehen: Wer am Bach wohne, müsse sein Ufer auch halten; so sei es immer gewesen. Er zog murrend ab.
 
-Jahre gingen ins Land. Die Weiden wurden hoch, und ihre Wurzeln hielten das Ufer; drüben wuchs keine Kiesbank mehr. Der Abt kam einmal vorbei und betrachtete den Bach, der noch immer seine Bögen schlug, nun aber zwischen festen Ufern. Unter den Weidenwurzeln standen Forellen, wo früher nur Geröll gelegen hatte. Hätte er seinen Willen bekommen, wäre alles beim Alten geblieben: ein Bach, der frisst, und Kies, der liegt. Da kam ihm der Gedanke: Wer jede Veränderung seiner Heimat abwehrt, erstarrt mit ihr.
+Jahre gingen ins Land. Die Weiden wurden hoch, ihre Wurzeln hielten das Ufer, und drüben wuchs keine Kiesbank mehr. Einmal stand der Abt am Bach, der noch immer seine Bögen schlug, nun aber zwischen festen Ufern; unter den Weidenwurzeln standen Forellen. Hätte er seinen Willen bekommen, wäre alles beim Alten geblieben: ein Bach, der frisst, und Kies, der liegt. Da kam ihm der Gedanke: Wer jede Veränderung seiner Heimat abwehrt, erstarrt mit ihr.
 
 ## 7 · Der Eckstein
 *Bäuerin → Abt → Ritter · VII Pflegen · „Feines wird aus Rohem.“*

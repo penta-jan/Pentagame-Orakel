@@ -9,6 +9,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 12.12.2026
 
+- **6 Das Ufer gekürzt** (S. 125, PR #136): von 256 auf 201 Wörter. Gestrichen: die Kühe, „und Sand“, die Schnur um das
+  Bündel, „umsichtig“, „ging am Dorf vorbei“, „und so bleibe es“, „wo früher nur Geröll gelegen hatte“. de und en.
 - **Porträt des Ritters gekürzt** (S. 66 der Vorabfassung, PR #136): von 205 auf 141 Wörter, so lang wie die anderen
   (117–147). Gestrichen: Geschwister, Urkunden des Abts, die Pferde und die Hörigen „auf kargem Land, deren Abgaben kaum
   für den Hafer reichen“; die Pflichten des Vogts auf das Wesentliche verkürzt. de und en.

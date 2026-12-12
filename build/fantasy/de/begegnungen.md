@@ -111,7 +111,7 @@ Zwei Tage und zwei Nächte brannte das Feuer, und der Schmied schlief neben dem 
 ### L · Der Wall
 *Abt → Müllerin · verlangen · „Der Wall hält das Wasser.“*
 
-Langsam, aber höher als je zuvor stieg im Frühjahr der Fluss und unterspülte schon das Ufer an den Klosterwiesen unten in der Aue. Agricola ging am Dorf vorbei zur Müllerin und bat sie um Rat; niemand im Tal verstand so viel von Wasser, Wehren und Ufern wie sie.
+Langsam, aber höher als sonst stieg im Frühjahr der Bach und unterspülte schon das Ufer an den Klosterwiesen unten in der Aue. Agricola ging am Dorf vorbei zur Müllerin und bat sie um Rat; niemand im Tal verstand so viel von Wasser, Wehren und Ufern wie sie.
 
 Sie hörte ihn an und nickte. »Gib dem Fließenden Halt«, murmelte sie. »Das ist keine Enge, sondern Schutz.« Dann erklärte sie ihm, wo er den Wall ansetzen solle: nicht am Ufer, das schon nachgab, sondern schon etwas weiter oben, aus Erde, mit Rasensoden obenauf.
 

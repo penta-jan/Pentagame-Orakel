@@ -9,6 +9,15 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 12.12.2026
 
+- **21 Die Gemeinschaft gekürzt** (S. 155, PR #136): „und ein neues war so schnell nicht zu bekommen“, „angetrabt“,
+  „denn nur beides zusammen ergab ein Rad“, „bis er hell leuchtete“ gestrichen; „der sonst oft nur von ferne zusah“ statt
+  „der draußen am Dorfausgang …“ (die Schmiede liegt am Talausgang). de und en.
+- **Nur ein Extrem „seit Menschengedenken“** (PR #136): Es bleibt der heißeste Sommer in 12. Sonst: 2 (S. 117) „eine Dürre,
+  wie man sie lange nicht erlebt hatte“ (statt „wie sie keiner erlebt hatte“); 59 (S. 231) „so viel Wasser wie lange nicht“;
+  60 (S. 233) Gras „so hoch wie seit Jahren nicht“; Begegnung Abt–Müllerin (S. 93) „höher als sonst“.
+- **Bach statt Fluss** im Tal (PR #136): 60 (S. 233) zweimal, Begegnung Abt–Müllerin (S. 93); in 39 (S. 191) „die das Wasser
+  kannte wie keiner“ und „nicht ins Wasser“. „Wo der Fluss ins Meer geht“ bleibt (das ist weit draußen).
+- **11**: „nagelte er ein Hufeisen an den Stamm“.
 - **11 Die Narbe** (S. 135, PR #136): Statt eines Eisenschilds mit Wappen schlägt der Ritter ein Hufeisen in den Birnbaum,
   zum Zeichen, dass der Baum ihm gehöre (ein Schild wäre teuer gewesen, lesen konnte kaum jemand, und es geht nur die
   beiden an). Der Abt sagt ohne „Mit der Zeit verliert er seine Macht …“ (L4); das erzählt die Geschichte selbst. de und en.

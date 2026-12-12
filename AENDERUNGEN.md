@@ -9,6 +9,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 12.12.2026
 
+- **24 Das Land gekürzt** (S. 161, PR #136): Sonnentau und Bitterklee („ihre Kräuter“), „trockenen“, „an ihrem Teich“,
+  „und Dämme bauen“ gestrichen; der Abt sagt nur noch drei Sätze aus dem Orakel, ohne „Wer danach Geduld hat, erntet
+  reicher als zuvor“. de und en.
 - **36 Der Behelf gekürzt** (S. 185, PR #136): von 232 auf 205 Wörter. Gestrichen: „auch“, „auf dem Speicherboden
   ausschütten“, „achtete auf Mäuse und Feuchtigkeit“, „stand er an der Speichertür“, „mit Brettern vom alten Wagen“,
   „kniehoch“, „im Auftrag des Grafen“. de und en.

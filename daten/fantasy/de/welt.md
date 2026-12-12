@@ -179,6 +179,14 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   haben ihren Glockenstuhl). Die Dorfkirche wird selten erwähnt, in den Geschichten möglichst gar nicht. (Die Kapelle von früher ist mit der Kirche hinfällig.)
 - **Zäune**: Gärten haben Flechtzäune oder Hecken, Weiden und Koppeln Latten- oder Stangenzäune.
 
+## Beiwörter der Fünf
+
+Aus dem Titel der Fantasy-Ausgabe (12.12.2026): **die schlaue Bäuerin, der starke Schmied, der arbeitsame Abt, der
+rechtschaffene Ritter und die weise Müllerin.** „Schlau“ wie bauernschlau, damit die Bäuerin nicht aufs
+Schönsein beschränkt ist. Sie können hier und dort in den Geschichten passen, sparsam. Bisher gilt
+dort: die Müllerin nach ihrer Einführung „die alte Frau“, „kräuterkundig“ nur in 25; die Bäuerin „die Schöne“, vor
+allem, wo der Ritter dabei ist; Abt, Schmied und Ritter ohne Beiwort.
+
 ## Die fünf Orte der Figuren
 
 - **Die Mühle der Müllerin** ganz oben im Tal, wo der Bach aus dem Gebirge kommt. Sie führt die Mühle des

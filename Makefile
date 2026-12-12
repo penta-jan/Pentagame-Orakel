@@ -42,7 +42,7 @@ $(FANTASY): $(DATEN) $(DATEN_EN) $(wildcard daten/fantasy/*.yaml daten/fantasy/*
 	python3 tools/fantasy.py
 
 fantasy: main-fantasy.pdf
-main-fantasy.pdf: main-fantasy.tex buch-fantasy.tex $(wildcard kapitel/fantasy/de/*.tex) $(FANTASY)
+main-fantasy.pdf: main-fantasy.tex buch-fantasy.tex $(wildcard kapitel/fantasy/de/*.tex tex/*.tex build/fantasy/de/*.tex build/fantasy/de/held/*.tex) $(FANTASY)
 	$(XELATEX) main-fantasy.tex >/dev/null && $(XELATEX) main-fantasy.tex >/dev/null
 
 buch: main.pdf

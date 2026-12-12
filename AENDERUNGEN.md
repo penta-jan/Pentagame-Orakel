@@ -9,6 +9,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 12.12.2026
 
+- **Ritter-Porträt: die Pflichtformel wieder ganz** (S. 66, PR #137): „Pflicht, Tal und Leute vor allem Unheil, Schaden und
+  Ungemach zu schirmen und zu schützen, … wie es von alters her Recht und Brauch ist“; gerade ihre Länge ist komisch.
+  Die übrigen Kürzungen bleiben. de und en.
 - **21 Die Gemeinschaft gekürzt** (S. 155, PR #136): „und ein neues war so schnell nicht zu bekommen“, „angetrabt“,
   „denn nur beides zusammen ergab ein Rad“, „bis er hell leuchtete“ gestrichen; „der sonst oft nur von ferne zusah“ statt
   „der draußen am Dorfausgang …“ (die Schmiede liegt am Talausgang). de und en.

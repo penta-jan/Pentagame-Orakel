@@ -9,6 +9,10 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 12.12.2026
 
+- **2 Die Auslese gekürzt** (S. 117, PR #136): „nichts so sehr wie“, „schnitt und erzog sie“, „und dagegen half kein
+  Gießen“, „und beide sahen, wie wenig es war“, „bevor er sprach“, „und trug die Bütte selbst den Hang hinunter“
+  gestrichen; der Ritter sagt ohne „Was jetzt in der Kelter liegt, ist dein Jahrgang …“ (L3), denn die Kelter kommt erst
+  danach. de und en.
 - **24 Das Land gekürzt** (S. 161, PR #136): Sonnentau und Bitterklee („ihre Kräuter“), „trockenen“, „an ihrem Teich“,
   „und Dämme bauen“ gestrichen; der Abt sagt nur noch drei Sätze aus dem Orakel, ohne „Wer danach Geduld hat, erntet
   reicher als zuvor“. de und en.

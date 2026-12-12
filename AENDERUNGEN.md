@@ -9,6 +9,11 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 12.12.2026
 
+- **Wappen der fünf Helden von unten verankert** (S. 65–69 der jetzigen Zählung, PR #135): Das Wappen steht auf allen
+  fünf Personenseiten in derselben Höhe über der Fußzeile, in beiden Büchern.
+- **Fantasy-Ausgabe: Verzeichnisse in den Anhang** (PR #135): Die Tabelle steht nicht mehr vorn, sondern als „Anhang:
+  Verzeichnis nach Figuren“ hinten; dazu neu „Anhang: Verzeichnis nach Titeln“, alphabetisch ohne Artikel („Nest, Das“),
+  Geschichten mit Zahl, Begegnungen mit Buchstabe.
 - **Fantasy-Ausgabe: Enden wie im Orakel** (PR #134, nicht in der Vorabfassung): unter Geschichten und Begegnungen keine kursive Zeile „wer an wem“ mehr; die erste Empfehlung „Wie geht es weiter?“ fett, wie die Einleitung sagt.
 
 ## 11.12.2026

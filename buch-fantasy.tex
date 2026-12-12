@@ -26,6 +26,7 @@
 % Im Verzeichnis steht für jede Figur ihr Schild
 \newcommand{\figur}[1]{\kleinschild{#1}}
 \usepackage{ragged2e}
+\usepackage{multicol}
 % Die fünf Helden: je eine Seite mit Porträt und Wappen (build/fantasy/<sprache>/held/), wie im Orakel mit Geschichten
 \newcommand{\verz}[3]{\phantomsection\addcontentsline{toc}{section}{#2}}
 \newcommand{\geschichtewer}{}\newcommand{\geschichteverweis}{}
@@ -65,6 +66,14 @@
 \clubpenalty=10000 \widowpenalty=10000
 % Feines Inhaltsverzeichnis (auch Begegnungen und Unterüberschriften); für den Druck ggf. \sectiontocdepth
 \setcounter{tocdepth}{\subsectiontocdepth}
+% Ende einer Personenseite: das Wappen von unten verankert, damit es auf allen fünf Seiten gleich hoch steht
+% (darunter die Fußzeile in einem Kasten fester Höhe)
+\newcommand{\figurende}[1]{%
+  \par\endgroup\vfill
+  {\centering #1\par}\medskip
+  {\centering\footnotesize\parbox[t][4\baselineskip][t]{\linewidth}{\centering
+    \ifx\geschichtewer\empty\else{\itshape\geschichtewer.}\par\smallskip\fi\geschichteverweis}\par}}
+
 
 % Zwischenüberschrift für die Figur, mit der eine Gruppe beginnt
 % Jede Begegnung auf einer eigenen Seite; die Figur steht als Gruppe im Inhaltsverzeichnis
@@ -107,6 +116,9 @@
 % Am Ende jeder Geschichte die ergänzenden Begegnungen (die zwei übrigen Figuren)
 % Darüber, rein technisch: wer an wem handelt; dann der Hinweis auf die ergänzenden Begegnungen
 \newcommand{\ergaenzend}[1]{\par\vfill{\centering\footnotesize #1\par}}
+% Alphabetisches Verzeichnis (Anhang)
+\newcommand{\alphabetbuchstabe}[1]{\par\pagebreak[2]\medskip\noindent{\bfseries #1}\par\nopagebreak}
+\newcommand{\alphabeteintrag}[2]{\noindent\hangindent=1em #1\nobreak\dotfill\nobreak\,#2\par}
 % Unterführungszeichen im Verzeichnis
 \newcommand{\dito}{″}% in zentrierter Spalte unter dem Schild
 
@@ -120,10 +132,6 @@
 \input{kapitel/fantasy/\sprache/titel}
 \mainmatter
 \input{kapitel/fantasy/\sprache/prolog}% mit „Wie man die Geschichten liest“ vor den fünf Helden, wie im Orakel
-\addchap{Verzeichnis}
-\markboth{Verzeichnis}{}
-Wer zuerst handelt, steht links; dann die zweite und die dritte Figur.
-\input{build/fantasy/\sprache/verzeichnis}
 \markboth{Geschichten}{}
 \input{build/fantasy/\sprache/kapitel}
 \cleardoublepage
@@ -131,5 +139,16 @@ Wer zuerst handelt, steht links; dann die zweite und die dritte Figur.
 \addpart{Die zwanzig Begegnungen}
 \markboth{Begegnungen}{}
 \input{build/fantasy/\sprache/begegnungen}
+% Anhang: die beiden Verzeichnisse, dann die Wege durch die Geschichten
+\addchap{Anhang: Verzeichnis nach Figuren}
+\markboth{Anhang: Verzeichnis nach Figuren}{}
+Wer zuerst handelt, steht links; dann die zweite und die dritte Figur.
+\input{build/fantasy/\sprache/verzeichnis}
+\addchap{Anhang: Verzeichnis nach Titeln}
+\markboth{Anhang: Verzeichnis nach Titeln}{}
+Alle Geschichten (Zahlen) und Begegnungen (Buchstaben), nach dem Alphabet, ohne den Artikel.
+\begin{multicols}{2}\raggedright
+\input{build/fantasy/\sprache/alphabet}
+\end{multicols}
 \input{kapitel/fantasy/\sprache/anhang}
 \end{document}

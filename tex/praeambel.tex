@@ -741,3 +741,10 @@
 \newcommand{\orakelgeschichteende}{%
   \par\endgroup\vfill
   {\centering\footnotesize\ifx\geschichtewer\empty\else{\itshape\geschichtewer.}\par\smallskip\fi\geschichteverweis\par}}
+% Ende einer Personenseite: das Wappen von unten verankert, damit es auf allen fünf Seiten gleich hoch steht
+% (darunter die Fußzeile in einem Kasten fester Höhe)
+\newcommand{\figurende}[1]{%
+  \par\endgroup\vfill
+  {\centering #1\par}\medskip
+  {\centering\footnotesize\parbox[t][4\baselineskip][t]{\linewidth}{\centering
+    \ifx\geschichtewer\empty\else{\itshape\geschichtewer.}\par\smallskip\fi\geschichteverweis}\par}}

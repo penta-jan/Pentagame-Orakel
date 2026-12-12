@@ -7,6 +7,10 @@ PR #125; Umschlag auf Wunsch der Druckerei mit 18 mm Rücken, `make umschlag RUE
 Hier steht jede Änderung danach, damit man sie in den gedruckten Exemplaren nachschlagen kann.
 Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
+## 12.12.2026
+
+- **Fantasy-Ausgabe: Enden wie im Orakel** (PR #134, nicht in der Vorabfassung): unter Geschichten und Begegnungen keine kursive Zeile „wer an wem“ mehr; die erste Empfehlung „Wie geht es weiter?“ fett, wie die Einleitung sagt.
+
 ## 11.12.2026
 
 - **3 Das Nest gekürzt** (S. 119, PR #133): Der Rabe ist nicht mehr „noch flaumig und zu schwach zum Fliegen“, bekommt keine

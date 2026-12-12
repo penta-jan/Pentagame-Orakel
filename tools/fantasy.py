@@ -282,7 +282,8 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
         vor, nach_ = wege(nr, nach[(c, d, e)], nach[(c, e, d)])
         if vor:
             ergaenzung += '\\\\ Was geschah zuvor? Lies \\geschichtennr{%d} oder \\geschichtennr{%d}.' % vor
-        ergaenzung += '\\\\ Wie geht es weiter? Lies \\geschichtennr{%d} oder \\geschichtennr{%d}.' % nach_
+        # die erste Empfehlung fett, wie im Orakel: wer ihr immer folgt, liest alle sechzig
+        ergaenzung += '\\\\ Wie geht es weiter? Lies \\textbf{\\geschichtennr{%d}} oder \\geschichtennr{%d}.' % nach_
         wer = '%s, %s' % (gross(satz_handlung(F[a], F[b], schritt(a, b))), satz_handlung(F[b], F[c], schritt(b, c)))
         out.append('\\elemente{%s}{%s}{%s}' % (a, b, c))
         out.append('\\geschichte{%d}{%s}{%s}{%s %s}{%s}' % (nr, t['titel'], wer, t['wendung'], W[t['wendung']]['name'], t['urteil']))

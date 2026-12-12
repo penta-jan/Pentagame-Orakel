@@ -80,7 +80,8 @@
   {\noindent\large\bfseries #1\enspace·\enspace #2\par}\nopagebreak
   \motto{#4}\gdef\wer{#3}\noindent\ignorespaces}
 % Am Fuß der Begegnung: wer an wem handelt (rein technisch)
-\newcommand{\begegnungsende}[1]{\par\vfill{\centering\footnotesize{\itshape\wer.}\par\smallskip #1\par}}
+% Ende wie im Orakel: nur die Verweise, ohne die kursive Zeile „wer an wem“
+\newcommand{\begegnungsende}[1]{\par\vfill{\centering\footnotesize #1\par}}
 \newcommand{\wer}{}
 \newcommand{\begegnungslink}[2]{\hyperlink{begegnung:#1}{#1\enspace #2}}
 
@@ -105,7 +106,7 @@
 \newcommand{\begegnungsnr}[1]{\hyperlink{begegnung:#1}{#1}}
 % Am Ende jeder Geschichte die ergänzenden Begegnungen (die zwei übrigen Figuren)
 % Darüber, rein technisch: wer an wem handelt; dann der Hinweis auf die ergänzenden Begegnungen
-\newcommand{\ergaenzend}[1]{\par\vfill{\centering\footnotesize{\itshape\wer.}\par\smallskip #1\par}}
+\newcommand{\ergaenzend}[1]{\par\vfill{\centering\footnotesize #1\par}}
 % Unterführungszeichen im Verzeichnis
 \newcommand{\dito}{″}% in zentrierter Spalte unter dem Schild
 

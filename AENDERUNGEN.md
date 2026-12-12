@@ -9,6 +9,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 12.12.2026
 
+- **11 Die Narbe** (S. 135, PR #136): Statt eines Eisenschilds mit Wappen schlägt der Ritter ein Hufeisen in den Birnbaum,
+  zum Zeichen, dass der Baum ihm gehöre (ein Schild wäre teuer gewesen, lesen konnte kaum jemand, und es geht nur die
+  beiden an). Der Abt sagt ohne „Mit der Zeit verliert er seine Macht …“ (L4); das erzählt die Geschichte selbst. de und en.
 - **2 Die Auslese gekürzt** (S. 117, PR #136): „nichts so sehr wie“, „schnitt und erzog sie“, „und dagegen half kein
   Gießen“, „und beide sahen, wie wenig es war“, „bevor er sprach“, „und trug die Bütte selbst den Hang hinunter“
   gestrichen; der Ritter sagt ohne „Was jetzt in der Kelter liegt, ist dein Jahrgang …“ (L3), denn die Kelter kommt erst

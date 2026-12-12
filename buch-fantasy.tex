@@ -21,8 +21,15 @@
 \input{tex/kreise}
 \usetikzlibrary{decorations.text}
 \input{tex/wappen}
-% \kleinschild{Holz}: der Schild einer Figur in Zeilenhöhe, ohne Buchstaben (Kopfzeile, Verzeichnis)
-\DeclareRobustCommand{\kleinschild}[1]{{\renewcommand{\wappenlinie}{0.35pt}\begin{tikzpicture}[x=0.42em,y=0.42em,baseline=-0.25em]\wappenschild{#1}{}{}\end{tikzpicture}}}
+% \kleinschild{Holz}: der Schild einer Figur in Zeilenhöhe (Kopfzeile, Verzeichnis); statt des Pentagramms der
+% Anfangsbuchstabe des Vornamens, damit man die Figuren auch im Schwarzweißdruck unterscheidet
+\newcommand{\anfangHolz}{B}\newcommand{\anfangFeuer}{S}\newcommand{\anfangErde}{A}\newcommand{\anfangMetall}{R}\newcommand{\anfangWasser}{M}
+\DeclareRobustCommand{\kleinschild}[1]{\begin{tikzpicture}[x=0.42em,y=0.42em,baseline=-0.25em]
+  \path[fill=#1!25, draw=#1!65!black, line width=0.35pt, line join=round]
+    (-1,1.1) -- (1,1.1) -- (1,0.1) .. controls (1,-0.75) and (0.45,-1.1) .. (0,-1.4)
+    .. controls (-0.45,-1.1) and (-1,-0.75) .. (-1,0.1) -- cycle;
+  \node[font=\fontsize{6.2}{6.2}\selectfont\bfseries, text=black, inner sep=0pt] at (0,0.02) {\csname anfang#1\endcsname};
+\end{tikzpicture}}
 % Im Verzeichnis steht für jede Figur ihr Schild
 \newcommand{\figur}[1]{\kleinschild{#1}}
 \usepackage{ragged2e}

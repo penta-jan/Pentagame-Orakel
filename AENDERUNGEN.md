@@ -9,6 +9,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 12.12.2026
 
+- **Fantasy-Ausgabe: kleine Schilde mit Anfangsbuchstaben** (PR #138): In Kopfzeile und Verzeichnis zeigen die kleinen
+  Schilde statt des Pentagramms den Anfangsbuchstaben (B, S, A, R, M), heller gefüllt, damit man die Figuren auch im
+  Schwarzweißdruck unterscheidet.
 - **Ritter-Porträt: die Pflichtformel wieder ganz** (S. 66, PR #137): „Pflicht, Tal und Leute vor allem Unheil, Schaden und
   Ungemach zu schirmen und zu schützen, … wie es von alters her Recht und Brauch ist“; gerade ihre Länge ist komisch.
   Die übrigen Kürzungen bleiben. de und en.

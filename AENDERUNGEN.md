@@ -14,7 +14,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   für den Hafer reichen“; die Pflichten des Vogts auf das Wesentliche verkürzt. de und en.
 - **Wappen der fünf Helden von unten verankert** (S. 65–69 der jetzigen Zählung, PR #135): Das Wappen steht auf allen
   fünf Personenseiten in derselben Höhe über der Fußzeile, in beiden Büchern. Ausgemessen: über dem Wappen auf der
-  längsten Seite (Ritter) weniger Platz als darunter; im Orakel das Wappen dafür auf 80 % verkleinert.
+  längsten Seite (Ritter) weniger Platz als darunter; seit dem gekürzten Ritter-Porträt in beiden Büchern in voller Größe.
 - **Fantasy-Ausgabe: Verzeichnisse in den Anhang** (PR #135): Die Tabelle steht nicht mehr vorn, sondern als „Anhang:
   Verzeichnis nach Figuren“ hinten; dazu neu „Anhang: Verzeichnis nach Titeln“, alphabetisch ohne Artikel („Nest, Das“),
   Geschichten mit Zahl, Begegnungen mit Buchstabe.

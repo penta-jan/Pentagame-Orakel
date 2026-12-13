@@ -1326,7 +1326,6 @@ kapitel/fantasy/de/anhang-orakel.tex:
 - 1fdae8cf84
 - 50e06ec7b5
 - 228ee2f653
-- 0d2bf9b9d7
 kapitel/fantasy/de/anhang.tex:
 - e47b03daab
 - e84d577c23
@@ -1348,7 +1347,7 @@ kapitel/fantasy/de/land.tex:
 - 4aa74c11e4
 - 316b38e3cc
 - 4030dbd90e
-- 18e43ffff2
+- 332bd9e627
 - 8995aa9106
 - a10f7f2042
 - 5040f2272e
@@ -1356,7 +1355,7 @@ kapitel/fantasy/de/lesen-allein.tex:
 - 92e31e1eae
 - 4c9d381c92
 - ae83bc5b39
-- 8aad22dd49
+- 0a47c50a33
 kapitel/fantasy/de/lesen.tex:
 - 29155f0aa4
 - 5d9836de6d
@@ -1377,3 +1376,8 @@ kapitel/fantasy/de/prolog.tex:
 kapitel/fantasy/de/titel.tex:
 - 39603652ff
 - 0d67a4b3b6
+kapitel/fantasy/de/wege.tex:
+- 355439084c
+- 4d415a2f03
+- 63d60fb367
+- a3cbd1e640

@@ -9,6 +9,12 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 13.12.2026
 
+- **Fantasy-Ausgabe: Anhang ohne Mathematik** (PR #143): „Wege durch die Geschichten“ nur noch kurz (die beiden Runden,
+  Jahreszeiten, höchstens acht Schritte; eigene Datei `wege.tex`); die ausführliche Fassung bleibt im Orakel. „Wie die
+  Geschichten entstanden sind“ im Anhang gestrichen, das erzählt jetzt das Nachwort; „Wie man die Geschichten liest“
+  verweist entsprechend.
+- **Das rote Tor** (Pentagonien, S. 61, PR #143): „vor den rötlichen Felsen am Waldrand“ statt „wo Holz geschlagen wird“;
+  in welt.md kein Backhaus mehr vor dem Tor. de und en.
 - **Fantasy-Ausgabe: Inhaltsverzeichnis wieder deutsch** (PR #143): Seit #141 standen dort „Bäuerin Berta begins“ und
   „Appendix: Index by …“; die Sprachweiche wird jetzt gleich in der Präambel entschieden.
 - **1 Das Haus** (S. 115, PR #141): „karrte sie sie hinunter zum Schmied“ statt „zum Schmied an den Dorfausgang“;

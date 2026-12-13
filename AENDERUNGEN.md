@@ -9,6 +9,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 13.12.2026
 
+- **Fantasy-Ausgabe: Inhaltsverzeichnis wieder deutsch** (PR #143): Seit #141 standen dort „Bäuerin Berta begins“ und
+  „Appendix: Index by …“; die Sprachweiche wird jetzt gleich in der Präambel entschieden.
 - **1 Das Haus** (S. 115, PR #141): „karrte sie sie hinunter zum Schmied“ statt „zum Schmied an den Dorfausgang“;
   die Schmiede liegt am Talausgang. de und en.
 - **Porträt des Schmieds** (S. 64, PR #141): „Schmiede am Talausgang“ statt „am unteren Dorfausgang“. de und en.

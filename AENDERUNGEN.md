@@ -17,7 +17,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Verweise, Gruppen und Verzeichnisse erzeugt `tools/fantasy.py` jetzt auch englisch.
 - **Nachwort** (PR #141): neue Dateien `kapitel/fantasy/{de,en}/nachwort.tex` mit Platzhalter und Stichworten, in beiden
   Fantasy-Ausgaben nach den Begegnungen, vor dem Anhang. Erster Entwurf (kurz, ohne Technik) nach dem Nachwort des Orakels:
-  das Spiel, die Farben des Wu Xing und das Orakel, die fünf Figuren und Pentagonien, die Arbeit mit Claude.
+  das Spiel, die Farben des Wu Xing und das Orakel, die fünf Figuren und Pentagonien, warum mittelalterlich (bewusst, aber
+  willkürlich; Geschichten in Gegenwart, Zukunft, auf See oder anderen Kontinenten wären möglich), die Arbeit mit Claude.
 
 ## 12.12.2026
 

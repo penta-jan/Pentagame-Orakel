@@ -9,6 +9,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 13.12.2026
 
+- **1 Das Haus** (S. 115, PR #141): „karrte sie sie hinunter zum Schmied“ statt „zum Schmied an den Dorfausgang“;
+  die Schmiede liegt am Talausgang. de und en.
 - **Englische Fantasy-Ausgabe** (PR #141): `main-fantasy-en.tex` („Tales from Pentagonia“, `make fantasy-en`), mit allen
   Teilen wie die deutsche; neu übersetzt: Titelseite, „How to Read the Stories“, Anhang „The Five Elements and the Oracle“;
   Verweise, Gruppen und Verzeichnisse erzeugt `tools/fantasy.py` jetzt auch englisch.

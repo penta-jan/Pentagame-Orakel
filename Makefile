@@ -6,6 +6,7 @@
 #   make en         englische Fassung main-en.pdf
 #   make klang      Klang-App neu (de + en)
 #   make fantasy    Fantasy-Ausgabe main-fantasy.pdf
+#   make fantasy-en Fantasy-Ausgabe englisch main-fantasy-en.pdf
 #   make geschichten / en-geschichten   Orakel mit den Geschichten nach jedem Paar und Tripel
 #                   (main-geschichten.pdf, main-en-geschichten.pdf)
 #   make druck / en-druck   Druckvorlage des Buchs mit Geschichten: zweiseitig, 8 mm Bindekorrektur,
@@ -23,7 +24,7 @@ EINTRAEGE = build/de/oberflaeche.tex
 DATEN_EN = $(wildcard daten/en/*.yaml)
 EINTRAEGE_EN = build/en/oberflaeche.tex
 
-.PHONY: all buch en fantasy geschichten en-geschichten druck en-druck umschlag karten schachtel klang pruefen abgleichen clean
+.PHONY: all buch en fantasy fantasy-en geschichten en-geschichten druck en-druck umschlag karten schachtel klang pruefen abgleichen clean
 
 all: buch en karten schachtel klang
 
@@ -44,6 +45,10 @@ $(FANTASY): $(DATEN) $(DATEN_EN) $(wildcard daten/fantasy/*.yaml daten/fantasy/*
 fantasy: main-fantasy.pdf
 main-fantasy.pdf: main-fantasy.tex buch-fantasy.tex $(wildcard kapitel/fantasy/de/*.tex tex/*.tex build/fantasy/de/*.tex build/fantasy/de/held/*.tex) $(FANTASY)
 	$(XELATEX) main-fantasy.tex >/dev/null && $(XELATEX) main-fantasy.tex >/dev/null
+
+fantasy-en: main-fantasy-en.pdf
+main-fantasy-en.pdf: main-fantasy-en.tex buch-fantasy.tex $(wildcard kapitel/fantasy/en/*.tex tex/*.tex build/fantasy/en/*.tex build/fantasy/en/held/*.tex) $(FANTASY)
+	$(XELATEX) main-fantasy-en.tex >/dev/null && $(XELATEX) main-fantasy-en.tex >/dev/null
 
 buch: main.pdf
 main.pdf: main.tex buch.tex tex/praeambel.tex $(wildcard kapitel/de/*.tex) pentpack.sty $(EINTRAEGE)

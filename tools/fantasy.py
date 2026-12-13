@@ -239,7 +239,29 @@ def schritt(a, b):
     return (EL.index(b) - EL.index(a)) % 5
 
 
-def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
+# Texte der Fantasy-Ausgabe, die das Werkzeug selbst schreibt (Verweise, Gruppen, Verzeichnis)
+FTEXTE = {
+    'de': {'dieweil': 'Was tun %s und %s währenddessen? Lies %s oder %s.',
+           'zurueck': 'Zurück zu %s, %s und %s: Lies %s oder %s.',
+           'zuvor': 'Was geschah zuvor? Lies %s oder %s.',
+           'weiter': 'Wie geht es weiter? Lies %s oder %s.',
+           'artikel': ('Der', 'Die', 'Das'), 'offen': 'noch nicht geschrieben'},
+    'en': {'dieweil': 'What are %s and %s doing meanwhile? Read %s or %s.',
+           'zurueck': 'Back to %s, %s and %s: read %s or %s.',
+           'zuvor': 'What happened before? Read %s or %s.',
+           'weiter': 'What happens next? Read %s or %s.',
+           'artikel': ('The', 'A', 'An'), 'offen': 'not yet written'},
+}
+
+
+def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir, sprache='de'):
+    ft = FTEXTE[sprache]
+    if sprache == 'de':
+        namen, fu, nenne = mit_namen, fuelle, (lambda x: F[x]['name'])
+        wer_satz = lambda A, B, s: satz_handlung(A, B, s)
+    else:
+        namen, fu, nenne = mit_namen_en, fuelle_en, (lambda x: 'the ' + F[x]['name'].lower())
+        wer_satz = lambda A, B, s: '%s %s %s' % (A['nom'], TEXTE['en']['verb'][s], B['nom'])
     buchstabe = {}
     n = 0
     for a in EL:
@@ -255,13 +277,13 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
             k = '%s-%s' % (a, b)
             p = P[k]
             out.append('\\elemente{%s}{%s}{}' % (a, b))
-            out.append('\\begegnung{%s}{%s}{%s}{%s}' % (buchstabe[k], p['titel'], gross(satz_handlung(F[a], F[b], s)), p['urteil']))
-            out.append(initiale(tex(mit_namen(fuelle(Z[k]['text'], p), F[a])), a) if k in Z else '')
+            out.append('\\begegnung{%s}{%s}{%s}{%s}' % (buchstabe[k], p['titel'], gross(wer_satz(F[a], F[b], s)), p['urteil']))
+            out.append(initiale(tex(namen(fu(Z[k]['text'], p), F[a])), a) if k in Z else '')
             rest = [x for x in EL if x not in (a, b)]
             nummern = [n for n in sorted(T) if sorted(T[n]['elemente']) == sorted(rest)]
             links = ['\\geschichtennr{%d}' % n for n in nummern]
-            out.append('\\begegnungsende{Zurück zu %s, %s und %s: Lies %s oder %s.}' % (
-                *(F[x]['name'] for x in rest), ', '.join(links[:-1]), links[-1]))
+            out.append('\\begegnungsende{%s}' % (ft['zurueck'] % (
+                *(nenne(x) for x in rest), ', '.join(links[:-1]), links[-1])))
     with open(os.path.join(ziel_dir, 'begegnungen.tex'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(out) + '\n')
     # Geschichten
@@ -273,24 +295,24 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
             out.append('\\geschichtengruppe{%s %s}' % (F[a]['name'], F[a]['vorname']))
             gruppe = a
         d, e = [x for x in EL if x not in (a, b, c)]
-        ergaenzung = 'Was tun %s und %s währenddessen? Lies \\begegnungsnr{%s} oder \\begegnungsnr{%s}.' % (
-            F[d]['name'], F[e]['name'], buchstabe['%s-%s' % (d, e)], buchstabe['%s-%s' % (e, d)])
+        ergaenzung = ft['dieweil'] % (
+            nenne(d), nenne(e), '\\begegnungsnr{%s}' % buchstabe['%s-%s' % (d, e)], '\\begegnungsnr{%s}' % buchstabe['%s-%s' % (e, d)])
         # Fortsetzung: Wer zuletzt an der Reihe war, beginnt die nächste Geschichte mit den beiden,
         # die bisher zugesehen haben (die volle Ziehung a b c d e um zwei Stellen weitergedreht).
         # Reihenfolge wie bei den Begegnungen: c-d-e gehört zu d-e, c-e-d zu e-d.
         nach = {tuple(T[m]['elemente']): m for m in T}
         vor, nach_ = wege(nr, nach[(c, d, e)], nach[(c, e, d)])
         if vor:
-            ergaenzung += '\\\\ Was geschah zuvor? Lies \\geschichtennr{%d} oder \\geschichtennr{%d}.' % vor
+            ergaenzung += '\\\\ ' + ft['zuvor'] % tuple('\\geschichtennr{%d}' % m for m in vor)
         # die erste Empfehlung fett, wie im Orakel: wer ihr immer folgt, liest alle sechzig
-        ergaenzung += '\\\\ Wie geht es weiter? Lies \\textbf{\\geschichtennr{%d}} oder \\geschichtennr{%d}.' % nach_
-        wer = '%s, %s' % (gross(satz_handlung(F[a], F[b], schritt(a, b))), satz_handlung(F[b], F[c], schritt(b, c)))
+        ergaenzung += '\\\\ ' + ft['weiter'] % ('\\textbf{\\geschichtennr{%d}}' % nach_[0], '\\geschichtennr{%d}' % nach_[1])
+        wer = '%s, %s' % (gross(wer_satz(F[a], F[b], schritt(a, b))), wer_satz(F[b], F[c], schritt(b, c)))
         out.append('\\elemente{%s}{%s}{%s}' % (a, b, c))
-        out.append('\\geschichte{%d}{%s}{%s}{%s %s}{%s}' % (nr, t['titel'], wer, t['wendung'], W[t['wendung']]['name'], t['urteil']))
+        out.append('\\geschichte{%d}{%s}{%s}{%s %s}{%s}' % (nr, t['titel'], wer, t['wendung'], W[t['wendung']]['name'] if W else '', t['urteil']))
         if nr in K:
-            out.append(initiale(tex(mit_namen(fuelle(K[nr]['text'].strip(), t, P['%s-%s' % (a, b)], P['%s-%s' % (b, c)]), F[a])), a))
+            out.append(initiale(tex(namen(fu(K[nr]['text'].strip(), t, P['%s-%s' % (a, b)], P['%s-%s' % (b, c)]), F[a])), a))
         else:
-            out.append('\\emph{(noch nicht geschrieben)}')
+            out.append('\\emph{(%s)}' % ft['offen'])
         out.append('\\ergaenzend{%s}' % ergaenzung)
     with open(os.path.join(ziel_dir, 'kapitel.tex'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(out) + '\n')
@@ -323,7 +345,7 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
     # Alphabetisches Verzeichnis aller Titel (Anhang): „Nest, Das“, sortiert ohne Artikel und ohne Umlaute
     def schluessel(titel):
         teile = titel.split(' ', 1)
-        if len(teile) == 2 and teile[0] in ('Der', 'Die', 'Das'):
+        if len(teile) == 2 and teile[0] in ft['artikel']:
             return teile[1], '%s, %s' % (teile[1], teile[0])
         return titel, titel
     eintraege = []
@@ -343,7 +365,18 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir):
         out.append('\\alphabeteintrag{%s}{%s}' % (anzeige, link))
     with open(os.path.join(ziel_dir, 'alphabet.tex'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(out) + '\n')
-    print('build/fantasy/de/*.tex: Begegnungen, Geschichten, Verzeichnis')
+    print('build/fantasy/%s/*.tex: Begegnungen, Geschichten, Verzeichnis' % sprache)
+
+
+def fantasy_en(basis):
+    """Englische Fantasy-Ausgabe (main-fantasy-en.tex): dieselben Dateien aus daten/fantasy/en und daten/en."""
+    d = lambda *t: os.path.join(basis, 'daten', *t)
+    F = lade(d('fantasy', 'en', 'figuren.yaml'))
+    P, T = lade(d('en', 'paare.yaml')), lade(d('en', 'tripel.yaml'))
+    K, Z = lade(d('fantasy', 'en', 'kapitel.yaml')), lade(d('fantasy', 'en', 'szenen.yaml'))
+    ziel_dir = os.path.join(basis, 'build', 'fantasy', 'en')
+    os.makedirs(ziel_dir, exist_ok=True)
+    schreibe_tex(F, None, P, T, K, None, Z, ziel_dir, 'en')
 
 
 # ---------------------------------------------------------------- Geschichten im Orakel-Buch
@@ -492,4 +525,5 @@ if __name__ == '__main__':
     _basis = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     for _sp in ('de', 'en'):
         einzeln(_sp, _basis)
+    fantasy_en(_basis)
     _fs.bilder()

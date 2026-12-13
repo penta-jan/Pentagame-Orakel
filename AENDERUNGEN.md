@@ -16,7 +16,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Teilen wie die deutsche; neu übersetzt: Titelseite, „How to Read the Stories“, Anhang „The Five Elements and the Oracle“;
   Verweise, Gruppen und Verzeichnisse erzeugt `tools/fantasy.py` jetzt auch englisch.
 - **Nachwort** (PR #141): neue Dateien `kapitel/fantasy/{de,en}/nachwort.tex` mit Platzhalter und Stichworten, in beiden
-  Fantasy-Ausgaben nach den Begegnungen, vor dem Anhang. Jan schreibt den Text selbst.
+  Fantasy-Ausgaben nach den Begegnungen, vor dem Anhang. Erster Entwurf (kurz, ohne Technik) nach dem Nachwort des Orakels:
+  das Spiel, die Farben des Wu Xing und das Orakel, die fünf Figuren und Pentagonien, die Arbeit mit Claude.
 
 ## 12.12.2026
 

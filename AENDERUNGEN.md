@@ -7,6 +7,18 @@ PR #125; Umschlag auf Wunsch der Druckerei mit 18 mm Rücken, `make umschlag RUE
 Hier steht jede Änderung danach, damit man sie in den gedruckten Exemplaren nachschlagen kann.
 Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
+## 13.12.2026
+
+- **1 Das Haus** (S. 115, PR #141): „karrte sie sie hinunter zum Schmied“ statt „zum Schmied an den Dorfausgang“;
+  die Schmiede liegt am Talausgang. de und en.
+- **Porträt des Schmieds** (S. 64, PR #141): „Schmiede am Talausgang“ statt „am unteren Dorfausgang“. de und en.
+- **Englische Fantasy-Ausgabe** (PR #141): `main-fantasy-en.tex` („Tales from Pentagonia“, `make fantasy-en`), mit allen
+  Teilen wie die deutsche; neu übersetzt: Titelseite, „How to Read the Stories“, Anhang „The Five Elements and the Oracle“;
+  Verweise, Gruppen und Verzeichnisse erzeugt `tools/fantasy.py` jetzt auch englisch.
+- **Nachwort** (PR #141): neue Dateien `kapitel/fantasy/{de,en}/nachwort.tex` mit Platzhalter und Stichworten, in beiden
+  Fantasy-Ausgaben nach den Begegnungen, vor dem Anhang. Erster Entwurf (kurz, ohne Technik) nach dem Nachwort des Orakels:
+  das Spiel, die Farben des Wu Xing und das Orakel, die fünf Figuren und Pentagonien, die Arbeit mit Claude.
+
 ## 12.12.2026
 
 - **„Wie man die Geschichten liest“: nicht „im Lauf eines Jahres“** (S. 61, PR #140): Wer allen Empfehlungen folgt, erlebt

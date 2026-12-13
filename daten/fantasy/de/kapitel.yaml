@@ -4,13 +4,13 @@
 # („sie wiegte nachdenklich den Kopf“); Absätze mit Leerzeile.
 # Später: alle Kapitel gemeinsam auf Ton, Zeit und Länge durchsehen und einige Zeitmarker wieder streichen,
 # damit es nicht schematisch wirkt.
-# Figuren: die Bäuerin (jung, eigener Hof), der Schmied (Schmiede am unteren Dorfausgang; hitzköpfig, flirtet
+# Figuren: die Bäuerin (jung, eigener Hof), der Schmied (Schmiede am Talausgang; hitzköpfig, flirtet
 # mit der Bäuerin; er brummt und poltert gern), der Abt (Kloster, Garten, Speicher), der Ritter (kleines Gut,
 # Lehen des Grafen; im Kloster aufgewachsen), die Müllerin (führt die Klostermühle, heilt mit Kräutern, weiß Dinge, die anderen wie Zauberei vorkommen).
 # Ort und Besitz: siehe welt.md im selben Ordner.
 1:
   text: |
-    Die Bäuerin träumte von einem Haus, in dem alle Platz hätten, die im Winter kein Dach fanden. Den ganzen Herbst ließ sie ihre Knechte Lehm am Bach stechen und in Formen streichen, und als die Reihen der Ziegel trocken waren, karrte sie sie zum Schmied an den Dorfausgang und bat ihn, sie zu brennen.
+    Die Bäuerin träumte von einem Haus, in dem alle Platz hätten, die im Winter kein Dach fanden. Den ganzen Herbst ließ sie ihre Knechte Lehm am Bach stechen und in Formen streichen, und als die Reihen der Ziegel trocken waren, karrte sie sie hinunter zum Schmied und bat ihn, sie zu brennen.
 
     Der Schmied betrachtete lange die krummen Ziegel. »{AL1}«, brummte er schließlich, schichtete sie in seinen Ofen und trat drei Tage lang den Blasebalg. Dann karrte er sie selbst hinauf zum Abt, der wusste, wie man Mauern setzt.
 

@@ -1052,7 +1052,7 @@ daten/fantasy/de/figuren.yaml:
   Wasser.vorname: 46aed97caf
   Wasser.wesen: 7358a64349
 daten/fantasy/de/kapitel.yaml:
-  1.text: f437aa5308
+  1.text: 424c8ce0fb
   10.text: 52cdd2e43b
   11.text: 15fd908946
   12.text: bb7a52735a
@@ -1114,7 +1114,7 @@ daten/fantasy/de/kapitel.yaml:
   9.text: 7091f328eb
 daten/fantasy/de/portraets.yaml:
   Erde.text: 12898730c8
-  Feuer.text: 7728132c0b
+  Feuer.text: 00621247fe
   Holz.text: 53fe01bccf
   Metall.text: cbab2d4219
   Wasser.text: bf6cbb7006
@@ -1321,6 +1321,12 @@ kapitel/de/wendungen.tex:
 - c63172fdb4
 - 240e0cbb90
 - b328876e69
+kapitel/fantasy/de/anhang-orakel.tex:
+- d4786726b0
+- 1fdae8cf84
+- 50e06ec7b5
+- 228ee2f653
+- 0d2bf9b9d7
 kapitel/fantasy/de/anhang.tex:
 - e47b03daab
 - e84d577c23
@@ -1346,13 +1352,27 @@ kapitel/fantasy/de/land.tex:
 - 8995aa9106
 - a10f7f2042
 - 5040f2272e
+kapitel/fantasy/de/lesen-allein.tex:
+- 92e31e1eae
+- 4c9d381c92
+- ae83bc5b39
+- 8aad22dd49
 kapitel/fantasy/de/lesen.tex:
 - 29155f0aa4
 - 5d9836de6d
 - 8b35d9a083
 - 455a455640
+kapitel/fantasy/de/nachwort.tex:
+- 894e6ab906
+- 99ce320a64
+- 32eacbf052
+- cb7106deff
+- 41a96d994c
 kapitel/fantasy/de/prolog.tex:
 - 536b984ea0
 - fd9ebd996b
 - 032f0eeae8
 - 5658d15e1a
+kapitel/fantasy/de/titel.tex:
+- 39603652ff
+- 0d67a4b3b6

@@ -2,7 +2,10 @@
 \usepackage{fontspec}
 \usepackage{graphicx}
 \setmainfont{TeX Gyre Pagella}
-\usepackage[ngerman]{babel}
+% Sprache: main-fantasy.tex setzt \sprache auf de, main-fantasy-en.tex auf en
+\usepackage{etoolbox}
+\newcommand{\jesprache}[2]{\ifdefstring{\sprache}{de}{#1}{#2}}
+\input{tex/sprache-\sprache}
 \usepackage[headsepline]{scrlayer-scrpage}
 \usepackage{needspace}
 \usepackage{epigraph}
@@ -109,7 +112,7 @@
 % \geschichtengruppe{Figur}: neue Gruppe von zwölf Geschichten
 \newcommand{\geschichtengruppe}[1]{%
   \cleardoublepage\thispagestyle{empty}%
-  \addpart{#1 beginnt}}
+  \addpart{\jesprache{#1 beginnt}{#1 begins}}}
 
 % \geschichte{Nr}{Titel}{Wer handelt an wem}{Wendung}{Urteil}
 \newcommand{\geschichte}[5]{%
@@ -137,28 +140,30 @@
 % Verzeichnis: wer mit wem
 \newcommand{\verzeichnisgruppe}[1]{\par\medskip\needspace{15\baselineskip}\noindent{\scshape #1}\par\smallskip\noindent\begin{tabular}{@{}*{3}{>{\centering\arraybackslash}p{1.6em}}@{\hspace{1.2em}}>{\raggedright\arraybackslash}p{0.6\linewidth}@{}}}
 \newcommand{\verzeichnisende}{\end{tabular}\par}
-\newcommand{\begegnungsverzeichnis}{\par\bigskip\needspace{23\baselineskip}\noindent{\scshape Die Begegnungen}\par\smallskip\noindent\begin{tabular}{@{}*{2}{>{\centering\arraybackslash}p{1.6em}}@{\hspace{1.2em}}>{\raggedright\arraybackslash}p{0.6\linewidth}@{}}}
+\newcommand{\begegnungsverzeichnis}{\par\bigskip\needspace{23\baselineskip}\noindent{\scshape\jesprache{Die Begegnungen}{The Encounters}}\par\smallskip\noindent\begin{tabular}{@{}*{2}{>{\centering\arraybackslash}p{1.6em}}@{\hspace{1.2em}}>{\raggedright\arraybackslash}p{0.6\linewidth}@{}}}
 
 \begin{document}
 \frontmatter
 \input{kapitel/fantasy/\sprache/titel}
 \mainmatter
 \input{kapitel/fantasy/\sprache/prolog}% mit „Wie man die Geschichten liest“ vor den fünf Helden, wie im Orakel
-\markboth{Geschichten}{}
+\markboth{\jesprache{Geschichten}{Stories}}{}
 \input{build/fantasy/\sprache/kapitel}
 \cleardoublepage
-\setpartpreamble{\vspace{2\baselineskip}{\centering\itshape Was die beiden anderen tun,\\ während die Geschichte geschieht\par}}
-\addpart{Die zwanzig Begegnungen}
-\markboth{Begegnungen}{}
+\setpartpreamble{\vspace{2\baselineskip}{\centering\itshape\jesprache{Was die beiden anderen tun,\\ während die Geschichte geschieht}{What the other two do\\ while the story happens}\par}}
+\addpart{\jesprache{Die zwanzig Begegnungen}{The Twenty Encounters}}
+\markboth{\jesprache{Begegnungen}{Encounters}}{}
 \input{build/fantasy/\sprache/begegnungen}
-% Anhang: die beiden Verzeichnisse, dann die Wege durch die Geschichten
-\addchap{Anhang: Verzeichnis nach Figuren}
-\markboth{Anhang: Verzeichnis nach Figuren}{}
-Wer zuerst handelt, steht links; dann die zweite und die dritte Figur.
+% Nachwort (Geschichte des Spiels und der Bücher)
+\input{kapitel/fantasy/\sprache/nachwort}
+% Anhang: die beiden Verzeichnisse, dann die Elemente und das Orakel, dann die Wege durch die Geschichten
+\addchap{\jesprache{Anhang: Verzeichnis nach Figuren}{Appendix: Index by Characters}}
+\markboth{\jesprache{Anhang: Verzeichnis nach Figuren}{Appendix: Index by Characters}}{}
+\jesprache{Wer zuerst handelt, steht links; dann die zweite und die dritte Figur.}{Whoever acts first stands on the left; then the second and the third character.}
 \input{build/fantasy/\sprache/verzeichnis}
-\addchap{Anhang: Verzeichnis nach Titeln}
-\markboth{Anhang: Verzeichnis nach Titeln}{}
-Alle Geschichten (Zahlen) und Begegnungen (Buchstaben), nach dem Alphabet, ohne den Artikel.
+\addchap{\jesprache{Anhang: Verzeichnis nach Titeln}{Appendix: Index by Titles}}
+\markboth{\jesprache{Anhang: Verzeichnis nach Titeln}{Appendix: Index by Titles}}{}
+\jesprache{Alle Geschichten (Zahlen) und Begegnungen (Buchstaben), nach dem Alphabet, ohne den Artikel.}{All stories (numbers) and encounters (letters), in alphabetical order, without the article.}
 \begin{multicols}{2}\raggedright
 \input{build/fantasy/\sprache/alphabet}
 \end{multicols}

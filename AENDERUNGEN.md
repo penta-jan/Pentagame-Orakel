@@ -13,8 +13,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Rittergut, Mühle und die Rückkehr je auf einer Seite, unten das Buch des Hofes (`\hofbuch{Holz}` …
   `\hofbuch{Begegnungen}`, Bilder `bilder/buch-Holz.png` usw.; jetzt: Jans leeres Gemini-Buch
   `bilder/buch-leer.png`, auf dem Deckel schräg das Pentagame-Brett (pentpack, einfache Form), Ecke und Kreuzung
-  in der Farbe des Hofes schwarz; beim Buch der Begegnungen ohne Markierung). Das Brett sitzt im Schwerpunkt des leeren
-  Feldes im Ornamentrahmen, mit kräftigeren Linien. Das Bild nimmt den Platz, der auf der Seite bleibt, höchstens 22 % der Satzhöhe. de und en.
+  in der Farbe des Hofes schwarz; beim Buch der Begegnungen ohne Markierung). Mitte und Achsen des Bretts nach Jans
+  Hilfslinien (Mittelachse durch die Kerben des Rahmens, Querachse auf die Schließe), mit kräftigeren Linien. Das Bild nimmt den Platz, der auf der Seite bleibt, höchstens 22 % der Satzhöhe. de und en.
 - **„Die fünf Bücher“** (Jan, Overleaf; Korrekturen und Englisch PR #162, Fantasy-Ausgaben): weitere Initialen und
   Absätze; die Schmiede mit „hunderten von zwergengleichen Mitarbeitern“ und Hochöfen, der Ritt quer durchs Tal; die
   Abtei „einstmals weit berühmt“; Sir Roderick v. u. z. Drudenfuß; die Müllerin führt dem Reisenden die Hand, und er

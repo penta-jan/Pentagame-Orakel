@@ -66,21 +66,22 @@
 % „Die fünf Bücher“: jeder Hof auf eigener Seite, unten sein Buch: das leere Buch (bilder/buch-leer.png, Jan mit
 % Gemini) mit dem Pentagame-Brett auf dem Deckel, Ecke und Kreuzung in der Farbe des Hofes schwarz.
 % Das Brett wird schräg auf den Deckel gelegt (affine Abbildung, transform shape); Maße in Pixeln des Bildes
-% (794 × 678): Schwerpunkt des leeren Feldes im Ornamentrahmen (406, 406 von unten), Achsen entlang der Deckelkanten
-% (113, 33) und (−85, 105). Linien dicker als sonst (1,1 pt vor dem Verkleinern), damit sie im kleinen Bild tragen.
+% (794 × 678): Mitte (405,5, 413,5 von unten) und Achsen nach Jans Hilfslinien auf dem Deckel (14.12.2026):
+% die Mittelachse von oben nach unten unter 128°, die Querachse unter 21°. Linien dicker als sonst (1,1 pt vor dem Verkleinern), damit sie im kleinen Bild tragen.
 \newsavebox{\hofbrettbox}
 \newlength{\hofeinheit}
 \newcommand{\hofbrett}[1]{% #1: green, red, yellow, white, blue oder leer
   \begingroup\boardwhite\setboolean{solid}{true}\setboolean{details}{false}%
   \ifx\relax#1\relax\else\expandafter\def\csname my#1\endcsname{black}\expandafter\def\csname myj#1\endcsname{black}\fi
   \tikzset{every picture/.append style={line width=1.1pt}}%
-  \begin{pentdiag}[stops=50, radius=1cm, background=white]\end{pentdiag}\endgroup}
+  \begin{pentdiag}[stops=50, radius=1cm, background=white]% symmetrischer Rahmen, damit die Mitte des Bildes die Mitte des Bretts ist
+    \path (-\kvar-\cvar,-\kvar-\cvar) rectangle (\kvar+\cvar,\kvar+\cvar);\end{pentdiag}\endgroup}
 \newcommand{\hofbuchbild}[2]{% #1 Farbe (oder leer), #2 Höhe
   \sbox{\hofbrettbox}{\hofbrett{#1}}%
   \setlength{\hofeinheit}{\dimexpr #2/678\relax}%
   \begin{tikzpicture}
     \node[anchor=south west, inner sep=0] at (0,0) {\includegraphics[width=794\hofeinheit,height=678\hofeinheit]{bilder/buch-leer.png}};
-    \begin{scope}[shift={(406\hofeinheit,406\hofeinheit)}, cm={1.13,0.33,-0.85,1.05,(0,0)}]
+    \begin{scope}[shift={(405.5\hofeinheit,413.5\hofeinheit)}, cm={1.096,0.430,-0.834,1.063,(0,0)}]
       \node[transform shape, inner sep=0] at (0,0) {\resizebox{250\hofeinheit}{250\hofeinheit}{\usebox{\hofbrettbox}}};
     \end{scope}
   \end{tikzpicture}}

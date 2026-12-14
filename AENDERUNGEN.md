@@ -9,6 +9,13 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **Anhang gekürzt** (PR #157, Fantasy-Ausgaben): „Die fünf Elemente und das Orakel“ und „Wege durch die Geschichten“
+  entfallen (auskommentiert), das erklärt jetzt der Reisende; die beiden Verzeichnisse bleiben. „Wie man die Geschichten
+  liest“: der Satz über Ordnung der Fünf und Wege im Anhang entfällt. de und en.
+- **„Des Rätsels Lösung“** (Jan, Overleaf; Englisch PR #157): ohne „mit heißem Bemühn“; der Satz zum schwarzen Wasser
+  und der Verweis auf den Anhang auskommentiert; „etwas Einzigartiges: ein Pentagame-Orakelbuch“; neuer Schluss: die
+  schöne Müllerin wiedersehen, Spenden, den zerbröselten Wehrturm wieder aufbauen. Korrigiert: „wiedersehen“ statt
+  „wiederzutreffen“, „zerbröselten Wehrturm“ statt „zerbröstelten Wachturm“.
 - **Inhaltsverzeichnis** (PR #157, Fantasy-Ausgaben): Die Begegnungen A–U stehen auf derselben Ebene wie die
   Geschichten 1–60; die Figurenköpfe („Schmied Sebald“ usw.) stehen nur noch im Text, nicht im Inhaltsverzeichnis.
 - **„Des Rätsels Lösung“, Schluss** (PR #156): Der Reisende hofft auf ein wahres Pentagame-Orakelbuch, aus dem

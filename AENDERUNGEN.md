@@ -9,6 +9,20 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **Heimwege, Grünes Buch** (PR #NR): Die Geschichten enden jetzt bei der dritten Figur, auf ihrem Hof oder auf dem Weg
+  dorthin, denn dort beginnen beide Fortsetzungen. de und en.
+  1 Das Haus (S. 115): Der Abt steigt früh zum Kloster hinauf und denkt den Schlussspruch, statt dass der Schmied ihn ruft.
+  2 Die Auslese (S. 117): Der Schmied bringt dem Ritter den ersten Krug aufs Gut; der Ritter denkt den Spruch, nicht Berta.
+  3 Das Nest (S. 119): „auf dem Dach der Mühle, bei der Müllerin“.
+  4 Der Reif (S. 121): Der Ritter denkt den Spruch auf dem Heimritt, statt dass die Müllerin ihn Berta erklärt.
+  5 Die Geduld (S. 123): neuer Schlusssatz „Den Blasebalg hatte der Schmied diesmal in der Schmiede gelassen.“
+  6 Das Ufer (S. 125): „unten am Klosterufer“ statt „am Bach“.
+  7 Der Eckstein (S. 127): „Den Block ließ er auf sein Gut fahren.“
+  8 Der Acker (S. 129): Der Schmied brummt auf dem Weg hinunter zur Schmiede.
+  9 Der Damm (S. 131): Die Müllerin sieht oben an der Mühle auf ihren vollen Teich und denkt den Spruch, nicht Berta.
+  10 Der Anker (S. 133): Berta bringt die Reuse zur Mühle; die Müllerin sagt den Spruch statt des Ritters.
+  11 Die Narbe (S. 135): Berta trägt das Stück Stamm ins Kloster; der Abt denkt den Spruch.
+  12 Der Keller (S. 137): neuer Schlusssatz „Einen zweiten Krug schickte sie am nächsten Morgen hinunter in die Schmiede.“
 - **Fantasy-Ausgabe: fünf Bücher und das Buch des Krügers** (PR #148): Statt „Bäuerin Berta beginnt“ usw. heißen die
   Teile „Das Grüne Buch – vom Meierhof“, „Das Rote Buch – aus der Schmiede“, „Das Gelbe Buch – aus dem Kloster“, „Das
   Weiße Buch – vom Rittergut“, „Das Blaue Buch – aus der Mühle“; die Begegnungen „Das Buch des Krügers“. Die Verweise

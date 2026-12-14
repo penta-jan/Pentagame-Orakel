@@ -11,7 +11,7 @@ Der Schmied betrachtete lange die krummen Ziegel. »Lass deinen Plan zünden«, 
 
 Den Winter über geschah wenig. Doch im Frühjahr kamen die ersten Leute aus dem Dorf, um mitzuhelfen, dann immer mehr. Die Mauern wuchsen, und als der Sommer kam, setzten Fremde die Fenster ein, die Berta nie gesehen hatte. Sie stand daneben und wurde unruhig. Der Abt bemerkte es, wischte sich den Lehm von den Händen und setzte sich zu ihr. Er dachte kurz nach und sagte dann: »Gib dem Ganzen einen Rahmen. Du musst nicht jeden Stein selbst setzen.« Und nach einer Pause: »Aber deine ursprüngliche Absicht hält das Ganze zusammen, und man wird dich fragen, wie es gemeint war.«
 
-Berta nickte langsam. Am Abend des Richtfests saß der Schmied mit einem Krug am Tisch, mitten unter den Fremden, und rief zu ihr hinüber: »Wer alles allein tragen will, lässt anderen keinen Platz im eigenen Haus.«
+Berta nickte langsam. Am Abend des Richtfests saß der Schmied mit einem Krug mitten unter den Fremden. Der Abt aber stieg früh den Hang hinauf zum Kloster. Oben sah er sich noch einmal nach den hellen Fenstern um und dachte an Berta: »Wer alles allein tragen will, lässt anderen keinen Platz im eigenen Haus.«
 
 ## 2 · Die Auslese
 *Bäuerin → Schmied → Ritter · II Prüfen · „Am Ertrag zeigt sich das Jahr.“*
@@ -22,7 +22,7 @@ Zur Lese hingen an den Stöcken nur kleine Trauben, manche Beeren eingeschrumpft
 
 Der Schmied las Beere um Beere aus, nur die besten, sorgfältiger, als man es ihm zugetraut hätte. Die Kelter aber stand im Kloster, drüben am Hang. Der Schmied bat den Ritter um ein Pferd und einen Wagen. Der Ritter zögerte erst, dann ließ er anspannen.
 
-Es wurde nur ein kleines Fass, aber ein Wein, von dem man im Dorf noch Jahre später sprach. Als Berta ihn zum ersten Mal kostete, dachte sie: »Wer nur gute Jahre gelten lässt, verachtet die Hälfte seiner Arbeit.«
+Es wurde nur ein kleines Fass, aber ein Wein, von dem man im Dorf noch Jahre später sprach. Den ersten Krug brachte der Schmied dem Ritter aufs Gut, zum Dank für Pferd und Wagen. Der Ritter kostete und dachte: »Wer nur gute Jahre gelten lässt, verachtet die Hälfte seiner Arbeit.«
 
 ## 3 · Das Nest
 *Bäuerin → Schmied → Müllerin · III Begleiten · „Wer behütet, lehrt auch fliegen.“*
@@ -33,7 +33,7 @@ Bald darauf kam die Müllerin. Ein Rabe gehöre nicht in eine Schmiede, knirscht
 
 Der Rabe wurde groß, aber er flog nie weiter als bis aufs Dach der Schmiede. Eines Tages stand die Müllerin wieder in der Tür. »Gib Schutz, solange er gebraucht wird, und nicht länger«, sagte sie zum Schmied. »Was du großziehst, muss bald allein durch das Wetter. Bleib in der Nähe, wenn es stürmt; den Flug selbst kannst du ihm nicht abnehmen.«
 
-Berta, die dabeistand, dachte: »Wer nie loslässt, hält die Jungen im Nest fest.« Am nächsten Morgen trug der Schmied den Raben auf den Hügel und warf ihn in den Wind. Der Vogel zog einen Kreis über ihm und flog das Tal hinauf. Von da an saß er auf dem Dach der Mühle, und wenn der Schmied vorbeikam, krächzte er ihm zu.
+Berta, die dabeistand, dachte: »Wer nie loslässt, hält die Jungen im Nest fest.« Am nächsten Morgen trug der Schmied den Raben auf den Hügel und warf ihn in den Wind. Der Vogel zog einen Kreis über ihm und flog das Tal hinauf. Von da an saß er auf dem Dach der Mühle, bei der Müllerin, und wenn der Schmied vorbeikam, krächzte er ihm zu.
 
 ## 4 · Der Reif
 *Bäuerin → Müllerin → Ritter · IV Ergründen · „Erst die Grenze macht dicht.“*
@@ -44,7 +44,7 @@ Die Müllerin ging zum Ritter. Auf seinem Gut lagen zwei alte Fassreifen in der 
 
 Der Ritter ritt vorbei, um nach seinen Reifen zu sehen, und fand sie eng um das Fass gezogen. Er klopfte mit dem Knöchel gegen das Holz und dachte eine Weile nach. »Lass dich von deinen Grenzen halten«, sagte er dann zu Berta. »Unter seinem Druck wirst du nicht kleiner, sondern fest.«
 
-Die Müllerin nickte und erklärte Berta noch, warum man ein Fass nicht zu stramm binden darf: »Wer jede Grenze sprengt, verliert, was in ihm ist. Wer sich zu eng fassen lässt, zerbricht daran.«
+Auf dem Heimritt dachte der Ritter an die Reifen, die nun nicht mehr in seiner Scheune lagen, und daran, warum man ein Fass nicht zu stramm binden darf: »Wer jede Grenze sprengt, verliert, was in ihm ist. Wer sich zu eng fassen lässt, zerbricht daran.«
 
 ## 5 · Die Geduld
 *Bäuerin → Müllerin → Schmied · V Ausholen · „Gut Brennholz muss lagern.“*
@@ -55,7 +55,7 @@ Die alte Frau schüttelte den Kopf, langsam, als habe sie diese Bitte schon oft 
 
 Als Berta mit der Müllerin zurückkam, stand der Schmied schon mit seinem Blasebalg am Feuer und trat ihn, dass Rauch und Funken stoben: Das grüne Holz sollte brennen, ob es wollte oder nicht. Die Müllerin hob die Hand und forderte ihn auf, aufzuhören. Er brummte verächtlich, doch er gehorchte. »Wer sich zu früh verschenkt, gibt Rauch statt Wärme«, erklärte sie ihm.
 
-Berta stapelte das Holz sorgfältig unter das Vordach. Ein Jahr ging hin. Im nächsten Winter brannte es hell, und das Fest wurde das schönste seit Langem.
+Berta stapelte das Holz sorgfältig unter das Vordach. Ein Jahr ging hin. Im nächsten Winter brannte es hell, und das Fest wurde das schönste seit Langem. Den Blasebalg hatte der Schmied diesmal in der Schmiede gelassen.
 
 ## 6 · Das Ufer
 *Bäuerin → Müllerin → Abt · VI Beistehen · „Was Wurzeln hat, hält auch anderes fest.“*
@@ -66,7 +66,7 @@ Berta steckte die Ruten eine nach der anderen ins Ufer, eine Handbreit voneinand
 
 Als der Abt die Ruten sah, stieg er hinauf zur Mühle und schimpfte mit der Müllerin. Der Bach gehöre dem Kloster, polterte er, und niemand dürfe ihn ohne seine Erlaubnis anrühren. Die alte Frau hörte ihn an, ohne eine Miene zu verziehen: Wer am Bach wohne, müsse sein Ufer auch halten; so sei es immer gewesen. Er zog murrend ab.
 
-Jahre gingen ins Land. Die Weiden wurden hoch, ihre Wurzeln hielten das Ufer, und drüben wuchs keine Kiesbank mehr. Einmal stand der Abt am Bach, der noch immer seine Bögen schlug, nun aber zwischen festen Ufern; unter den Weidenwurzeln standen Forellen. Hätte er seinen Willen bekommen, wäre alles beim Alten geblieben: ein Bach, der frisst, und Kies, der liegt. Da kam ihm der Gedanke: Wer jede Veränderung seiner Heimat abwehrt, erstarrt mit ihr.
+Jahre gingen ins Land. Die Weiden wurden hoch, ihre Wurzeln hielten das Ufer, und drüben wuchs keine Kiesbank mehr. Einmal stand der Abt unten am Klosterufer, der noch immer seine Bögen schlug, nun aber zwischen festen Ufern; unter den Weidenwurzeln standen Forellen. Hätte er seinen Willen bekommen, wäre alles beim Alten geblieben: ein Bach, der frisst, und Kies, der liegt. Da kam ihm der Gedanke: Wer jede Veränderung seiner Heimat abwehrt, erstarrt mit ihr.
 
 ## 7 · Der Eckstein
 *Bäuerin → Abt → Ritter · VII Pflegen · „Feines wird aus Rohem.“*
@@ -77,7 +77,7 @@ Der Abt nahm ihn ihr freundlich ab und legte ihn zur Seite. Er ging lange am Fel
 
 Stunde um Stunde geschah nichts. Gegen Abend sprang der Fels mit einem Laut wie ein Donner in viele Teile. Den schönsten Block aber gab der Abt dem Ritter, der seit Wochen einen Stein für ein Denkmal suchte.
 
-Berta war empört. Der Ritter strich schweigend über den Stein. Dann sah er auf den Hammer, der noch im Gras lag, und sagte ruhig zu Berta: »Wer mit Gewalt ordnen will, zerschlägt, was er formen wollte.« Für die Brücke blieb genug.
+Berta war empört. Der Ritter strich schweigend über den Stein. Dann sah er auf den Hammer, der noch im Gras lag, und sagte ruhig zu Berta: »Wer mit Gewalt ordnen will, zerschlägt, was er formen wollte.« Den Block ließ er auf sein Gut fahren. Für die Brücke blieb genug.
 
 ## 8 · Der Acker
 *Bäuerin → Abt → Schmied · VIII Erschließen · „Gebrochener Boden nimmt die Wärme auf.“*
@@ -88,7 +88,7 @@ Doch die Stöcke saßen fest, und der Boden blieb kalt. Da ging der Abt den Hang
 
 Berta kniete sich hin und nahm eine Handvoll Erde auf. Sie war warm. Sie hielt sie eine Weile in der Hand, bevor sie sprach. »Mach urbar, was brachliegt«, sagte sie. »Ein fester Boden trägt viel, doch erst wenn du ihn aufbrichst, kann er aufnehmen, was ihn belebt. Dann arbeitet die Wärme für dich.« Danach streute sie die Saat aus.
 
-Als der Schmied kam, um seinen Topf zu holen, lag in einer der Furchen eine rostige Spange, die der Pflug aus der Tiefe geholt hatte. Er betrachtete sie misstrauisch und brummte: »Wer zu tief aufwühlt, holt Totes nach oben.«
+Als der Schmied kam, um seinen Topf zu holen, lag in einer der Furchen eine rostige Spange, die der Pflug aus der Tiefe geholt hatte. Er betrachtete sie misstrauisch, warf sie in den Topf und brummte auf dem Weg hinunter zur Schmiede: »Wer zu tief aufwühlt, holt Totes nach oben.«
 
 ## 9 · Der Damm
 *Bäuerin → Abt → Müllerin · IX Festigen · „Wer beharrlich baut, gewinnt ein Zuhause.“*
@@ -99,7 +99,7 @@ Den ganzen Sommer über schichteten sie Äste und Lehm, Nacht für Nacht. Die M�
 
 Auf dem Rückweg war Berta müde und mutlos. Der Abt ging eine Weile schweigend neben ihr her. »Bleib bei der Sache«, sagte er dann. »Gute Arbeit verlangt Genauigkeit, und keine Nachlässigkeit bleibt ohne Folgen. Das fühlt sich vielleicht eng an. Aber die strenge Ordnung hat einen Sinn: Am Ende führt sie dir zu, was dich nährt.«
 
-Als der Herbst kam, hielt der Damm, und der Weiher stieg wieder bis an die alte Uferlinie. Berta sagte sich stolz: »Wer alles laufen lässt, verliert, was er hätte nutzen können.«
+Als der Herbst kam, hielt der Damm, und der Weiher stieg wieder bis an die alte Uferlinie. Oben an der Mühle sah die Müllerin auf ihren Teich, der so hoch stand wie nie, seit sie das Wehr geschlossen hielt, und dachte: »Wer alles laufen lässt, verliert, was er hätte nutzen können.«
 
 ## 10 · Der Anker
 *Bäuerin → Ritter → Müllerin · X Umkehren · „Wer fest verankert ist, kann sich drehen.“*
@@ -110,7 +110,7 @@ Da ritt er talauf zur Müllerin und gab ihr ein langes Seil aus seinem Stall. Ei
 
 In der Nacht drehte der Wind. Das Boot drehte sich mit ihm, das Seil spannte sich und gab nach, und der Korb mit den Steinen hielt.
 
-Am Morgen stand der Ritter am Ufer, wo er genächtigt hatte. Berta legte an und stieg aus. Die Schöne sah ihn an, ohne Trotz. »Lass deinem Halt etwas Spiel«, sagte sie. »Wer Spielraum lässt, kann sich der neuen Richtung zuwenden und bleibt doch, wo er hingehört.« Der Ritter schwieg eine Weile, dann sagte er: »Wer nirgends festmacht, treibt mit jeder Strömung davon.«
+Am Morgen stand der Ritter am Ufer, wo er genächtigt hatte. Berta legte an und stieg aus. Die Schöne sah ihn an, ohne Trotz. »Lass deinem Halt etwas Spiel«, sagte sie. »Wer Spielraum lässt, kann sich der neuen Richtung zuwenden und bleibt doch, wo er hingehört.« Noch am selben Morgen trug sie die Reuse hinauf zur Mühle. Die Müllerin nahm die Steine heraus, einen nach dem anderen, und sagte: »Wer nirgends festmacht, treibt mit jeder Strömung davon.«
 
 ## 11 · Die Narbe
 *Bäuerin → Ritter → Abt · XI Standhalten · „Alle Wunden heilt die Zeit.“*
@@ -121,7 +121,7 @@ Berta war außer sich und wollte das Eisen mit der Zange herausreißen. Der Abt 
 
 Also stritt sie nicht. Sie ließ das Hufeisen, wo es war, pflügte bis an den Rain wie immer und las im Herbst die Birnen auf, die auf ihre Seite fielen, und es fielen fast alle auf ihre Seite. Der Ritter ritt erst jede Woche vorbei, dann jeden Monat, dann nicht mehr. Jahr um Jahr schob sich die Rinde über das Eisen, erst über die Nägel, dann über das Hufeisen, bis nur ein Wulst blieb.
 
-Als viele Jahre später ein Sturm den Birnbaum fällte, stieß die Säge auf das Hufeisen des Ritters. Berta besah die Überwallung und dachte: »Wer jedes Hindernis in sich aufnimmt, trägt am Ende viel Fremdes mit sich herum.«
+Als viele Jahre später ein Sturm den Birnbaum fällte, stieß die Säge auf das Hufeisen des Ritters. Berta trug das Stück Stamm mit dem Eisen darin hinauf ins Kloster. Der Abt drehte es in den Händen und dachte: »Wer jedes Hindernis in sich aufnimmt, trägt am Ende viel Fremdes mit sich herum.«
 
 ## 12 · Der Keller
 *Bäuerin → Ritter → Schmied · XII Umwälzen · „Trennung kann bewahren.“*
@@ -132,7 +132,7 @@ Zwei Tage später kam der Schmied mit drei Gesellen an denselben Keller, erhitzt
 
 Am Abend öffnete Berta vorsichtig ihre Tür. Der Ritter lehnte erschöpft an der Wand. Er sah sie müde an, dann sagte er: »Schließ ab, was geschützt werden muss. Nicht jeder Aufruhr, der draußen tobt, muss zu dir herein.«
 
-Drinnen war es kühl, und nichts war verdorben. Berta überlegte kurz. Dann holte sie einen Krug Wein für ihn und sagte: »Wer nichts verschließt, dem verdirbt, was er bewahren wollte.«
+Drinnen war es kühl, und nichts war verdorben. Berta überlegte kurz. Dann holte sie einen Krug Wein für ihn und sagte: »Wer nichts verschließt, dem verdirbt, was er bewahren wollte.« Einen zweiten Krug schickte sie am nächsten Morgen hinunter in die Schmiede.
 
 ## 13 · Die Reife
 *Schmied → Abt → Ritter · I Fortschreiten · „Was reifen durfte, lässt sich ernten.“*

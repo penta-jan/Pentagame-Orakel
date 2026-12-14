@@ -9,6 +9,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **Neues Kapitel „Vom Ursprung des Pentagame“** (PR #144, Fantasy-Ausgaben): die Legende aus Pentagonien nach Jans
+  Entwurf, nach den Begegnungen und vor dem Nachwort. de und en.
 - **Neue Karte von Pentagonien** (S. 62, PR #143): die Winterkarte mit den Farben des Pentagame an Höfen und Toren
   (Jan, mit Gemini; Wehrturm oben am Pass), auf 1726 × 2304 Pixel hochgerechnet für den Druck. Ersetzt die alte Skizze in
   `orakel-map.png`, in beiden Büchern.

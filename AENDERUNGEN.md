@@ -9,6 +9,11 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **34 Das Reisig neu geschrieben** (S. 181, PR #149): Statt Brombeeren, die der Abt ausgräbt, und einer Rodehacke vom
+  Schmied nun Bertas Haselhecke über der Klostermauer. Agricola schneidet zurück, was überhängt; Berta bündelt das
+  Reisig und gibt es dem Schmied, der seine Esse jeden Morgen neu entfachen muss. Im Herbst härtet der Schmied Agricolas
+  stumpfe Hippe im Feuer aus diesem Reisig („Das, was dich bedrängt hat, kann zum Feuer werden, das dich härtet“). Am
+  Ende schneidet Agricola nur noch im Herbst, Berta bringt das Reisig, Sebald brummt den ganzen Schatten. de und en.
 - **Heimwege, Blaues Buch** (PR #149): wie beim Grünen Buch. de und en.
   49 Die Blüte (S. 211): Statt des Topfs beim Krüger treibt sich Sebald selbst eine Blume neben der Esse; er brummt den Spruch.
   50 Der Aufbruch (S. 213): Agricola sagt den Spruch auf dem Rückweg ins Kloster (statt Morgana).

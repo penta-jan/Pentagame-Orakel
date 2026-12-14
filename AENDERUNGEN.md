@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
-- **„Vom Ursprung des Pentagame“** (PR #NR, Fantasy-Ausgaben): Statt „mehr Möglichkeiten, durch das Tal zu ziehen, als
+- **„Vom Ursprung des Pentagame“** (PR #159, Fantasy-Ausgaben): Statt „mehr Möglichkeiten, durch das Tal zu ziehen, als
   Sterne am Himmel“ zählt ein rechenkundiger Bruder aus Drudenruh, auf wie viele Weisen ein Fest verlaufen kann: mehr, als
   Sandkörner im Bett der Drude liegen (Anspielung auf den Sandrechner des Archimedes). de und en.
 - **Inhaltsverzeichnis** (PR #158, Fantasy-Ausgaben): Nummern 1–60 und Buchstaben A–U rechtsbündig in gleich breitem

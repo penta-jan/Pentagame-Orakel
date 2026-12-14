@@ -1393,14 +1393,22 @@ kapitel/fantasy/de/lesen-allein.tex:
 - 74e8c87537
 - f3bc853fa6
 - ae83bc5b39
-- 0a47c50a33
+- 89a0db466f
 kapitel/fantasy/de/lesen.tex:
 - 29155f0aa4
 - 5d9836de6d
 - 8b35d9a083
 - 455a455640
+kapitel/fantasy/de/loesung.tex:
+- dc5ea5a205
+- e51db3530f
+- 9922d69cb3
+- 727443644b
+- fbfe2ce41f
+- 8558eb129c
+- 7226f1299b
 kapitel/fantasy/de/nachwort.tex:
-- ae119d47eb
+- d8323f8970
 - 99ce320a64
 - 32eacbf052
 - 41c584de92
@@ -1415,7 +1423,7 @@ kapitel/fantasy/de/titel.tex:
 - 39603652ff
 - 0d67a4b3b6
 kapitel/fantasy/de/ursprung.tex:
-- ad6058786c
+- 03c30ef5ed
 - a787ddd709
 - 8a39c5b75d
 - 4f35557ad4

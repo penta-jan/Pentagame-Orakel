@@ -9,6 +9,13 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **welt.md:** Der Reisende der Rahmengeschichte heißt Hans Janucek, Jans Alter Ego (nicht im Buch).
+- **„Des Rätsels Lösung“ statt Nachwort** (PR #155, Fantasy-Ausgaben, S. 106): Der Reisende aus „Die fünf Bücher“ berichtet
+  nach einem Jahr (mit Faust-Anklang): Die fremde Schrift in Drudenruh war chinesisch; das Pentagame als Versinnbildlichung
+  des Wu Xing, wie das I Ging im Zweiersystem; die Höfe als Elemente, die Farben, die Wege am Rand (Nähren) und über
+  Kreuz (Bändigen), die Geschichten als Verhältnisse mit Licht und Schatten, Beispiel Geschichte 1. Das bisherige
+  Nachwort (die wirkliche Geschichte) heißt jetzt „Nachbemerkung“ und steht auskommentiert nach dem Anhang; alles bleibt
+  in der Fiktion. „Wie man die Geschichten liest“: der Hinweis aufs Nachwort entfällt. de und en.
 - **Nachwort** (Jan; Englisch PR #154): „noch im XX. Jahrhundert“ statt „1996“; en „back in the twentieth century“.
 - **Fett: „Wie geht es weiter? Lies im Gelben Buch die 29“** (PR #154, Fantasy-Ausgaben): die ganze erste Empfehlung
   fett, „oder 33“ nicht. en: „**What happens next? Read 29 in the Yellow Book**, or 33.“ Im Orakel unverändert.

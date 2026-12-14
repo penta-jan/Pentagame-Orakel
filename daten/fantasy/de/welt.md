@@ -208,6 +208,9 @@ seiner Partei. (Nicht: dass jeder über die Mitte muss; man muss gerade nicht hi
 
 Eigenes Kapitel nach Pentagonien und der Karte (Jan, 14.12.2026), bewusst in anderem Ton: der Reisebericht eines
 Gelehrten, etwa im frühen 19. Jahrhundert (Kutsche, Pferd, beginnende Industrie), Ich-Form, am Ende „lieber Leser“.
+- **Der Reisende** heißt **Hans Janucek**: Jans Alter Ego (Jan Suchanek). Im Buch bleibt er namenlos. Er kehrt in
+  „Des Rätsels Lösung“ (nach den Begegnungen) zurück und erklärt nach einem Jahr Studium das Wu Xing hinter Spiel, Tal
+  und Geschichten.
 - **Zeit:** Die Geschichten der Fünf sind alt, „Geschichten von fünf sagenhaften früheren Bewohnern“. In der Gegenwart
   des Erzählers gibt es das Pentagame (Drudenspiel; Kreide-Fünfsterne auf den Tischen, Glasperlen, bemalte Kerne) und
   das jährliche Spiel im Tal. Pentagonien (`land.tex`) beschreibt das Tal im Präsens; das gilt auch noch für den Erzähler.

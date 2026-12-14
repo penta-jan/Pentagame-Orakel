@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
-- **„Des Rätsels Lösung“ statt Nachwort** (PR #NR, Fantasy-Ausgaben, S. 106): Der Reisende aus „Die fünf Bücher“ berichtet
+- **„Des Rätsels Lösung“ statt Nachwort** (PR #155, Fantasy-Ausgaben, S. 106): Der Reisende aus „Die fünf Bücher“ berichtet
   nach einem Jahr (mit Faust-Anklang): Die fremde Schrift in Drudenruh war chinesisch; das Pentagame als Versinnbildlichung
   des Wu Xing, wie das I Ging im Zweiersystem; die Höfe als Elemente, die Farben, die Wege am Rand (Nähren) und über
   Kreuz (Bändigen), die Geschichten als Verhältnisse mit Licht und Schatten, Beispiel Geschichte 1. Das bisherige

@@ -194,6 +194,13 @@ ist aus, sobald drei Familien zu Hause sind; der Lauf zur Linde im Frühjahr.
 Weil die Höfe verzankt waren, ordnete die Obrigkeit an: Jeder Hof betritt und verlässt das Dorf nur durch das Tor
 gegenüber. Aus der Planung der Festeinzüge, bei denen sich die Gesandten nicht begegnen sollten, entstand das Spiel.
 In den Geschichten selbst kommt diese Ordnung nicht vor.
+**Warum das Tor gegenüber** (14.12.2026, nicht im Buch, die Begründung fehlt dort mit Absicht): Es ist eine Art
+mittelalterliche Verkehrsberuhigung. Wer hinein will, muss erst außen um zwei Fünftel des Rings herum (2 × 72°); durch
+das Dorf hindurch abzukürzen lohnt sich nie, denn man käme auf der falschen Seite heraus. So gibt es im Dorf keinen
+Durchgangsverkehr, und die Dörfler tappen auch in stockfinsterer Nacht sicher vom Dorfkrug nach Hause, ohne von einem
+wilden Ritter, einer ungestümen Müllerin, einer Bäuerin in Eile oder einem gestressten Abt über den Haufen geritten zu
+werden. Dazu die Unparteilichkeit: Kein Hof hat ein Tor für sich allein, die Häuser am nächsten Tor werden nicht zu
+seiner Partei. (Nicht: dass jeder über die Mitte muss; man muss gerade nicht hindurch.)
 
 ## Beiwörter der Fünf
 

@@ -9,6 +9,12 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **„Die fünf Bücher“: die Reise zu den fünf Höfen** (Jan; Korrekturen, Englisch und csquotes PR #NR, Fantasy-Ausgaben,
+  S. 3–10): Der Drudenwirt und das Buch der Begegnungen, dann die fünf Höfe heute (Meierhof, Schmiede als Fabrik, die
+  verfallene Abtei, das verfallene Rittergut, die Mühle als Ausflugslokal), jeder mit seinem Buch, und die Einladung an
+  den Leser. Korrigiert: Rechtschreibung, „Schulz“, „stattlichen“; der erste Ritt geht nach Südwesten aus dem Dorf und
+  dann nach Nordosten zum Meierhof (so liegt er auf der Karte). Anführungszeichen jetzt mit \enquote (csquotes): »…«
+  im Deutschen, “…” im Englischen, wie in den Geschichten.
 - **„Die fünf Bücher“ fortgesetzt** (Jan; Englisch und der versehentlich gelöschte Winterabsatz PR #152, S. 3): das
   Brettspiel im Drudenkrug, die fünf Bücher auf den Höfen, die Fünf als sagenhafte frühere Bewohner.
 - **„Die fünf Bücher“: Rahmengeschichte begonnen** (Jan; Korrekturen und Englisch PR #151, Fantasy-Ausgaben, S. 3):

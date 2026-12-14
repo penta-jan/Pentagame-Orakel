@@ -7,6 +7,8 @@
 % gleich hier entscheiden, damit im Inhaltsverzeichnis nicht \ifdefstring{de}… landet (das gäbe immer Englisch)
 \ifdefstring{\sprache}{de}{\newcommand{\jesprache}[2]{#1}}{\newcommand{\jesprache}[2]{#2}}
 \input{tex/sprache-\sprache}
+\usepackage[autostyle,german=guillemets]{csquotes}% \enquote{…}: »…« bzw. “…” wie in den Geschichten
+\DeclareQuoteAlias[american]{english}{british}
 \usepackage[headsepline]{scrlayer-scrpage}
 \usepackage{needspace}
 \usepackage{epigraph}

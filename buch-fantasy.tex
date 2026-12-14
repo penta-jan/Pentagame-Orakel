@@ -62,6 +62,16 @@
 \newcommand{\jenachbuch}[2]{#2}
 % Kapitel und Abschnitte der Einleitung (im Orakel mit Geschichten eine Stufe tiefer, siehe tex/praeambel.tex)
 \newcommand{\fkapitel}[1]{\addchap{#1}\markboth{#1}{}}
+% „Die fünf Bücher“: jeder Hof auf eigener Seite, unten sein Buch (bilder/buch-Holz.png … buch-Wasser.png,
+% buch-Begegnungen.png); solange es die Bilder nicht gibt, der Platzhalter bilder/buch-platzhalter.png
+\newlength{\hofbuchhoehe}\setlength{\hofbuchhoehe}{0.22\textheight}
+% Das Bild nimmt den Platz, der auf der Seite bleibt, höchstens \hofbuchhoehe (so bleibt jeder Hof auf einer Seite)
+\newlength{\hofbuchrest}
+\newcommand{\hofbuch}[1]{\par
+  \setlength{\hofbuchrest}{\dimexpr\pagegoal-\pagetotal-2\baselineskip\relax}%
+  \ifdim\hofbuchrest>\hofbuchhoehe\setlength{\hofbuchrest}{\hofbuchhoehe}\fi
+  \vfill{\centering\IfFileExists{bilder/buch-#1.png}%
+  {\includegraphics[height=\hofbuchrest]{bilder/buch-#1.png}}{\includegraphics[height=\hofbuchrest]{bilder/buch-platzhalter.png}}\par}\clearpage}
 \newcommand{\fabschnitt}[1]{\addsec{#1}}
 \newcommand{\elA}{}\newcommand{\elB}{}\newcommand{\elC}{}
 \usepackage{array}

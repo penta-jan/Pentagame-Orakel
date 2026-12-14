@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
-- **Neues Kapitel „Die fünf Bücher“** (PR #NR, Fantasy-Ausgaben, S. 3): nach Pentagonien und der Karte, vor den fünf
+- **Neues Kapitel „Die fünf Bücher“** (PR #150, Fantasy-Ausgaben, S. 3): nach Pentagonien und der Karte, vor den fünf
   Helden; Text folgt (Jan). `kapitel/fantasy/{de,en}/buecher.tex`.
 - **Anfänge** (PR #149): Die erste Figur kommt im ersten Absatz vor. de und en.
   15 Der Meiler (S. 143): Der Abt „schickte in die Schmiede nach Sebald, er solle ihn entzünden“.

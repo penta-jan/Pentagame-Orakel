@@ -9,6 +9,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **Die Bücher kleiner** (PR #NR, Fantasy-Ausgaben, S. 7–12): alle so groß wie das Buch der Abtei (12 % der
+  Satzhöhe); das Buch der Begegnungen zeigt das ganze Brett mit allen Feldern, alle weiß, ohne Markierung.
 - **„Die fünf Bücher“: jeder Hof auf eigener Seite** (PR #162, Fantasy-Ausgaben, S. 7–12): Meierhof, Schmiede, Abtei,
   Rittergut, Mühle und die Rückkehr je auf einer Seite, unten das Buch des Hofes (`\hofbuch{Holz}` …
   `\hofbuch{Begegnungen}`, Bilder `bilder/buch-Holz.png` usw.; jetzt: Jans leeres Gemini-Buch

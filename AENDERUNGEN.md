@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
-- **„Die fünf Bücher“** (Jan, Overleaf; Korrekturen und Englisch PR #NR, Fantasy-Ausgaben): weitere Initialen und
+- **„Die fünf Bücher“** (Jan, Overleaf; Korrekturen und Englisch PR #162, Fantasy-Ausgaben): weitere Initialen und
   Absätze; die Schmiede mit „hunderten von zwergengleichen Mitarbeitern“ und Hochöfen, der Ritt quer durchs Tal; die
   Abtei „einstmals weit berühmt“; Sir Roderick v. u. z. Drudenfuß; die Müllerin führt dem Reisenden die Hand, und er
   muss zu ihr zurück; „der gesellige Krüger“; der Leser ist zur Reise eingeladen. Korrigiert: „Mitarbeitern“,

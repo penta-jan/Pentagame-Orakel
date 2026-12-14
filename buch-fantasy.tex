@@ -4,7 +4,8 @@
 \setmainfont{TeX Gyre Pagella}
 % Sprache: main-fantasy.tex setzt \sprache auf de, main-fantasy-en.tex auf en
 \usepackage{etoolbox}
-\newcommand{\jesprache}[2]{\ifdefstring{\sprache}{de}{#1}{#2}}
+% gleich hier entscheiden, damit im Inhaltsverzeichnis nicht \ifdefstring{de}… landet (das gäbe immer Englisch)
+\ifdefstring{\sprache}{de}{\newcommand{\jesprache}[2]{#1}}{\newcommand{\jesprache}[2]{#2}}
 \input{tex/sprache-\sprache}
 \usepackage[headsepline]{scrlayer-scrpage}
 \usepackage{needspace}
@@ -168,5 +169,5 @@
 \input{build/fantasy/\sprache/alphabet}
 \end{multicols}
 \input{kapitel/fantasy/\sprache/anhang-orakel}
-\input{kapitel/fantasy/\sprache/anhang}
+\input{kapitel/fantasy/\sprache/wege}% kurz; die ausführliche Fassung anhang.tex nur im Orakel mit Geschichten
 \end{document}

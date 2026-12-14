@@ -7,8 +7,24 @@ PR #125; Umschlag auf Wunsch der Druckerei mit 18 mm Rücken, `make umschlag RUE
 Hier steht jede Änderung danach, damit man sie in den gedruckten Exemplaren nachschlagen kann.
 Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
+## 14.12.2026
+
+- **Neue Karte von Pentagonien** (S. 62, PR #143): die Winterkarte mit den Farben des Pentagame an Höfen und Toren
+  (Jan, mit Gemini; Wehrturm oben am Pass), auf 1726 × 2304 Pixel hochgerechnet für den Druck. Ersetzt die alte Skizze in
+  `orakel-map.png`, in beiden Büchern.
+
 ## 13.12.2026
 
+- **welt.md: der Wehrturm steht oben am Pass** (PR #143), nicht beim Gut; er gehört zum Lehen des Ritters (wie auf Jans
+  Winterkarte). Das Moor ist das sumpfige Stück unter der Mühle.
+- **Fantasy-Ausgabe: Anhang ohne Mathematik** (PR #143): „Wege durch die Geschichten“ nur noch kurz (die beiden Runden,
+  Jahreszeiten, höchstens acht Schritte; eigene Datei `wege.tex`); die ausführliche Fassung bleibt im Orakel. „Wie die
+  Geschichten entstanden sind“ im Anhang gestrichen, das erzählt jetzt das Nachwort; „Wie man die Geschichten liest“
+  verweist entsprechend.
+- **Das rote Tor** (Pentagonien, S. 61, PR #143): „vor den rötlichen Felsen am Waldrand“ statt „wo Holz geschlagen wird“;
+  in welt.md kein Backhaus mehr vor dem Tor. de und en.
+- **Fantasy-Ausgabe: Inhaltsverzeichnis wieder deutsch** (PR #143): Seit #141 standen dort „Bäuerin Berta begins“ und
+  „Appendix: Index by …“; die Sprachweiche wird jetzt gleich in der Präambel entschieden.
 - **1 Das Haus** (S. 115, PR #141): „karrte sie sie hinunter zum Schmied“ statt „zum Schmied an den Dorfausgang“;
   die Schmiede liegt am Talausgang. de und en.
 - **Porträt des Schmieds** (S. 64, PR #141): „Schmiede am Talausgang“ statt „am unteren Dorfausgang“. de und en.

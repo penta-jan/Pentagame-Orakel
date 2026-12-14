@@ -52,8 +52,8 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 - **Namen** (Jans Fassung von `land.tex`, 11.12.2026): das **Drudental** in den südlichen Ausläufern der
   **Drudenberge**, das Dorf **Druweiler**. **Drude** heißt jetzt der Bach selbst, von der Mühle an. Im Tal ist er ein **Bach**, kein Fluss
   (nicht schiffbar); in den Geschichten bleibt er „der Bach“. In der Dorfmitte ein Platz mit Kirchlein, Brunnen und Linde,
-  an ihrer Wurzel ein uralter **Runenstein**. Vor dem blauen Tor bildet der Bach einen Teich; am roten Tor wird Holz
-  geschlagen. Gilt `land.tex`, wo es dem Folgenden widerspricht.
+  an ihrer Wurzel ein uralter **Runenstein**. Vor dem blauen Tor bildet der Bach einen Teich; vor dem roten Tor liegen
+  rötliche Felsen am Waldrand. Gilt `land.tex`, wo es dem Folgenden widerspricht.
 - **Das Tal** läuft von Norden nach Süden und hat Berge an drei Seiten. Im Norden **der Berg** mit dem
   **Pass** (27, 52) und den **Bergdörfern** (13); dort zieht das Wetter auf (14). An den Hängen Wald
   (Buchen, weiter oben Fichten), der Steinbruch des Klosters und, im Fels über dem Tal, eine Silberader (23).
@@ -147,15 +147,15 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
     die Frauen waschen.
   - **Weißes Tor** (Ostsüdost, Metall): die Bleiche, die Wiese am Bach, auf der das Leinen in der Sonne weiß wird.
   - **Grünes Tor** (Westsüdwest, Holz): die Krautgärten gleich vor dem Ring der Häuser.
-  - **Rotes Tor** (Nordwest, Feuer): das Backhaus des Dorfes, wegen der Feuergefahr am Rand. Gleich dahinter beginnt
-    der Wald Richtung Wehrturm und Mühle, wo man das Holz für den Ofen holt; die Felsen dort sind rötlich und
-    erzhaltig.
+  - **Rotes Tor** (Nordwest, Feuer): rötliche, erzhaltige Felsen am Waldrand; dahinter beginnt der Wald Richtung
+    Wehrturm und Mühle. (Ein Backhaus vor dem Tor gibt es nicht, 13.12.2026: es wäre ein Gebäude mit einem Bäcker
+    als „Adresse“ wie der Schmied.)
   - **Gelbes Tor** (Nordost, Erde): die Lehmgrube, gelber Lehm für Wände und Ziegel, steiniger Grund.
   **Lehm** für Ziegel, Wände und Dämme kommt aus der Lehmgrube am gelben Tor, nahe am Bach und an der Bäuerin
   (1, 9, 33; die Ziegel trocknen auf dem Brachfeld daneben). Feinen **Töpferton** gibt es seit dem Hochwasser am Hang
   unter dem Kloster (59); ein Bruder dreht daraus Krüge (Erde–Feuer). Weißen Ton für Tiegel holt der Schmied von
   außerhalb des Tals (29).
-  Gebacken wird im Backhaus am roten Tor, in der Mühle (die Müllerin hat ihren eigenen Backofen) und im Kloster;
+  Gebacken wird an den Herden im Dorf, in der Mühle (die Müllerin hat ihren eigenen Backofen) und im Kloster;
   Krüge und Ziegel brennt der Schmied in seinem Brennofen.
 - **Die Brücken.** Wo die Wege über Kreuz den Bach queren, liegen Brücken beim Dorf (41); eine weitere unten am
   Weg zwischen Kloster und Schmiede.
@@ -203,8 +203,9 @@ allem, wo der Ritter dabei ist; Abt, Schmied und Ritter ohne Beiwort.
   Auf dem Weg zu ihr geht es überall „den Hang herauf“ (54, 58). Mühlen lagen abseits, das Rad ging bei
   Nacht, und man redete über die, die dort wohnten; das nährt das Gerede über die Müllerin.
 - **Das Gut des Ritters** an der Westflanke im oberen Tal: eine Hofmauer mit Tor; ein festes Haus, unten
-  Stein, oben Fachwerk, mit großer Küche (Kessel, 19); daneben der alte Wehrturm, der das obere Tal und den
-  Weg zum Pass schützt (45), mit einem Taubenschlag. Pferdestall mit Sattelkammer, davor die Koppel mit
+  Stein, oben Fachwerk, mit großer Küche (Kessel, 19); darüber, oben am Pass, der alte Wehrturm, der den
+  Weg über den Pass bewacht (45), mit einem Taubenschlag; er gehört zum Lehen des Ritters, steht aber nicht beim Gut
+  (13.12.2026, wie auf Jans Winterkarte). Pferdestall mit Sattelkammer, davor die Koppel mit
   Lattenzaun; Jagdhunde im Zwinger; Scheune (4) und Speicher (37); der Hof, auf dem er übt (38), mit Hecken
   ringsum (47). Weiden für die Pferde, etwas Acker und ein Weinhang (Begegnung N). Gesinde: Knechte, ein
   Stallknecht, eine Köchin. Tauben zu halten ist ein Herrenrecht; die Tauben des Ritters fressen auch auf

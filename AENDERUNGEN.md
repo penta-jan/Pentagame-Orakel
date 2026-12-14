@@ -7,6 +7,22 @@ PR #125; Umschlag auf Wunsch der Druckerei mit 18 mm Rücken, `make umschlag RUE
 Hier steht jede Änderung danach, damit man sie in den gedruckten Exemplaren nachschlagen kann.
 Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
+## 15.12.2026
+
+- **„Die fünf Bücher“: jeder Hof auf eigener Seite** (PR #162, Fantasy-Ausgaben, S. 7–12): Meierhof, Schmiede, Abtei,
+  Rittergut, Mühle und die Rückkehr je auf einer Seite, unten das Buch des Hofes (`\hofbuch{Holz}` …
+  `\hofbuch{Begegnungen}`, Bilder `bilder/buch-Holz.png` usw.; jetzt: Jans leeres Gemini-Buch
+  `bilder/buch-leer.png`, auf dem Deckel schräg das Pentagame-Brett (pentpack, einfache Form), Ecke und Kreuzung
+  in der Farbe des Hofes schwarz; beim Buch der Begegnungen ohne Markierung). Mitte und Achsen des Bretts nach Jans
+  Hilfslinien (Mittelachse durch die Kerben des Rahmens, Querachse auf die Schließe), mit kräftigeren Linien. Das Bild nimmt den Platz, der auf der Seite bleibt, höchstens 22 % der Satzhöhe. de und en.
+- **„Die fünf Bücher“** (Jan, Overleaf; Korrekturen und Englisch PR #162, Fantasy-Ausgaben): weitere Initialen und
+  Absätze; die Schmiede mit „hunderten von zwergengleichen Mitarbeitern“ und Hochöfen, der Ritt quer durchs Tal; die
+  Abtei „einstmals weit berühmt“; Sir Roderick v. u. z. Drudenfuß; die Müllerin führt dem Reisenden die Hand, und er
+  muss zu ihr zurück; „der gesellige Krüger“; der Leser ist zur Reise eingeladen. Korrigiert: „Mitarbeitern“,
+  „umso“, „schwerfiel“, das doppelte „beschaulichen“, „Mühlteich“ statt „Weiher“ (der Weiher gehört zum Meierhof).
+- **„Die fünf Helden“:** „nicht alles davon kann wahr sein“; **„Wie man die Geschichten liest“:** „etwa wie die Bäuerin
+  auf den Schmied trifft“; **„Des Rätsels Lösung“:** „leider auch die Mathematik … mit heißem Bemühn“. Englisch nachgezogen.
+
 ## 14.12.2026
 
 - **Unterführungszeichen** (PR #161, Fantasy-Ausgaben, Verzeichnis nach Figuren): im Deutschen das öffnende

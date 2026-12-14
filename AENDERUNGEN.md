@@ -7,6 +7,12 @@ PR #125; Umschlag auf Wunsch der Druckerei mit 18 mm Rücken, `make umschlag RUE
 Hier steht jede Änderung danach, damit man sie in den gedruckten Exemplaren nachschlagen kann.
 Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
+## 14.12.2026
+
+- **Neue Karte von Pentagonien** (S. 62, PR #143): die Winterkarte mit den Farben des Pentagame an Höfen und Toren
+  (Jan, mit Gemini; Wehrturm oben am Pass), auf 1726 × 2304 Pixel hochgerechnet für den Druck. Ersetzt die alte Skizze in
+  `orakel-map.png`, in beiden Büchern.
+
 ## 13.12.2026
 
 - **welt.md: der Wehrturm steht oben am Pass** (PR #143), nicht beim Gut; er gehört zum Lehen des Ritters (wie auf Jans

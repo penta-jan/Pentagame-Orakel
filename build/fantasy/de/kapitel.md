@@ -275,7 +275,7 @@ Agricola ließ den Eimer hinab und zog ihn halb voll Schlamm herauf. Er stand la
 
 Den ganzen Spätsommer ließ Agricola graben, Elle um Elle, durch Lehm und Kies, bis die Mönche auf kaltes, klares Wasser stießen. Den ersten Eimer gab er dem Ritter, der ihn noch in derselben Stunde zur Müllerin brachte. Sie bereitete ihren Trank, und das Fieber ging zurück.
 
-Im Herbst gruben die Mönche noch immer, weil Agricola es so wollte, obwohl das Wasser längst reichte. Der Ritter sah Agricola am Brunnenrand stehen und sagte zu ihm: »Wer immer tiefer gräbt, kommt nicht mehr herauf.«
+Im Herbst gruben die Mönche noch immer, weil Agricola es so wollte, obwohl das Wasser längst reichte. Die Müllerin füllte ihre Krüge, sah hinunter in den Schacht, aus dem die Mönche kaum noch heraufkamen, und sagte sich auf dem Heimweg zur Mühle: »Wer immer tiefer gräbt, kommt nicht mehr herauf.«
 
 ## 26 · Das Kraut
 *Abt → Ritter → Bäuerin · II Prüfen · „Nicht jedes Kraut ist Unkraut.“*
@@ -286,7 +286,7 @@ Im Herbst kam der Ritter zurück, mit einer Wunde am Arm, die schlecht heilen wo
 
 Er legte die Blätter auf, und nach zwei Wochen schloss sich die Wunde. Agricola sah es und blätterte schweigend in dem Buch, das er lange nicht mehr aufgeschlagen hatte. Der Ritter legte ihm die Hand auf die Schulter. »Prüfe, bevor du urteilst«, sagte er. »Was dir lästig erscheint, kann heilsam sein; was du ausreißen willst, hat vielleicht seinen Platz. Nur wer genau hinsieht, kann entscheiden, was bleibt und was geht.«
 
-Im nächsten Frühjahr ließ Agricola eine Ecke des Gartens wachsen, wie sie wollte. Bald stand dort mehr Distel als Heilkraut, und die Bäuerin sagte schmunzelnd zu Agricola: »Wer alles stehen lässt, hat bald nur noch Wildwuchs.«
+Im nächsten Frühjahr ließ Agricola eine Ecke des Gartens wachsen, wie sie wollte. Bald stand dort mehr Distel als Heilkraut. Die Bäuerin sah es von ihrem Acker aus über die Klostermauer und rief schmunzelnd hinüber: »Wer alles stehen lässt, hat bald nur noch Wildwuchs.«
 
 ## 27 · Der Feuerstahl
 *Abt → Ritter → Schmied · III Begleiten · „Ein Funke allein macht noch kein Feuer.“*
@@ -297,7 +297,7 @@ Auf dem Pass fiel Schnee. Am Abend schlug der Schmied mit Stahl und Feuerstein F
 
 Das Feuer brannte die ganze Nacht. Der Schmied saß davor und schwieg ausnahmsweise. Der Ritter dachte an Agricola, der jetzt im Kloster saß und nichts von diesem Feuer wusste, und an das, was er noch gesagt hatte: »Wer einen Anfang begleitet, sorgt für den Zunder und für den langen Atem.«
 
-Im Frühjahr brachte er Agricola den halb vollen Beutel zurück. Der Schmied, der dabei war, schlug gleich wieder Funken in die Luft, aus Spaß, und der Ritter sagte trocken: »Wer nur Anstöße gibt, sieht sie verpuffen.«
+Im Frühjahr brachte er Agricola den halb vollen Beutel zurück. Der Schmied, der dabei war, schlug gleich wieder Funken in die Luft, aus Spaß, und der Ritter sagte trocken: »Wer nur Anstöße gibt, sieht sie verpuffen.« Der Schmied lachte, steckte den Feuerstahl ein und ging hinunter zu seiner Esse, wo das Feuer nie ausging.
 
 ## 28 · Das Gestirn
 *Abt → Schmied → Bäuerin · IV Ergründen · „Alles Leben strebt zum Licht.“*
@@ -308,7 +308,7 @@ Nun war es am Schmied, Agricola auch mit Kerzen dafür zu versorgen. Er ging zur
 
 Im Frühjahr kam die Bäuerin selbst ans Kloster, um nach ihrem Wachs zu sehen. Sie fand Agricola blass über seinen Blättern, alle fünf Kerzen brennend, obwohl draußen die Sonne schien. Sie stieß das Fenster auf und blieb eine Weile stehen. »Wende dich dem zu, was dich wärmt«, sagte sie. »Wer seinem Ursprung nachgeht, findet nicht nur Grenzen, sondern auch das, woraus er lebt: Wärme, Zuwendung, Sinn.« Und als er nicht aufstand: »Richte dich danach aus, auch wenn der Weg durch harten Boden führt.«
 
-Agricola trug seinen Tisch hinaus in den Kreuzgang und schrieb von da an im Licht. Der Schmied holte seinen Kerzenständer zurück, betrachtete die vielen Stummel und brummte: »Wer im Dunkeln bleibt, verkümmert.«
+Agricola trug seinen Tisch hinaus in den Kreuzgang und schrieb von da an im Licht. Der Schmied holte seinen Kerzenständer zurück und brachte der Bäuerin die vielen Stummel. Sie schmolz sie daheim ein, und während das Wachs im Topf zerlief, dachte sie an Agricola über seinen Blättern: »Wer im Dunkeln bleibt, verkümmert.«
 
 ## 29 · Der Tiegel
 *Abt → Schmied → Ritter · V Ausholen · „Wer die Form bereit hat, kann das Werk beginnen.“*
@@ -319,7 +319,7 @@ Der Schmied polterte, als er die Scherben sah. Einen neuen Tiegel könne er nur 
 
 Den neuen Tiegel ließ er langsam trocknen, erst im Schatten, dann am Rand der Esse, und wärmte ihn an, bevor er ihn in die Glut setzte. Agricola sah ihm dabei zu, müde von den Nächten, in denen er mit den Brüdern das Loch im Dach notdürftig mit Brettern und Tüchern abgedeckt hatte. »Bereite den Grund, bevor du dich dem Schwierigen aussetzt«, sagte der Schmied, ohne aufzusehen. »Was gut vorbereitet ist, hält große Hitze aus. Du gibst dann aus der Fülle, nicht aus der Erschöpfung.«
 
-Das Blei floss, und bis zum Winter war das Dach wieder dicht. Der Ritter holte sein Pferd zurück und sah Agricola, der schon wieder für andere die Nacht durchwachte. »Wer zu oft für andere die Hitze aushält, wird mürbe«, dachte er.
+Das Blei floss, und bis zum Winter war das Dach wieder dicht. Der Ritter holte sein Pferd zurück und sah Agricola, der schon wieder für andere die Nacht durchwachte. »Wer zu oft für andere die Hitze aushält, wird mürbe«, dachte er auf dem Heimritt.
 
 ## 30 · Der Stall
 *Abt → Schmied → Müllerin · VI Beistehen · „Wer zusammenrückt, übersteht den Winter.“*
@@ -330,7 +330,7 @@ Am dritten Abend kam der Schmied mit einem eisernen Kessel voller Glut. Agricola
 
 Bald kam auch die Müllerin, durchgefroren. Als sie den Schmied sah, mit dem sie seit dem Sommer im Streit lag, forderte sie, dass er gehe. Der Schmied weigerte sich und blieb bei seinem Kessel. Am Ende schlief sie doch dort, in der Ecke bei den Ziegen. Draußen tobte der Sturm drei Tage lang, und am Morgen sagte Agricola zu allen: »Gemeinsam haltet ihr aus, was draußen tobt.«
 
-Am vierten Tag war es im Stall so warm, dass die Luft stickig wurde, und Agricola wollte auch noch die letzten Ritzen mit Stroh stopfen. Die Müllerin hielt ihn zurück und erklärte ihm: »Wer jede Ritze verstopft, dem wird die Luft zu eng.«
+Am vierten Tag war es im Stall so warm, dass die Luft stickig wurde, und Agricola wollte auch noch die letzten Ritzen mit Stroh stopfen. Die Müllerin, die schon ihr Tuch umlegte, um durch den Schnee heim zur Mühle zu stapfen, hielt ihn zurück und erklärte ihm: »Wer jede Ritze verstopft, dem wird die Luft zu eng.«
 
 ## 31 · Die Beete
 *Abt → Müllerin → Bäuerin · VII Pflegen · „Wo jedes seinen Platz hat, gedeiht vieles.“*
@@ -341,7 +341,7 @@ Agricola ließ es in schmalen Rinnen zwischen den Beeten hindurchleiten und jede
 
 Im Herbst gab die Müllerin der Bäuerin Ableger aus ihrem eigenen Garten: Salbei, Raute, Melisse und Kräuter, die sonst niemand hatte. Die Bäuerin pflanzte sie in Agricolas Beete, jedes an seinen Platz, und im nächsten Sommer blühte dort mehr, als das Kloster je gesehen hatte.
 
-Agricola aber ließ auch die Wege einfassen und dann die Ränder der Ränder. Die Bäuerin sah ihm kopfschüttelnd zu und dachte: »Wer alles einfasst, hat bald mehr Grenzen als Inhalt.«
+Agricola aber ließ auch die Wege einfassen und dann die Ränder der Ränder. Die Bäuerin sah ihm kopfschüttelnd zu und dachte auf dem Heimweg, als sie an ihren eigenen Beeten vorbeikam, wo alles durcheinanderwuchs: »Wer alles einfasst, hat bald mehr Grenzen als Inhalt.«
 
 ## 32 · Der Fund
 *Abt → Müllerin → Ritter · VIII Erschließen · „Am Grunde liegt das Gold.“*
@@ -352,7 +352,7 @@ Dann ging er zur Müllerin und wollte von ihr wissen, wann der Bach eine Woche l
 
 Am nächsten Morgen nahm die Müllerin dem Ritter das feine Sieb aus der Hand und warf es ans Ufer. »Wer zu fein siebt, behält auch den Sand«, erklärte sie ihm. Als der Sommer zu Ende ging, gingen sie zusammen zu den Steinen. Der leichte Sand war fortgespült, und zwischen den Kieseln glänzte es.
 
-Der Ritter kniete nieder. Am Abend kam Agricola vorbei, und der Ritter hielt ihm eine Handvoll Körner hin. Agricola nahm die Steine wieder aus dem Bach, einen nach dem anderen. »Greif ein und lass dann los«, sagte er. »Du bremst das Fließende und lässt es arbeiten: Es trägt fort, was leicht ist, und lässt liegen, was Gewicht hat. Was übrig bleibt, ist das Wertvolle, das immer schon in dir lag.«
+Der Ritter kniete nieder. Am Abend kam Agricola vorbei, und der Ritter hielt ihm eine Handvoll Körner hin. Agricola nahm die Steine wieder aus dem Bach, einen nach dem anderen. »Greif ein und lass dann los«, sagte er. »Du bremst das Fließende und lässt es arbeiten: Es trägt fort, was leicht ist, und lässt liegen, was Gewicht hat. Was übrig bleibt, ist das Wertvolle, das immer schon in dir lag.« Am Abend ritt der Ritter heim aufs Gut, die Körner in einem Tuch. Nun hatte er wirklich einen Schatz, und der passte in eine Hand.
 
 ## 33 · Der Ton
 *Abt → Müllerin → Schmied · IX Festigen · „Was trocknen durfte, besteht das Feuer.“*
@@ -363,7 +363,7 @@ Der Schmied, der die Ziegel brennen sollte, kam jeden zweiten Tag, klopfte auf d
 
 Agricola wendete die Ziegel jeden Morgen, damit sie gleichmäßig trockneten. Die Müllerin stand am Feldrand und sah zu, wie er sich mühsam aufrichtete. »Sorgfalt geht jetzt vor Begeisterung«, sagte sie. »Formen, trocknen lassen, warten: Schritt für Schritt, und jede Abkürzung würde sich rächen. Das ist mühsam.« Er lächelte und wendete weiter. Nach einer Weile setzte sie hinzu: »Doch wenn alles bereit ist, kommt die Wärme zu dir, und du wirst, was du werden sollst.«
 
-Als der Schmied endlich anheizen durfte, sprang kein einziger Ziegel. Er betrachtete die Reihen, rot und hart, klopfte Agricola auf den Rücken und knurrte, halb anerkennend: »Wer sich nie ins Feuer wagt, bleibt ungeformt.«
+Als der Schmied endlich anheizen durfte, sprang kein einziger Ziegel. Er betrachtete die Reihen, rot und hart, klopfte Agricola auf den Rücken und machte sich auf den Heimweg. Unterwegs knurrte er, halb anerkennend: »Wer sich nie ins Feuer wagt, bleibt ungeformt.«
 
 ## 34 · Das Reisig
 *Abt → Bäuerin → Schmied · X Umkehren · „Alles hat seine Verwendung.“*
@@ -385,7 +385,7 @@ Als ihm das Holz ausging, holte die Bäuerin, halb aus Ungeduld, halb aus Mitlei
 
 Im Herbst stand Agricola auf dem fertigen Boden der Radstube und stampfte mit dem Fuß darauf. Nichts wankte. Er sah hinunter ins dunkle Wasser, wo die Pfähle verborgen standen, und sagte, mehr zu sich als zu jemandem: »Halte aus, auch wo es niemand sieht. Was dich trägt, steckt oft tief im schweren Grund, umgeben von Nässe und Druck. Gerade dort bewahrt es seine Kraft und trägt, was über ihm gebaut wird.«
 
-Im Frühjahr drehte sich das Mühlrad wieder. Der Schuppen, den die Bäuerin im selben Sommer ohne Pfähle daneben gesetzt hatte, stand schon schief. Agricola betrachtete ihn und sagte zur Bäuerin: »Wer nicht tief genug gründet, lässt sinken, was auf ihm baut.«
+Im Frühjahr drehte sich das Mühlrad wieder. Der Schuppen, den die Bäuerin im selben Sommer ohne Pfähle daneben gesetzt hatte, stand schon schief. Die Müllerin betrachtete ihn von ihrer Tür aus und sagte zur Bäuerin: »Wer nicht tief genug gründet, lässt sinken, was auf ihm baut.«
 
 ## 36 · Der Behelf
 *Abt → Bäuerin → Ritter · XII Umwälzen · „Not macht erfinderisch.“*
@@ -396,7 +396,7 @@ Die Bäuerin räumte den Boden über ihrem alten Schober leer, flickte das Dach,
 
 Im Winter kam der Ritter. Zum Zehnten, den das Kloster bekam, verlangte der Graf in diesem Jahr einen zweiten für sich, und der Ritter sollte ihn eintreiben. Die Bäuerin stellte sich in die Tür, den Dreschflegel in der Hand, und rührte sich nicht. Der Ritter sah erst die Schöne an, dann den Flegel, und ritt davon; ganz recht war ihm sein Auftrag ohnehin nicht gewesen.
 
-Am Abend erzählte sie es Agricola. Er stellte sie sich mit dem Dreschflegel vor und lachte zum ersten Mal seit Langem. »Aus dem, was du immer schon hattest, machst du das Werkzeug deines Aufstands«, sagte er. Dann wurde er ernst: »Wer jedes Werkzeug zur Waffe macht, hat am Ende nichts mehr, womit er ernten kann.«
+Am Abend erzählte sie es Agricola. Er stellte sie sich mit dem Dreschflegel vor und lachte zum ersten Mal seit Langem. »Aus dem, was du immer schon hattest, machst du das Werkzeug deines Aufstands«, sagte er. Am selben Abend hängte der Ritter daheim auf dem Gut sein Schwert an die Wand, sah es lange an und dachte: »Wer jedes Werkzeug zur Waffe macht, hat am Ende nichts mehr, womit er ernten kann.«
 
 ## 37 · Der Speicher
 *Ritter → Müllerin → Bäuerin · I Fortschreiten · „Gute Arbeit trägt mehrfach Frucht.“*

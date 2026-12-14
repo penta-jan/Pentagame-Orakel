@@ -9,6 +9,18 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **Heimwege, Gelbes Buch** (PR #149): wie beim Grünen Buch. de und en.
+  25 Der Schacht (S. 163): Die Müllerin sieht in den Schacht und sagt sich den Spruch auf dem Heimweg zur Mühle (statt des Ritters).
+  26 Das Kraut (S. 165): Berta ruft den Spruch von ihrem Acker über die Klostermauer.
+  27 Der Feuerstahl (S. 167): neuer Schlusssatz: Sebald geht hinunter zu seiner Esse, „wo das Feuer nie ausging“.
+  28 Das Gestirn (S. 169): Sebald bringt Berta die Stummel; sie schmilzt sie daheim ein und denkt den Spruch.
+  29 Der Tiegel (S. 171): „dachte er auf dem Heimritt“.
+  30 Der Stall (S. 173): Die Müllerin legt schon ihr Tuch um, um heim zur Mühle zu stapfen.
+  31 Die Beete (S. 175): Berta denkt den Spruch auf dem Heimweg an ihren eigenen, wild durcheinanderwachsenden Beeten.
+  32 Der Fund (S. 177): neuer Schluss: Der Ritter reitet mit den Körnern heim; „Nun hatte er wirklich einen Schatz …“
+  33 Der Ton (S. 179): Sebald knurrt den Spruch auf dem Heimweg.
+  35 Die Gründung (S. 183): Die Müllerin sagt den Spruch von ihrer Tür aus, nicht Agricola.
+  36 Der Behelf (S. 185): Der Ritter hängt daheim sein Schwert an die Wand und denkt den Spruch, nicht Agricola.
 - **Heimwege, Rotes Buch** (PR #149): wie beim Grünen Buch. de und en.
   13 Die Reife (S. 139): Der Ritter ruft den Burschen am Dorfkrug den Spruch auf dem Weg hinauf zum Gut zu.
   14 Die Scheune (S. 141): Man erzählt es der Müllerin oben an der Mühle, sie schüttelt den Kopf.

@@ -187,7 +187,7 @@ Augenzwinkern: Ursprung im Dunkeln; um 1432 ein ähnliches Spiel mit Glasperlen;
 und Fischerei), Drudenbauer (Milch- und Meierhof), Drudenschmied (Schmiede und Werkstätte), das Kloster Drudenruh
 („in dem trotz seines Namens von früh bis spät gearbeitet wird“). Quelle: die Chronik von Drudenruh, von Mäusen
 angefressen; 1432 im Rechnungsbuch „Glasperlen in fünf Farben“. Die Regeln des Spiels als Bräuche: wer sich begegnet,
-tauscht die Plätze; Heuwagen, Schafherden, Holzstöße muss man beiseiteschaffen, gern einem anderen in den Weg; das Fest
+tauscht die Plätze; Heuwagen, Fässer, Holzstöße muss man beiseiteschaffen, gern einem anderen in den Weg; das Fest
 ist aus, sobald drei Familien zu Hause sind; der Lauf zur Linde im Frühjahr.
 Weil die Höfe verzankt waren, ordnete die Obrigkeit an: Jeder Hof betritt und verlässt das Dorf nur durch das Tor
 gegenüber. Aus der Planung der Festeinzüge, bei denen sich die Gesandten nicht begegnen sollten, entstand das Spiel.

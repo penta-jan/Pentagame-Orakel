@@ -9,6 +9,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **Unterführungszeichen** (PR #161, Fantasy-Ausgaben, Verzeichnis nach Figuren): im Deutschen das öffnende
+  Anführungszeichen „ statt ″, im Englischen ” (ditto mark).
 - **Verzeichnis nach Figuren zweispaltig** (PR #160, Fantasy-Ausgaben): enge Schildspalten, Nummern und Buchstaben
   rechtsbündig, Unterführungszeichen mittig unter den Schilden; zwei statt vier Seiten.
 - **„Vom Ursprung des Pentagame“** (PR #159, Fantasy-Ausgaben): Statt „mehr Möglichkeiten, durch das Tal zu ziehen, als

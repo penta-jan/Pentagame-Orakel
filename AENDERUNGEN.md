@@ -9,6 +9,19 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **Heimwege, Rotes Buch** (PR #149): wie beim Grünen Buch. de und en.
+  13 Die Reife (S. 139): Der Ritter ruft den Burschen am Dorfkrug den Spruch auf dem Weg hinauf zum Gut zu.
+  14 Die Scheune (S. 141): Man erzählt es der Müllerin oben an der Mühle, sie schüttelt den Kopf.
+  15 Der Meiler (S. 143): Berta legt daheim die erste Kohle auf und denkt den Spruch, statt dass der Abt ihn sagt.
+  16 Die Jahresringe (S. 145): neuer Schluss: Die Müllerin legt das Scheit, in dem sie gelesen hat, daheim in der Mühle
+  ins Feuer, denkt an Sebalds Winter und sagt sich den Spruch (statt Sebald am Ofen und Berta).
+  17 Das Beet (S. 147): „dachte auf dem Rückweg ins Kloster“.
+  18 Der Amboss (S. 149): Der Ritter denkt den Spruch, als er mit der blanken Klinge heimreitet.
+  20 Die Pflugschar (S. 153): „auf dem Klosterfeld“; der Abt statt Sebald steht am Feldrand.
+  21 Die Gemeinschaft (S. 155): Sebald rollt das Rad mit dem Reif zurück auf den Meierhof; Berta denkt den Spruch, nicht der Ritter.
+  22 Die Sonnenwende (S. 157): „auf ihrem Acker“.
+  23 Der Bruch (S. 159): Der Ritter führt den Klepper heim aufs Gut und denkt den Spruch (statt Sebald, der die Müllerin ansieht).
+  24 Das Land (S. 161): Der Abt am Rand seines neuen Ackers denkt den Spruch, nicht Sebald.
 - **Heimwege, Grünes Buch** (PR #149): Die Geschichten enden jetzt bei der dritten Figur, auf ihrem Hof oder auf dem Weg
   dorthin, denn dort beginnen beide Fortsetzungen. de und en.
   1 Das Haus (S. 115): Der Abt steigt früh zum Kloster hinauf und denkt den Schlussspruch, statt dass der Schmied ihn ruft.

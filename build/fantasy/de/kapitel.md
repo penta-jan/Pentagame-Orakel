@@ -143,7 +143,7 @@ Im Hochsommer wurde er ungeduldig. Er wollte die Sensen endlich im Korn sehen un
 
 Als die Zeit gekommen war, stand das Korn gelb und schwer. Die Mönche mähten es Tag um Tag, banden die Garben, und der Abt gab einen großen Teil davon dem Ritter, der es in die Bergdörfer brachte, wo der Hagel alles zerschlagen hatte.
 
-Der Ritter lud die letzte Garbe auf und betrachtete das Stoppelfeld, auf dem die Mönche seit Sonnenaufgang gearbeitet hatten. Dann sah er hinüber zum Dorfkrug, vor dem ein paar Burschen in der Sonne saßen, und erklärte: »Wer die heißen Tage nur mit Müßiggang verbringt, versäumt die Ernte.«
+Der Ritter lud die letzte Garbe auf und betrachtete das Stoppelfeld, auf dem die Mönche seit Sonnenaufgang gearbeitet hatten. Auf dem Weg hinauf zum Gut kam er am Dorfkrug vorbei, vor dem ein paar Burschen in der Sonne saßen, und rief ihnen zu: »Wer die heißen Tage nur mit Müßiggang verbringt, versäumt die Ernte.«
 
 ## 14 · Die Scheune
 *Schmied → Abt → Müllerin · II Prüfen · „Der Winter prüft den Sommer.“*
@@ -154,7 +154,7 @@ Der Abt aber dachte an den Winter. Als über den Bergen dunkle Wolken aufzogen u
 
 Am dritten Abend war die Scheune voll bis unters Dach. Sebald lachte: Bis zum Winter sei es noch weit. Der Abt setzte sich zu ihm und schwieg eine Weile. »Sorge vor, solange es warm ist«, sagte er dann. »Was du in guten Tagen zusammenträgst, muss dich durch die kargen tragen. Erst der Winter zeigt, ob du genug gesammelt hast.«
 
-Im Winter kam Sebald frierend ans Kloster, ohne Kohle für seine Esse und ohne Mehl, und der Abt gab ihm aus seinen Vorräten. Er selbst aber ging jede Woche in die Scheune und sah nach, wie weit der Heustock gesunken war, auch als längst klar war, dass das Heu reichte. Im Dorf hieß es bald, der Abt zähle sein Heu wie ein Geizhals sein Geld. Die Müllerin sah es und sprach: »Wer nie genug zu haben glaubt, kommt nie zur Ruhe.«
+Im Winter kam Sebald frierend ans Kloster, ohne Kohle für seine Esse und ohne Mehl, und der Abt gab ihm aus seinen Vorräten. Er selbst aber ging jede Woche in die Scheune und sah nach, wie weit der Heustock gesunken war, auch als längst klar war, dass das Heu reichte. Im Dorf hieß es bald, der Abt zähle sein Heu wie ein Geizhals sein Geld. Als man es der Müllerin oben an der Mühle erzählte, schüttelte sie den Kopf: »Wer nie genug zu haben glaubt, kommt nie zur Ruhe.«
 
 ## 15 · Der Meiler
 *Schmied → Abt → Bäuerin · III Begleiten · „Durch Verminderung gewinnen.“*
@@ -165,7 +165,7 @@ Sebald betrachtete enttäuscht den qualmenden Hügel. Der Abt klopfte die letzte
 
 Tag und Nacht wachte der Abt beim Meiler. Am dritten Tag kam die Bäuerin mit einer schweren Kiepe Reisig vorbei und bat ihn, ihr tragen zu helfen, nur bis zum Waldrand. Er verweigerte es ihr freundlich, aber bestimmt, denn der Meiler durfte keine Stunde unbewacht bleiben, und teilte stattdessen sein Brot mit ihr.
 
-Nach zwölf Tagen öffnete er den Meiler. Darin lag die Kohle, dicht und schwarz und schwer, genug für die Schmiede bis zum Frühjahr. Er gab auch der Bäuerin einen Teil davon für ihren Herd und sagte: »Wer nichts zurückhält, sieht alles in einem Strohfeuer vergehen.«
+Nach zwölf Tagen öffnete er den Meiler. Darin lag die Kohle, dicht und schwarz und schwer, genug für die Schmiede bis zum Frühjahr. Er gab auch der Bäuerin einen Teil davon für ihren Herd. Als sie am Abend daheim die erste Kohle auflegte und die Glut lange und ruhig brannte, dachte sie: »Wer nichts zurückhält, sieht alles in einem Strohfeuer vergehen.«
 
 ## 16 · Die Jahresringe
 *Schmied → Bäuerin → Müllerin · IV Ergründen · „Alles hinterlässt Spuren.“*
@@ -176,7 +176,7 @@ Eines Abends betrachtete die Bäuerin ein gespaltenes Scheit und sah die Ringe: 
 
 Als Sebald das nächste Mal an den Stapel kam, war die Müllerin mit dabei. Er war alt geworden in seiner Schmiede, und an diesem Abend erzählte er von all den Wintern, die er gesehen hatte, und wurde darüber traurig. Die Müllerin hörte geduldig zu. »Nimm das Auf und Ab deines Lebens an«, sagte sie dann. »Fette und magere Jahre wechseln sich ab, und beide formen dich. Wer zurückblickt, kann daraus lernen, dass die Zukunft offen ist.«
 
-Sebald legte das Scheit vorsichtig in den Ofen. Die Bäuerin sah den Ringen nach, die im Feuer verschwanden, und dachte: »Wer seine Geschichte nicht kennt, wiederholt sie.«
+Das gespaltene Scheit, in dem sie gelesen hatte, lag noch in der Mühle. Am Abend legte die Müllerin es in ihr Feuer, sah den Ringen nach, die in den Flammen verschwanden, dachte an die Winter, von denen Sebald erzählt hatte, und sagte sich: »Wer seine Geschichte nicht kennt, wiederholt sie.«
 
 ## 17 · Das Beet
 *Schmied → Bäuerin → Abt · V Ausholen · „Loslassen gibt Kraft.“*
@@ -187,7 +187,7 @@ Im Frühjahr wollte die Bäuerin den Kohl ziehen, den die Mönche aus dem Süden
 
 Das Beet vor ihrem Fenster aber war hart und ausgelaugt. Sebald kam mit Säcken voller Asche und wollte alles sofort auf den gefrorenen Boden werfen. Die Bäuerin hielt ihn zurück. »Sammle dich, bevor du gibst. Erst dann gib weiter«, rief sie ernst. Sebald setzte sich murrend auf den Zaun. Zwei Wochen später, als der Boden aufgetaut und gelockert war, holte die Bäuerin ihn. »Deine Wärme fällt jetzt auf vorbereiteten Boden und macht ihn fruchtbar«, sagte sie, und er arbeitete die Asche in das Beet ein. Dann säte sie.
 
-Bald standen die jungen Pflanzen dicht in ihren Reihen. Der Abt kam vorbei, sah sie und dachte an die Handvoll Samen, die er so ungern hergegeben hatte: »Wer nichts von sich hergibt, lässt nichts wachsen.«
+Bald standen die jungen Pflanzen dicht in ihren Reihen. Der Abt kam vorbei, sah sie und dachte auf dem Rückweg ins Kloster an die Handvoll Samen, die er so ungern hergegeben hatte: »Wer nichts von sich hergibt, lässt nichts wachsen.«
 
 ## 18 · Der Amboss
 *Schmied → Bäuerin → Ritter · VI Beistehen · „Widerstand ist Stärke.“*
@@ -198,7 +198,7 @@ Der Stumpf hielt. Funken fielen darauf und versengten ihn, doch er trug den Ambo
 
 Am Abend setzte sie sich zu Sebald, der zum ersten Mal verzagt war. Sie legte die Hand auf das versengte Holz. »Verlass dich auf die, die hinter dir stehen«, sagte sie. »Wenn du strauchelst, fangen sie dich auf. So hältst du stand, auch wenn die Schläge hart werden, und an deiner Festigkeit kann vieles Gestalt annehmen.«
 
-Bis zum Ende der Ernte stellte sie jeden Abend einen Eimer Wasser neben das Glutbecken, und keine Scheune fing Feuer. Danach kam der Ritter in die Schmiede, diesmal mit einer schartigen Klinge. Er sah zu, wie Sebald sie schliff, und dachte nach einer Weile: »Wer bei jedem Schlag nachgibt, an dem kann nichts Gestalt annehmen.«
+Bis zum Ende der Ernte stellte sie jeden Abend einen Eimer Wasser neben das Glutbecken, und keine Scheune fing Feuer. Danach kam der Ritter in die Schmiede, diesmal mit einer schartigen Klinge. Er sah zu, wie Sebald sie schliff, und als er mit der blanken Klinge heimritt, dachte er: »Wer bei jedem Schlag nachgibt, an dem kann nichts Gestalt annehmen.«
 
 ## 19 · Der Kessel
 *Schmied → Ritter → Müllerin · VII Pflegen · „Das rechte Maß findet sich im Tun.“*
@@ -220,7 +220,7 @@ Er ritt am Hang hinunter zum Kloster und fragte den Abt um Rat. Der Abt führte 
 
 Sebald glühte das Eisen in seiner Esse und schlug es zusammen, stundenlang, bis eine Pflugschar daraus wurde, breit und scharf. Der Ritter brachte sie selbst ins Kloster und half, sie an den Pflug zu passen.
 
-Im Frühjahr zog der Pflug tiefere Furchen als je zuvor, und der Ritter ging eine Weile hinter ihm her. Sebald stand am Feldrand, dachte an die Rüstung, die so lange nutzlos an der Wand gehangen hatte, und sagte sich: »Wer alles Alte aufhebt, erstickt im Gerümpel. Wer alles Alte wegwirft, verschwendet, was ihm nutzen könnte.«
+Im Frühjahr zog der Pflug auf dem Klosterfeld tiefere Furchen als je zuvor, und der Ritter ging eine Weile hinter ihm her. Der Abt stand am Feldrand, dachte an die Rüstung, die so lange nutzlos an der Wand gehangen hatte, und sagte sich: »Wer alles Alte aufhebt, erstickt im Gerümpel. Wer alles Alte wegwirft, verschwendet, was ihm nutzen könnte.«
 
 ## 21 · Die Gemeinschaft
 *Schmied → Ritter → Bäuerin · IX Festigen · „Zusammenhalt macht stark.“*
@@ -231,7 +231,7 @@ Ein Rad dazu hatte die Bäuerin: das alte vom Karren ihres Vaters, das Holz noch
 
 Sebald glühte den Reifen in seiner Esse; der Ritter zog ihn mit Zangen über das Holz, und die Bäuerin goss Wasser darüber. Das Eisen zischte und schrumpfte fest. Sebald betrachtete das Rad, an dem man seine Arbeit kaum noch sah, und wurde still. Die Bäuerin bemerkte es. »Füg dich ein, ohne dich aufzugeben«, sagte sie sanft. »Eine Gemeinschaft hält nicht, weil alle gleich sind, sondern weil jeder an seinem Platz trägt und ein gemeinsames Band sie umfasst. So wird aus Verschiedenem etwas, das einen langen Weg aushält.«
 
-Zur Ernte fuhr der Wagen hoch beladen durchs Dorf, und Sebald ging nebenher, stolz wie nie. Der Ritter sah ihm zu und dachte: »Wer jede feste Form scheut, fällt bei der ersten Last auseinander.«
+Zur Ernte fuhr der Wagen hoch beladen durchs Dorf, und Sebald ging nebenher, stolz wie nie. Nach der Ernte nahm er das Rad wieder ab und rollte es zurück auf den Meierhof, nun mit eisernem Reif. Die Bäuerin klopfte gegen das Eisen und dachte: »Wer jede feste Form scheut, fällt bei der ersten Last auseinander.«
 
 ## 22 · Die Sonnenwende
 *Schmied → Müllerin → Bäuerin · X Umkehren · „Nach der längsten Nacht kehrt das Licht zurück.“*
@@ -242,7 +242,7 @@ Die Leute kamen aus ihren Häusern und stellten sich darum. Es wärmte sie, und 
 
 Dann ging sie zur Bäuerin, die bei den anderen stand, und gab ihr einen Beutel mit Samen, den sie den Herbst über gesammelt hatte. Für das Frühjahr, murmelte sie; die Zeiten seien trotz allem gut gewesen.
 
-Von da an wurden die Tage länger. Die Bäuerin bewahrte das Saatgut sicher bis zur Aussaat, und als sie die ersten Körner in die Erde legte, sagte sie sich: »Wer sich der Dunkelheit ganz überlässt, merkt nicht, wann das Licht zurückkehrt.«
+Von da an wurden die Tage länger. Die Bäuerin bewahrte das Saatgut sicher bis zur Aussaat, und als sie die ersten Körner auf ihrem Acker in die Erde legte, sagte sie sich: »Wer sich der Dunkelheit ganz überlässt, merkt nicht, wann das Licht zurückkehrt.«
 
 ## 23 · Der Bruch
 *Schmied → Müllerin → Ritter · XI Standhalten · „Beharrlichkeit bricht den Fels.“*
@@ -253,7 +253,7 @@ Die Müllerin kam mit einem Eimer kalten Wassers und goss ihn über den glühend
 
 Von da an wechselten sie sich ab, Feuer und Wasser, Tag für Tag. Das Wasser holte die Müllerin vom Bach, in zwei Fässchen auf dem alten Klepper des Ritters, das sie sich jeden Morgen bei ihm lieh. Bald ritt der Ritter selbst mit hinauf. Am siebten Tag sprang der Fels, und die Ader lag offen. Der Ritter strich über das blanke Erz und sagte zu Sebald: »Bleib dran, auch wenn der Widerstand groß ist. Wo Eifer und Nüchternheit einander abwechseln, Tag für Tag, bekommt selbst das Starrste Risse.«
 
-Sebald betrachtete die Müllerin, die ihren Eimer ausschüttelte, und brummte: »Wer nur Druck macht und nie innehält, erreicht nichts.«
+Am Abend führte der Ritter den alten Klepper heim aufs Gut und dachte an Sebald, der sich so lange gegen das Wasser gewehrt hatte: »Wer nur Druck macht und nie innehält, erreicht nichts.«
 
 ## 24 · Das Land
 *Schmied → Müllerin → Abt · XII Umwälzen · „Wo nichts war, kann vieles werden.“*
@@ -264,7 +264,7 @@ Schließlich erlosch das Feuer. Wo der Rand des Moores gewesen war, lag ein Stü
 
 Der Abt ließ Gräben ziehen und säte erst Hafer, dann Gerste, und auf der Asche wuchs das Korn besser als irgendwo sonst im Tal. Eines Abends saß Sebald bei ihm. »Lass das Alte bersten, wenn es sein muss«, sagte der Abt nach einer Weile. »Es wird laut, und nichts bleibt, wie es war. Doch aus diesem Aufruhr kann Neues entstehen.«
 
-Die Müllerin aber öffnete noch immer manche Nacht ihr Wehr, und am Morgen ließ der Abt die Gräben wieder ausheben. Torf hatte Sebald nie bekommen. Er sah hinüber zum Teich und dachte: »Ein Aufruhr ohne Ende begräbt alles unter sich, auch die eigenen Leute.«
+Die Müllerin aber öffnete noch immer manche Nacht ihr Wehr, und am Morgen ließ der Abt die Gräben wieder ausheben. Torf hatte Sebald nie bekommen. Der Abt stand am Rand seines neuen Ackers, sah hinüber zum Teich und dachte: »Ein Aufruhr ohne Ende begräbt alles unter sich, auch die eigenen Leute.«
 
 ## 25 · Der Schacht
 *Abt → Ritter → Müllerin · I Fortschreiten · „In der Tiefe ist Klarheit.“*

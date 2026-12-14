@@ -7,6 +7,16 @@ PR #125; Umschlag auf Wunsch der Druckerei mit 18 mm Rücken, `make umschlag RUE
 Hier steht jede Änderung danach, damit man sie in den gedruckten Exemplaren nachschlagen kann.
 Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
+## 15.12.2026
+
+- **„Die fünf Bücher“** (Jan, Overleaf; Korrekturen und Englisch PR #NR, Fantasy-Ausgaben): weitere Initialen und
+  Absätze; die Schmiede mit „hunderten von zwergengleichen Mitarbeitern“ und Hochöfen, der Ritt quer durchs Tal; die
+  Abtei „einstmals weit berühmt“; Sir Roderick v. u. z. Drudenfuß; die Müllerin führt dem Reisenden die Hand, und er
+  muss zu ihr zurück; „der gesellige Krüger“; der Leser ist zur Reise eingeladen. Korrigiert: „Mitarbeitern“,
+  „umso“, „schwerfiel“, das doppelte „beschaulichen“, „Mühlteich“ statt „Weiher“ (der Weiher gehört zum Meierhof).
+- **„Die fünf Helden“:** „nicht alles davon kann wahr sein“; **„Wie man die Geschichten liest“:** „etwa wie die Bäuerin
+  auf den Schmied trifft“; **„Des Rätsels Lösung“:** „leider auch die Mathematik … mit heißem Bemühn“. Englisch nachgezogen.
+
 ## 14.12.2026
 
 - **Unterführungszeichen** (PR #161, Fantasy-Ausgaben, Verzeichnis nach Figuren): im Deutschen das öffnende

@@ -9,6 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **welt.md:** Der Reisende der Rahmengeschichte heißt Hans Janucek, Jans Alter Ego (nicht im Buch).
 - **„Des Rätsels Lösung“ statt Nachwort** (PR #155, Fantasy-Ausgaben, S. 106): Der Reisende aus „Die fünf Bücher“ berichtet
   nach einem Jahr (mit Faust-Anklang): Die fremde Schrift in Drudenruh war chinesisch; das Pentagame als Versinnbildlichung
   des Wu Xing, wie das I Ging im Zweiersystem; die Höfe als Elemente, die Farben, die Wege am Rand (Nähren) und über

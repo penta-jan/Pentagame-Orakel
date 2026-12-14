@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
-- **„Die fünf Bücher“: die Reise zu den fünf Höfen** (Jan; Korrekturen, Englisch und csquotes PR #NR, Fantasy-Ausgaben,
+- **„Die fünf Bücher“: die Reise zu den fünf Höfen** (Jan; Korrekturen, Englisch und csquotes PR #153, Fantasy-Ausgaben,
   S. 3–10): Der Drudenwirt und das Buch der Begegnungen, dann die fünf Höfe heute (Meierhof, Schmiede als Fabrik, die
   verfallene Abtei, das verfallene Rittergut, die Mühle als Ausflugslokal), jeder mit seinem Buch, und die Einladung an
   den Leser. Korrigiert: Rechtschreibung, „Schulz“, „stattlichen“; der erste Ritt geht nach Südwesten aus dem Dorf und

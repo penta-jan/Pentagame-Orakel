@@ -60,7 +60,7 @@ Berta stapelte das Holz sorgfältig unter das Vordach. Ein Jahr ging hin. Im nä
 ## 6 · Das Ufer
 *Bäuerin → Müllerin → Abt · VI Beistehen · „Was Wurzeln hat, hält auch anderes fest.“*
 
-Der Bach fraß jedes Jahr ein Stück mehr von Bertas Wiese, auf der sie aufgewachsen war, und legte es drüben am Ufer des Klosters als Kies wieder ab. Im Spätwinter bat sie die Müllerin um Weidenruten von ihrem Teich, und die Müllerin schnitt ihr ein Bündel.
+Der Bach fraß jedes Jahr ein Stück mehr von Bertas Kuhweide und legte es drüben am Ufer des Klosters als Kies wieder ab. Im Spätwinter bat sie die Müllerin um Weidenruten von ihrem Teich, und die Müllerin schnitt ihr ein Bündel.
 
 Berta steckte die Ruten eine nach der anderen ins Ufer, eine Handbreit voneinander. Die Müllerin, die mitgekommen war, sah ihr zu. »Halte fest, was dich hält«, flüsterte sie ihr zu. »Gewissheiten gehen verloren, alte Bindungen lösen sich.«
 
@@ -93,7 +93,7 @@ Als der Schmied kam, um seinen Topf zu holen, lag in einer der Furchen eine rost
 ## 9 · Der Damm
 *Bäuerin → Abt → Müllerin · IX Festigen · „Wer beharrlich baut, gewinnt ein Zuhause.“*
 
-Der Damm an Bertas Weiher war alt und undicht geworden, und jeden Sommer sank das Wasser tiefer. Sie verlangte vom Abt, dass er ihn ihr neu baue. Er sagte zu, doch nur, wenn sie jeden Abend mitarbeite.
+Der Damm an Bertas Weiher war alt und undicht geworden, und jeden Sommer sank das Wasser tiefer, bis die Kühe am Ufer im Schlamm stecken zu bleiben drohten. Sie verlangte vom Abt, dass er ihn ihr neu baue. Er sagte zu, doch nur, wenn sie jeden Abend mitarbeite.
 
 Den ganzen Sommer über schichteten sie Äste und Lehm, Nacht für Nacht. Die Müllerin, deren Teich oben am Bach lag, öffnete zweimal ihr Wehr, und das Hochwasser riss die halbe Arbeit fort. Beim zweiten Mal trat der Abt vor ihre Tür und verlangte, dass sie ihr Wehr geschlossen halte. Sie sah ihn an und hatte ein Einsehen.
 
@@ -258,7 +258,7 @@ Sebald betrachtete die Müllerin, die ihren Eimer ausschüttelte, und brummte: �
 ## 24 · Das Land
 *Schmied → Müllerin → Abt · XII Umwälzen · „Wo nichts war, kann vieles werden.“*
 
-Sebald wollte Torf für seine Esse. Die Müllerin aber verbot ihm, im Moor am Fuß des Berges zu stechen: Es lebte von ihrem Wasser, und dort wuchsen ihre Kräuter. Da lehnte er sich offen gegen sie auf: Er zog einen Graben, um den Rand trockenzulegen, und brannte das Schilf ab. Das Feuer fraß sich in den Torf und schwelte wochenlang unter der Erde. Die Müllerin öffnete alle Wehre und setzte das Moor unter Wasser, und das ganze Tal war voller Rauch.
+Sebald wollte Torf für seine Esse. Die Müllerin aber verbot ihm, im Moor am Fuß des Berges zu stechen: Dort wuchsen ihre Kräuter, und am Rand weideten ihre Schafe. Da lehnte er sich offen gegen sie auf: Er zog einen Graben, um den Rand trockenzulegen, und brannte das Schilf ab. Das Feuer fraß sich in den Torf und schwelte wochenlang unter der Erde. Die Müllerin öffnete alle Wehre und setzte das Moor unter Wasser, und das ganze Tal war voller Rauch.
 
 Schließlich erlosch das Feuer. Wo der Rand des Moores gewesen war, lag ein Stück Land, schwarz von Asche. Der Abt wollte es urbar machen, doch nun lehnte sich die Müllerin gegen ihn auf: Das Land sei ihr Moor gewesen. Jede Nacht öffnete sie ihr Wehr, und das Wasser lief zurück in seine alten Rinnen.
 

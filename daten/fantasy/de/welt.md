@@ -83,6 +83,8 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
   für später.
 - **Das Moor** liegt am Fuß des Berges im Talschluss, unterhalb des Teichs der Müllerin, der es speist (24).
   Es ist ein **Niedermoor** (vom Grund- und Quellwasser gespeist), kein Hochmoor. Man sticht dort Torf.
+  Am Rand weiden die Schafe der Müllerin (24): eine kleine, zähe Rasse mit festen Klauen, wie die Moorschnucken,
+  die nasse Weiden vertragen.
 - **Der Weiher der Bäuerin** liegt in der Talmitte am Ostufer, neben ihrem Hof: ein großer, von ihren
   Vorfahren aufgestauter Weiher mit altem Damm (9), auf dem sie ein Boot hat (10). Er ist ihr Eigentum;
   einen natürlichen See gibt es im Tal nicht.
@@ -187,7 +189,7 @@ Augenzwinkern: Ursprung im Dunkeln; um 1432 ein ähnliches Spiel mit Glasperlen;
 und Fischerei), Drudenbauer (Milch- und Meierhof), Drudenschmied (Schmiede und Werkstätte), das Kloster Drudenruh
 („in dem trotz seines Namens von früh bis spät gearbeitet wird“). Quelle: die Chronik von Drudenruh, von Mäusen
 angefressen; 1432 im Rechnungsbuch „Glasperlen in fünf Farben“. Die Regeln des Spiels als Bräuche: wer sich begegnet,
-tauscht die Plätze; Heuwagen, Schafherden, Holzstöße muss man beiseiteschaffen, gern einem anderen in den Weg; das Fest
+tauscht die Plätze; Heuwagen, Fässer, Holzstöße muss man beiseiteschaffen, gern einem anderen in den Weg; das Fest
 ist aus, sobald drei Familien zu Hause sind; der Lauf zur Linde im Frühjahr.
 Weil die Höfe verzankt waren, ordnete die Obrigkeit an: Jeder Hof betritt und verlässt das Dorf nur durch das Tor
 gegenüber. Aus der Planung der Festeinzüge, bei denen sich die Gesandten nicht begegnen sollten, entstand das Spiel.
@@ -359,8 +361,13 @@ wird davon wenig; es zeigt sich in Blicken und kleinen Gesten.
 
 In einem Dorf dieser Zeit gibt es überall Tiere; sie sollen in den Geschichten vorkommen.
 
-- **Bäuerin**: Kühe (6), Ochsen (8, 44), Schweine (8), Gänse (18), Hühner mit Hahn und Küken, Bienen (28), Hofkatzen, ein Hofhund;
+- **Bäuerin**: Kühe (6 Kuhweide, 9), Ochsen (8, 44), Schweine (8), Gänse (18), Hühner mit Hahn und Küken, Bienen (28), Hofkatzen, ein Hofhund;
   das Waisenlamm aus 51 wird ihr Schaf.
+  **Milch und Käse** (14.12.2026): Der Meierhof ist vor allem ein Milchhof; Meierhöfe wurden später oft zu
+  Milchbetrieben. Die Bäuerin melkt nicht selbst (das tun Mägde; selbst melken nur Kleinbauern mit einer Kuh); ihr
+  Bild ist der morgendliche Austrieb. Milch wird kaum verkauft, aber Käse: Die Käselaibe reifen in ihrem Keller (12),
+  und das Kloster nimmt Käse ab, als Zins wie bei den Schwaighöfen der Alpenklöster (Admont verlangte 1291 von einem
+  Meierhof mit 20 Kühen 1200 Käse im Jahr, sonst etwa 50 Käse je Kuh).
 - **Müllerin**: Schafe, die die Kleie fressen (50, 51); Katzen gegen die Mäuse im Mehl; ein zahmer Rabe auf dem
   Dach der Mühle, den der Schmied aufgezogen hat (3). Ein Rabe passt zur „Hexe“; ein Falke wäre ein Jagdvogel und
   gehörte eher dem Ritter (Beizjagd, Stoff für später).

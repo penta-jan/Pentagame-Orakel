@@ -1068,7 +1068,7 @@ daten/fantasy/de/kapitel.yaml:
   21.text: 4f4274ea32
   22.text: ce881b47c5
   23.text: 9d987f70e8
-  24.text: 2495f6202f
+  24.text: 9df9dcec3f
   25.text: 0ef08ba4a3
   26.text: 7cabd07634
   27.text: a4935106ea
@@ -1107,11 +1107,11 @@ daten/fantasy/de/kapitel.yaml:
   57.text: 9f69c88a83
   58.text: a6e6ad067d
   59.text: 2c6c9f28fc
-  6.text: 1063a66bb0
+  6.text: 32a172d9f2
   60.text: 78e5854318
   7.text: 96ebb8a385
   8.text: 5b65f0e593
-  9.text: 7091f328eb
+  9.text: 964433a543
 daten/fantasy/de/portraets.yaml:
   Erde.text: 12898730c8
   Feuer.text: 00621247fe
@@ -1381,7 +1381,7 @@ kapitel/fantasy/de/ursprung.tex:
 - a787ddd709
 - a6e1ed6960
 - 4f35557ad4
-- 4cc22c539f
+- c4264c65b1
 - acaff51b32
 kapitel/fantasy/de/wege.tex:
 - 355439084c

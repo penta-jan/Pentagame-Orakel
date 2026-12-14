@@ -9,6 +9,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **„Die fünf Bücher“, die Schmiede** (PR #153): „mit Gießerei, Drehbänken und Hammerwerk; ein wahres Ungetüm“ statt
+  „mit Gießereibetrieb, Zerspanungstechnik und Schwermetallveredelung; ein wahrer Koloss“. de und en.
 - **„Buch der Begegnungen“ statt „Buch des Krügers“** (PR #153, Fantasy-Ausgaben): Teiltitel, „Wie man die Geschichten
   liest“, Rahmengeschichte; en „The Book of Encounters“. Der Verweis unten heißt jetzt kürzer „Was tun … derweil? Lies
   Begegnung N oder S.“ (en „Read Encounter N or S.“), damit er auf eine Zeile passt.

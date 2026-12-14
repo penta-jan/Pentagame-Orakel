@@ -9,6 +9,19 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **Heimwege, Blaues Buch** (PR #149): wie beim Grünen Buch. de und en.
+  49 Die Blüte (S. 211): Statt des Topfs beim Krüger treibt sich Sebald selbst eine Blume neben der Esse; er brummt den Spruch.
+  50 Der Aufbruch (S. 213): Agricola sagt den Spruch auf dem Rückweg ins Kloster (statt Morgana).
+  51 Die Schur (S. 215): Der Ritter denkt den Spruch auf dem Heimritt im neuen Umhang (statt Berta).
+  52 Die Probe (S. 217): „Der Abt hörte im Kloster davon“.
+  53 Die Auswahl (S. 219): Berta unter ihrem eigenen Baum, sie denkt den Spruch.
+  54 Der Brunnen (S. 221): neuer Schlusssatz: Sebald deckt Morganas Dach und geht still in seine Schmiede.
+  55 Der Neubeginn (S. 223): Agricola geht durch den Hafer zum Kloster und denkt den Spruch (statt Morgana).
+  56 Die Rodung (S. 225): Berta denkt den Spruch auf dem Heimweg (statt Morgana).
+  57 Das Aufscheinen (S. 227): neuer Schlusssatz: Der Ritter reitet gähnend heim und schläft bis Mittag.
+  58 Die Klärung (S. 229): neuer Schluss: Der Ritter trägt die Klosterschaufel bis aufs Gut.
+  59 Der Lehm (S. 231): Die Krüge stehen in Sebalds Schmiede; Morgana kommt herunter.
+  60 Die Schwemme (S. 233): Berta sagt sich den Spruch im Sommer am Rain ihrer Felder (statt Agricola).
 - **Heimwege, Weißes Buch** (PR #149): wie beim Grünen Buch. de und en.
   37 Der Speicher (S. 187): „Daheim sah sie auf ihre eigene leere Truhe“.
   39 Der Strom (S. 191): Agricola sagt den Spruch, als die Müllerin Mehl ins Kloster bringt.

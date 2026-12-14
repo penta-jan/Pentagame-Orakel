@@ -541,7 +541,7 @@ Die Bäuerin konnte sie nicht vergessen. Im Januar scharrte sie den Schnee beise
 
 Im März stießen grüne Spitzen durch den letzten Schnee, und eines Morgens standen weiße und blaue Blüten im Beet. Die Bäuerin pflückte die erste und brachte sie dem Schmied, der darüber so rot wurde, dass er den Hammer fallen ließ. Er legte sie in die Nähe seiner Esse, wo sie am Abend schon welk war.
 
-Morgana sah das Beet voller Blüten und lächelte. »Was den Winter über in dir lag, treibt jetzt aus, und bald blüht es so, dass andere sich daran freuen«, sagte sie zur Bäuerin. Dann zeigte sie auf den Topf am Fenster des Krügers, in dem er eine Blume in der warmen Stube getrieben hatte, bleich und dünn. »Wer das Gelingen erzwingen will, bringt nur Kümmerliches hervor.«
+Morgana sah das Beet voller Blüten und lächelte. »Was den Winter über in dir lag, treibt jetzt aus, und bald blüht es so, dass andere sich daran freuen«, sagte sie zur Bäuerin. In der Schmiede aber stand ein Topf neben der Esse, in dem sich der Schmied eine Blume getrieben hatte, damit er nicht bis März warten musste; sie war bleich und dünn. Er sah sie an und brummte: »Wer das Gelingen erzwingen will, bringt nur Kümmerliches hervor.«
 
 ## 50 · Der Aufbruch
 *Müllerin → Bäuerin → Abt · II Prüfen · „Wer gehen kann, der findet einen Ort.“*
@@ -552,7 +552,7 @@ Die Bäuerin ging zum Abt und bat ihn, Morgana Land des Klosters zu geben, oben 
 
 Den ganzen Sommer baute Morgana mit ihrem Mühlknecht dort oben einen neuen Stall. Abends stand sie oft am Hang und sah hinunter zu der Stelle, an der der alte gestanden hatte. Der Abt fand sie dort und blieb neben ihr stehen. »Lass dich mitnehmen, wenn es dich losreißt«, sagte er schließlich. »Was dich bisher hielt, ist fort, doch die Kraft, Wurzeln zu schlagen, trägst du in dir. Wo du ankommst, kannst du neu beginnen.«
 
-Im Herbst brachte die Bäuerin die Schafe zurück, und die Lämmer waren groß geworden. Morgana trieb sie in den neuen Stall. »Wer überall nur kurz strandet, schlägt nirgends Wurzeln«, sagte sie, als dächte sie an jemand anderen.
+Im Herbst brachte die Bäuerin die Schafe zurück, und die Lämmer waren groß geworden. Morgana trieb sie in den neuen Stall. Der Abt kam auf dem Rückweg ins Kloster vorbei, sah ihr zu und sagte, schon im Weitergehen: »Wer überall nur kurz strandet, schlägt nirgends Wurzeln.«
 
 ## 51 · Die Schur
 *Müllerin → Bäuerin → Ritter · III Begleiten · „Was nachwächst, darf man teilen.“*
@@ -563,7 +563,7 @@ Im Herbst kam der Ritter von der Hirschjagd vorbeigeritten, und der Wind fuhr ih
 
 Im Mai schor die Bäuerin das Schaf zum ersten Mal, vorsichtig, Strich um Strich. Morgana saß dabei und sah zu, wie es danach, mager und nackt, zurück auf die Weide sprang. »Begleite, was du großziehst, durch das ganze Jahr«, sagte sie. »Erst hilfst du ihm auf die Beine, dann nimmst du ihm etwas ab, und es wächst trotzdem weiter. Wer gut begleitet, nimmt nur, was nachwachsen kann.«
 
-Der Ritter bekam seine Wolle und trug den Umhang den ganzen nächsten Winter. Als er ihn der Bäuerin zeigte, rief die Schöne fröhlich: »Wer zu früh nimmt, lässt die Seinen frieren.«
+Der Ritter bekam seine Wolle und trug den Umhang den ganzen nächsten Winter. Als er ihn der Bäuerin zeigte, lachte die Schöne fröhlich. Auf dem Heimritt zog er den Umhang fester um sich und dachte: »Wer zu früh nimmt, lässt die Seinen frieren.«
 
 ## 52 · Die Probe
 *Müllerin → Ritter → Abt · IV Ergründen · „Es ist nicht alles Gold, was glänzt.“*
@@ -574,7 +574,7 @@ Morgana sah sie bei ihm glänzen und nahm sie ihm aus der Hand, ehe er es merkte
 
 Der Ritter brachte die Münze zum Abt zurück. Der Abt drehte sie lange zwischen den Fingern; dreißig Jahre hatte das Kloster sie gehütet. Morgana war mitgekommen. »Frag, woher deine Gewissheiten kommen«, sagte sie. »Was man dir als wertvoll übergeben hat, ist nicht schon deshalb echt. Prüf es, bevor du darauf baust, und prüf ebenso, was du selbst weitergibst.«
 
-Seitdem prüfte der Ritter jede Münze, die man ihm gab, mit den Zähnen, mit der Waage und mit Morganas Stein, bis die Leute ihn nicht mehr bezahlen mochten. Der Abt sah es und dachte: »Wer alles prüft, kann nichts mehr annehmen.«
+Seitdem prüfte der Ritter jede Münze, die man ihm gab, mit den Zähnen, mit der Waage und mit Morganas Stein, bis die Leute ihn nicht mehr bezahlen mochten. Der Abt hörte im Kloster davon und dachte: »Wer alles prüft, kann nichts mehr annehmen.«
 
 ## 53 · Die Auswahl
 *Müllerin → Ritter → Bäuerin · V Ausholen · „Weniger trägt manchmal mehr.“*
@@ -585,7 +585,7 @@ Der Ritter sah ihr dabei zu. Als sie zögerte, den nächsten Zweig abzuschneiden
 
 Im Juni ritt der Ritter am Dorf vorbei hinüber zur schönen Bäuerin, deren Bäume der Frost verschont hatte; sie hingen so voll, dass die Äste sich bogen. Er drängte sie, die Hälfte der kleinen Früchte abzunehmen. Sie wehrte sich lange, dann tat sie es widerwillig.
 
-Im Herbst trug Morganas Baum zwölf Äpfel, groß und rot wie nie. Auch bei der Bäuerin waren die Äpfel größer als sonst, und kein Ast war gebrochen. Die Bäuerin wog einen in der Hand und sagte zu Morgana: »Wer dem Verlust nachtrauert, übersieht manchmal, was ihm geblieben ist.«
+Im Herbst trug Morganas Baum zwölf Äpfel, groß und rot wie nie. Auch bei der Bäuerin waren die Äpfel größer als sonst, und kein Ast war gebrochen. Die Bäuerin stand unter ihrem eigenen Baum, wog einen Apfel in der Hand und dachte an Morgana: »Wer dem Verlust nachtrauert, übersieht manchmal, was ihm geblieben ist.«
 
 ## 54 · Der Brunnen
 *Müllerin → Ritter → Schmied · VI Beistehen · „Wer sich selbst genügt, braucht Feinde nicht zu fürchten.“*
@@ -596,7 +596,7 @@ Morgana bekam Wind davon. Sie ging zum Ritter, der in jener Nacht im Dorf gewese
 
 Die Leute kamen mit ihren Fackeln den Weg herauf, der Schmied an ihrer Spitze. Er forderte, dass der Ritter beiseitetrete. Der Ritter blieb stehen und sagte ruhig, was er gesehen hatte: eine heiße Nacht und eine umgestoßene Laterne im Heu. Der Schmied tobte, aber der Ritter wich nicht, und einer nach dem anderen gingen die Leute nach Hause. Drinnen hatte Morgana die ganze Zeit still am Fenster gesessen. »Lehn dich an das Feste in dir«, sagte sie, als er hereinkam. »Du hast Grundsätze, die sich bewährt haben, und Menschen mit klarem Urteil an deiner Seite. Sie halten stand, wo es am heißesten zugeht. In ihrem Schutz behältst du die Ruhe.«
 
-Am nächsten Morgen kam der Schmied kleinlaut den Hang herauf, mit einem Korb voll Nägel für ihr Dach. Der Ritter sah ihn an und sagte: »Wer ohne Grundsätze in einen Streit geht, verliert sich darin.«
+Am nächsten Morgen kam der Schmied kleinlaut den Hang herauf, mit einem Korb voll Nägel für ihr Dach. Der Ritter sah ihn an und sagte: »Wer ohne Grundsätze in einen Streit geht, verliert sich darin.« Der Schmied nickte nur, deckte bis zum Abend ihr Dach neu und ging dann still hinunter in seine Schmiede.
 
 ## 55 · Der Neubeginn
 *Müllerin → Schmied → Abt · VII Pflegen · „Wer alles verloren hat, hat die Chance auf einen echten Neubeginn.“*
@@ -607,7 +607,7 @@ Am Morgen lag alles schwarz. Morgana kniete im Garten und wollte wenigstens die 
 
 Der Schmied ging zum Abt, der seit Langem Land für Hafer suchte, und gab ihm den Hang: Das Roden habe er ihm schon abgenommen. Der Abt wartete bis nach dem ersten Regen und säte dann. Auch Morgana wartete. »Warte den rechten Augenblick ab, dann säe«, sagte sie, als der Schmied fragte, warum sie nicht anfange.
 
-Im Sommer stand der Hafer am Hang dicht und grün, und in Morganas Garten wuchsen neue Kräuter, kräftiger als die alten. Morgana dachte an den Morgen in der Asche und an die Hand, die sie hochgezogen hatte: »Wer festhält, was ohnehin verloren ist, geht mit unter.«
+Im Sommer stand der Hafer am Hang dicht und grün, und in Morganas Garten wuchsen neue Kräuter, kräftiger als die alten. Der Abt ging am Abend durch den Hafer hinunter zum Kloster. Oben sah er Morgana zwischen ihren neuen Kräutern und dachte daran, wie der Schmied sie aus der Asche hochgezogen hatte: »Wer festhält, was ohnehin verloren ist, geht mit unter.«
 
 ## 56 · Die Rodung
 *Müllerin → Schmied → Bäuerin · VIII Erschließen · „Wer Land gewinnen will, muss das Feuer im Zaum halten.“*
@@ -618,7 +618,7 @@ Doch bevor er anzünden durfte, schickte Morgana ihn zur Bäuerin. Er nahm sich 
 
 An einem windstillen Morgen zündete der Schmied an. Das Feuer fraß sich durch das Dickicht, laut und hoch, und blieb an den Furchen stehen. Morgana stand mit einem Eimer daneben und sah zu. »Nutze die Kraft, die dir zur Verfügung steht, aber setz ihr Grenzen«, sagte sie, mehr zu sich als zum Schmied. »Was du freilegen willst, braucht ein Feuer, das du nicht ganz beherrschst. Bestimme vorher, wo es enden soll; dann gehört das Gewonnene dir.«
 
-Danach rodeten der Schmied und seine Gesellen die verkohlten Wurzelstöcke, einen nach dem anderen, und der Ochse der Bäuerin riss die letzten heraus. Zwei Sommer später blühte wieder Arnika auf der Wiese. Die Bäuerin, die ihren Pflug längst zurückhatte, kam vorbei und staunte. Drüben im Nachbartal hatte ein Bauer im selben Jahr Feuer gelegt und dabei seine eigene Scheune verloren. »Wer die Kraft unkontrolliert entfesselt, zerstört mehr, als er gewinnt«, sagte Morgana zur Bäuerin.
+Danach rodeten der Schmied und seine Gesellen die verkohlten Wurzelstöcke, einen nach dem anderen, und der Ochse der Bäuerin riss die letzten heraus. Zwei Sommer später blühte wieder Arnika auf der Wiese. Die Bäuerin, die ihren Pflug längst zurückhatte, kam vorbei und staunte. Auf dem Heimweg dachte sie an den Bauern im Nachbartal, der im selben Jahr Feuer gelegt und dabei seine eigene Scheune verloren hatte: »Wer die Kraft unkontrolliert entfesselt, zerstört mehr, als er gewinnt.«
 
 ## 57 · Das Aufscheinen
 *Müllerin → Schmied → Ritter · IX Festigen · „Erkanntes will gefestigt sein.“*
@@ -629,7 +629,7 @@ Der Schmied pochte das Erz klein, schmolz es mit Blei in seiner Esse und goss da
 
 Gegen Morgen riss die Haut auf, und für einen Augenblick lag das Silber blank darunter, hell wie ein Blitz. Morgana sprang auf. »Wenn es aufscheint, ist der Augenblick kurz: Halte fest, was du erkannt hast«, rief sie, und der Schmied zog die Schale aus dem Feuer.
 
-Später, als das Silber kühl in ihrer Hand lag, murmelte sie: »Bleib dabei, bis das Wahre sichtbar wird. Lange verdeckt eine trübe Schicht, worum es eigentlich geht; Geduld und Hitze lösen sie.« Der Ritter, der den Augenblick verschlafen hatte, rieb sich die Augen. Der Schmied lachte: »Wer den kurzen Augenblick verpasst, in dem das Reine aufscheint, muss von vorn beginnen.«
+Später, als das Silber kühl in ihrer Hand lag, murmelte sie: »Bleib dabei, bis das Wahre sichtbar wird. Lange verdeckt eine trübe Schicht, worum es eigentlich geht; Geduld und Hitze lösen sie.« Der Ritter, der den Augenblick verschlafen hatte, rieb sich die Augen. Der Schmied lachte: »Wer den kurzen Augenblick verpasst, in dem das Reine aufscheint, muss von vorn beginnen.« Der Ritter ritt gähnend heim aufs Gut und schlief bis zum Mittag.
 
 ## 58 · Die Klärung
 *Müllerin → Abt → Ritter · X Umkehren · „Mit der Zeit wird trübes Wasser klar.“*
@@ -640,7 +640,7 @@ Der Abt ging, aber nicht weit. Er gab dem Ritter ein paar Mönche mit Schaufeln 
 
 Am zwölften Tag stieß eine Schaufel auf die alte steinerne Sohle der Klause, und das Wasser, das nachlief, war nun kalt und klar. Morgana kniete nieder und trank. Der Ritter stützte sich auf die Schaufel. »Arbeite dich durch das Trübe«, sagte er. »Jetzt stößt du auf festen Grund, auf etwas Klares, das dir niemand mehr nehmen kann. Aus der Mühsal wird Klarheit.«
 
-Am Abend kam der Abt herauf. Der Teich war rein, und das Rad drehte sich wieder. Morgana schöpfte ihm einen Becher und sagte nichts. »Wer jeder Mühe ausweicht, sieht nie klar«, sagte der Abt.
+Am Abend kam der Abt herauf. Der Teich war rein, und das Rad drehte sich wieder. Morgana schöpfte ihm einen Becher und sagte nichts. »Wer jeder Mühe ausweicht, sieht nie klar«, sagte der Abt. Der Ritter war da schon auf dem Heimweg. Die Schaufel trug er bis aufs Gut, ehe er merkte, dass sie dem Kloster gehörte.
 
 ## 59 · Der Lehm
 *Müllerin → Abt → Schmied · XI Standhalten · „Stetes Wirken legt frei, was vielen dient.“*
@@ -651,7 +651,7 @@ Als das Wasser fiel, hatte der Bach so viel Lehm vom Hang gewaschen, dass darunt
 
 Morgana stand am Ufer und sah zu, wie der Bach weiter am Hang wusch. »Arbeite geduldig an dem, was fest scheint«, sagte sie, zum Bach oder vielleicht zu sich. »Gegen das Feste kommst du nicht direkt an, aber stetes Wirken legt frei, was darin steckt. Ein anderer gibt ihm Form, und am Ende ist vielen geholfen.«
 
-Im Herbst stand in jedem Haus im Dorf ein Krug aus dem Ton vom Bach. Der Schmied hatte die schönsten für sich behalten wollen, doch Morgana sah ihn an und sagte: »Wer das Freigelegte für sich behält, hat umsonst gearbeitet.«
+Im Herbst stand in jedem Haus im Dorf ein Krug aus dem Ton vom Bach. Der Schmied hatte die schönsten in seiner Schmiede für sich behalten wollen, doch Morgana kam herunter, sah ihn an und sagte: »Wer das Freigelegte für sich behält, hat umsonst gearbeitet.«
 
 ## 60 · Die Schwemme
 *Müllerin → Abt → Bäuerin · XII Umwälzen · „Erneuerung kommt von außen.“*
@@ -662,5 +662,5 @@ Das Wasser kam, stand drei Wochen auf den Wiesen und ging wieder. Zurück blieb 
 
 Im Sommer stand das Gras auf den Klosterwiesen so hoch wie seit Jahren nicht. Im nächsten Frühjahr wollte die Bäuerin um ihre eigenen Felder einen Wall ziehen und bat den Abt um seine Steine dafür. Diesmal war es der Abt, der sich weigerte. Er führte sie auf seine Wiesen und ließ sie das Gras sehen.
 
-Die Bäuerin baute keinen Wall. Als das Wasser im nächsten Jahr kam, stand sie neben dem Abt und Morgana am Ufer und sah es über ihre Felder gehen. Ganz wohl war ihr nicht dabei. »Wer sich gegen jeden Einfluss abschottet, bleibt arm«, sagte der Abt, mehr zu sich als zu ihr.
+Die Bäuerin baute keinen Wall. Als das Wasser im nächsten Jahr kam, stand sie neben dem Abt und Morgana am Ufer und sah es über ihre Felder gehen. Ganz wohl war ihr nicht dabei. Doch im Sommer stand das Korn auf ihren Feldern so hoch wie nie, und als sie am Rain entlangging, sagte sie sich: »Wer sich gegen jeden Einfluss abschottet, bleibt arm.«
 

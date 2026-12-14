@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
-- **Inhaltsverzeichnis** (PR #NR, Fantasy-Ausgaben): Nummern 1–60 und Buchstaben A–U rechtsbündig in gleich breitem
+- **Inhaltsverzeichnis** (PR #158, Fantasy-Ausgaben): Nummern 1–60 und Buchstaben A–U rechtsbündig in gleich breitem
   Kasten, sodass alle Titel fluchten.
 - **Anhang gekürzt** (PR #157, Fantasy-Ausgaben): „Die fünf Elemente und das Orakel“ und „Wege durch die Geschichten“
   entfallen (auskommentiert), das erklärt jetzt der Reisende; die beiden Verzeichnisse bleiben. „Wie man die Geschichten

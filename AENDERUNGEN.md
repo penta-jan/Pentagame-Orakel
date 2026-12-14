@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
-- **Inhaltsverzeichnis** (PR #NR, Fantasy-Ausgaben): Die Begegnungen A–U stehen auf derselben Ebene wie die
+- **Inhaltsverzeichnis** (PR #157, Fantasy-Ausgaben): Die Begegnungen A–U stehen auf derselben Ebene wie die
   Geschichten 1–60; die Figurenköpfe („Schmied Sebald“ usw.) stehen nur noch im Text, nicht im Inhaltsverzeichnis.
 - **„Des Rätsels Lösung“, Schluss** (PR #156): Der Reisende hofft auf ein wahres Pentagame-Orakelbuch, aus dem
   Erzeugendensystem der Elemente abgeleitet, und will es eines Tages in der Bibliothek von Drudenruh finden. de und en.

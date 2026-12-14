@@ -9,6 +9,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 13.12.2026
 
+- **welt.md: der Wehrturm steht oben am Pass** (PR #143), nicht beim Gut; er gehört zum Lehen des Ritters (wie auf Jans
+  Winterkarte). Das Moor ist das sumpfige Stück unter der Mühle.
 - **Fantasy-Ausgabe: Anhang ohne Mathematik** (PR #143): „Wege durch die Geschichten“ nur noch kurz (die beiden Runden,
   Jahreszeiten, höchstens acht Schritte; eigene Datei `wege.tex`); die ausführliche Fassung bleibt im Orakel. „Wie die
   Geschichten entstanden sind“ im Anhang gestrichen, das erzählt jetzt das Nachwort; „Wie man die Geschichten liest“

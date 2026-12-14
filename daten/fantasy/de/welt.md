@@ -203,8 +203,9 @@ allem, wo der Ritter dabei ist; Abt, Schmied und Ritter ohne Beiwort.
   Auf dem Weg zu ihr geht es überall „den Hang herauf“ (54, 58). Mühlen lagen abseits, das Rad ging bei
   Nacht, und man redete über die, die dort wohnten; das nährt das Gerede über die Müllerin.
 - **Das Gut des Ritters** an der Westflanke im oberen Tal: eine Hofmauer mit Tor; ein festes Haus, unten
-  Stein, oben Fachwerk, mit großer Küche (Kessel, 19); daneben der alte Wehrturm, der das obere Tal und den
-  Weg zum Pass schützt (45), mit einem Taubenschlag. Pferdestall mit Sattelkammer, davor die Koppel mit
+  Stein, oben Fachwerk, mit großer Küche (Kessel, 19); darüber, oben am Pass, der alte Wehrturm, der den
+  Weg über den Pass bewacht (45), mit einem Taubenschlag; er gehört zum Lehen des Ritters, steht aber nicht beim Gut
+  (13.12.2026, wie auf Jans Winterkarte). Pferdestall mit Sattelkammer, davor die Koppel mit
   Lattenzaun; Jagdhunde im Zwinger; Scheune (4) und Speicher (37); der Hof, auf dem er übt (38), mit Hecken
   ringsum (47). Weiden für die Pferde, etwas Acker und ein Weinhang (Begegnung N). Gesinde: Knechte, ein
   Stallknecht, eine Köchin. Tauben zu halten ist ein Herrenrecht; die Tauben des Ritters fressen auch auf

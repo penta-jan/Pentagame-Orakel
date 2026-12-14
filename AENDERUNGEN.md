@@ -9,6 +9,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **„Die fünf Bücher“ fortgesetzt** (Jan; Englisch und der versehentlich gelöschte Winterabsatz PR #152, S. 3): das
+  Brettspiel im Drudenkrug, die fünf Bücher auf den Höfen, die Fünf als sagenhafte frühere Bewohner.
 - **„Die fünf Bücher“: Rahmengeschichte begonnen** (Jan; Korrekturen und Englisch PR #151, Fantasy-Ausgaben, S. 3):
   Ankunft der drei Reisenden im winterlichen Drudental, Einfahrt durchs Tor gegenüber, der Drudenkrug mit drei Kammern.
 - **Neues Kapitel „Die fünf Bücher“** (PR #150, Fantasy-Ausgaben, S. 3): nach Pentagonien und der Karte, vor den fünf

@@ -184,7 +184,11 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
 Eigenes Kapitel „Vom Ursprung des Pentagame“ (14.12.2026, nach Jans Entwurf), im Ton einer halb gelehrten Chronik mit
 Augenzwinkern: Ursprung im Dunkeln; um 1432 ein ähnliches Spiel mit Glasperlen; bis heute jährliche Turniere und
 „Live-Pentagame-Challenges“ in Pentagonien. Die Familien: Schulz vom und zum Drudenfuß (Rittergut), Drudenmüller (Mühle
-und Fischerei), Drudenbauer (Milch- und Meierhof), Drudenschmied (Schmiede und Werkstätte), die Abtei vom Drudental.
+und Fischerei), Drudenbauer (Milch- und Meierhof), Drudenschmied (Schmiede und Werkstätte), das Kloster Drudenruh
+(„in dem trotz seines Namens von früh bis spät gearbeitet wird“). Quelle: die Chronik von Drudenruh, von Mäusen
+angefressen; 1432 im Rechnungsbuch „Glasperlen in fünf Farben“. Die Regeln des Spiels als Bräuche: wer sich begegnet,
+tauscht die Plätze; Heuwagen, Schafherden, Holzstöße muss man beiseiteschaffen, gern einem anderen in den Weg; das Fest
+ist aus, sobald drei Familien zu Hause sind; der Lauf zur Linde im Frühjahr.
 Weil die Höfe verzankt waren, ordnete die Obrigkeit an: Jeder Hof betritt und verlässt das Dorf nur durch das Tor
 gegenüber. Aus der Planung der Festeinzüge, bei denen sich die Gesandten nicht begegnen sollten, entstand das Spiel.
 In den Geschichten selbst kommt diese Ordnung nicht vor.

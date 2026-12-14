@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
-- **Heimwege, Grünes Buch** (PR #NR): Die Geschichten enden jetzt bei der dritten Figur, auf ihrem Hof oder auf dem Weg
+- **Heimwege, Grünes Buch** (PR #149): Die Geschichten enden jetzt bei der dritten Figur, auf ihrem Hof oder auf dem Weg
   dorthin, denn dort beginnen beide Fortsetzungen. de und en.
   1 Das Haus (S. 115): Der Abt steigt früh zum Kloster hinauf und denkt den Schlussspruch, statt dass der Schmied ihn ruft.
   2 Die Auslese (S. 117): Der Schmied bringt dem Ritter den ersten Krug aufs Gut; der Ritter denkt den Spruch, nicht Berta.

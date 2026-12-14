@@ -9,6 +9,18 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **Heimwege, Weißes Buch** (PR #149): wie beim Grünen Buch. de und en.
+  37 Der Speicher (S. 187): „Daheim sah sie auf ihre eigene leere Truhe“.
+  39 Der Strom (S. 191): Agricola sagt den Spruch, als die Müllerin Mehl ins Kloster bringt.
+  40 Die Suche (S. 193): Sebald fragt, „als der Ritter sein Pferd beschlagen ließ“.
+  41 Die Mühle (S. 195): neuer Schlusssatz „Die Müllerin lachte und ließ das Schütz einen Spalt offen.“
+  42 Der Fall (S. 197): Berta denkt daheim auf dem Meierhof an die alte Linde zurück und sagt sich den Spruch (statt Agricola).
+  43 Die Scheite (S. 199): Sebald brummt, als Berta den nächsten Korb in die Schmiede bringt.
+  44 Das Boot (S. 201): Die Müllerin kommt auf dem Heimweg zur Mühle vorbei.
+  45 Die Wand (S. 203): Agricola sagt den Spruch auf dem Weg hinunter zum Kloster (statt Berta).
+  46 Die Läuterung (S. 205): neuer Schlusssatz: Agricola steht oben am Tor und nickt.
+  47 Die Obacht (S. 207): Berta sieht von ihrem Acker auf das kahle Gut und denkt den Spruch (statt Sebald); „sein Gut“ statt „seinen eigenen Hof“.
+  48 Die Brunft (S. 209): Die Müllerin sitzt den Winter über allein in ihrer Mühle und sagt sich den Spruch (statt Berta).
 - **Heimwege, Gelbes Buch** (PR #149): wie beim Grünen Buch. de und en.
   25 Der Schacht (S. 163): Die Müllerin sieht in den Schacht und sagt sich den Spruch auf dem Heimweg zur Mühle (statt des Ritters).
   26 Das Kraut (S. 165): Berta ruft den Spruch von ihrem Acker über die Klostermauer.

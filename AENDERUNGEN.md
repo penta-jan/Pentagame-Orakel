@@ -11,8 +11,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 - **„Die fünf Bücher“: jeder Hof auf eigener Seite** (PR #162, Fantasy-Ausgaben, S. 7–12): Meierhof, Schmiede, Abtei,
   Rittergut, Mühle und die Rückkehr je auf einer Seite, unten das Buch des Hofes (`\hofbuch{Holz}` …
-  `\hofbuch{Begegnungen}`, Bilder `bilder/buch-Holz.png` usw.; vorerst überall Jans Gemini-Buch als Platzhalter in
-  Grau). Das Bild nimmt den Platz, der auf der Seite bleibt, höchstens 22 % der Satzhöhe. de und en.
+  `\hofbuch{Begegnungen}`, Bilder `bilder/buch-Holz.png` usw.; jetzt: Jans leeres Gemini-Buch
+  `bilder/buch-leer.png`, auf dem Deckel schräg das Pentagame-Brett (pentpack, einfache Form), Ecke und Kreuzung
+  in der Farbe des Hofes schwarz; beim Buch der Begegnungen ohne Markierung). Das Bild nimmt den Platz, der auf der Seite bleibt, höchstens 22 % der Satzhöhe. de und en.
 - **„Die fünf Bücher“** (Jan, Overleaf; Korrekturen und Englisch PR #162, Fantasy-Ausgaben): weitere Initialen und
   Absätze; die Schmiede mit „hunderten von zwergengleichen Mitarbeitern“ und Hochöfen, der Ritt quer durchs Tal; die
   Abtei „einstmals weit berühmt“; Sir Roderick v. u. z. Drudenfuß; die Müllerin führt dem Reisenden die Hand, und er

@@ -83,6 +83,8 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
   für später.
 - **Das Moor** liegt am Fuß des Berges im Talschluss, unterhalb des Teichs der Müllerin, der es speist (24).
   Es ist ein **Niedermoor** (vom Grund- und Quellwasser gespeist), kein Hochmoor. Man sticht dort Torf.
+  Am Rand weiden die Schafe der Müllerin (24): eine kleine, zähe Rasse mit festen Klauen, wie die Moorschnucken,
+  die nasse Weiden vertragen.
 - **Der Weiher der Bäuerin** liegt in der Talmitte am Ostufer, neben ihrem Hof: ein großer, von ihren
   Vorfahren aufgestauter Weiher mit altem Damm (9), auf dem sie ein Boot hat (10). Er ist ihr Eigentum;
   einen natürlichen See gibt es im Tal nicht.

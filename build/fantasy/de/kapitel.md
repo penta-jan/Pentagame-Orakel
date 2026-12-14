@@ -258,7 +258,7 @@ Sebald betrachtete die Müllerin, die ihren Eimer ausschüttelte, und brummte: �
 ## 24 · Das Land
 *Schmied → Müllerin → Abt · XII Umwälzen · „Wo nichts war, kann vieles werden.“*
 
-Sebald wollte Torf für seine Esse. Die Müllerin aber verbot ihm, im Moor am Fuß des Berges zu stechen: Es lebte von ihrem Wasser, und dort wuchsen ihre Kräuter. Da lehnte er sich offen gegen sie auf: Er zog einen Graben, um den Rand trockenzulegen, und brannte das Schilf ab. Das Feuer fraß sich in den Torf und schwelte wochenlang unter der Erde. Die Müllerin öffnete alle Wehre und setzte das Moor unter Wasser, und das ganze Tal war voller Rauch.
+Sebald wollte Torf für seine Esse. Die Müllerin aber verbot ihm, im Moor am Fuß des Berges zu stechen: Dort wuchsen ihre Kräuter, und am Rand weideten ihre Schafe. Da lehnte er sich offen gegen sie auf: Er zog einen Graben, um den Rand trockenzulegen, und brannte das Schilf ab. Das Feuer fraß sich in den Torf und schwelte wochenlang unter der Erde. Die Müllerin öffnete alle Wehre und setzte das Moor unter Wasser, und das ganze Tal war voller Rauch.
 
 Schließlich erlosch das Feuer. Wo der Rand des Moores gewesen war, lag ein Stück Land, schwarz von Asche. Der Abt wollte es urbar machen, doch nun lehnte sich die Müllerin gegen ihn auf: Das Land sei ihr Moor gewesen. Jede Nacht öffnete sie ihr Wehr, und das Wasser lief zurück in seine alten Rinnen.
 

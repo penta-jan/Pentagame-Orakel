@@ -68,6 +68,8 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
   Bach das Tal verlässt. Die Wege über Kreuz queren ihn in der Mitte, an der Brücke beim Dorf: von der
   Bäuerin zum Abt (17) oder zum Ritter, vom Schmied zum Ritter oder zur Müllerin. Von der Mühle zum Kloster
   bleibt man diesseits.
+- **Die Penta** (Jan, 14.12.2026): Unterhalb des Tals mündet die Drude in die Penta; das Drudental ist ein Seitental
+  des Pentatals. Im Buch kommt die Penta (noch) nicht vor; im Buch heißt das Tal immer Drudental.
   Im Frühjahr führt er Hochwasser, das bis an die Mühle reichen kann (50, 58). Forellen stehen unter den
   Weidenwurzeln (6).
 - **Wege und Zeit.** Das Tal ist nicht klein: Von einer Seite zur anderen braucht man zu Fuß leicht einen halben
@@ -201,6 +203,27 @@ Durchgangsverkehr, und die Dörfler tappen auch in stockfinsterer Nacht sicher v
 wilden Ritter, einer ungestümen Müllerin, einer Bäuerin in Eile oder einem gestressten Abt über den Haufen geritten zu
 werden. Dazu die Unparteilichkeit: Kein Hof hat ein Tor für sich allein, die Häuser am nächsten Tor werden nicht zu
 seiner Partei. (Nicht: dass jeder über die Mitte muss; man muss gerade nicht hindurch.)
+
+## Die Rahmengeschichte „Die fünf Bücher“
+
+Eigenes Kapitel nach Pentagonien und der Karte (Jan, 14.12.2026), bewusst in anderem Ton: der Reisebericht eines
+Gelehrten, etwa im frühen 19. Jahrhundert (Kutsche, Pferd, beginnende Industrie), Ich-Form, am Ende „lieber Leser“.
+- **Zeit:** Die Geschichten der Fünf sind alt, „Geschichten von fünf sagenhaften früheren Bewohnern“. In der Gegenwart
+  des Erzählers gibt es das Pentagame (Drudenspiel; Kreide-Fünfsterne auf den Tischen, Glasperlen, bemalte Kerne) und
+  das jährliche Spiel im Tal. Pentagonien (`land.tex`) beschreibt das Tal im Präsens; das gilt auch noch für den Erzähler.
+  Die Porträts der Fünf stehen im Präsens wie ein Personenverzeichnis; „Die fünf Helden“ beginnt in der Fantasy-Ausgabe
+  mit „die Fünf, von denen die Bücher erzählen“ (im Orakel weiter „die ringsum leben“).
+- **Der Drudenkrug** ist inzwischen eine kleine Herberge mit drei Kammern (Anspielung auf „drei gewinnen“ im Spiel).
+  Der Drudenwirt ist der Nachfahre des Krügers, kann nicht lesen, redet viel und verwahrt das **Buch der Begegnungen**
+  (so heißt der Teil jetzt auch im Buch, statt „Buch des Krügers“).
+- **Die fünf Höfe heute**, jeder mit seinem Buch: der Meierhof stattlich (Herr Maier, grün, hölzern, knarrend); die
+  Schmiede eine Fabrik (Werkstätten Sebald Sebastian Schmitt und Söhne, Herr Schmitt Junior); die Abtei Drudenruh
+  verfallen (Bruder Molinarius, Bibliothek mit lückenhaften, von Mäusen angefressenen Dokumenten; Agricola der Ältere
+  „später hochverehrt“, nicht heilig); das Rittergut derer Schulz vom und zum Drudenfuß verfallen (ein uraltes Männlein,
+  „Wegzoll … Urteil“); die Mühle ein Ausflugslokal mit einer jungen, kundigen Müllerin, die den Erzähler fortschickt.
+- **Der Weg des Erzählers** folgt der Karte und unbewusst der Torordnung: aus dem Dorf nach Südwesten (grünes Tor), dann
+  nach Nordosten zum Meierhof; weiter im Uhrzeigersinn Schmiede, Kloster, Rittergut, Mühle; zurück „einmal um das Dorf
+  herum“. Die Kutsche kam vom Talausgang und fuhr mit dem Sonnenlauf bis zum roten Tor (gegenüber der Schmiede).
 
 ## Beiwörter der Fünf
 

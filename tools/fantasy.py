@@ -241,7 +241,7 @@ def schritt(a, b):
 
 # Texte der Fantasy-Ausgabe, die das Werkzeug selbst schreibt (Verweise, Gruppen, Verzeichnis)
 FTEXTE = {
-    'de': {'dieweil': 'Was tun %s und %s derweil? Lies im Buch des Krügers %s oder %s.',
+    'de': {'dieweil': 'Was tun %s und %s derweil? Lies Begegnung %s oder %s.',
            'zurueck': 'Zurück zu %s, %s und %s: Lies %s.',
            'zuvor': 'Was geschah zuvor? Lies %s.',
            'weiter': 'Wie geht es weiter? Lies %s.',
@@ -249,7 +249,7 @@ FTEXTE = {
                     'Erde': ('Gelbe', 'Gelben', 'aus dem Kloster'), 'Metall': ('Weiße', 'Weißen', 'vom Rittergut'),
                     'Wasser': ('Blaue', 'Blauen', 'aus der Mühle')},
            'artikel': ('Der', 'Die', 'Das'), 'offen': 'noch nicht geschrieben'},
-    'en': {'dieweil': "And %s and %s meanwhile? Read %s or %s in the Taverner's Book.",
+    'en': {'dieweil': "And %s and %s meanwhile? Read Encounter %s or %s.",
            'zurueck': 'Back to %s, %s and %s: read %s.',
            'zuvor': 'What happened before? Read %s.',
            'weiter': 'What happens next? Read %s.',

@@ -9,6 +9,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **welt.md: warum das Tor gegenüber** (PR #147): Verkehrsberuhigung (kein Durchgangsverkehr im Dorf) und Unparteilichkeit;
+  im Buch bleibt die Begründung offen.
 - **Kühe** (PR #146): 6 Das Ufer (S. 125) „von der Kuhweide der Bäuerin“ statt „von der Wiese der Bäuerin, auf der sie
   aufgewachsen war“; 9 Der Damm (S. 131) „bis die Kühe am Ufer im Schlamm stecken zu bleiben drohten“. de und en.
   welt.md: der Meierhof als Milchhof, Käse fürs Kloster.

@@ -103,7 +103,7 @@
 % \begegnung{Buchstabe}{Titel}{Wer handelt an wem}{Urteil}
 \newcommand{\begegnung}[4]{%
   \par\ifgruppenkopf\global\gruppenkopffalse\else\clearpage\fi
-  \hypertarget{begegnung:#1}{}\phantomsection\addcontentsline{toc}{section}{\protect\nonumberline #1\texorpdfstring{\enspace}{ }#2}\markboth{\kopfpaar{\elA}{\elB}}{#1\enspace #2}%
+  \hypertarget{begegnung:#1}{}\phantomsection\addcontentsline{toc}{section}{\protect\nonumberline \texorpdfstring{\tocnr{#1}\enspace}{#1 }#2}\markboth{\kopfpaar{\elA}{\elB}}{#1\enspace #2}%
   {\noindent\large\bfseries #1\enspace·\enspace #2\par}\nopagebreak
   \motto{#4}\gdef\wer{#3}\noindent\ignorespaces}
 % Am Fuß der Begegnung: wer an wem handelt (rein technisch)
@@ -119,11 +119,13 @@
   \setpartpreamble{\vspace{2\baselineskip}{\centering\itshape #2\par}}%
   \addpart{\jesprache{Das #1 Buch}{The #1 Book}}}
 
+% Nummern 1–60 und Buchstaben A–U im Inhaltsverzeichnis rechtsbündig in gleich breitem Kasten, damit die Titel fluchten
+\DeclareRobustCommand{\tocnr}[1]{\makebox[1.3em][r]{#1}}
 % \geschichte{Nr}{Titel}{Wer handelt an wem}{Wendung}{Urteil}
 \newcommand{\geschichte}[5]{%
   \clearpage
   \hypertarget{geschichte:#1}{}%
-  \addsec[#1\texorpdfstring{\enspace}{ }#2]{#1\enspace·\enspace #2}%
+  \addsec[\texorpdfstring{\tocnr{#1}\enspace}{#1 }#2]{#1\enspace·\enspace #2}%
   \markboth{\kopfkreise{\elA}{\elB}{\elC}}{#1\enspace #2}%
   \vspace{-0.8\baselineskip}%
   \motto{#5}\gdef\wer{#3}\gdef\wendung{#4}%

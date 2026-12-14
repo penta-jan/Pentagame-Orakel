@@ -9,6 +9,80 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **Anfänge** (PR #149): Die erste Figur kommt im ersten Absatz vor. de und en.
+  15 Der Meiler (S. 143): Der Abt „schickte in die Schmiede nach Sebald, er solle ihn entzünden“.
+  25 Der Schacht (S. 163): Die Müllerin „kam damit zu Agricola“.
+  32 Der Fund (S. 177): Agricola sieht es „von der Klostermauer aus“ mit an.
+  52 Die Probe (S. 217): Der Ritter zeigt die Münze „stolz herum, auch unten an der Mühle“.
+- **34 Das Reisig neu geschrieben** (S. 181, PR #149): Statt Brombeeren, die der Abt ausgräbt, und einer Rodehacke vom
+  Schmied nun Bertas Haselhecke über der Klostermauer. Agricola schneidet zurück, was überhängt; Berta bündelt das
+  Reisig und gibt es dem Schmied, der seine Esse jeden Morgen neu entfachen muss. Im Herbst härtet der Schmied Agricolas
+  stumpfe Hippe im Feuer aus diesem Reisig („Das, was dich bedrängt hat, kann zum Feuer werden, das dich härtet“). Am
+  Ende schneidet Agricola nur noch im Herbst, Berta bringt das Reisig, Sebald brummt den ganzen Schatten. de und en.
+- **Heimwege, Blaues Buch** (PR #149): wie beim Grünen Buch. de und en.
+  49 Die Blüte (S. 211): Statt des Topfs beim Krüger treibt sich Sebald selbst eine Blume neben der Esse; er brummt den Spruch.
+  50 Der Aufbruch (S. 213): Agricola sagt den Spruch auf dem Rückweg ins Kloster (statt Morgana).
+  51 Die Schur (S. 215): Der Ritter denkt den Spruch auf dem Heimritt im neuen Umhang (statt Berta).
+  52 Die Probe (S. 217): „Der Abt hörte im Kloster davon“.
+  53 Die Auswahl (S. 219): Berta unter ihrem eigenen Baum, sie denkt den Spruch.
+  54 Der Brunnen (S. 221): neuer Schlusssatz: Sebald deckt Morganas Dach und geht still in seine Schmiede.
+  55 Der Neubeginn (S. 223): Agricola geht durch den Hafer zum Kloster und denkt den Spruch (statt Morgana).
+  56 Die Rodung (S. 225): Berta denkt den Spruch auf dem Heimweg (statt Morgana).
+  57 Das Aufscheinen (S. 227): neuer Schlusssatz: Der Ritter reitet gähnend heim und schläft bis Mittag.
+  58 Die Klärung (S. 229): neuer Schluss: Der Ritter trägt die Klosterschaufel bis aufs Gut.
+  59 Der Lehm (S. 231): Die Krüge stehen in Sebalds Schmiede; Morgana kommt herunter.
+  60 Die Schwemme (S. 233): Berta sagt sich den Spruch im Sommer am Rain ihrer Felder (statt Agricola).
+- **Heimwege, Weißes Buch** (PR #149): wie beim Grünen Buch. de und en.
+  37 Der Speicher (S. 187): „Daheim sah sie auf ihre eigene leere Truhe“.
+  39 Der Strom (S. 191): Agricola sagt den Spruch, als die Müllerin Mehl ins Kloster bringt.
+  40 Die Suche (S. 193): Sebald fragt, „als der Ritter sein Pferd beschlagen ließ“.
+  41 Die Mühle (S. 195): neuer Schlusssatz „Die Müllerin lachte und ließ das Schütz einen Spalt offen.“
+  42 Der Fall (S. 197): Berta denkt daheim auf dem Meierhof an die alte Linde zurück und sagt sich den Spruch (statt Agricola).
+  43 Die Scheite (S. 199): Sebald brummt, als Berta den nächsten Korb in die Schmiede bringt.
+  44 Das Boot (S. 201): Die Müllerin kommt auf dem Heimweg zur Mühle vorbei.
+  45 Die Wand (S. 203): Agricola sagt den Spruch auf dem Weg hinunter zum Kloster (statt Berta).
+  46 Die Läuterung (S. 205): neuer Schlusssatz: Agricola steht oben am Tor und nickt.
+  47 Die Obacht (S. 207): Berta sieht von ihrem Acker auf das kahle Gut und denkt den Spruch (statt Sebald); „sein Gut“ statt „seinen eigenen Hof“.
+  48 Die Brunft (S. 209): Die Müllerin sitzt den Winter über allein in ihrer Mühle und sagt sich den Spruch (statt Berta).
+- **Heimwege, Gelbes Buch** (PR #149): wie beim Grünen Buch. de und en.
+  25 Der Schacht (S. 163): Die Müllerin sieht in den Schacht und sagt sich den Spruch auf dem Heimweg zur Mühle (statt des Ritters).
+  26 Das Kraut (S. 165): Berta ruft den Spruch von ihrem Acker über die Klostermauer.
+  27 Der Feuerstahl (S. 167): neuer Schlusssatz: Sebald geht hinunter zu seiner Esse, „wo das Feuer nie ausging“.
+  28 Das Gestirn (S. 169): Sebald bringt Berta die Stummel; sie schmilzt sie daheim ein und denkt den Spruch.
+  29 Der Tiegel (S. 171): „dachte er auf dem Heimritt“.
+  30 Der Stall (S. 173): Die Müllerin legt schon ihr Tuch um, um heim zur Mühle zu stapfen.
+  31 Die Beete (S. 175): Berta denkt den Spruch auf dem Heimweg an ihren eigenen, wild durcheinanderwachsenden Beeten.
+  32 Der Fund (S. 177): neuer Schluss: Der Ritter reitet mit den Körnern heim; „Nun hatte er wirklich einen Schatz …“
+  33 Der Ton (S. 179): Sebald knurrt den Spruch auf dem Heimweg.
+  35 Die Gründung (S. 183): Die Müllerin sagt den Spruch von ihrer Tür aus, nicht Agricola.
+  36 Der Behelf (S. 185): Der Ritter hängt daheim sein Schwert an die Wand und denkt den Spruch, nicht Agricola.
+- **Heimwege, Rotes Buch** (PR #149): wie beim Grünen Buch. de und en.
+  13 Die Reife (S. 139): Der Ritter ruft den Burschen am Dorfkrug den Spruch auf dem Weg hinauf zum Gut zu.
+  14 Die Scheune (S. 141): Man erzählt es der Müllerin oben an der Mühle, sie schüttelt den Kopf.
+  15 Der Meiler (S. 143): Berta legt daheim die erste Kohle auf und denkt den Spruch, statt dass der Abt ihn sagt.
+  16 Die Jahresringe (S. 145): neuer Schluss: Die Müllerin legt das Scheit, in dem sie gelesen hat, daheim in der Mühle
+  ins Feuer, denkt an Sebalds Winter und sagt sich den Spruch (statt Sebald am Ofen und Berta).
+  17 Das Beet (S. 147): „dachte auf dem Rückweg ins Kloster“.
+  18 Der Amboss (S. 149): Der Ritter denkt den Spruch, als er mit der blanken Klinge heimreitet.
+  20 Die Pflugschar (S. 153): „auf dem Klosterfeld“; der Abt statt Sebald steht am Feldrand.
+  21 Die Gemeinschaft (S. 155): Sebald rollt das Rad mit dem Reif zurück auf den Meierhof; Berta denkt den Spruch, nicht der Ritter.
+  22 Die Sonnenwende (S. 157): „auf ihrem Acker“.
+  23 Der Bruch (S. 159): Der Ritter führt den Klepper heim aufs Gut und denkt den Spruch (statt Sebald, der die Müllerin ansieht).
+  24 Das Land (S. 161): Der Abt am Rand seines neuen Ackers denkt den Spruch, nicht Sebald.
+- **Heimwege, Grünes Buch** (PR #149): Die Geschichten enden jetzt bei der dritten Figur, auf ihrem Hof oder auf dem Weg
+  dorthin, denn dort beginnen beide Fortsetzungen. de und en.
+  1 Das Haus (S. 115): Der Abt steigt früh zum Kloster hinauf und denkt den Schlussspruch, statt dass der Schmied ihn ruft.
+  2 Die Auslese (S. 117): Der Schmied bringt dem Ritter den ersten Krug aufs Gut; der Ritter denkt den Spruch, nicht Berta.
+  3 Das Nest (S. 119): „auf dem Dach der Mühle, bei der Müllerin“.
+  4 Der Reif (S. 121): Der Ritter denkt den Spruch auf dem Heimritt, statt dass die Müllerin ihn Berta erklärt.
+  5 Die Geduld (S. 123): neuer Schlusssatz „Den Blasebalg hatte der Schmied diesmal in der Schmiede gelassen.“
+  6 Das Ufer (S. 125): „unten am Klosterufer“ statt „am Bach“.
+  7 Der Eckstein (S. 127): „Den Block ließ er auf sein Gut fahren.“
+  8 Der Acker (S. 129): Der Schmied brummt auf dem Weg hinunter zur Schmiede.
+  9 Der Damm (S. 131): Die Müllerin sieht oben an der Mühle auf ihren vollen Teich und denkt den Spruch, nicht Berta.
+  10 Der Anker (S. 133): Berta bringt die Reuse zur Mühle; die Müllerin sagt den Spruch statt des Ritters.
+  11 Die Narbe (S. 135): Berta trägt das Stück Stamm ins Kloster; der Abt denkt den Spruch.
+  12 Der Keller (S. 137): neuer Schlusssatz „Einen zweiten Krug schickte sie am nächsten Morgen hinunter in die Schmiede.“
 - **Fantasy-Ausgabe: fünf Bücher und das Buch des Krügers** (PR #148): Statt „Bäuerin Berta beginnt“ usw. heißen die
   Teile „Das Grüne Buch – vom Meierhof“, „Das Rote Buch – aus der Schmiede“, „Das Gelbe Buch – aus dem Kloster“, „Das
   Weiße Buch – vom Rittergut“, „Das Blaue Buch – aus der Mühle“; die Begegnungen „Das Buch des Krügers“. Die Verweise

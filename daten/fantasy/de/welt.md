@@ -179,6 +179,16 @@ Im Wu Xing steht die Erde in der Mitte: gemeinsamer Grund, der keinem allein geh
   haben ihren Glockenstuhl). Die Dorfkirche wird selten erwähnt, in den Geschichten möglichst gar nicht. (Die Kapelle von früher ist mit der Kirche hinfällig.)
 - **Zäune**: Gärten haben Flechtzäune oder Hecken, Weiden und Koppeln Latten- oder Stangenzäune.
 
+## Die Legende vom Ursprung des Pentagame
+
+Eigenes Kapitel „Vom Ursprung des Pentagame“ (14.12.2026, nach Jans Entwurf), im Ton einer halb gelehrten Chronik mit
+Augenzwinkern: Ursprung im Dunkeln; um 1432 ein ähnliches Spiel mit Glasperlen; bis heute jährliche Turniere und
+„Live-Pentagame-Challenges“ in Pentagonien. Die Familien: Schulz vom und zum Drudenfuß (Rittergut), Drudenmüller (Mühle
+und Fischerei), Drudenbauer (Milch- und Meierhof), Drudenschmied (Schmiede und Werkstätte), die Abtei vom Drudental.
+Weil die Höfe verzankt waren, ordnete die Obrigkeit an: Jeder Hof betritt und verlässt das Dorf nur durch das Tor
+gegenüber. Aus der Planung der Festeinzüge, bei denen sich die Gesandten nicht begegnen sollten, entstand das Spiel.
+In den Geschichten selbst kommt diese Ordnung nicht vor.
+
 ## Beiwörter der Fünf
 
 Aus dem Titel der Fantasy-Ausgabe (12.12.2026): **die schlaue Bäuerin, der starke Schmied, der arbeitsame Abt, der

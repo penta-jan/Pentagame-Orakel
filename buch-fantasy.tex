@@ -110,7 +110,7 @@
 % Ende wie im Orakel: nur die Verweise, ohne die kursive Zeile „wer an wem“
 \newcommand{\begegnungsende}[1]{\par\vfill{\centering\footnotesize #1\par}}
 \newcommand{\wer}{}
-\newcommand{\begegnungslink}[2]{\hyperlink{begegnung:#1}{#1\enspace #2}}
+\newcommand{\begegnungslink}[2]{\hyperlink{begegnung:#1}{\verznr{#1}\enspace #2}}
 
 % \geschichtenbuch{Grüne}{vom Meierhof}: eines der fünf Bücher mit je zwölf Geschichten, in der Farbe des Hofes
 % dessen, der sie beginnt (so verwahrt man sie in Pentagonien auf den fünf Höfen)
@@ -131,7 +131,7 @@
   \motto{#5}\gdef\wer{#3}\gdef\wendung{#4}%
   \noindent\ignorespaces}
 \newcommand{\wendung}{}
-\newcommand{\geschichtenlink}[2]{\hyperlink{geschichte:#1}{#1\enspace #2}}
+\newcommand{\geschichtenlink}[2]{\hyperlink{geschichte:#1}{\verznr{#1}\enspace #2}}
 % Verweise zum Weiterlesen: nur Nummer bzw. Buchstabe
 \newcommand{\geschichtennr}[1]{\hyperlink{geschichte:#1}{#1}}
 \newcommand{\begegnungsnr}[1]{\hyperlink{begegnung:#1}{#1}}
@@ -142,12 +142,14 @@
 \newcommand{\alphabetbuchstabe}[1]{\par\pagebreak[2]\medskip\noindent{\bfseries #1}\par\nopagebreak}
 \newcommand{\alphabeteintrag}[2]{\noindent\hangindent=1em #1\nobreak\dotfill\nobreak\,#2\par}
 % Unterführungszeichen im Verzeichnis
-\newcommand{\dito}{″}% in zentrierter Spalte unter dem Schild
+\newcommand{\dito}{\hspace*{0.18em}″}% in zentrierter Spalte unter dem Schild; das Zeichen ist schräg, daher etwas nach rechts
 
 % Verzeichnis: wer mit wem
-\newcommand{\verzeichnisgruppe}[1]{\par\medskip\needspace{15\baselineskip}\noindent{\scshape #1}\par\smallskip\noindent\begin{tabular}{@{}*{3}{>{\centering\arraybackslash}p{1.6em}}@{\hspace{1.2em}}>{\raggedright\arraybackslash}p{0.6\linewidth}@{}}}
-\newcommand{\verzeichnisende}{\end{tabular}\par}
-\newcommand{\begegnungsverzeichnis}{\par\bigskip\needspace{23\baselineskip}\noindent{\scshape\jesprache{Die Begegnungen}{The Encounters}}\par\smallskip\noindent\begin{tabular}{@{}*{2}{>{\centering\arraybackslash}p{1.6em}}@{\hspace{1.2em}}>{\raggedright\arraybackslash}p{0.6\linewidth}@{}}}
+% zweispaltig (multicols um das ganze Verzeichnis): enge Schildspalten, Nummern und Buchstaben rechtsbündig
+\DeclareRobustCommand{\verznr}[1]{\makebox[1.1em][r]{#1}}
+\newcommand{\verzeichnisgruppe}[1]{\par\medskip\noindent{\scshape #1}\par\nopagebreak\smallskip\noindent\begingroup\setlength{\tabcolsep}{0.1em}\begin{tabular}[t]{@{}*{3}{>{\centering\arraybackslash}p{0.95em}}@{\hspace{0.5em}}l@{}}}
+\newcommand{\verzeichnisende}{\end{tabular}\endgroup\par}
+\newcommand{\begegnungsverzeichnis}{\par\medskip\noindent{\scshape\jesprache{Die Begegnungen}{The Encounters}}\par\nopagebreak\smallskip\noindent\begingroup\setlength{\tabcolsep}{0.1em}\begin{tabular}[t]{@{}*{2}{>{\centering\arraybackslash}p{0.95em}}@{\hspace{0.5em}}l@{}}}
 
 \begin{document}
 \frontmatter
@@ -168,7 +170,9 @@
 \addchap{\jesprache{Anhang: Verzeichnis nach Figuren}{Appendix: Index by Characters}}
 \markboth{\jesprache{Anhang: Verzeichnis nach Figuren}{Appendix: Index by Characters}}{}
 \jesprache{Wer zuerst handelt, steht links; dann die zweite und die dritte Figur.}{Whoever acts first stands on the left; then the second and the third character.}
+{\raggedcolumns\begin{multicols}{2}\raggedright
 \input{build/fantasy/\sprache/verzeichnis}
+\end{multicols}}
 \addchap{\jesprache{Anhang: Verzeichnis nach Titeln}{Appendix: Index by Titles}}
 \markboth{\jesprache{Anhang: Verzeichnis nach Titeln}{Appendix: Index by Titles}}{}
 \jesprache{Alle Geschichten (Zahlen) und Begegnungen (Buchstaben), nach dem Alphabet, ohne den Artikel.}{All stories (numbers) and encounters (letters), in alphabetical order, without the article.}

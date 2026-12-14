@@ -60,7 +60,7 @@ Berta stapelte das Holz sorgfältig unter das Vordach. Ein Jahr ging hin. Im nä
 ## 6 · Das Ufer
 *Bäuerin → Müllerin → Abt · VI Beistehen · „Was Wurzeln hat, hält auch anderes fest.“*
 
-Der Bach fraß jedes Jahr ein Stück mehr von Bertas Wiese, auf der sie aufgewachsen war, und legte es drüben am Ufer des Klosters als Kies wieder ab. Im Spätwinter bat sie die Müllerin um Weidenruten von ihrem Teich, und die Müllerin schnitt ihr ein Bündel.
+Der Bach fraß jedes Jahr ein Stück mehr von Bertas Kuhweide und legte es drüben am Ufer des Klosters als Kies wieder ab. Im Spätwinter bat sie die Müllerin um Weidenruten von ihrem Teich, und die Müllerin schnitt ihr ein Bündel.
 
 Berta steckte die Ruten eine nach der anderen ins Ufer, eine Handbreit voneinander. Die Müllerin, die mitgekommen war, sah ihr zu. »Halte fest, was dich hält«, flüsterte sie ihr zu. »Gewissheiten gehen verloren, alte Bindungen lösen sich.«
 
@@ -93,7 +93,7 @@ Als der Schmied kam, um seinen Topf zu holen, lag in einer der Furchen eine rost
 ## 9 · Der Damm
 *Bäuerin → Abt → Müllerin · IX Festigen · „Wer beharrlich baut, gewinnt ein Zuhause.“*
 
-Der Damm an Bertas Weiher war alt und undicht geworden, und jeden Sommer sank das Wasser tiefer. Sie verlangte vom Abt, dass er ihn ihr neu baue. Er sagte zu, doch nur, wenn sie jeden Abend mitarbeite.
+Der Damm an Bertas Weiher war alt und undicht geworden, und jeden Sommer sank das Wasser tiefer, bis die Kühe am Ufer im Schlamm stecken zu bleiben drohten. Sie verlangte vom Abt, dass er ihn ihr neu baue. Er sagte zu, doch nur, wenn sie jeden Abend mitarbeite.
 
 Den ganzen Sommer über schichteten sie Äste und Lehm, Nacht für Nacht. Die Müllerin, deren Teich oben am Bach lag, öffnete zweimal ihr Wehr, und das Hochwasser riss die halbe Arbeit fort. Beim zweiten Mal trat der Abt vor ihre Tür und verlangte, dass sie ihr Wehr geschlossen halte. Sie sah ihn an und hatte ein Einsehen.
 

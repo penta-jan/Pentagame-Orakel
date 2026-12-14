@@ -9,6 +9,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **Kühe** (PR #146): 6 Das Ufer (S. 125) „von der Kuhweide der Bäuerin“ statt „von der Wiese der Bäuerin, auf der sie
+  aufgewachsen war“; 9 Der Damm (S. 131) „bis die Kühe am Ufer im Schlamm stecken zu bleiben drohten“. de und en.
+  welt.md: der Meierhof als Milchhof, Käse fürs Kloster.
 - **Druweiler statt Pentadorf** (Einführung „Im Spiel“, S. 9, PR #145): zweimal, de und en.
 - **„Vom Ursprung des Pentagame“ erweitert** (PR #145): Chronik von Drudenruh (von Mäusen angefressen), das Rechnungsbuch
   von 1432, „Kloster Drudenruh“ statt „Abtei vom Drudental“, die Regeln des Spiels als Bräuche auf den Wegen, das Ende

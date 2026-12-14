@@ -359,8 +359,13 @@ wird davon wenig; es zeigt sich in Blicken und kleinen Gesten.
 
 In einem Dorf dieser Zeit gibt es überall Tiere; sie sollen in den Geschichten vorkommen.
 
-- **Bäuerin**: Kühe (6), Ochsen (8, 44), Schweine (8), Gänse (18), Hühner mit Hahn und Küken, Bienen (28), Hofkatzen, ein Hofhund;
+- **Bäuerin**: Kühe (6 Kuhweide, 9), Ochsen (8, 44), Schweine (8), Gänse (18), Hühner mit Hahn und Küken, Bienen (28), Hofkatzen, ein Hofhund;
   das Waisenlamm aus 51 wird ihr Schaf.
+  **Milch und Käse** (14.12.2026): Der Meierhof ist vor allem ein Milchhof; Meierhöfe wurden später oft zu
+  Milchbetrieben. Die Bäuerin melkt nicht selbst (das tun Mägde; selbst melken nur Kleinbauern mit einer Kuh); ihr
+  Bild ist der morgendliche Austrieb. Milch wird kaum verkauft, aber Käse: Die Käselaibe reifen in ihrem Keller (12),
+  und das Kloster nimmt Käse ab, als Zins wie bei den Schwaighöfen der Alpenklöster (Admont verlangte 1291 von einem
+  Meierhof mit 20 Kühen 1200 Käse im Jahr, sonst etwa 50 Käse je Kuh).
 - **Müllerin**: Schafe, die die Kleie fressen (50, 51); Katzen gegen die Mäuse im Mehl; ein zahmer Rabe auf dem
   Dach der Mühle, den der Schmied aufgezogen hat (3). Ein Rabe passt zur „Hexe“; ein Falke wäre ein Jagdvogel und
   gehörte eher dem Ritter (Beizjagd, Stoff für später).

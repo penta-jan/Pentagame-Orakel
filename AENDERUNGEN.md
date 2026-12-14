@@ -9,6 +9,11 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **Anfänge** (PR #149): Die erste Figur kommt im ersten Absatz vor. de und en.
+  15 Der Meiler (S. 143): Der Abt „schickte in die Schmiede nach Sebald, er solle ihn entzünden“.
+  25 Der Schacht (S. 163): Die Müllerin „kam damit zu Agricola“.
+  32 Der Fund (S. 177): Agricola sieht es „von der Klostermauer aus“ mit an.
+  52 Die Probe (S. 217): Der Ritter zeigt die Münze „stolz herum, auch unten an der Mühle“.
 - **34 Das Reisig neu geschrieben** (S. 181, PR #149): Statt Brombeeren, die der Abt ausgräbt, und einer Rodehacke vom
   Schmied nun Bertas Haselhecke über der Klostermauer. Agricola schneidet zurück, was überhängt; Berta bündelt das
   Reisig und gibt es dem Schmied, der seine Esse jeden Morgen neu entfachen muss. Im Herbst härtet der Schmied Agricolas

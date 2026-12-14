@@ -159,7 +159,7 @@ Im Winter kam Sebald frierend ans Kloster, ohne Kohle für seine Esse und ohne M
 ## 15 · Der Meiler
 *Schmied → Abt → Bäuerin · III Begleiten · „Durch Verminderung gewinnen.“*
 
-Der Abt ließ im Wald einen Meiler aus Buchenholz schichten und bat Sebald, ihn zu entzünden. Sebald feuerte ihn an, so eifrig, als wolle er den halben Wald anzünden. Sofort deckte der Abt den Holzstoß mit Erde und Grassoden ab, bis nur noch ein dünner Rauch aufstieg.
+Der Abt ließ im Wald einen Meiler aus Buchenholz schichten und schickte in die Schmiede nach Sebald, er solle ihn entzünden. Sebald feuerte ihn an, so eifrig, als wolle er den halben Wald anzünden. Sofort deckte der Abt den Holzstoß mit Erde und Grassoden ab, bis nur noch ein dünner Rauch aufstieg.
 
 Sebald betrachtete enttäuscht den qualmenden Hügel. Der Abt klopfte die letzte Sode fest. »Nimm etwas weg, damit das Wesentliche bleibt«, sagte er nach einer Weile, und als Sebald aufbrauste: »Nicht jede Glut muss auflodern; gedämpft und geduldig bewacht, wird sie dichter und stärker. Was du jetzt zurückhältst, trägt später weiter.«
 
@@ -269,7 +269,7 @@ Die Müllerin aber öffnete noch immer manche Nacht ihr Wehr, und am Morgen lie�
 ## 25 · Der Schacht
 *Abt → Ritter → Müllerin · I Fortschreiten · „In der Tiefe ist Klarheit.“*
 
-Im Hochsommer wurde das Wasser im Dorfbrunnen trüb, und die Kinder bekamen Fieber. Die kräuterkundige Müllerin brauchte für ihren Trank reines Wasser, doch auch der Brunnen des Klosters war flach und schmeckte nach Erde.
+Im Hochsommer wurde das Wasser im Dorfbrunnen trüb, und die Kinder bekamen Fieber. Die kräuterkundige Müllerin brauchte für ihren Trank reines Wasser und kam damit zu Agricola, doch auch der Brunnen des Klosters war flach und schmeckte nach Erde.
 
 Agricola ließ den Eimer hinab und zog ihn halb voll Schlamm herauf. Er stand lange am Rand. Die Müllerin trat neben ihn und sah hinunter in das trübe Wasser. »Geh in die Tiefe, wenn du Klarheit suchst«, sagte sie. »Was nah an der Oberfläche liegt, ist vermischt mit allem, was von oben hineinsickert. Weiter unten ist es durch viele Schichten gegangen und rein geworden; daraus kannst du schöpfen.«
 
@@ -346,7 +346,7 @@ Agricola aber ließ auch die Wege einfassen und dann die Ränder der Ränder. Di
 ## 32 · Der Fund
 *Abt → Müllerin → Ritter · VIII Erschließen · „Am Grunde liegt das Gold.“*
 
-Der Ritter hatte gehört, im Bach liege Gold, und stand jeden Tag bis zu den Knien im Wasser, mit einem Sieb so fein, dass er nur Sand herauszog. Im Dorf hieß es bald, er habe längst einen Schatz in seinem Turm. Agricola sah es eine Weile mit an.
+Der Ritter hatte gehört, im Bach liege Gold, und stand jeden Tag bis zu den Knien im Wasser, mit einem Sieb so fein, dass er nur Sand herauszog. Im Dorf hieß es bald, er habe längst einen Schatz in seinem Turm. Agricola sah es eine Weile von der Klostermauer aus mit an.
 
 Dann ging er zur Müllerin und wollte von ihr wissen, wann der Bach eine Woche lang ruhig fließen werde. Sie wollte wissen, wozu, und er sagte es ihr nicht; sie sagte es ihm trotzdem: Ende des Sommers, wenn das Wasser am niedrigsten stehe. Agricola legte eine Reihe Steine quer durch das Wasser, nicht hoch, gerade so, dass die Strömung dahinter langsamer wurde. Dann ging er zurück an seine Arbeit.
 
@@ -568,7 +568,7 @@ Der Ritter bekam seine Wolle und trug den Umhang den ganzen nächsten Winter. Al
 ## 52 · Die Probe
 *Müllerin → Ritter → Abt · IV Ergründen · „Es ist nicht alles Gold, was glänzt.“*
 
-Für sein jährliches Geleit von Pilgern über den Pass bekam der Ritter vom Abt eine Goldmünze aus dem Klosterschatz. Er nahm sie an, ohne sie genauer anzusehen.
+Für sein jährliches Geleit von Pilgern über den Pass bekam der Ritter vom Abt eine Goldmünze aus dem Klosterschatz. Er nahm sie an, ohne sie genauer anzusehen, und zeigte sie stolz herum, auch unten an der Mühle.
 
 Morgana sah sie bei ihm glänzen und nahm sie ihm aus der Hand, ehe er es merkte. Sie strich sie über einen schwarzen Stein, gab einen Tropfen aus einem ihrer Fläschchen auf den Strich und sah zu, wie er verschwand. Messing, sagte sie, unter einer Haut aus Gold.
 

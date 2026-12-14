@@ -9,6 +9,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **Fett: „Wie geht es weiter? Lies im Gelben Buch die 29“** (PR #NR, Fantasy-Ausgaben): die ganze erste Empfehlung
+  fett, „oder 33“ nicht. en: „**What happens next? Read 29 in the Yellow Book**, or 33.“ Im Orakel unverändert.
 - **„Die fünf Bücher“, die Schmiede** (PR #153): „mit Gießerei, Drehbänken und Hammerwerk; ein wahres Ungetüm“ statt
   „mit Gießereibetrieb, Zerspanungstechnik und Schwermetallveredelung; ein wahrer Koloss“. de und en.
 - **„Buch der Begegnungen“ statt „Buch des Krügers“** (PR #153, Fantasy-Ausgaben): Teiltitel, „Wie man die Geschichten

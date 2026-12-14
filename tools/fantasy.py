@@ -245,6 +245,7 @@ FTEXTE = {
            'zurueck': 'Zurück zu %s, %s und %s: Lies %s.',
            'zuvor': 'Was geschah zuvor? Lies %s.',
            'weiter': 'Wie geht es weiter? Lies %s.',
+           'weiterfett': '\\textbf{Wie geht es weiter? Lies im %(buch)s Buch die %(a)s} oder %(b)s.',
            'buch': {'Holz': ('Grüne', 'Grünen', 'vom Meierhof'), 'Feuer': ('Rote', 'Roten', 'aus der Schmiede'),
                     'Erde': ('Gelbe', 'Gelben', 'aus dem Kloster'), 'Metall': ('Weiße', 'Weißen', 'vom Rittergut'),
                     'Wasser': ('Blaue', 'Blauen', 'aus der Mühle')},
@@ -253,6 +254,7 @@ FTEXTE = {
            'zurueck': 'Back to %s, %s and %s: read %s.',
            'zuvor': 'What happened before? Read %s.',
            'weiter': 'What happens next? Read %s.',
+           'weiterfett': '\\textbf{What happens next? Read %(a)s in the %(buch)s Book}, or %(b)s.',
            'buch': {'Holz': ('Green', 'Green', 'from the Home Farm'), 'Feuer': ('Red', 'Red', 'from the Smithy'),
                     'Erde': ('Yellow', 'Yellow', 'from the Monastery'), 'Metall': ('White', 'White', "from the Knight's Estate"),
                     'Wasser': ('Blue', 'Blue', 'from the Mill')},
@@ -336,7 +338,8 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir, sprache='de'):
         # die erste Empfehlung fett, wie im Orakel: wer ihr immer folgt, liest alle sechzig
         # beide Empfehlungen beginnen mit derselben Figur (c), zeigen also ins selbe Buch
         assert T[nach_[0]]['elemente'][0] == T[nach_[1]]['elemente'][0] == c
-        ergaenzung += '\\\\ ' + ft['weiter'] % buchverweis(T, ft, sprache, list(nach_), fett=nach_[0])
+        # fett: „Wie geht es weiter? Lies im Gelben Buch die 29“, nicht fett: „oder 33“ (Jan, 14.12.2026)
+        ergaenzung += '\\\\ ' + ft['weiterfett'] % {'buch': ft['buch'][c][1], 'a': '\\geschichtennr{%d}' % nach_[0], 'b': '\\geschichtennr{%d}' % nach_[1]}
         wer = '%s, %s' % (gross(wer_satz(F[a], F[b], schritt(a, b))), wer_satz(F[b], F[c], schritt(b, c)))
         out.append('\\elemente{%s}{%s}{%s}' % (a, b, c))
         out.append('\\geschichte{%d}{%s}{%s}{%s %s}{%s}' % (nr, t['titel'], wer, t['wendung'], W[t['wendung']]['name'] if W else '', t['urteil']))

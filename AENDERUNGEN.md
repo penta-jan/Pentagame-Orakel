@@ -9,6 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **Druweiler statt Pentadorf** (Einführung „Im Spiel“, S. 9, PR #145): zweimal, de und en.
 - **„Vom Ursprung des Pentagame“ erweitert** (PR #145): Chronik von Drudenruh (von Mäusen angefressen), das Rechnungsbuch
   von 1432, „Kloster Drudenruh“ statt „Abtei vom Drudental“, die Regeln des Spiels als Bräuche auf den Wegen, das Ende
   nach drei Familien, der Lauf zur Linde. de und en.

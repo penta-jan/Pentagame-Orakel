@@ -94,16 +94,16 @@
 
 
 % Zwischenüberschrift für die Figur, mit der eine Gruppe beginnt
-% Jede Begegnung auf einer eigenen Seite; die Figur steht als Gruppe im Inhaltsverzeichnis
+% Jede Begegnung auf einer eigenen Seite; die Figur steht als Kopf über ihren vier Begegnungen, nicht im Inhaltsverzeichnis
 \newif\ifgruppenkopf
 \newcommand{\figurengruppe}[1]{%
-  \clearpage\phantomsection\addcontentsline{toc}{section}{#1}%
+  \clearpage
   {\centering\large\scshape #1\par}\medskip\gruppenkopftrue}
 
 % \begegnung{Buchstabe}{Titel}{Wer handelt an wem}{Urteil}
 \newcommand{\begegnung}[4]{%
   \par\ifgruppenkopf\global\gruppenkopffalse\else\clearpage\fi
-  \hypertarget{begegnung:#1}{}\addcontentsline{toc}{subsection}{#1\texorpdfstring{\enspace}{ }#2}\markboth{\kopfpaar{\elA}{\elB}}{#1\enspace #2}%
+  \hypertarget{begegnung:#1}{}\phantomsection\addcontentsline{toc}{section}{\protect\nonumberline #1\texorpdfstring{\enspace}{ }#2}\markboth{\kopfpaar{\elA}{\elB}}{#1\enspace #2}%
   {\noindent\large\bfseries #1\enspace·\enspace #2\par}\nopagebreak
   \motto{#4}\gdef\wer{#3}\noindent\ignorespaces}
 % Am Fuß der Begegnung: wer an wem handelt (rein technisch)

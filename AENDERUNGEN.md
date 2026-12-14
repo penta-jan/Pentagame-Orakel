@@ -9,6 +9,11 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 14.12.2026
 
+- **Fantasy-Ausgabe: fünf Bücher und das Buch des Krügers** (PR #148): Statt „Bäuerin Berta beginnt“ usw. heißen die
+  Teile „Das Grüne Buch – vom Meierhof“, „Das Rote Buch – aus der Schmiede“, „Das Gelbe Buch – aus dem Kloster“, „Das
+  Weiße Buch – vom Rittergut“, „Das Blaue Buch – aus der Mühle“; die Begegnungen „Das Buch des Krügers“. Die Verweise
+  nennen das Buch: „Wie geht es weiter? Lies im Gelben Buch die 29 oder 33“ (beide Empfehlungen zeigen immer ins selbe
+  Buch), „Was tun … derweil? Lies im Buch des Krügers …“. „Wie man die Geschichten liest“ erklärt die Bücher. de und en.
 - **Kühe** (PR #146): 6 Das Ufer (S. 125) „von der Kuhweide der Bäuerin“ statt „von der Wiese der Bäuerin, auf der sie
   aufgewachsen war“; 9 Der Damm (S. 131) „bis die Kühe am Ufer im Schlamm stecken zu bleiben drohten“. de und en.
   welt.md: der Meierhof als Milchhof, Käse fürs Kloster.

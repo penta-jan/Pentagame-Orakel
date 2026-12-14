@@ -241,17 +241,45 @@ def schritt(a, b):
 
 # Texte der Fantasy-Ausgabe, die das Werkzeug selbst schreibt (Verweise, Gruppen, Verzeichnis)
 FTEXTE = {
-    'de': {'dieweil': 'Was tun %s und %s währenddessen? Lies %s oder %s.',
-           'zurueck': 'Zurück zu %s, %s und %s: Lies %s oder %s.',
-           'zuvor': 'Was geschah zuvor? Lies %s oder %s.',
-           'weiter': 'Wie geht es weiter? Lies %s oder %s.',
+    'de': {'dieweil': 'Was tun %s und %s derweil? Lies im Buch des Krügers %s oder %s.',
+           'zurueck': 'Zurück zu %s, %s und %s: Lies %s.',
+           'zuvor': 'Was geschah zuvor? Lies %s.',
+           'weiter': 'Wie geht es weiter? Lies %s.',
+           'buch': {'Holz': ('Grüne', 'Grünen', 'vom Meierhof'), 'Feuer': ('Rote', 'Roten', 'aus der Schmiede'),
+                    'Erde': ('Gelbe', 'Gelben', 'aus dem Kloster'), 'Metall': ('Weiße', 'Weißen', 'vom Rittergut'),
+                    'Wasser': ('Blaue', 'Blauen', 'aus der Mühle')},
            'artikel': ('Der', 'Die', 'Das'), 'offen': 'noch nicht geschrieben'},
-    'en': {'dieweil': 'What are %s and %s doing meanwhile? Read %s or %s.',
-           'zurueck': 'Back to %s, %s and %s: read %s or %s.',
-           'zuvor': 'What happened before? Read %s or %s.',
-           'weiter': 'What happens next? Read %s or %s.',
+    'en': {'dieweil': "And %s and %s meanwhile? Read %s or %s in the Taverner's Book.",
+           'zurueck': 'Back to %s, %s and %s: read %s.',
+           'zuvor': 'What happened before? Read %s.',
+           'weiter': 'What happens next? Read %s.',
+           'buch': {'Holz': ('Green', 'Green', 'from the Home Farm'), 'Feuer': ('Red', 'Red', 'from the Smithy'),
+                    'Erde': ('Yellow', 'Yellow', 'from the Monastery'), 'Metall': ('White', 'White', "from the Knight's Estate"),
+                    'Wasser': ('Blue', 'Blue', 'from the Mill')},
            'artikel': ('The', 'A', 'An'), 'offen': 'not yet written'},
 }
+
+
+def buchverweis(T, ft, sprache, nummern, fett=None):
+    """„im Roten Buch die 15 oder 18“ / „15 or 18 in the Red Book“: Nummern nach dem Buch dessen, der beginnt."""
+    gruppen = []
+    for n in nummern:
+        b = T[n]['elemente'][0]
+        z = '\\geschichtennr{%d}' % n
+        if n == fett:
+            z = '\\textbf{%s}' % z
+        if gruppen and gruppen[-1][0] == b:
+            gruppen[-1][1].append(z)
+        else:
+            gruppen.append((b, [z]))
+    teile = []
+    for i, (b, zs) in enumerate(gruppen):
+        if sprache == 'de':
+            teile.append('im %s%s die %s' % (ft['buch'][b][1], ' Buch' if i == 0 else '', ' oder '.join(zs)))
+        else:
+            teile.append('%s in the %s Book' % (' or '.join(zs), ft['buch'][b][1]))
+    oder = ' oder ' if sprache == 'de' else ' or '
+    return teile[0] if len(teile) == 1 else ', '.join(teile[:-1]) + (',' if sprache == 'en' and len(teile) > 2 else '') + oder + teile[-1]
 
 
 def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir, sprache='de'):
@@ -281,9 +309,9 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir, sprache='de'):
             out.append(initiale(tex(namen(fu(Z[k]['text'], p), F[a])), a) if k in Z else '')
             rest = [x for x in EL if x not in (a, b)]
             nummern = [n for n in sorted(T) if sorted(T[n]['elemente']) == sorted(rest)]
-            links = ['\\geschichtennr{%d}' % n for n in nummern]
+            nummern.sort(key=lambda n: (EL.index(T[n]['elemente'][0]), n))
             out.append('\\begegnungsende{%s}' % (ft['zurueck'] % (
-                *(nenne(x) for x in rest), ', '.join(links[:-1]), links[-1])))
+                *(nenne(x) for x in rest), buchverweis(T, ft, sprache, nummern))))
     with open(os.path.join(ziel_dir, 'begegnungen.tex'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(out) + '\n')
     # Geschichten
@@ -292,7 +320,8 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir, sprache='de'):
     for nr in sorted(T):
         t = T[nr]; a, b, c = t['elemente']
         if a != gruppe:
-            out.append('\\geschichtengruppe{%s %s}' % (F[a]['name'], F[a]['vorname']))
+            # fünf Bücher in den Farben der Höfe statt „Bäuerin Berta beginnt“ (14.12.2026)
+            out.append('\\geschichtenbuch{%s}{%s}' % (ft['buch'][a][0], ft['buch'][a][2]))
             gruppe = a
         d, e = [x for x in EL if x not in (a, b, c)]
         ergaenzung = ft['dieweil'] % (
@@ -303,9 +332,11 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir, sprache='de'):
         nach = {tuple(T[m]['elemente']): m for m in T}
         vor, nach_ = wege(nr, nach[(c, d, e)], nach[(c, e, d)])
         if vor:
-            ergaenzung += '\\\\ ' + ft['zuvor'] % tuple('\\geschichtennr{%d}' % m for m in vor)
+            ergaenzung += '\\\\ ' + ft['zuvor'] % buchverweis(T, ft, sprache, list(vor))
         # die erste Empfehlung fett, wie im Orakel: wer ihr immer folgt, liest alle sechzig
-        ergaenzung += '\\\\ ' + ft['weiter'] % ('\\textbf{\\geschichtennr{%d}}' % nach_[0], '\\geschichtennr{%d}' % nach_[1])
+        # beide Empfehlungen beginnen mit derselben Figur (c), zeigen also ins selbe Buch
+        assert T[nach_[0]]['elemente'][0] == T[nach_[1]]['elemente'][0] == c
+        ergaenzung += '\\\\ ' + ft['weiter'] % buchverweis(T, ft, sprache, list(nach_), fett=nach_[0])
         wer = '%s, %s' % (gross(wer_satz(F[a], F[b], schritt(a, b))), wer_satz(F[b], F[c], schritt(b, c)))
         out.append('\\elemente{%s}{%s}{%s}' % (a, b, c))
         out.append('\\geschichte{%d}{%s}{%s}{%s %s}{%s}' % (nr, t['titel'], wer, t['wendung'], W[t['wendung']]['name'] if W else '', t['urteil']))

@@ -9,6 +9,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **Druckfassung zweiseitig** (Fantasy-Ausgabe): Kopfzeile innen die Schilde, außen das Buch, damit das Buch auch auf den
+  linken Seiten steht.
 - **Ungerade Seiten** (nur Fantasy-Ausgabe): die fünf Bücher, das Buch der Begegnungen und „Vom Ursprung des Pentagame“ beginnen
   auf einer ungeraden Seite, nötigenfalls nach einer leeren Seite.
 - **Kopfzeile** (nur Fantasy-Ausgabe): links die Schilde, rechts statt Nummer und Titel der Name des Buchs („Das Blaue Buch“,

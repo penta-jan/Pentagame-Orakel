@@ -146,7 +146,7 @@
 % \begegnung{Buchstabe}{Titel}{Wer handelt an wem}{Urteil}
 \newcommand{\begegnung}[4]{%
   \par\ifgruppenkopf\global\gruppenkopffalse\else\clearpage\fi
-  \hypertarget{begegnung:#1}{}\phantomsection\addcontentsline{toc}{section}{\protect\nonumberline \texorpdfstring{\tocnr{\bbst{#1}}\enspace}{#1 }#2}\markboth{\kopfpaar{\elA}{\elB}}{\bbst{#1}\enspace #2}%
+  \hypertarget{begegnung:#1}{}\phantomsection\addcontentsline{toc}{section}{\protect\nonumberline \texorpdfstring{\tocnr{\bbst{#1}}\enspace}{#1 }#2}\markboth{\buchimkopf\kopfpaar{\elA}{\elB}}{\bbst{#1}\enspace #2}%
   {\noindent\large\bfseries \bbst{#1}\enspace·\enspace #2\par}\nopagebreak
   \motto{#4}\gdef\wer{#3}\noindent\ignorespaces}
 % Am Fuß der Begegnung: wer an wem handelt (rein technisch)
@@ -252,11 +252,13 @@
 \newcommand{\buchbrett}[1]{\vspace{\baselineskip}{\centering\resizebox{0.42\textwidth}{!}{\hofbrett{#1}}\par}}
 % Neue Seite mit ungerader Nummer, auch in der einseitigen Fassung (dort steht sonst die Rückseite des vorigen Blatts);
 % eine nötige Leerseite bleibt ganz leer
+% Im Kopf links vor den Schilden: in welchem Buch man gerade liest
+\newcommand{\buchimkopf}{}
 \newcommand{\ungeradeseite}{\clearpage\ifodd\value{page}\else\thispagestyle{empty}\null\clearpage\fi}
 \newcommand{\geschichtenbuch}[2]{%
   \ungeradeseite\thispagestyle{empty}%
   \setpartpreamble{\buchrahmen{\csname buchfarbe#1\endcsname}\vspace{2\baselineskip}{\centering\itshape #2\par}\buchbrett{\csname buchfarbe#1\endcsname}}%
-  \addpart{\jesprache{Das #1 Buch}{The #1 Book}}}
+  \addpart{\jesprache{Das #1 Buch}{The #1 Book}}\gdef\buchimkopf{\jesprache{Das #1 Buch}{The #1 Book}\quad}}
 
 % Nummern 1–60 und Buchstaben A–U im Inhaltsverzeichnis rechtsbündig in gleich breitem Kasten, damit die Titel fluchten
 \DeclareRobustCommand{\tocnr}[1]{\makebox[1.3em][r]{#1}}
@@ -265,7 +267,7 @@
   \clearpage
   \hypertarget{geschichte:#1}{}%
   \addsec[\texorpdfstring{\tocnr{#1}\enspace}{#1 }#2]{#1\enspace·\enspace #2}%
-  \markboth{\kopfkreise{\elA}{\elB}{\elC}}{#1\enspace #2}%
+  \markboth{\buchimkopf\kopfkreise{\elA}{\elB}{\elC}}{#1\enspace #2}%
   \vspace{-0.8\baselineskip}%
   \motto{#5}\gdef\wer{#3}\gdef\wendung{#4}%
   \noindent\ignorespaces}
@@ -300,7 +302,7 @@
 \input{build/fantasy/\sprache/kapitel}
 \ungeradeseite
 \setpartpreamble{\vspace{2\baselineskip}{\centering\itshape\jesprache{aus dem Dorfkrug:\\ was die beiden anderen tun,\\ während die Geschichte geschieht}{from the village tavern:\\ what the other two do\\ while the story happens}\par\buchbrett{keine}\buchrahmen{}}}
-\addpart{\jesprache{Das Buch der Begegnungen}{The Book of Encounters}}
+\addpart{\jesprache{Das Buch der Begegnungen}{The Book of Encounters}}\gdef\buchimkopf{\jesprache{Buch der Begegnungen}{Book of Encounters}\quad}
 \markboth{\jesprache{Begegnungen}{Encounters}}{}
 \input{build/fantasy/\sprache/begegnungen}
 % Vom Ursprung des Pentagame (die Legende aus Pentagonien), dann Des Rätsels Lösung (der Reisende aus „Die fünf Bücher“)

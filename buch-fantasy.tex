@@ -112,8 +112,8 @@
 \pagestyle{scrheadings}
 \manualmark
 \clearpairofpagestyles
-\lehead{\leftmark}\rohead{\rightbotmark}
-\lohead{\leftmark}
+% innen die Schilde (bzw. das Kapitel), außen das Buch; einseitig: links und rechts, zweiseitig (Druck) gespiegelt
+\ihead{\leftmark}\ohead{\rightbotmark}
 \cfoot*{\pagemark}
 \setkomafont{pageheadfoot}{\small\scshape}
 \setkomafont{pagenumber}{\small}

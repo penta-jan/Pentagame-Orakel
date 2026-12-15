@@ -9,6 +9,10 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **Ungerade Seiten** (nur Fantasy-Ausgabe): die fünf Bücher, das Buch der Begegnungen und „Vom Ursprung des Pentagame“ beginnen
+  auf einer ungeraden Seite, nötigenfalls nach einer leeren Seite.
+- **Kopfzeile** (nur Fantasy-Ausgabe): links die Schilde, rechts statt Nummer und Titel der Name des Buchs („Das Blaue Buch“,
+  „Das Buch der Begegnungen“).
 - **Buch der Begegnungen** (Titelseite): Untertitel nur noch „aus dem Dorfkrug“ / „from the village tavern“, wie bei den anderen Büchern.
 - **Titelseiten der Bücher** (PR #175, nur Fantasy-Ausgabe): wie der Einband der kleinen Bücher, jedes Buch mit eigenem
   Rahmen und einem Anklang an sein Element: Grün Ranken (`pgfornament`), Rot eiserne Beschläge mit Nieten und Schließe,

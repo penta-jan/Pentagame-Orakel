@@ -252,3 +252,9 @@ weg2:
     58: 45
     59: 20
     60: 8
+# Wege durch das Buch der Begegnungen (15.12.2026): wer geantwortet hat, beginnt die nächste Begegnung.
+# klein: vier Runden zu fünf, je eine Beziehung (geben, nehmen, verlangen, widersetzen), jede von der Bäuerin aus.
+# groß: gemischt, ohne zwei gleiche Beziehungen nacheinander; liest sich ab F als „FAHR DOM … GNU … TEL“.
+begegnungen:
+  klein: AEINRBSOKFCLTGPDQHUM
+  gross: FAHRDOMCKGNUIPBTELSQ

@@ -9,6 +9,11 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **Wege durch das Buch der Begegnungen** (PR #168, nur Fantasy-Ausgabe): unter jeder Begegnung zuerst „**Weiter im Buch
+  der Begegnungen: Lies X** oder Y.“ (wer geantwortet hat, beginnt die nächste), darunter „Zurück: Grünes Buch 1 oder 2,
+  Rotes 12 oder 21 …“ statt „Zurück zu …: Lies …“. Kleiner Zyklus AEINR BSOKF CLTGP DQHUM (vier Runden: geben, nehmen,
+  verlangen, widersetzen), großer gemischter Zyklus FAHR DOM CK GNU IPB TEL SQ; beide in `daten/fantasy/fortsetzung.yaml`.
+  en: Titelei „carefully checked“ nach Jans Overleaf-Änderung.
 - **Erzähler statt Anleitung** (PR #167): Jans neuer Schluss von „Die fünf Bücher“ (Fantasy-Ausgabe S. 12), korrigiert
   („zur Hand“, „von zu Hause aus“, „beginnt auf einem der fünf Höfe“, die beiden Empfehlungen genau), ersetzt in der
   Fantasy-Ausgabe die Einleitung von „Die fünf Helden“ (fuenf.tex) und „Wie man die Geschichten liest“ (lesen-allein.tex);

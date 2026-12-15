@@ -475,7 +475,7 @@ def schreibe_tafel(ziel_dir, sprache):
     n, weg = 1, ''
     for _ in range(60):
         weg += ini[n - 1]
-        n = TAB2[0][n] if TAB2 is not None else TAB[n]   # der gedruckte fette Weg (mit Weg II dessen erste Empfehlung)
+        n = TAB2[0][n] if TAB2 is not None else TAB[n]   # der gedruckte fette Weg (erste Empfehlung des gedruckten Wegs)
     if weg != ''.join(zeilen).replace(' ', ''):
         print('WARNUNG: Rätseltafel (%s) passt nicht mehr zu den Initialen: %s' % (sprache, weg))
     b, h, abst, wort = 0.62, 0.84, 0.1, 0.42      # Kästchen etwa in den Proportionen eines Großbuchstabens (cm)

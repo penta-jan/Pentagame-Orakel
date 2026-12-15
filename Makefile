@@ -12,6 +12,8 @@
 #   make druck / en-druck   Druckvorlage des Buchs mit Geschichten: zweiseitig, 8 mm Bindekorrektur,
 #                   3 mm Beschnitt (main-geschichten-druck.pdf, main-en-geschichten-druck.pdf, 154 x 216 mm)
 #   make umschlag   Umschlag des Hardcovers (umschlag.pdf), Rücken 19 mm (Fadenheftung), RUECKEN=18 für Klebebindung
+#   make fantasy-druck   Fantasy-Ausgabe zum Druck: zweiseitig, 8 mm Bindekorrektur, 3 mm Beschnitt (main-fantasy-druck.pdf,
+#                   main-fantasy-en-druck.pdf) und Umschläge (umschlag-fantasy-de.pdf, -en.pdf), Rücken FRUECKEN = 15 mm
 #   make pruefen    vergleicht die Sprachfassungen der Daten (fehlende und veraltete Übersetzungen)
 #   make abgleichen nach dem Übersetzen: heutigen deutschen Stand als übersetzt vermerken
 # Voraussetzungen: xelatex (TeX Live), Python 3 mit pyyaml und pypdf (pip install pyyaml pypdf)
@@ -24,7 +26,7 @@ EINTRAEGE = build/de/oberflaeche.tex
 DATEN_EN = $(wildcard daten/en/*.yaml)
 EINTRAEGE_EN = build/en/oberflaeche.tex
 
-.PHONY: all buch en fantasy fantasy-en geschichten en-geschichten druck en-druck umschlag karten schachtel klang pruefen abgleichen clean
+.PHONY: all buch en fantasy fantasy-en geschichten en-geschichten druck en-druck umschlag fantasy-druck karten schachtel klang pruefen abgleichen clean
 
 all: buch en karten schachtel klang
 
@@ -96,6 +98,16 @@ RUECKEN = 19
 umschlag: umschlag.pdf
 umschlag.pdf: umschlag.tex umschlag-himmel.jpg umschlag-brett.png
 	$(XELATEX) "\\def\\ruecken{$(RUECKEN)}\\input{umschlag}" >/dev/null
+
+# Fantasy-Ausgabe zum Druck (Kompakt-Buch Hardcover A5, 128 Seiten, 60 g/m² Werkdruck 2,0-fach); Rücken laut Druckerei 15 mm
+FRUECKEN = 15
+fantasy-druck:
+	python3 tools/fantasy.py >/dev/null
+	for s in "" "-en"; do \
+	  $(XELATEX) -jobname=main-fantasy$$s-a5 "\\def\\druck{1}\\input{main-fantasy$$s}" >/dev/null && \
+	  $(XELATEX) -jobname=main-fantasy$$s-a5 "\\def\\druck{1}\\input{main-fantasy$$s}" >/dev/null && \
+	  $(XELATEX) -jobname=main-fantasy$$s-druck "\\def\\quelle{main-fantasy$$s-a5}\\input{beschnitt}" >/dev/null || exit 1; done
+	for s in de en; do $(XELATEX) -jobname=umschlag-fantasy-$$s "\\def\\ruecken{$(FRUECKEN)}\\def\\sprache{$$s}\\def\\variante{karte}\\input{umschlag-fantasy}" >/dev/null || exit 1; done
 
 pruefen:
 	python3 tools/pruefe.py

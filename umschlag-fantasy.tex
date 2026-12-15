@@ -1,0 +1,111 @@
+% Umschlag der Fantasy-Ausgabe (Hardcover DIN A5 hoch), als Doppelseite mit Rücken und 15 mm Beschnitt,
+% wie umschlag.tex: Datenformat (336 mm + Rücken) x 245 mm, Endformat (306 mm + Rücken) x 215 mm.
+% Rückenstärke laut Druckerei: 15 mm (Kompakt-Buch, 128 Seiten, 60 g/m² Werkdruck mit 2,0-fachem Volumen, Fadenheftung).
+% Aufruf: xelatex -jobname=umschlag-fantasy "\def\ruecken{10}\def\sprache{de}\def\variante{karte}\input{umschlag-fantasy}"
+% Varianten: karte (vorn die Karte des Tals, hinten Pergament mit Klappentext und dem Stein)
+%            einband (wie ein Ledereinband: Flechtwerk, Brett in den fünf Farben, Schrift in Gold)
+\providecommand{\ruecken}{15}
+\providecommand{\sprache}{de}
+\providecommand{\variante}{karte}
+\PassOptionsToPackage{cmyk}{xcolor}
+\documentclass{article}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Pagella}
+\usepackage{calc}
+\newlength{\umbreite}\setlength{\umbreite}{336mm+\ruecken mm}
+\usepackage[paperwidth=\umbreite,paperheight=245mm,margin=0pt]{geometry}
+\usepackage{graphicx}
+\usepackage{adjustbox}
+\usepackage{tikz}
+\usetikzlibrary{calc,celtic,decorations.text}
+\input{tex/wappen}% \wappenband: das Spruchband der Wappen, hier für den Titel
+\usepackage[simple]{pentpack}
+\usepackage{ifthen}
+\pagestyle{empty}
+\def\spde{de}\ifx\sprache\spde\newcommand{\jesprache}[2]{#1}\else\newcommand{\jesprache}[2]{#2}\fi
+% Maße in mm, Ursprung links unten im Datenformat
+\pgfmathsetmacro{\R}{\ruecken}
+\pgfmathsetmacro{\xr}{15+153}                         % Rücken beginnt (Endformat hinten 153 mm breit)
+\pgfmathsetmacro{\xv}{\xr+\R}                         % Vorderseite beginnt
+\pgfmathsetmacro{\W}{336+\R}
+\pgfmathsetmacro{\mv}{\xv+153/2}                      % Mitte der Vorderseite
+\pgfmathsetmacro{\mh}{15+153/2}                       % Mitte der Rückseite
+\definecolor{pergament}{RGB}{243,237,224}
+\definecolor{tinte}{RGB}{52,40,30}
+\definecolor{leder}{RGB}{118,42,32}
+\definecolor{band}{RGB}{140,95,50}% Spruchband: hell getönt (band!12), Enden dunkler
+\definecolor{gold}{RGB}{214,176,96}
+\newcommand{\titel}{\jesprache{Geschichten aus Pentagonien}{Tales from Pentagonia}}
+\newcommand{\untertitel}{\jesprache{Die schlaue Bäuerin, der starke Schmied,\\ der arbeitsame Abt, der rechtschaffene Ritter\\ und die weise Müllerin}%
+  {The Canny Farmer, the Strong Smith,\\ the Industrious Abbot, the Upright Knight\\ and the Wise Miller}}
+\newcommand{\klappentext}{\jesprache{%
+  Fünf Höfe liegen rings um das Dorf Druweiler im Tal der Drude: der Meierhof, die Schmiede, das Kloster,
+  das Rittergut und die Mühle. Auf jedem wird seit alters ein Buch verwahrt, und ein sechstes liegt im Dorfkrug.
+  Ein Reisender hat sie alle abgeschrieben.\par\medskip
+  Sechzig Geschichten und zwanzig Begegnungen erzählen von der schlauen Bäuerin, dem starken Schmied, dem
+  arbeitsamen Abt, dem rechtschaffenen Ritter und der weisen Müllerin: wie sie einander geben und nehmen,
+  etwas verlangen und sich widersetzen, Jahreszeit um Jahreszeit.\par\medskip
+  Man fängt irgendwo an und folgt den Wegen durch das Tal. Wer bis zum Ende geht, kommt wieder dort an, wo er
+  begonnen hat, und findet vielleicht noch mehr.}{%
+  Five farmsteads lie around the village of Druweiler in the valley of the Drude: the home farm, the smithy,
+  the monastery, the knight's estate and the mill. On each an old book has been kept since time out of mind, and
+  a sixth lies in the village tavern. A traveller has copied them all.\par\medskip
+  Sixty stories and twenty encounters tell of the canny farmer, the strong smith, the industrious abbot, the
+  upright knight and the wise miller: how they give and take, demand and resist, season after season.\par\medskip
+  You begin anywhere and follow the paths through the valley. Whoever goes all the way arrives back where they
+  began, and perhaps finds something more.}}
+\newcommand{\titelgroesse}{\fontsize{22}{26}\selectfont}
+\newcommand{\rueckentext}{\adjustbox{max width=190mm}{\resizebox*{!}{\ruecken mm-3.6mm}{\bfseries\titel\quad\mdseries Jan Suchanek}}}
+% Titel und Untertitel als Tabelle (Zeilenumbrüche in Gruppen vertragen sich nicht mit align in TikZ-Knoten)
+\newcommand{\titelblock}{\begin{tabular}{@{}c@{}}{\titelgroesse\selectfont\bfseries\titel}\\[3mm]
+  {\fontsize{9.5}{12}\selectfont\itshape\begin{tabular}{@{}c@{}}\untertitel\end{tabular}}\end{tabular}}
+% Brett in den fünf Farben, wie die Karte: Blau oben
+\newcommand{\farbbrett}{\setboolean{solid}{true}\begin{pentdiag}[stops=50, radius=1cm, background=white, rotate=162]
+  \path (-\kvar-\cvar,-\kvar-\cvar) rectangle (\kvar+\cvar,\kvar+\cvar);\end{pentdiag}}
+\def\vkarte{karte}
+\begin{document}
+\noindent\begin{tikzpicture}[x=1mm,y=1mm]
+  \path[use as bounding box] (0,0) rectangle (\W,245);
+  \ifx\variante\vkarte
+    % ---------- Variante Karte
+    \fill[pergament] (0,0) rectangle (\W,245);
+    % die Karte reicht 1,5 mm in den Rücken (Toleranz der Rückenstärke: 10 %), damit vorn kein heller Streifen entsteht
+    \begin{scope}\clip (\xv-1.5,0) rectangle (\W,245);
+      \node[inner sep=0pt] at (\mv+7.5,122.5) {\includegraphics[height=245mm]{orakel-map.png}};
+    \end{scope}
+    % Titel auf einem Spruchband wie bei den Wappen der Helden, vor den Bergen, oberhalb der Mühle (die liegt bei etwa 188 mm)
+    \begin{scope}[shift={(\mv,214)}, x=38mm, y=38mm]
+      \wappenband{band}{\titel}{0}{1.45}{\fontsize{20}{24}\selectfont\bfseries\color{tinte}}
+    \end{scope}
+    \node[fill=pergament, fill opacity=0.9, text opacity=1, rounded corners=1.5mm, inner xsep=5mm, inner ysep=2mm,
+          text=tinte, font=\fontsize{13}{15}\selectfont\scshape] at (\mv,30) {Jan Suchanek};
+    % Rücken: so groß, wie der Rücken es zulässt (Schrifthöhe = Rücken weniger je 1,8 mm), höchstens 190 mm lang
+    \node[rotate=-90, text=tinte, inner sep=0pt] at (\xr+\R/2,122.5) {\rueckentext};
+    % Rückseite: Klappentext und der Stein
+    \node[text width=112mm, align=justify, font=\fontsize{10}{13.2}\selectfont, text=tinte, anchor=north] at (\mh,218)
+      {\klappentext};
+    \node[inner sep=0pt, anchor=south] at (\mh,40) {\includegraphics[width=70mm]{bilder/raetselstein-\sprache.png}};
+    \node[text=tinte, font=\fontsize{10}{12}\selectfont] at (\mh,30) {pentagame.org};
+  \else
+    % ---------- Variante Einband
+    \fill[leder] (0,0) rectangle (\W,245);
+    \begin{scope}[shift={(\xv+10,25)}, x=0.5cm, y=0.5cm,
+        celtic path/.style={draw=gold, double=leder, line width=1.1pt, double distance=1pt, line cap=round}, even odd rule]
+      \clip (-1,-1) rectangle (28,40) (3.1,3.1) rectangle (22.9,35.9);
+      \CelticDrawPath{max steps=30000, width=26, height=39, crossings={4:22,3,-; 4:22,36,-; 3,4:35,|; 23,4:35,|;}}
+    \end{scope}
+    \node[text=gold] at (\mv,184)
+      {\titelblock};
+    \fill[pergament] (\mv,112) circle (36); \draw[gold, line width=1.2pt] (\mv,112) circle (37.5); \draw[gold, line width=0.5pt] (\mv,112) circle (39);
+    \node[inner sep=0pt] at (\mv,112) {\resizebox{60mm}{!}{\farbbrett}};
+    \node[text=gold, font=\fontsize{13}{15}\selectfont\scshape] at (\mv,55) {Jan Suchanek};
+    \node[rotate=-90, font=\fontsize{13}{15}\selectfont, text=gold] at (\xr+\R/2,122.5)
+      {\textbf{\titel}\qquad Jan Suchanek};
+    \draw[gold, line width=0.8pt] (25,25) rectangle (\xr-10,220);
+    \draw[gold, line width=0.4pt] (27,27) rectangle (\xr-12,218);
+    \node[text width=106mm, align=justify, font=\fontsize{10}{13.2}\selectfont, text=pergament, anchor=north] at (\mh,205)
+      {\klappentext};
+    \node[text=gold, font=\fontsize{10}{12}\selectfont] at (\mh,40) {pentagame.org};
+  \fi
+\end{tikzpicture}
+\end{document}

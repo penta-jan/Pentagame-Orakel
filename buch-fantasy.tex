@@ -90,12 +90,13 @@
 \newcommand{\hoffarbeHolz}{green}\newcommand{\hoffarbeFeuer}{red}\newcommand{\hoffarbeErde}{yellow}
 \newcommand{\hoffarbeMetall}{white}\newcommand{\hoffarbeWasser}{blue}\newcommand{\hoffarbeBegegnungen}{}
 \newlength{\hofbuchhoehe}\setlength{\hofbuchhoehe}{0.118\textheight}% so klein wie das Buch der Abtei, das am wenigsten Platz hatte
-% Das Bild nimmt den Platz, der auf der Seite bleibt, höchstens \hofbuchhoehe (so bleibt jeder Hof auf einer Seite)
+% Das Bild steht mit etwas Abstand gleich unter dem Text; es nimmt höchstens den Platz, der auf der Seite bleibt,
+% und höchstens \hofbuchhoehe (so bleibt jeder Hof auf einer Seite)
 \newlength{\hofbuchrest}
 \newcommand{\hofbuch}[1]{\par
   \setlength{\hofbuchrest}{\dimexpr\pagegoal-\pagetotal-2\baselineskip\relax}%
   \ifdim\hofbuchrest>\hofbuchhoehe\setlength{\hofbuchrest}{\hofbuchhoehe}\fi
-  \vfill{\centering\hofbuchbild{\csname hoffarbe#1\endcsname}{\hofbuchrest}\par}\clearpage}
+  \bigskip{\centering\hofbuchbild{\csname hoffarbe#1\endcsname}{\hofbuchrest}\par}\clearpage}
 \newcommand{\fabschnitt}[1]{\addsec{#1}}
 \newcommand{\elA}{}\newcommand{\elB}{}\newcommand{\elC}{}
 \usepackage{array}

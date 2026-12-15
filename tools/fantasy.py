@@ -578,7 +578,7 @@ def einzeln(sprache, basis):
             er = (F[a]['pron']['nom'] if sprache == 'de' else {'Holz': 'she', 'Wasser': 'she'}.get(a, 'he')).capitalize()
             # zwei Fassungen: einzeln/ fürs Orakel (Verweise auf Tripel und Paare),
             # held/ für die Fantasy-Ausgabe (Verweise auf Geschichten und Begegnungen)
-            flink = lambda k: '\\hyperlink{begegnung:%s}{%s}' % (buchstabe[k], buchstabe[k])
+            flink = lambda k: '\\begegnungsnr{%s}' % buchstabe[k]
             glink = lambda m: '\\hyperlink{geschichte:%d}{%d}' % (m, m)
             for ordner, tl, pl in (('einzeln', tlink, plink), ('held', glink, flink)):
               verweis = tx['figur'] % (er, tl(eigene[0]), tl(eigene[-1]),

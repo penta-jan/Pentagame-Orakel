@@ -9,6 +9,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **Rote Buchstaben** (PR #170, nur Fantasy-Ausgabe): Die Buchstaben der Begegnungen (A–U) stehen in Rot, in Überschrift, Kopf,
+  Inhaltsverzeichnis, Verweisen, Porträtseiten und Verzeichnis nach Figuren; die Nummern der Geschichten bleiben schwarz.
 - **en nachgezogen** (PR #169): Jans Änderungen aus „Amendmends“ (59: die schönsten Krüge „auf seinem Hof“; Schluss von „Die fünf
   Bücher“: Abstecher ins Buch der Begegnungen, „nicht so leicht, sich nicht zu verlaufen“).
 - **Heraklit in den Initialen** (PR #169): Wer der fetten Empfehlung ab Geschichte 1 folgt, liest in den Initialen „Der Weg

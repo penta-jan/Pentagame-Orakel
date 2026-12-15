@@ -9,6 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **Buch der Begegnungen** (Titelseite): Untertitel nur noch „aus dem Dorfkrug“ / „from the village tavern“, wie bei den anderen Büchern.
 - **Titelseiten der Bücher** (PR #175, nur Fantasy-Ausgabe): wie der Einband der kleinen Bücher, jedes Buch mit eigenem
   Rahmen und einem Anklang an sein Element: Grün Ranken (`pgfornament`), Rot eiserne Beschläge mit Nieten und Schließe,
   Gelb Buchdeckel mit Kartusche und Knoten (`celtic`), Weiß eine Kette, Blau ein Wellenband, Begegnungen ein Flechtband.

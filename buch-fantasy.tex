@@ -250,8 +250,11 @@
 \expandafter\def\csname buchfarbeYellow\endcsname{yellow}\expandafter\def\csname buchfarbeWhite\endcsname{white}
 \expandafter\def\csname buchfarbeBlue\endcsname{blue}
 \newcommand{\buchbrett}[1]{\vspace{\baselineskip}{\centering\resizebox{0.42\textwidth}{!}{\hofbrett{#1}}\par}}
+% Neue Seite mit ungerader Nummer, auch in der einseitigen Fassung (dort steht sonst die Rückseite des vorigen Blatts);
+% eine nötige Leerseite bleibt ganz leer
+\newcommand{\ungeradeseite}{\clearpage\ifodd\value{page}\else\thispagestyle{empty}\null\clearpage\fi}
 \newcommand{\geschichtenbuch}[2]{%
-  \cleardoublepage\thispagestyle{empty}%
+  \ungeradeseite\thispagestyle{empty}%
   \setpartpreamble{\buchrahmen{\csname buchfarbe#1\endcsname}\vspace{2\baselineskip}{\centering\itshape #2\par}\buchbrett{\csname buchfarbe#1\endcsname}}%
   \addpart{\jesprache{Das #1 Buch}{The #1 Book}}}
 
@@ -295,13 +298,13 @@
 \input{kapitel/fantasy/\sprache/prolog}% mit „Wie man die Geschichten liest“ vor den fünf Helden, wie im Orakel
 \markboth{\jesprache{Geschichten}{Stories}}{}
 \input{build/fantasy/\sprache/kapitel}
-\cleardoublepage
+\ungeradeseite
 \setpartpreamble{\vspace{2\baselineskip}{\centering\itshape\jesprache{aus dem Dorfkrug:\\ was die beiden anderen tun,\\ während die Geschichte geschieht}{from the village tavern:\\ what the other two do\\ while the story happens}\par\buchbrett{keine}\buchrahmen{}}}
 \addpart{\jesprache{Das Buch der Begegnungen}{The Book of Encounters}}
 \markboth{\jesprache{Begegnungen}{Encounters}}{}
 \input{build/fantasy/\sprache/begegnungen}
 % Vom Ursprung des Pentagame (die Legende aus Pentagonien), dann Des Rätsels Lösung (der Reisende aus „Die fünf Bücher“)
-\input{kapitel/fantasy/\sprache/ursprung}
+\ungeradeseite\input{kapitel/fantasy/\sprache/ursprung}
 \input{kapitel/fantasy/\sprache/loesung}
 % Anhang: die beiden Verzeichnisse, dann die Elemente und das Orakel, dann die Wege durch die Geschichten
 \addchap{\jesprache{Anhang: Verzeichnis nach Figuren}{Appendix: Index by Characters}}

@@ -69,16 +69,14 @@
   \ifx\variante\vkarte
     % ---------- Variante Karte
     \fill[pergament] (0,0) rectangle (\W,245);
-    % die Karte reicht 1,5 mm in den Rücken (Toleranz der Rückenstärke: 10 %), damit vorn kein heller Streifen entsteht
-    \begin{scope}\clip (\xv-1.5,0) rectangle (\W,245);
-      \node[inner sep=0pt] at (\mv+7.5,122.5) {\includegraphics[height=245mm]{orakel-map.png}};
-    \end{scope}
+    % die ganze Karte mit ihrem Rand auf dem Deckel, nicht umgeschlagen; ihre Mitte (das Dorf) mitten auf der Vorderseite
+    \node[inner sep=0pt] at (\mv,128) {\includegraphics[width=136mm]{orakel-map.png}};
     % Titel auf einem Spruchband wie bei den Wappen der Helden, vor den Bergen, oberhalb der Mühle (die liegt bei etwa 188 mm)
     \begin{scope}[shift={(\mv,214)}, x=38mm, y=38mm]
       \wappenband{band}{\titel}{0}{1.45}{\fontsize{20}{24}\selectfont\bfseries\color{tinte}}
     \end{scope}
     \node[fill=pergament, fill opacity=0.9, text opacity=1, rounded corners=1.5mm, inner xsep=5mm, inner ysep=2mm,
-          text=tinte, font=\fontsize{13}{15}\selectfont\scshape] at (\mv,30) {Jan Suchanek};
+          text=tinte, font=\fontsize{13}{15}\selectfont\scshape] at (\mv,26) {Jan Suchanek};
     % Rücken: so groß, wie der Rücken es zulässt (Schrifthöhe = Rücken weniger je 1,8 mm), höchstens 190 mm lang
     \node[rotate=-90, text=tinte, inner sep=0pt] at (\xr+\R/2,122.5) {\rueckentext};
     % Rückseite: Klappentext und der Stein

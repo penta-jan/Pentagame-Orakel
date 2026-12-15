@@ -9,6 +9,13 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **Mitten, Rotes Buch** (PR #166): Wege nach der Karte (Wegtabelle in welt.md). de und en.
+  14 (S. 141) „stieg durch den Wald zur Mühle hinauf“; 15 (S. 143) „am Bach entlang heimtragen“; 18 (S. 149) „quer übers
+  Tal“; 19 (S. 151) „am Dorfteich vorbei über den Bach hinauf zum Gut“; 20 (S. 153) „der zum Beschlagen der Pferde
+  heraufgekommen war“; 21 (S. 155) „am Dorf vorbei herunter“, „ritt quer übers Tal zum Meierhof“; 23 (S. 159) „kam mit
+  einem Eimer talabwärts, schöpfte am Bach“; 24 (S. 161) „talaufwärts, am Dorf vorbei und über den Bach“, „durch den
+  Wald zum Kloster hinunter“. Angeglichen: 2 „am Dorfteich vorbei über den Bach hinauf zum Gut“, 8 „am Bach entlang“.
+- **welt.md:** der Teich vor dem blauen Tor heißt **Dorfteich**; neuer Abschnitt „Die Wege und das Brett“.
 - **Mitten, Grünes Buch** (PR #166): Bei jedem Ke- oder Wu-Schritt (auf dem Brett ein Sternweg) führt der Weg quer
   übers Tal am Dorf vorbei; Anfänge und Enden bleiben auf den Höfen. de und en.
   2 (S. 117) „stieg quer übers Tal hinauf zum Gut“; 3 (S. 119) „im Dorf hatte man ihr von dem Raben erzählt“;

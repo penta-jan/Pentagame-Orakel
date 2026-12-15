@@ -20,7 +20,7 @@
 
     At harvest only small bunches hung on the vines, some grapes shrivelled, some withered, but the rest as sweet as honey. The farmer walked the rows with the smith, and the smith's shoulders sagged. The knight, who was passing, stood with them for a while. “{L1}” he said. “{L2} {L4}”
 
-    The smith picked out grape after grape, only the best, more carefully than anyone would have thought him capable of. But the winepress stood in the monastery, over on the far slope. The smith climbed across the valley up to the manor and asked the knight for a horse and a cart. The knight hesitated at first, then had them harnessed.
+    The smith picked out grape after grape, only the best, more carefully than anyone would have thought him capable of. But the winepress stood in the monastery, over on the far slope. The smith climbed past the village pond and over the brook up to the manor and asked the knight for a horse and a cart. The knight hesitated at first, then had them harnessed.
 
     It made only one small cask, but a wine that people in the village still spoke of years later. The smith brought the first jug to the knight's manor, as thanks for the horse and cart. The knight tasted it and thought: “{S1}”
 3:
@@ -73,7 +73,7 @@
 
 8:
   text: |
-    Behind the monastery wall lay a piece of woodland that the monks had cleared years before but never brought under the plough; the old stumps still stuck in the ground everywhere. The farmer came across the valley and demanded that the abbot let her have it, and because he could not say no, her farmhands and the brothers dug at the stumps in spring until their hands ached. She even drove her pigs onto it, and they rooted among the stumps.
+    Behind the monastery wall lay a piece of woodland that the monks had cleared years before but never brought under the plough; the old stumps still stuck in the ground everywhere. The farmer came over along the brook and demanded that the abbot let her have it, and because he could not say no, her farmhands and the brothers dug at the stumps in spring until their hands ached. She even drove her pigs onto it, and they rooted among the stumps.
 
     But the stumps held fast, and the ground stayed cold. So the abbot went down the slope to the smith and borrowed his embers, an iron pot full, which he carried carefully across the field. They bored holes in the stumps, laid the embers inside and let them smoulder for days, stump after stump, until the wood had burned out from within. Then they pulled out what was left with the oxen and ploughed in the ash.
 
@@ -134,7 +134,7 @@
   text: |
     In spring the smith had worked harder than ever before, and all summer he lived on it as if winter would never come. He celebrated and gave away what he had: his charcoal to the neighbours, his beer to the young lads and to the monastery nails and fittings, more than it needed.
 
-    The abbot, however, was thinking of winter. When dark clouds gathered over the mountains and the hay still lay on the meadows, he wanted to know from the miller when the rain would come. She looked at the sky and at the swallows for a long time and said: in three days, no later. So they mowed and brought it in, day and night.
+    The abbot, however, was thinking of winter. When dark clouds gathered over the mountains and the hay still lay on the meadows, he climbed up through the forest to the mill and wanted to know from the miller when the rain would come. She looked at the sky and at the swallows for a long time and said: in three days, no later. So they mowed and brought it in, day and night.
 
     On the third evening the barn was full to the rafters. The smith laughed: winter was still a long way off. The abbot sat down beside him and was silent for a while. “{L1}” he then said. “{L2} {L3}”
 
@@ -145,7 +145,7 @@
 
     The smith looked at the smoking mound in disappointment. The abbot patted the last sod firm. “{L1}” he said after a while, and when the smith flared up: “{L2} {L3}”
 
-    Day and night the abbot kept watch by the kiln. On the third day the farmer came past with a heavy basket of brushwood on her back and asked him to help her carry it, only as far as the edge of the forest. He refused her kindly but firmly, for the kiln could not be left unwatched for a single hour, and shared his bread with her instead.
+    Day and night the abbot kept watch by the kiln. On the third day the farmer came past with a heavy basket of brushwood on her back, which she still had to carry home along the brook, and asked him to help her carry it, only as far as the edge of the forest. He refused her kindly but firmly, for the kiln could not be left unwatched for a single hour, and shared his bread with her instead.
 
     After twelve days he opened the kiln. Inside lay the charcoal, dense and black and heavy, enough for the smithy until spring. He gave the farmer a share of it too, for her hearth. When she laid the first charcoal on the fire at home that evening and the embers burned long and steady, she thought: “{S2}”
 
@@ -173,14 +173,14 @@
   text: |
     At harvest time the horses and oxen lost a shoe almost every day, and the way to the smithy was long. So for a few weeks the smith carried his anvil, his bellows and a basin of embers to the farmer's farm. For an anvil block he took the old oak stump on which she chopped her wood. She groaned, but she let him.
 
-    The stump held. Sparks fell on it and scorched it, but it bore the anvil and took every blow. Soon the knight came galloping up: the sparks were flying as far as the barns where the grain already lay; the fire must go. The farmer stood in front of the stump and stood up to him. As long as the harvest was out, she needed the smith here. She did not give way.
+    The stump held. Sparks fell on it and scorched it, but it bore the anvil and took every blow. Soon the knight came galloping across the valley: the sparks were flying as far as the barns where the grain already lay; the fire must go. The farmer stood in front of the stump and stood up to him. As long as the harvest was out, she needed the smith here. She did not give way.
 
     In the evening she sat down with the smith, who for the first time was disheartened. She laid her hand on the scorched wood. “{L1}” she said. “{L2} {L3}”
 
     Until the end of the harvest she set a bucket of water beside the basin of embers every evening, and no barn caught fire. Afterwards the knight came to the smithy, this time with a notched blade. He watched the smith grind it, and as he rode home with the bright blade, he thought: “{S2}”
 19:
   text: |
-    The smith wanted to cook a soup for the New Year feast that would fill the whole village. He borrowed the big iron cauldron from the knight's manor kitchen. The knight hesitated at first, then unloaded it.
+    The smith wanted to cook a soup for the New Year feast that would fill the whole village. He went past the village pond, over the brook and up to the manor, and borrowed the big iron cauldron from the knight's manor kitchen. The knight hesitated at first, then unloaded it.
 
     The smith filled it with turnips and broth, hung it over his forge and worked the bellows. At once it boiled over, and half the soup hissed into the embers. He pumped more gently, and it went cold; he pumped harder, and it boiled over again. In the end he threw down the ladle, cursing.
 
@@ -190,7 +190,7 @@
 
 20:
   text: |
-    On the knight's estate his father's old armour had hung on the wall for years, dented and tight. The smith saw it when he was shoeing the horses there and wanted it: good iron was scarce, and here it hung about uselessly. The knight hesitated; it was all he had left of his father.
+    On the knight's estate his father's old armour had hung on the wall for years, dented and tight. The smith, who had come up to shoe the horses, saw it and wanted it: good iron was scarce, and here it hung about uselessly. The knight hesitated; it was all he had left of his father.
 
     He rode down along the slope to the monastery and asked the abbot for advice. The abbot led him into the shed where the monastery plough had lain without a share for years. “{L1}” he said. “{L2} {L3}” The knight took the advice.
 
@@ -200,9 +200,9 @@
 
 21:
   text: |
-    Shortly before the harvest a wheel broke on the village harvest wagon. The smith, who usually only watched from afar, wanted at last to belong and made a tyre, a broad band of iron. He could not fit it alone; so he asked the knight to lend a hand. The knight came, not without grumbling.
+    Shortly before the harvest a wheel broke on the village harvest wagon. The smith, who usually only watched from afar, wanted at last to belong and made a tyre, a broad band of iron. He could not fit it alone; so he asked the knight to lend a hand. The knight came down past the village, not without grumbling.
 
-    The farmer had a wheel to go with it: the old one from her father's cart, the wood still sound, only the tyre long gone. All summer she had been wedging the spokes tight to make it ready for her own cart. The knight asked her for it, and she rolled it over to him hesitantly.
+    The farmer had a wheel to go with it: the old one from her father's cart, the wood still sound, only the tyre long gone. All summer she had been wedging the spokes tight to make it ready for her own cart. The knight rode across the valley to the farm and asked her for it, and she rolled it over to him hesitantly.
 
     The smith heated the tyre in his forge; the knight drew it over the wood with tongs, and the farmer poured water over it. The iron hissed and shrank tight. The smith looked at the wheel, in which his work could hardly be seen any more, and fell silent. The farmer noticed. “{L1}” she said gently. “{L2} {L3}”
 
@@ -221,7 +221,7 @@
   text: |
     In the mountain above the valley, on the monastery's land, ran a vein of silver, but the rock was so hard that every pick broke on it. The smith wanted to break it with fire, as miners have done since ancient times, piled wood in front of it and heated it until the stone almost glowed. But the rock stayed whole.
 
-    The miller came with a bucket of cold water and poured it over the glowing stone. The smith flared up in anger, saying she was ruining his work, and set himself against her; he only stoked the fire harder. Only after days did he notice that where her water had struck, the rock was cracking.
+    The miller came down the valley with a bucket, filled it at the brook and poured the cold water over the glowing stone. The smith flared up in anger, saying she was ruining his work, and set himself against her; he only stoked the fire harder. Only after days did he notice that where her water had struck, the rock was cracking.
 
     From then on they took turns, fire and water, day after day. The miller fetched the water from the brook, in two small casks on the knight's old nag, which she borrowed from him every morning. Soon the knight himself rode up with them. On the seventh day the rock split, and the vein lay open. The knight ran his hand over the bare ore and said to the smith: “{L1} {L3}”
 
@@ -229,9 +229,9 @@
 
 24:
   text: |
-    The smith wanted peat for his forge. But the miller forbade him to cut it in the fen at the foot of the mountain: her herbs grew there, and her sheep grazed at its edge. So he rose up against her openly: he dug a ditch to drain the edge and burned off the reeds. The fire ate its way into the peat and smouldered under the ground for weeks. The miller opened all the weirs and flooded the fen, and the whole valley was full of smoke.
+    The smith wanted peat for his forge and climbed up the valley with his spade, past the village and over the brook. But the miller forbade him to cut it in the fen at the foot of the mountain: her herbs grew there, and her sheep grazed at its edge. So he rose up against her openly: he dug a ditch to drain the edge and burned off the reeds. The fire ate its way into the peat and smouldered under the ground for weeks. The miller opened all the weirs and flooded the fen, and the whole valley was full of smoke.
 
-    At last the fire went out. Where the edge of the fen had been lay a piece of land, black with ash. The abbot wanted to bring it under the plough, but now the miller rose up against him: the land had been her fen. Every night she opened her weir, and the water ran back into its old channels.
+    At last the fire went out. Where the edge of the fen had been lay a piece of land, black with ash. The abbot wanted to bring it under the plough, but now the miller came down through the forest to the monastery and rose up against him: the land had been her fen. Every night she opened her weir, and the water ran back into its old channels.
 
     The abbot had ditches dug and sowed first oats, then barley, and on the ash the grain grew better than anywhere else in the valley. One evening the smith sat with him. “{L1}” the abbot said after a while. “{L3} {L4}”
 

@@ -11,7 +11,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 - **Rätseltafel** (PR #174, nur Fantasy-Ausgabe): letzte Seite, unkommentiert: 60 leere Kästchen in fünf Zeilen nach Wörtern,
   für die Initialen auf dem fetten Weg; darunter die Schlussvignette. Erzeugt von `tools/fantasy.py`, das den Satz gegen die
-  Initialen prüft. Im Deutschen steht die Tafel auf einem behauenen Stein (`bilder/raetselstein-de.png`, Jan mit Gemini,
+  Initialen prüft. Im Deutschen steht die Tafel auf einem behauenen Stein im Stil der Karte (`bilder/raetselstein-de.png`, Jan mit Gemini,
   hochgerechnet); im Englischen die gezeichnete Tafel, bis es einen englischen Stein gibt.
 - **56 kürzer** (S. 225, PR #173): „an den Obstgärten vorbei“ gestrichen, damit die Geschichte auf ihrer Seite bleibt. de und en.
 - **Karte dichter** (PR #172): Jans neue Fassung der Winterkarte (Wege begradigt, mit Gemini mehr Bäume, verschneite Büsche

@@ -217,7 +217,25 @@ def weiter2(nr):
 
 import fortsetzung as _fs
 TAB = _fs.lade_tabelle()
-TAB2 = _fs.lade_weg2()
+# Gedruckt wird Weg I (c-d-e / c-e-d, fortsetzung.yaml: erste): Auf ihm ergeben die Initialen den Heraklit-Satz
+# (15.12.2026). Weg II (c-b-x / c-x-b, nach Jahreszeiten) bleibt in fortsetzung.yaml und tools/fortsetzung.py erhalten;
+# mit GEDRUCKTER_WEG = 'II' wird er wieder gedruckt (dann müssen die Initialen neu verteilt werden).
+GEDRUCKTER_WEG = 'I'
+
+
+def _weg1():
+    """Weg I als Paar (erste, zweite Empfehlung): die erste aus fortsetzung.yaml, die zweite ist die andere."""
+    f1, f2 = {}, {}
+    for n, (a, b, c) in _fs.TRIPEL.items():
+        d, e = _fs.rest((a, b, c))
+        k = [_fs.NR[(c, d, e)], _fs.NR[(c, e, d)]]
+        if TAB[n] not in k:
+            raise SystemExit('fortsetzung.yaml: %d → %d passt nicht' % (n, TAB[n]))
+        f1[n], f2[n] = TAB[n], (k[1] if k[0] == TAB[n] else k[0])
+    return f1, f2
+
+
+TAB2 = _weg1() if GEDRUCKTER_WEG == 'I' and TAB is not None else _fs.lade_weg2()
 
 
 def initiale(text, element):
@@ -457,7 +475,7 @@ def schreibe_tafel(ziel_dir, sprache):
     n, weg = 1, ''
     for _ in range(60):
         weg += ini[n - 1]
-        n = TAB2[0][n] if TAB2 is not None else TAB[n]   # der gedruckte fette Weg (mit Weg II dessen erste Empfehlung)
+        n = TAB2[0][n] if TAB2 is not None else TAB[n]   # der gedruckte fette Weg (erste Empfehlung des gedruckten Wegs)
     if weg != ''.join(zeilen).replace(' ', ''):
         print('WARNUNG: Rätseltafel (%s) passt nicht mehr zu den Initialen: %s' % (sprache, weg))
     b, h, abst, wort = 0.62, 0.84, 0.1, 0.42      # Kästchen etwa in den Proportionen eines Großbuchstabens (cm)

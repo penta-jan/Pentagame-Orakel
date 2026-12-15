@@ -1090,7 +1090,7 @@ daten/fantasy/de/kapitel.yaml:
   41.text: 6f0c5859e3
   42.text: 71eda7c1d4
   43.text: b015ac7eae
-  44.text: 98154cbefd
+  44.text: f1ff904b6a
   45.text: 836aacfa71
   46.text: cca42f3a1f
   47.text: 3f42e9f720
@@ -1103,7 +1103,7 @@ daten/fantasy/de/kapitel.yaml:
   53.text: 654db90d5f
   54.text: bf4165c62f
   55.text: 227bf7d7c5
-  56.text: 2e51384e3f
+  56.text: 250c2f93e3
   57.text: ade7da2f91
   58.text: 3fa1bdd7f9
   59.text: 9bc35be27f
@@ -1358,14 +1358,15 @@ kapitel/fantasy/de/buecher.tex:
 - b0c7513163
 - e2563908ea
 - 133debddbd
-- c57aec1a4f
+- 0237210902
+- 55ff4fe51b
 - 68492e169a
 - 3ef5642d89
 - e63437e5b4
 - 69cab1066a
 - 025f6983b4
 - 32e6fea5ab
-- e3030a32ec
+- 6056dc41cb
 - eb43f7ae30
 - 2fbbada597
 - 7543325b69
@@ -1406,7 +1407,7 @@ kapitel/fantasy/de/loesung.tex:
 - fbfe2ce41f
 - 8558eb129c
 - 88af96dbfc
-- 4948f5da13
+- 9e9f11b9c5
 kapitel/fantasy/de/nachwort.tex:
 - d8323f8970
 - 99ce320a64

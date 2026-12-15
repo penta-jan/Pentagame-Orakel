@@ -17,7 +17,8 @@
 \usepackage{graphicx}
 \usepackage{adjustbox}
 \usepackage{tikz}
-\usetikzlibrary{calc,celtic}
+\usetikzlibrary{calc,celtic,decorations.text}
+\input{tex/wappen}% \wappenband: das Spruchband der Wappen, hier für den Titel
 \usepackage[simple]{pentpack}
 \usepackage{ifthen}
 \pagestyle{empty}
@@ -32,6 +33,7 @@
 \definecolor{pergament}{RGB}{243,237,224}
 \definecolor{tinte}{RGB}{52,40,30}
 \definecolor{leder}{RGB}{118,42,32}
+\definecolor{band}{RGB}{140,95,50}% Spruchband: hell getönt (band!12), Enden dunkler
 \definecolor{gold}{RGB}{214,176,96}
 \newcommand{\titel}{\jesprache{Geschichten aus Pentagonien}{Tales from Pentagonia}}
 \newcommand{\untertitel}{\jesprache{Die schlaue Bäuerin, der starke Schmied,\\ der arbeitsame Abt, der rechtschaffene Ritter\\ und die weise Müllerin}%
@@ -70,10 +72,10 @@
     \begin{scope}\clip (\xv,0) rectangle (\W,245);
       \node[inner sep=0pt] at (\mv+7.5,122.5) {\includegraphics[height=245mm]{orakel-map.png}};
     \end{scope}
-    % Titel auf einem Pergamentschild über den Bergen, oberhalb der Mühle (die liegt bei etwa 188 mm)
-    \node[fill=pergament, fill opacity=0.9, text opacity=1, draw=tinte, line width=0.6pt, double, double distance=1pt,
-          rounded corners=2mm, inner xsep=6mm, inner ysep=3mm, text=tinte, font=\titelgroesse\bfseries] at (\mv,212)
-      {\titel};
+    % Titel auf einem Spruchband wie bei den Wappen der Helden, vor den Bergen, oberhalb der Mühle (die liegt bei etwa 188 mm)
+    \begin{scope}[shift={(\mv,214)}, x=38mm, y=38mm]
+      \wappenband{band}{\titel}{0}{1.45}{\fontsize{20}{24}\selectfont\bfseries\color{tinte}}
+    \end{scope}
     \node[fill=pergament, fill opacity=0.9, text opacity=1, rounded corners=1.5mm, inner xsep=5mm, inner ysep=2mm,
           text=tinte, font=\fontsize{13}{15}\selectfont\scshape] at (\mv,30) {Jan Suchanek};
     % Rücken: so groß, wie der Rücken es zulässt (Schrifthöhe = Rücken weniger je 1,8 mm), höchstens 190 mm lang

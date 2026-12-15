@@ -1053,65 +1053,65 @@ daten/fantasy/de/figuren.yaml:
   Wasser.wesen: 7358a64349
 daten/fantasy/de/kapitel.yaml:
   1.text: 95811958fd
-  10.text: d6574db0f0
-  11.text: 60b6ec8e24
-  12.text: 0bb13a1828
+  10.text: 018e6e9701
+  11.text: 6e47f7f480
+  12.text: afc82c0b5b
   13.text: 9f50cb03ec
-  14.text: 6310b8083f
-  15.text: 209c77a3f7
+  14.text: c9aae111c7
+  15.text: c0f50765c8
   16.text: 01404e5f7b
   17.text: a1a8cf68ba
-  18.text: 29e23a1055
-  19.text: 19024c02e8
-  2.text: 57c6e2b091
-  20.text: ea198bd3ba
-  21.text: 53bcb4d780
+  18.text: 7ebc210d9a
+  19.text: daabac92a1
+  2.text: 997c2d2a88
+  20.text: b3c5a2c2ae
+  21.text: 6366124dc0
   22.text: 964658699c
-  23.text: fbbf8c01bb
-  24.text: 456f58e013
+  23.text: fa0bcb9c52
+  24.text: 3746603e74
   25.text: 67c83c832a
-  26.text: 1df1ff6479
-  27.text: 9cc591c9f5
+  26.text: fc47c6633a
+  27.text: 6e0075aacc
   28.text: 5e8159eb6e
-  29.text: 23ee9d3b27
-  3.text: 6d52d962b2
-  30.text: 90ef4dc3fd
-  31.text: f4c4c88a88
-  32.text: 08159e4534
-  33.text: e7c1f597db
-  34.text: 358443ecb9
-  35.text: c6c8455609
-  36.text: 063f779991
+  29.text: a7861c840b
+  3.text: b4693fc497
+  30.text: c15bcb9904
+  31.text: 7f7283a292
+  32.text: 948d37a48f
+  33.text: c1c60bfdfa
+  34.text: d4fae870e0
+  35.text: 537fd9ed34
+  36.text: 18f17b30a3
   37.text: bb4c5b644d
-  38.text: 87df6c643c
-  39.text: 1ebd6dc3ae
+  38.text: 7e526f37a8
+  39.text: 7cd5ef0afa
   4.text: a98b273416
   40.text: 6498f882fc
-  41.text: 592800b7af
-  42.text: 72b9e7b431
-  43.text: 8abfc0d2c8
-  44.text: df8a6bd20a
-  45.text: 633ec2af78
-  46.text: 2cb8012552
-  47.text: c694b319fb
+  41.text: b5fff7e6b6
+  42.text: 29d919e6ad
+  43.text: 43b4a7636f
+  44.text: 9f2e991640
+  45.text: e1390169c5
+  46.text: f0077cbefc
+  47.text: 9b7f47be2f
   48.text: c14e894f4a
   49.text: fb7c014fe9
-  5.text: 22a078480b
-  50.text: 1c6548bd70
-  51.text: a78f3317c2
+  5.text: fb7373225f
+  50.text: f718a244f3
+  51.text: 3efe322333
   52.text: fceedeaf4a
-  53.text: 1d4ee8a4e0
-  54.text: 80f7f00e19
-  55.text: 324575f027
-  56.text: 3db6f8957e
-  57.text: 39cff6dd19
-  58.text: 34fb57b424
-  59.text: 309ca223fc
-  6.text: 91142c841d
-  60.text: f7320e35ce
-  7.text: c708d5da9c
-  8.text: 560525ed31
-  9.text: 2d139f4aba
+  53.text: d2f8e644cf
+  54.text: a21545c400
+  55.text: 227bf7d7c5
+  56.text: 6ba2ecf3f6
+  57.text: ec3435feef
+  58.text: 23a4a15ac4
+  59.text: 4f9b2b4277
+  6.text: b1fc194a86
+  60.text: 9785f9177e
+  7.text: ccd3550f06
+  8.text: 8b6b729c8e
+  9.text: 39591df5c4
 daten/fantasy/de/portraets.yaml:
   Erde.text: 12898730c8
   Feuer.text: 00621247fe
@@ -1354,24 +1354,19 @@ kapitel/fantasy/de/buecher.tex:
 - 4eb092a35c
 - bc60bca79b
 - 973dbf4d20
-- 2fbbada597
-- d6247f73be
+- 48c974a8a0
+- b0c7513163
 - e2563908ea
 - 133debddbd
-- 2fbbada597
-- f44f15b32e
-- 2fbbada597
-- ef22bd0849
+- c57aec1a4f
+- 68492e169a
 - 3ef5642d89
 - e63437e5b4
-- 2fbbada597
-- e6dc1ef6f6
+- 69cab1066a
 - 025f6983b4
-- ca3e1d979c
-- 2fbbada597
-- ed88afcc4d
-- 2fbbada597
-- 0abcad7ffc
+- 32e6fea5ab
+- e3030a32ec
+- eb43f7ae30
 - 2fbbada597
 - e0c72cf920
 kapitel/fantasy/de/fuenf.tex:

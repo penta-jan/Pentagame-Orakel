@@ -9,6 +9,37 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **Mitten, Blaues Buch** (PR #166): de und en. 50 (S. 213) „ging am Bach entlang hinüber zum Abt“; 51 (S. 215) „quer
+  übers Tal herübergeritten“; 53 (S. 219) „oben am Dorf vorbei“; 54 (S. 221) „vom Dorf den Weg herauf“; 55 (S. 223) „über
+  den Bach herauf“; 56 (S. 225) „ging an den Obstgärten vorbei hinunter zur Schmiede“; 57 (S. 227) „ging hinunter zum
+  Schmied“, „ging unten am Dorf vorbei hinauf zum Ritter“; 58 (S. 229) „kam durch den Wald herauf“; 59 (S. 231) „stieg zur
+  Mühle hinauf“; 60 (S. 233) „kam durch den Wald herunter“, „kam am Bach entlang herüber“.
+- **Mitten, Weißes Buch** (PR #166): de und en. 38 (S. 189) „trug die Klinge hinab und über den Bach zum Schmied“;
+  39 (S. 191) „und stieg durch den Wald zur Mühle hinauf“; 41 (S. 195) „stieg er hinauf zur Müllerin“; 42 (S. 197) „vom
+  Meierhof herübergelaufen“; 43 (S. 199) „ritt er quer übers Tal zur Bäuerin“; 44 (S. 201) „kam oben am Dorf vorbei
+  herüber“; 45 (S. 203) „ritt der Ritter hinüber zum Meierhof“, „ging die Bäuerin flussabwärts zum Abt“; 46 (S. 205) neuer
+  Satz „Er brachte sie unten am Dorf vorbei hinab in die Schmiede.“; 47 (S. 207) „kam über den Bach herab“.
+- **Mitten, Gelbes Buch** (PR #166): de und en. 26 (S. 165) „ritt quer übers Tal hinüber“; 27 (S. 167) „Der Schmied kam
+  zum Gut herauf, und sie brachen auf.“; 29 (S. 171) „lief unten am Dorf vorbei zum Gut hinauf“; 30 (S. 173) „durch den
+  verschneiten Wald herunter“; 31 (S. 175) der Garten „oben am Hang, hoch über dem Bach“ (darum braucht der Abt Wasser
+  aus dem Teich der Müllerin), „stieg durch den Wald zur Müllerin hinauf“; 32 (S. 177) „stieg er hinauf zur Müllerin“;
+  33 (S. 179) „stieg er zur Mühle hinauf“, „schickte ihn wieder hinab in seine Schmiede“; 34 (S. 181) „trug sie
+  flussaufwärts heim“; 35 (S. 183) „kam am Bach entlang zum Kloster herüber“; 36 (S. 185) „ihren Wagen am Bach herab und
+  dann hoch zum Kloster kommen“, „kam der Ritter quer übers Tal“.
+- **Mitten, Rotes Buch** (PR #166): Wege nach der Karte (Wegtabelle in welt.md). de und en.
+  14 (S. 141) „stieg durch den Wald zur Mühle hinauf“; 15 (S. 143) „am Bach entlang heimtragen“; 18 (S. 149) „quer übers
+  Tal“; 19 (S. 151) „am Dorfteich vorbei über den Bach hinauf zum Gut“; 20 (S. 153) „der zum Beschlagen der Pferde
+  heraufgekommen war“; 21 (S. 155) „am Dorf vorbei herunter“, „ritt quer übers Tal zum Meierhof“; 23 (S. 159) „kam mit
+  einem Eimer talabwärts, schöpfte am Bach“; 24 (S. 161) „talaufwärts, am Dorf vorbei und über den Bach“, „durch den
+  Wald zum Kloster hinunter“. Angeglichen: 2 „am Dorfteich vorbei über den Bach hinauf zum Gut“, 8 „am Bach entlang“.
+- **welt.md:** der Teich vor dem blauen Tor heißt **Dorfteich**; neuer Abschnitt „Die Wege und das Brett“.
+- **Mitten, Grünes Buch** (PR #166): Bei jedem Ke- oder Wu-Schritt (auf dem Brett ein Sternweg) führt der Weg quer
+  übers Tal am Dorf vorbei; Anfänge und Enden bleiben auf den Höfen. de und en.
+  2 (S. 117) „stieg quer übers Tal hinauf zum Gut“; 3 (S. 119) „im Dorf hatte man ihr von dem Raben erzählt“;
+  5 (S. 123) „auf den Dorfplatz zurückkam“; 6 (S. 125) „am Dorf vorbei hinauf zur Mühle“; 7 (S. 127) „Brücke beim Dorf“;
+  8 (S. 129) „kam übers Tal herüber“; 9 (S. 131) „ging hinüber ins Kloster“, „am Dorf vorbei zur Mühle hinauf“;
+  10 (S. 133) „der gerade vom Dorf herüberkam“; 11 (S. 135) „Am Rain oberhalb des Dorfes“; 12 (S. 137) „kam übers Tal“,
+  „im Dorf davon gehört“.
 - **Schlussvignette** (PR #165, Fantasy-Ausgaben): nach jeder Geschichte und jeder Begegnung ein kleines Pentagramm im
   Kreis, zentriert, mit etwas Abstand, vor den Verweisen. Keine Geschichte läuft über.
 - **Die Bücher kleiner** (PR #164, Fantasy-Ausgaben, S. 7–12): alle so groß wie das Buch der Abtei (12 % der

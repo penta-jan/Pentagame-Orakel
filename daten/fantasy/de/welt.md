@@ -52,7 +52,7 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
 - **Namen** (Jans Fassung von `land.tex`, 11.12.2026): das **Drudental** in den südlichen Ausläufern der
   **Drudenberge**, das Dorf **Druweiler**. **Drude** heißt jetzt der Bach selbst, von der Mühle an. Im Tal ist er ein **Bach**, kein Fluss
   (nicht schiffbar); in den Geschichten bleibt er „der Bach“. In der Dorfmitte ein Platz mit Kirchlein, Brunnen und Linde,
-  an ihrer Wurzel ein uralter **Runenstein**. Vor dem blauen Tor bildet der Bach einen Teich; vor dem roten Tor liegen
+  an ihrer Wurzel ein uralter **Runenstein**. Vor dem blauen Tor bildet der Bach einen Teich, den **Dorfteich** (Jan, 15.12.2026); vor dem roten Tor liegen
   rötliche Felsen am Waldrand. Gilt `land.tex`, wo es dem Folgenden widerspricht.
 - **Das Tal** läuft von Norden nach Süden und hat Berge an drei Seiten. Im Norden **der Berg** mit dem
   **Pass** (27, 52) und den **Bergdörfern** (13); dort zieht das Wetter auf (14). An den Hängen Wald
@@ -123,6 +123,32 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
   im Kloster (2).
 - **Die Straße** kommt von der Stadt talaufwärts, an der Schmiede vorbei durchs Dorf, am Gut des Ritters
   vorüber und über den Pass.
+
+## Die Wege und das Brett (15.12.2026)
+
+Auf dem Brett sind die Höfe die Ecken und die Tore die Kreuzungen (jedes Tor in der Farbe des Hofes gegenüber).
+**Sheng und Xie** (nähren, annehmen) sind Wege am Rand des Tals von Hof zu Hof (oder innen von Tor zu Tor um das
+Dorf herum); **Ke und Wu** (bändigen, sich widersetzen) sind die Sternwege quer durchs Tal, an zwei Toren vorbei am
+Dorf vorüber. Geschichten beginnen und enden auf den Höfen (wegen der fünf Bücher); bei jedem Ke- oder Wu-Schritt
+führt der Weg in der Mitte der Geschichte am Dorf vorbei. Nach der Stelle im Buch: 1, 4 ganz am Rand; 2, 3, 5, 6 im
+zweiten Teil am Dorf vorbei; 7, 8, 10, 11 im ersten Teil; 9, 12 zweimal. (Rechnerisch ginge auch: Ke/Wu vom Hof zu
+einem Tor; dann begännen 20 Geschichten am Dorf und 20 endeten dort. Verworfen, weil die Rahmengeschichte von Hof zu
+Hof führt.)
+
+Was an den Wegen liegt (nach der Karte `orakel-map.png`):
+
+| Weg | Art | am Weg |
+|---|---|---|
+| Mühle ↔ Kloster | Stern | das Tal hinauf und hinunter, durch den Nadelwald, rotes und grünes Tor; nirgends über den Bach |
+| Mühle ↔ Schmiede | Stern | bergan/bergab, talauf/talab, Obstgärten, Lehmgrube am gelben Tor, Brücke beim weißen Tor |
+| Meierhof ↔ Kloster | Stern | am Bach entlang, weißes und blaues Tor, am Dorfteich vorbei |
+| Meierhof ↔ Rittergut | Stern | quer (Ost–West), Brücke beim Meierhof, Lehmgrube, gelbes und rotes Tor, nördlich am Dorf |
+| Schmiede ↔ Rittergut | Stern | schräg von Südost nach West, am Dorfteich über den Bach, blaues und grünes Tor, südlich am Dorf |
+| Kloster ↔ Schmiede | Ring | quer unten im Tal, Brücke beim Kloster; nicht am Dorf vorbei |
+| Mühle ↔ Meierhof | Ring | am oberen Bach, am Weiher der Bäuerin |
+| Meierhof ↔ Schmiede | Ring | durch die Felder an der Ostseite |
+| Kloster ↔ Rittergut | Ring | an der Westflanke, am Steinbruch |
+| Rittergut ↔ Mühle | Ring | durch den Nadelwald, zum Pass hin |
 
 ## Das Dorf
 

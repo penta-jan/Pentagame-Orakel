@@ -23,6 +23,7 @@
 \newcommand{\motto}[1]{\par\vspace{0.2\baselineskip}{\raggedleft\small\itshape #1\par}\vspace{0.6\baselineskip}}
 \usepackage{xcolor}
 \usepackage{tikz}
+\usepackage{amssymb}% \bigstar
 \usepackage[simple]{pentpack}% das Brett auf den Büchern in „Die fünf Bücher“
 \newfontfamily\cjk{Noto Serif CJK TC}
 \input{tex/kreise}
@@ -143,7 +144,13 @@
   \motto{#4}\gdef\wer{#3}\noindent\ignorespaces}
 % Am Fuß der Begegnung: wer an wem handelt (rein technisch)
 % Ende wie im Orakel: nur die Verweise, ohne die kursive Zeile „wer an wem“
-\newcommand{\begegnungsende}[1]{\par\vfill{\centering\footnotesize #1\par}}
+% Vignette am Ende jeder Geschichte und Begegnung: ein Stern, mit etwas Abstand unter dem Text
+% (ein kleines Pentagramm im Kreis, wie das Brett auf den Büchern, eine Ecke oben)
+\newcommand{\pentagrammvignette}{\tikz[baseline=-0.5ex, line width=0.55pt, line join=round]{%
+  \draw (0,0) circle (0.62em);
+  \draw (90:0.62em) -- (234:0.62em) -- (18:0.62em) -- (162:0.62em) -- (306:0.62em) -- cycle;}}
+\newcommand{\schlussstern}{\par\bigskip{\centering\pentagrammvignette\par}}
+\newcommand{\begegnungsende}[1]{\schlussstern\vfill{\centering\footnotesize #1\par}}
 \newcommand{\wer}{}
 \newcommand{\begegnungslink}[2]{\hyperlink{begegnung:#1}{\verznr{#1}\enspace #2}}
 
@@ -172,7 +179,7 @@
 \newcommand{\begegnungsnr}[1]{\hyperlink{begegnung:#1}{#1}}
 % Am Ende jeder Geschichte die ergänzenden Begegnungen (die zwei übrigen Figuren)
 % Darüber, rein technisch: wer an wem handelt; dann der Hinweis auf die ergänzenden Begegnungen
-\newcommand{\ergaenzend}[1]{\par\vfill{\centering\footnotesize #1\par}}
+\newcommand{\ergaenzend}[1]{\schlussstern\vfill{\centering\footnotesize #1\par}}
 % Alphabetisches Verzeichnis (Anhang)
 \newcommand{\alphabetbuchstabe}[1]{\par\pagebreak[2]\medskip\noindent{\bfseries #1}\par\nopagebreak}
 \newcommand{\alphabeteintrag}[2]{\noindent\hangindent=1em #1\nobreak\dotfill\nobreak\,#2\par}

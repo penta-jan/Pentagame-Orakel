@@ -9,6 +9,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **Fehler im Heraklit-Rätsel gefunden** (PR #182): Die Initialen folgen Weg I, gedruckt wird aber Weg II (erste Empfehlung). Auf
+  dem gedruckten fetten Weg ergeben sie darum nichts. `tools/fantasy.py` prüft jetzt den gedruckten Weg und warnt. Korrektur folgt.
 - **Umschlag Rücken 12 mm** (PR #181): nach der Druckdatenprüfung von WIRmachenDRUCK (Auftrag 755152-10) Doppelseite 348 × 245 mm
   (12 mm Rücken, 15 mm Beschnitt); `FRUECKEN = 12`.
 - **Fantasy-Ausgabe zum Probedruck** (PR #179): Umschlag `umschlag-fantasy.tex` (Hardcover A5, wie das Orakel): vorn die Karte

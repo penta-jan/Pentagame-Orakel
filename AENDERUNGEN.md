@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
-- **Mitten, Grünes Buch** (PR #NR): Bei jedem Ke- oder Wu-Schritt (auf dem Brett ein Sternweg) führt der Weg quer
+- **Mitten, Grünes Buch** (PR #166): Bei jedem Ke- oder Wu-Schritt (auf dem Brett ein Sternweg) führt der Weg quer
   übers Tal am Dorf vorbei; Anfänge und Enden bleiben auf den Höfen. de und en.
   2 (S. 117) „stieg quer übers Tal hinauf zum Gut“; 3 (S. 119) „im Dorf hatte man ihr von dem Raben erzählt“;
   5 (S. 123) „auf den Dorfplatz zurückkam“; 6 (S. 125) „am Dorf vorbei hinauf zur Mühle“; 7 (S. 127) „Brücke beim Dorf“;

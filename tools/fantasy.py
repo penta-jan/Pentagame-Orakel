@@ -242,7 +242,8 @@ def schritt(a, b):
 # Texte der Fantasy-Ausgabe, die das Werkzeug selbst schreibt (Verweise, Gruppen, Verzeichnis)
 FTEXTE = {
     'de': {'dieweil': 'Was tun %s und %s derweil? Lies Begegnung %s oder %s.',
-           'zurueck': 'Zurück zu %s, %s und %s: Lies %s.',
+           'zurueck': 'Zurück: %s.',
+           'bweiter': '\\textbf{Weiter im Buch der Begegnungen: Lies %s} oder %s.',
            'zuvor': 'Was geschah zuvor? Lies %s.',
            'weiter': 'Wie geht es weiter? Lies %s.',
            'weiterfett': '\\textbf{Wie geht es weiter? Lies im %(buch)s Buch die %(a)s} oder %(b)s.',
@@ -251,7 +252,8 @@ FTEXTE = {
                     'Wasser': ('Blaue', 'Blauen', 'aus der Mühle')},
            'artikel': ('Der', 'Die', 'Das'), 'offen': 'noch nicht geschrieben'},
     'en': {'dieweil': "And %s and %s meanwhile? Read Encounter %s or %s.",
-           'zurueck': 'Back to %s, %s and %s: read %s.',
+           'zurueck': 'Back: %s.',
+           'bweiter': '\\textbf{On in the Book of Encounters: read %s}, or %s.',
            'zuvor': 'What happened before? Read %s.',
            'weiter': 'What happens next? Read %s.',
            'weiterfett': '\\textbf{What happens next? Read %(a)s in the %(buch)s Book}, or %(b)s.',
@@ -284,8 +286,45 @@ def buchverweis(T, ft, sprache, nummern, fett=None):
     return teile[0] if len(teile) == 1 else ', '.join(teile[:-1]) + (',' if sprache == 'en' and len(teile) > 2 else '') + oder + teile[-1]
 
 
+def buchkurz(T, ft, sprache, nummern):
+    """„Grünes Buch 1 oder 2, Rotes 12 oder 21“ / „Green Book 1 or 2, Red 12 or 21“."""
+    gruppen = []
+    for n in nummern:
+        b = T[n]['elemente'][0]
+        z = '\\geschichtennr{%d}' % n
+        if gruppen and gruppen[-1][0] == b:
+            gruppen[-1][1].append(z)
+        else:
+            gruppen.append((b, [z]))
+    oder = ' oder ' if sprache == 'de' else ' or '
+    # „Buch“ nur beim ersten, wie in buchverweis, damit die Zeile nicht umbricht
+    return ', '.join('%s%s %s' % (ft['buch'][b][0] + ('s' if sprache == 'de' else ''),
+                                  (' Buch' if sprache == 'de' else ' Book') if i == 0 else '', oder.join(zs))
+                     for i, (b, zs) in enumerate(gruppen))
+
+
+def _bwege():
+    """Die beiden Wege durch das Buch der Begegnungen (fortsetzung.yaml, begegnungen: klein, gross), geprüft."""
+    d = yaml.safe_load(open(os.path.join(os.path.dirname(__file__), '..', 'daten', 'fantasy', 'fortsetzung.yaml'), encoding='utf-8'))
+    wege = (d['begegnungen']['klein'], d['begegnungen']['gross'])
+    paar = {}
+    n = 0
+    for a in EL:
+        for s in SCHRITTE:
+            paar[BUCHSTABEN[n]] = (a, ziel(a, s))
+            n += 1
+    for w in wege:
+        assert sorted(w) == sorted(BUCHSTABEN), w
+        for i in range(20):
+            x, y = paar[w[i]], paar[w[(i + 1) % 20]]
+            assert x[1] == y[0], (w, w[i], w[(i + 1) % 20])
+        assert all(w[(w.index(c) + 1) % 20] != wege[0][(wege[0].index(c) + 1) % 20] for c in w) or w == wege[0], 'beide Wege gleich bei ' + w
+    return wege
+
+
 def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir, sprache='de'):
     ft = FTEXTE[sprache]
+    BWEGE = _bwege()
     if sprache == 'de':
         namen, fu, nenne = mit_namen, fuelle, (lambda x: F[x]['name'])
         wer_satz = lambda A, B, s: satz_handlung(A, B, s)
@@ -312,8 +351,9 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir, sprache='de'):
             rest = [x for x in EL if x not in (a, b)]
             nummern = [n for n in sorted(T) if sorted(T[n]['elemente']) == sorted(rest)]
             nummern.sort(key=lambda n: (EL.index(T[n]['elemente'][0]), n))
-            out.append('\\begegnungsende{%s}' % (ft['zurueck'] % (
-                *(nenne(x) for x in rest), buchverweis(T, ft, sprache, nummern))))
+            out.append('\\begegnungsende{%s\\par %s}' % (
+                ft['bweiter'] % tuple('\\begegnungsnr{%s}' % w[(w.index(buchstabe[k]) + 1) % 20] for w in BWEGE),
+                ft['zurueck'] % buchkurz(T, ft, sprache, nummern)))
     with open(os.path.join(ziel_dir, 'begegnungen.tex'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(out) + '\n')
     # Geschichten

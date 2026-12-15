@@ -9,6 +9,13 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **en nachgezogen** (PR #169): Jans Änderungen aus „Amendmends“ (59: die schönsten Krüge „auf seinem Hof“; Schluss von „Die fünf
+  Bücher“: Abstecher ins Buch der Begegnungen, „nicht so leicht, sich nicht zu verlaufen“).
+- **Heraklit in den Initialen** (PR #169): Wer der fetten Empfehlung ab Geschichte 1 folgt, liest in den Initialen „Der Weg
+  hinauf und hinab ist ein und derselbe; was du suchst, bist du selbst“ (Heraklit, Diels B 60, und ein Nachsatz; genau
+  60 Buchstaben). Dafür beginnen 57 Geschichten anders, meist nur umgestellt (S. 113+2n); in 7 der Hammer ausdrücklich,
+  in 10 „um diese Zeit“ statt „im Herbst“. en ebenso, mit eigenem Satz: „The way up and the way down are one and the same;
+  what you seek is in yourself“ (60 Buchstaben, derselbe Weg).
 - **Wege durch das Buch der Begegnungen** (PR #168, nur Fantasy-Ausgabe): unter jeder Begegnung zuerst „**Weiter im Buch
   der Begegnungen: Lies X** oder Y.“ (wer geantwortet hat, beginnt die nächste), darunter „Zurück: Grünes Buch 1 oder 2,
   Rotes 12 oder 21 …“ statt „Zurück zu …: Lies …“. Kleiner Zyklus AEINR BSOKF CLTGP DQHUM (vier Runden: geben, nehmen,

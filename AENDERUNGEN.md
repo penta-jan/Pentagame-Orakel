@@ -9,6 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **56 kürzer** (S. 225, PR #173): „an den Obstgärten vorbei“ gestrichen, damit die Geschichte auf ihrer Seite bleibt. de und en.
 - **Karte dichter** (PR #172): Jans neue Fassung der Winterkarte (Wege begradigt, mit Gemini mehr Bäume, verschneite Büsche
   und Felsen, keine leeren Flächen mehr), wie zuvor auf 1726 × 2304 Pixel hochgerechnet; in beiden Büchern (S. 62).
 - **Schlussvignette** (PR #171, nur Fantasy-Ausgabe): fünf Pentagramme im Kreis, klein – mittel – groß – mittel – klein, statt eines.

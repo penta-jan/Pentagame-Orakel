@@ -3,7 +3,7 @@
 % Mit XeLaTeX kompilieren:  xelatex main-fantasy.tex
 % Druckfassung zweiseitig: xelatex "\def\druck{1}\input{main-fantasy}"
 \ifdefined\druck
-  \documentclass[11pt,paper=a5,DIV=12,headings=small,twoside=true,open=any]{scrbook}
+  \documentclass[11pt,paper=a5,DIV=14,BCOR=8mm,headings=small,twoside=true,open=any]{scrbook}
 \else
   \documentclass[11pt,paper=a5,DIV=12,headings=small,twoside=false]{scrbook}
 \fi

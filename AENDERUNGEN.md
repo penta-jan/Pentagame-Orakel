@@ -9,6 +9,11 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **Fantasy-Ausgabe zum Probedruck** (PR #179): Umschlag `umschlag-fantasy.tex` (Hardcover A5, wie das Orakel): vorn die Karte
+  mit dem Titel auf einem Pergamentschild oberhalb der Mühle, Rücken so groß wie möglich, hinten Klappentext und der
+  Rätselstein; de und en. `make fantasy-druck` baut Innenteil (zweiseitig, 8 mm Bindekorrektur, DIV 14, 3 mm Beschnitt,
+  128 Seiten) und Umschläge; Rücken vorläufig 10 mm (`FRUECKEN`). Die Rahmen der Titelseiten stehen im Druck um die halbe
+  Bindekorrektur nach außen.
 - **Druckfassung zweiseitig** (Fantasy-Ausgabe): Kopfzeile innen die Schilde, außen das Buch, damit das Buch auch auf den
   linken Seiten steht.
 - **Ungerade Seiten** (nur Fantasy-Ausgabe): die fünf Bücher, das Buch der Begegnungen und „Vom Ursprung des Pentagame“ beginnen

@@ -15,6 +15,7 @@
 \newlength{\umbreite}\setlength{\umbreite}{336mm+\ruecken mm}
 \usepackage[paperwidth=\umbreite,paperheight=245mm,margin=0pt]{geometry}
 \usepackage{graphicx}
+\usepackage{adjustbox}
 \usepackage{tikz}
 \usetikzlibrary{calc,celtic}
 \usepackage[simple]{pentpack}
@@ -52,6 +53,7 @@
   You begin anywhere and follow the paths through the valley. Whoever goes all the way arrives back where they
   began, and perhaps finds something more.}}
 \newcommand{\titelgroesse}{\fontsize{22}{26}\selectfont}
+\newcommand{\rueckentext}{\adjustbox{max width=190mm}{\resizebox*{!}{\ruecken mm-3.6mm}{\bfseries\titel\quad\mdseries Jan Suchanek}}}
 % Titel und Untertitel als Tabelle (Zeilenumbrüche in Gruppen vertragen sich nicht mit align in TikZ-Knoten)
 \newcommand{\titelblock}{\begin{tabular}{@{}c@{}}{\titelgroesse\selectfont\bfseries\titel}\\[3mm]
   {\fontsize{9.5}{12}\selectfont\itshape\begin{tabular}{@{}c@{}}\untertitel\end{tabular}}\end{tabular}}
@@ -68,15 +70,14 @@
     \begin{scope}\clip (\xv,0) rectangle (\W,245);
       \node[inner sep=0pt] at (\mv+7.5,122.5) {\includegraphics[height=245mm]{orakel-map.png}};
     \end{scope}
-    % Titel auf einem Pergamentschild über den Bergen
+    % Titel auf einem Pergamentschild über den Bergen, oberhalb der Mühle (die liegt bei etwa 188 mm)
     \node[fill=pergament, fill opacity=0.9, text opacity=1, draw=tinte, line width=0.6pt, double, double distance=1pt,
-          rounded corners=2mm, inner xsep=7mm, inner ysep=4mm, text=tinte] at (\mv,196)
-      {\titelblock};
+          rounded corners=2mm, inner xsep=6mm, inner ysep=3mm, text=tinte, font=\titelgroesse\bfseries] at (\mv,212)
+      {\titel};
     \node[fill=pergament, fill opacity=0.9, text opacity=1, rounded corners=1.5mm, inner xsep=5mm, inner ysep=2mm,
           text=tinte, font=\fontsize{13}{15}\selectfont\scshape] at (\mv,30) {Jan Suchanek};
-    % Rücken
-    \node[rotate=-90, font=\fontsize{13}{15}\selectfont, text=tinte] at (\xr+\R/2,122.5)
-      {\textbf{\titel}\qquad Jan Suchanek};
+    % Rücken: so groß, wie der Rücken es zulässt (Schrifthöhe = Rücken weniger je 1,8 mm), höchstens 190 mm lang
+    \node[rotate=-90, text=tinte, inner sep=0pt] at (\xr+\R/2,122.5) {\rueckentext};
     % Rückseite: Klappentext und der Stein
     \node[text width=112mm, align=justify, font=\fontsize{10}{13.2}\selectfont, text=tinte, anchor=north] at (\mh,218)
       {\klappentext};

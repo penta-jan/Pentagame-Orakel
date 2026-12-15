@@ -548,7 +548,7 @@ Morgana sah das Beet voller Blüten und lächelte. »Was den Winter über in dir
 
 In einer Frühjahrsnacht riss das Hochwasser den Stall neben der Mühle fort. Morgana hatte ihre Schafe noch im Dunkeln den Hang hinaufgetrieben; am Morgen stand sie mit ihnen am leeren Ufer. Sie gab die Schafe der Bäuerin, die herbeigelaufen war: Die solle sie in ihren Stall nehmen; sie selbst wisse nicht, wohin mit ihnen.
 
-Die Bäuerin ging zum Abt und bat ihn, Morgana Land des Klosters zu geben, oben am Hang über der Mühle, wo kein Wasser hinkam. Der Abt zögerte; eine Frau, über die im Dorf so viel geredet wurde, auf Klosterland. Dann gab er ihr den alten Schafpferch am Waldrand.
+Die Bäuerin ging am Bach entlang hinüber zum Abt und bat ihn, Morgana Land des Klosters zu geben, oben am Hang über der Mühle, wo kein Wasser hinkam. Der Abt zögerte; eine Frau, über die im Dorf so viel geredet wurde, auf Klosterland. Dann gab er ihr den alten Schafpferch am Waldrand.
 
 Den ganzen Sommer baute Morgana mit ihrem Mühlknecht dort oben einen neuen Stall. Abends stand sie oft am Hang und sah hinunter zu der Stelle, an der der alte gestanden hatte. Der Abt fand sie dort und blieb neben ihr stehen. »Lass dich mitnehmen, wenn es dich losreißt«, sagte er schließlich. »Was dich bisher hielt, ist fort, doch die Kraft, Wurzeln zu schlagen, trägst du in dir. Wo du ankommst, kannst du neu beginnen.«
 
@@ -559,7 +559,7 @@ Im Herbst brachte die Bäuerin die Schafe zurück, und die Lämmer waren groß g
 
 Im Frühjahr gab Morgana der Bäuerin ein Waisenlamm. Die Bäuerin zog es mit dem Saughorn auf, trug es im Arm durch den letzten Schnee und ließ es neben dem Herd schlafen.
 
-Im Herbst kam der Ritter von der Hirschjagd vorbeigeritten, und der Wind fuhr ihm durch den Mantel. Er wollte die Wolle des Schafs, jetzt gleich, für einen neuen Umhang. Die Bäuerin weigerte sich. Das Schaf solle seine Wolle über den Winter behalten; im Frühjahr könne er sie haben. Der Ritter ritt fröstelnd heim.
+Im Herbst kam der Ritter von der Hirschjagd quer übers Tal herübergeritten, und der Wind fuhr ihm durch den Mantel. Er wollte die Wolle des Schafs, jetzt gleich, für einen neuen Umhang. Die Bäuerin weigerte sich. Das Schaf solle seine Wolle über den Winter behalten; im Frühjahr könne er sie haben. Der Ritter ritt fröstelnd heim.
 
 Im Mai schor die Bäuerin das Schaf zum ersten Mal, vorsichtig, Strich um Strich. Morgana saß dabei und sah zu, wie es danach, mager und nackt, zurück auf die Weide sprang. »Begleite, was du großziehst, durch das ganze Jahr«, sagte sie. »Erst hilfst du ihm auf die Beine, dann nimmst du ihm etwas ab, und es wächst trotzdem weiter. Wer gut begleitet, nimmt nur, was nachwachsen kann.«
 
@@ -583,7 +583,7 @@ Im Mai kam ein später Frost und nahm Morgana fast alle Blüten ihres alten Apfe
 
 Der Ritter sah ihr dabei zu. Als sie zögerte, den nächsten Zweig abzuschneiden, sagte er: »Nimm hin, was dir genommen wird.« Und nach einer Weile: »Ein Rückschlag zur Unzeit trifft dich, und manches, das du begonnen hast, geht verloren. Sammle deine Kraft auf das, was bleibt; es wird dafür umso besser gedeihen.«
 
-Im Juni ritt der Ritter am Dorf vorbei hinüber zur schönen Bäuerin, deren Bäume der Frost verschont hatte; sie hingen so voll, dass die Äste sich bogen. Er drängte sie, die Hälfte der kleinen Früchte abzunehmen. Sie wehrte sich lange, dann tat sie es widerwillig.
+Im Juni ritt der Ritter oben am Dorf vorbei hinüber zur schönen Bäuerin, deren Bäume der Frost verschont hatte; sie hingen so voll, dass die Äste sich bogen. Er drängte sie, die Hälfte der kleinen Früchte abzunehmen. Sie wehrte sich lange, dann tat sie es widerwillig.
 
 Im Herbst trug Morganas Baum zwölf Äpfel, groß und rot wie nie. Auch bei der Bäuerin waren die Äpfel größer als sonst, und kein Ast war gebrochen. Die Bäuerin stand unter ihrem eigenen Baum, wog einen Apfel in der Hand und dachte an Morgana: »Wer dem Verlust nachtrauert, übersieht manchmal, was ihm geblieben ist.«
 
@@ -594,14 +594,14 @@ Als im Sommer die Scheune des Krügers abbrannte, hieß es im Dorf bald, Morgana
 
 Morgana bekam Wind davon. Sie ging zum Ritter, der in jener Nacht im Dorf gewesen war, und nahm ihn in die Pflicht: Er habe doch mitbekommen, wie das Feuer ausbrach. Der Ritter ging mit ihr zurück und stellte sich vor ihre Tür, noch bevor es dunkel wurde.
 
-Die Leute kamen mit ihren Fackeln den Weg herauf, der Schmied an ihrer Spitze. Er forderte, dass der Ritter beiseitetrete. Der Ritter blieb stehen und sagte ruhig, was er gesehen hatte: eine heiße Nacht und eine umgestoßene Laterne im Heu. Der Schmied tobte, aber der Ritter wich nicht, und einer nach dem anderen gingen die Leute nach Hause. Drinnen hatte Morgana die ganze Zeit still am Fenster gesessen. »Lehn dich an das Feste in dir«, sagte sie, als er hereinkam. »Du hast Grundsätze, die sich bewährt haben, und Menschen mit klarem Urteil an deiner Seite. Sie halten stand, wo es am heißesten zugeht. In ihrem Schutz behältst du die Ruhe.«
+Die Leute kamen mit ihren Fackeln vom Dorf den Weg herauf, der Schmied an ihrer Spitze. Er forderte, dass der Ritter beiseitetrete. Der Ritter blieb stehen und sagte ruhig, was er gesehen hatte: eine heiße Nacht und eine umgestoßene Laterne im Heu. Der Schmied tobte, aber der Ritter wich nicht, und einer nach dem anderen gingen die Leute nach Hause. Drinnen hatte Morgana die ganze Zeit still am Fenster gesessen. »Lehn dich an das Feste in dir«, sagte sie, als er hereinkam. »Du hast Grundsätze, die sich bewährt haben, und Menschen mit klarem Urteil an deiner Seite. Sie halten stand, wo es am heißesten zugeht. In ihrem Schutz behältst du die Ruhe.«
 
 Am nächsten Morgen kam der Schmied kleinlaut den Hang herauf, mit einem Korb voll Nägel für ihr Dach. Der Ritter sah ihn an und sagte: »Wer ohne Grundsätze in einen Streit geht, verliert sich darin.« Der Schmied nickte nur, deckte bis zum Abend ihr Dach neu und ging dann still hinunter in seine Schmiede.
 
 ## 55 · Der Neubeginn
 *Müllerin → Schmied → Abt · VII Pflegen · „Wer alles verloren hat, hat die Chance auf einen echten Neubeginn.“*
 
-Eine Fäule war in Morganas Garten gekommen. Alles, was sie gepflanzt hatte, Salbei, Raute, Wermut, wurde schwarz von den Wurzeln her. Sie bat den Schmied, den Garten abzubrennen, ganz und gar. Der Schmied kam mit Glut und Reisig herauf und tat es gründlich, und der Wind trug das Feuer über die Hecke bis auf den Hang dahinter, ein verwildertes Erbstück des Schmieds, weitab von seiner Schmiede.
+Eine Fäule war in Morganas Garten gekommen. Alles, was sie gepflanzt hatte, Salbei, Raute, Wermut, wurde schwarz von den Wurzeln her. Sie bat den Schmied, den Garten abzubrennen, ganz und gar. Der Schmied kam mit Glut und Reisig über den Bach herauf und tat es gründlich, und der Wind trug das Feuer über die Hecke bis auf den Hang dahinter, ein verwildertes Erbstück des Schmieds, weitab von seiner Schmiede.
 
 Am Morgen lag alles schwarz. Morgana kniete im Garten und wollte wenigstens die Wurzeln ihres alten Rosmarins retten. Der Schmied zog sie hoch. Sie sah ihn an, als wolle sie ihn verfluchen, dann über das verbrannte Land. »Fang dort an, wo es gebrannt hat«, sagte sie schließlich zu sich selbst. »Was verloren ist, lässt sich nicht zurückholen; aber der Boden, der bleibt, ist fruchtbarer, als er scheint.«
 
@@ -612,7 +612,7 @@ Im Sommer stand der Hafer am Hang dicht und grün, und in Morganas Garten wuchse
 ## 56 · Die Rodung
 *Müllerin → Schmied → Bäuerin · VIII Erschließen · „Wer Land gewinnen will, muss das Feuer im Zaum halten.“*
 
-Hinter der Mühle wucherte ein Dickicht aus Schlehen und Brombeeren, so dicht, dass kein Mensch hindurchkam. Früher, das wusste Morgana noch, war dort eine Wiese gewesen, auf der Arnika blühte. Sie bat den Schmied um sein Feuer, um das Dickicht niederzubrennen, und der Schmied war sofort Feuer und Flamme.
+Hinter der Mühle wucherte ein Dickicht aus Schlehen und Brombeeren, so dicht, dass kein Mensch hindurchkam. Früher, das wusste Morgana noch, war dort eine Wiese gewesen, auf der Arnika blühte. Sie ging an den Obstgärten vorbei hinunter zur Schmiede und bat den Schmied um sein Feuer, um das Dickicht niederzubrennen, und der Schmied war sofort Feuer und Flamme.
 
 Doch bevor er anzünden durfte, schickte Morgana ihn zur Bäuerin. Er nahm sich Ochs und Pflug, ohne viel zu fragen, und zog damit rings um das Dickicht drei Furchen in den Boden, bis nichts Brennbares mehr darüber reichte.
 
@@ -623,7 +623,7 @@ Danach rodeten der Schmied und seine Gesellen die verkohlten Wurzelstöcke, eine
 ## 57 · Das Aufscheinen
 *Müllerin → Schmied → Ritter · IX Festigen · „Erkanntes will gefestigt sein.“*
 
-Morgana wünschte sich ein Stück Silber für das Fass in ihrer Mühlschänke; wo Silber im Wasser liege, sagte sie, verderbe nichts. Sie bat den Schmied, ihr das Silber zu läutern. Der Schmied bat den Ritter um das Erz, der noch einen Beutel voll auf Vorrat hatte. Der Ritter gab es nur gegen das Versprechen, dabei sein zu dürfen.
+Morgana wünschte sich ein Stück Silber für das Fass in ihrer Mühlschänke; wo Silber im Wasser liege, sagte sie, verderbe nichts. Sie ging hinunter zum Schmied und bat ihn, ihr das Silber zu läutern. Der Schmied ging unten am Dorf vorbei hinauf zum Ritter, der noch einen Beutel Erz auf Vorrat hatte, und bat ihn darum. Der Ritter gab es nur gegen das Versprechen, dabei sein zu dürfen.
 
 Der Schmied pochte das Erz klein, schmolz es mit Blei in seiner Esse und goss das Blei in eine flache Schale aus Asche. Dann blies er Luft darüber, Stunde um Stunde, und zog mit dem Haken die Glätte ab, die obenauf schwamm. Eine trübe, graue Haut lag auf der Schmelze und wollte nicht weichen. Der Ritter schlief ein, wachte auf und schlief wieder ein. Morgana saß die ganze Zeit dabei und rührte sich nicht.
 
@@ -634,7 +634,7 @@ Später, als das Silber kühl in ihrer Hand lag, murmelte sie: »Bleib dabei, bi
 ## 58 · Die Klärung
 *Müllerin → Abt → Ritter · X Umkehren · „Mit der Zeit wird trübes Wasser klar.“*
 
-Nach dem Hochwasser war Morganas Klause voller Schlamm und Geröll. Der Teich stand flach und braun, und das Mühlrad drehte sich nur noch träge. Wochenlang baggerte sie mit ihrem Mühlknecht im zähen Morast, Eimer um Eimer, doch das Wasser blieb trüb. Der Abt kam und sah die Pfähle unter der Radstube, die aus dem Wasser ragten und schon grau wurden. Er bot ihr an, die Klause aufzugeben; das Kloster wolle ihr weiter unten am Bach eine neue Mühle bauen. Morgana dankte ihm, aber sie lehnte ab: Die Mühle gehöre an die Klause, und sie an die Mühle.
+Nach dem Hochwasser war Morganas Klause voller Schlamm und Geröll. Der Teich stand flach und braun, und das Mühlrad drehte sich nur noch träge. Wochenlang baggerte sie mit ihrem Mühlknecht im zähen Morast, Eimer um Eimer, doch das Wasser blieb trüb. Der Abt kam durch den Wald herauf und sah die Pfähle unter der Radstube, die aus dem Wasser ragten und schon grau wurden. Er bot ihr an, die Klause aufzugeben; das Kloster wolle ihr weiter unten am Bach eine neue Mühle bauen. Morgana dankte ihm, aber sie lehnte ab: Die Mühle gehöre an die Klause, und sie an die Mühle.
 
 Der Abt ging, aber nicht weit. Er gab dem Ritter ein paar Mönche mit Schaufeln mit und schickte ihn hinauf. Morgana wollte erst keine Hilfe, dann ließ sie die Brüder graben.
 
@@ -645,7 +645,7 @@ Am Abend kam der Abt herauf. Der Teich war rein, und das Rad drehte sich wieder.
 ## 59 · Der Lehm
 *Müllerin → Abt → Schmied · XI Standhalten · „Stetes Wirken legt frei, was vielen dient.“*
 
-In einem Frühjahr führte der Bach so viel Wasser wie lange nicht und nagte am Hang unter dem Kloster. Der Abt forderte von Morgana, das Wasser oben in ihrer Klause aufzustauen. Morgana lachte ihn aus: Ein paar Tage könne sie es halten, nicht länger. Der Bach tue, was er tun müsse.
+In einem Frühjahr führte der Bach so viel Wasser wie lange nicht und nagte am Hang unter dem Kloster. Der Abt stieg zur Mühle hinauf und forderte von Morgana, das Wasser oben in ihrer Klause aufzustauen. Morgana lachte ihn aus: Ein paar Tage könne sie es halten, nicht länger. Der Bach tue, was er tun müsse.
 
 Als das Wasser fiel, hatte der Bach so viel Lehm vom Hang gewaschen, dass darunter eine Schicht freilag, grau und fein wie Butter: Ton, besser als jeder, den man im Tal kannte. Der Abt ließ ihn abgraben, und ein Bruder, der sich auf das Töpfern verstand, drehte Krüge daraus, Schüsseln und Becher. Brennen ließ der Abt sie im Ofen des Schmieds.
 
@@ -658,9 +658,9 @@ Im Herbst stand in jedem Haus im Dorf ein Krug aus dem Ton vom Bach. Der Schmied
 
 Jedes Frühjahr trat der Bach über die Ufer, doch in diesem Frühjahr ließ der Abt die Mönche einen neuen Damm um die Wiesen des Klosters aufschütten. Morgana sprach sich dagegen aus, doch er hörte nicht auf sie. Jedes Mal spülte der Bach den Damm wieder fort, bis der Abt es aufgab.
 
-Das Wasser kam, stand drei Wochen auf den Wiesen und ging wieder. Zurück blieb eine Schicht Schlamm, fett und dunkel. Der Abt stapfte hindurch und polterte. Morgana ging neben ihm her. »Lass zu, dass etwas über dich hinweggeht«, sagte sie. »Was dich überschwemmt, scheint zunächst nur Unordnung zu bringen. Doch es lässt etwas zurück, das du allein nicht hättest schaffen können, und daraus wächst Neues.«
+Das Wasser kam, stand drei Wochen auf den Wiesen und ging wieder. Zurück blieb eine Schicht Schlamm, fett und dunkel. Der Abt stapfte hindurch und polterte. Morgana kam durch den Wald herunter und ging neben ihm her. »Lass zu, dass etwas über dich hinweggeht«, sagte sie. »Was dich überschwemmt, scheint zunächst nur Unordnung zu bringen. Doch es lässt etwas zurück, das du allein nicht hättest schaffen können, und daraus wächst Neues.«
 
-Im Sommer stand das Gras auf den Klosterwiesen so hoch wie seit Jahren nicht. Im nächsten Frühjahr wollte die Bäuerin um ihre eigenen Felder einen Wall ziehen und bat den Abt um seine Steine dafür. Diesmal war es der Abt, der sich weigerte. Er führte sie auf seine Wiesen und ließ sie das Gras sehen.
+Im Sommer stand das Gras auf den Klosterwiesen so hoch wie seit Jahren nicht. Im nächsten Frühjahr wollte die Bäuerin um ihre eigenen Felder einen Wall ziehen; sie kam am Bach entlang herüber und bat den Abt um seine Steine dafür. Diesmal war es der Abt, der sich weigerte. Er führte sie auf seine Wiesen und ließ sie das Gras sehen.
 
 Die Bäuerin baute keinen Wall. Als das Wasser im nächsten Jahr kam, stand sie neben dem Abt und Morgana am Ufer und sah es über ihre Felder gehen. Ganz wohl war ihr nicht dabei. Doch im Sommer stand das Korn auf ihren Feldern so hoch wie nie, und als sie am Rain entlangging, sagte sie sich: »Wer sich gegen jeden Einfluss abschottet, bleibt arm.«
 

@@ -9,6 +9,11 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **Mitten, Blaues Buch** (PR #166): de und en. 50 (S. 213) „ging am Bach entlang hinüber zum Abt“; 51 (S. 215) „quer
+  übers Tal herübergeritten“; 53 (S. 219) „oben am Dorf vorbei“; 54 (S. 221) „vom Dorf den Weg herauf“; 55 (S. 223) „über
+  den Bach herauf“; 56 (S. 225) „ging an den Obstgärten vorbei hinunter zur Schmiede“; 57 (S. 227) „ging hinunter zum
+  Schmied“, „ging unten am Dorf vorbei hinauf zum Ritter“; 58 (S. 229) „kam durch den Wald herauf“; 59 (S. 231) „stieg zur
+  Mühle hinauf“; 60 (S. 233) „kam durch den Wald herunter“, „kam am Bach entlang herüber“.
 - **Mitten, Weißes Buch** (PR #166): de und en. 38 (S. 189) „trug die Klinge hinab und über den Bach zum Schmied“;
   39 (S. 191) „und stieg durch den Wald zur Mühle hinauf“; 41 (S. 195) „stieg er hinauf zur Müllerin“; 42 (S. 197) „vom
   Meierhof herübergelaufen“; 43 (S. 199) „ritt er quer übers Tal zur Bäuerin“; 44 (S. 201) „kam oben am Dorf vorbei

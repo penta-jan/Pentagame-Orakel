@@ -9,6 +9,13 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **Mitten, Gelbes Buch** (PR #166): de und en. 26 (S. 165) „ritt quer übers Tal hinüber“; 27 (S. 167) „Der Schmied kam
+  zum Gut herauf, und sie brachen auf.“; 29 (S. 171) „lief unten am Dorf vorbei zum Gut hinauf“; 30 (S. 173) „durch den
+  verschneiten Wald herunter“; 31 (S. 175) der Garten „oben am Hang, hoch über dem Bach“ (darum braucht der Abt Wasser
+  aus dem Teich der Müllerin), „stieg durch den Wald zur Müllerin hinauf“; 32 (S. 177) „stieg er hinauf zur Müllerin“;
+  33 (S. 179) „stieg er zur Mühle hinauf“, „schickte ihn wieder hinab in seine Schmiede“; 34 (S. 181) „trug sie
+  flussaufwärts heim“; 35 (S. 183) „kam am Bach entlang zum Kloster herüber“; 36 (S. 185) „ihren Wagen am Bach herab und
+  dann hoch zum Kloster kommen“, „kam der Ritter quer übers Tal“.
 - **Mitten, Rotes Buch** (PR #166): Wege nach der Karte (Wegtabelle in welt.md). de und en.
   14 (S. 141) „stieg durch den Wald zur Mühle hinauf“; 15 (S. 143) „am Bach entlang heimtragen“; 18 (S. 149) „quer übers
   Tal“; 19 (S. 151) „am Dorfteich vorbei über den Bach hinauf zum Gut“; 20 (S. 153) „der zum Beschlagen der Pferde

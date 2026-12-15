@@ -1,10 +1,10 @@
 % Umschlag der Fantasy-Ausgabe (Hardcover DIN A5 hoch), als Doppelseite mit Rücken und 15 mm Beschnitt,
 % wie umschlag.tex: Datenformat (336 mm + Rücken) x 245 mm, Endformat (306 mm + Rücken) x 215 mm.
-% Rückenstärke: bei 128 Seiten etwa 10 mm (die genaue Zahl nennt die Druckerei bei der Bestellung).
+% Rückenstärke laut Druckerei: 15 mm (Kompakt-Buch, 128 Seiten, 60 g/m² Werkdruck mit 2,0-fachem Volumen, Fadenheftung).
 % Aufruf: xelatex -jobname=umschlag-fantasy "\def\ruecken{10}\def\sprache{de}\def\variante{karte}\input{umschlag-fantasy}"
 % Varianten: karte (vorn die Karte des Tals, hinten Pergament mit Klappentext und dem Stein)
 %            einband (wie ein Ledereinband: Flechtwerk, Brett in den fünf Farben, Schrift in Gold)
-\providecommand{\ruecken}{10}
+\providecommand{\ruecken}{15}
 \providecommand{\sprache}{de}
 \providecommand{\variante}{karte}
 \PassOptionsToPackage{cmyk}{xcolor}
@@ -69,7 +69,8 @@
   \ifx\variante\vkarte
     % ---------- Variante Karte
     \fill[pergament] (0,0) rectangle (\W,245);
-    \begin{scope}\clip (\xv,0) rectangle (\W,245);
+    % die Karte reicht 1,5 mm in den Rücken (Toleranz der Rückenstärke: 10 %), damit vorn kein heller Streifen entsteht
+    \begin{scope}\clip (\xv-1.5,0) rectangle (\W,245);
       \node[inner sep=0pt] at (\mv+7.5,122.5) {\includegraphics[height=245mm]{orakel-map.png}};
     \end{scope}
     % Titel auf einem Spruchband wie bei den Wappen der Helden, vor den Bergen, oberhalb der Mühle (die liegt bei etwa 188 mm)

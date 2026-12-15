@@ -12,13 +12,9 @@
 \input{kapitel/fantasy/\sprache/buecher}
 \clearpage
 \fkapitel{Die fünf Helden}
-\input{kapitel/fantasy/\sprache/fuenf}
-
-% hier ein Abschnitt des Kapitels; eigener Text für die Fantasy-Ausgabe (ohne Orakel, das steht im Anhang)
-{\renewcommand{\fkapitel}[1]{\addsec{#1}\markright{#1}}\input{kapitel/fantasy/\sprache/lesen-allein}\par}
+% Seit 15.12.2026 ersetzt der Schluss von „Die fünf Bücher“ (Erzähler) fuenf.tex und lesen-allein.tex; hier nur noch die Porträts
 \markright{}
-
-\clearpage\input{build/fantasy/\sprache/held/figur-Holz}
+\input{build/fantasy/\sprache/held/figur-Holz}
 \clearpage\input{build/fantasy/\sprache/held/figur-Feuer}
 \clearpage\input{build/fantasy/\sprache/held/figur-Erde}
 \clearpage\input{build/fantasy/\sprache/held/figur-Metall}

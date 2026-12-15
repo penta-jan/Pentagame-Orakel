@@ -1,10 +1,10 @@
 % Umschlag der Fantasy-Ausgabe (Hardcover DIN A5 hoch), als Doppelseite mit Rücken und 15 mm Beschnitt,
 % wie umschlag.tex: Datenformat (336 mm + Rücken) x 245 mm, Endformat (306 mm + Rücken) x 215 mm.
-% Rückenstärke laut Druckerei: 15 mm (Kompakt-Buch, 128 Seiten, 60 g/m² Werkdruck mit 2,0-fachem Volumen, Fadenheftung).
+% Rückenstärke laut Druckdatenprüfung (15.12.2026): 12 mm, also 348 x 245 mm (Kompakt-Buch, 128 Seiten, 60 g/m² Werkdruck).
 % Aufruf: xelatex -jobname=umschlag-fantasy "\def\ruecken{10}\def\sprache{de}\def\variante{karte}\input{umschlag-fantasy}"
 % Varianten: karte (vorn die Karte des Tals, hinten Pergament mit Klappentext und dem Stein)
 %            einband (wie ein Ledereinband: Flechtwerk, Brett in den fünf Farben, Schrift in Gold)
-\providecommand{\ruecken}{15}
+\providecommand{\ruecken}{12}
 \providecommand{\sprache}{de}
 \providecommand{\variante}{karte}
 \PassOptionsToPackage{cmyk}{xcolor}

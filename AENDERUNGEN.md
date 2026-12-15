@@ -9,6 +9,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **Umschlag Rücken 12 mm** (PR #181): nach der Druckdatenprüfung von WIRmachenDRUCK (Auftrag 755152-10) Doppelseite 348 × 245 mm
+  (12 mm Rücken, 15 mm Beschnitt); `FRUECKEN = 12`.
 - **Fantasy-Ausgabe zum Probedruck** (PR #179): Umschlag `umschlag-fantasy.tex` (Hardcover A5, wie das Orakel): vorn die Karte
   mit dem Titel auf einem Spruchband wie bei den Wappen, oberhalb der Mühle, Rücken so groß wie möglich, hinten Klappentext und der
   Rätselstein; de und en. `make fantasy-druck` baut Innenteil (zweiseitig, 8 mm Bindekorrektur, DIV 14, 3 mm Beschnitt,

@@ -440,6 +440,40 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir, sprache='de'):
     with open(os.path.join(ziel_dir, 'alphabet.tex'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(out) + '\n')
     print('build/fantasy/%s/*.tex: Begegnungen, Geschichten, Verzeichnis' % sprache)
+    schreibe_tafel(ziel_dir, sprache)
+
+
+# Rätseltafel (letzte Seite der Fantasy-Ausgabe): ein Kästchen je Initiale auf dem fetten Weg ab Geschichte 1,
+# zeilenweise nach Wörtern, ohne Kommentar. Der Satz steht hier nur, um Zeilen und Wortlängen zu bilden und um ihn
+# gegen die erzeugten Initialen zu prüfen; in das Buch kommen nur leere Kästchen.
+TAFEL = {'de': ['DER WEG HINAUF', 'UND HINAB IST', 'EIN UND DERSELBE', 'WAS DU SUCHST', 'BIST DU SELBST'],
+         'en': ['THE WAY UP AND', 'THE WAY DOWN ARE', 'ONE AND THE SAME', 'WHAT YOU SEEK', 'IS IN YOURSELF']}
+
+
+def schreibe_tafel(ziel_dir, sprache):
+    zeilen = TAFEL[sprache]
+    ini = re.findall(r'\\initiale\{\w+\}\{(.)\}', open(os.path.join(ziel_dir, 'kapitel.tex'), encoding='utf-8').read())
+    n, weg = 1, ''
+    for _ in range(60):
+        weg += ini[n - 1]
+        n = TAB[n]
+    if weg != ''.join(zeilen).replace(' ', ''):
+        print('WARNUNG: Rätseltafel (%s) passt nicht mehr zu den Initialen: %s' % (sprache, weg))
+    b, h, abst, wort = 0.62, 0.84, 0.1, 0.42      # Kästchen etwa in den Proportionen eines Großbuchstabens (cm)
+    out = ['\\begin{tikzpicture}[line width=0.5pt]']
+    for z, zeile in enumerate(zeilen):
+        woerter = zeile.split()
+        breite = sum(len(w) for w in woerter) * (b + abst) - abst + (len(woerter) - 1) * wort
+        x = -breite / 2
+        y = -z * (h + 0.38)
+        for w in woerter:
+            for _ in w:
+                out.append('\\draw[rounded corners=0.6pt] (%.3f,%.3f) rectangle ++(%.2f,%.2f);' % (x, y, b, h))
+                x += b + abst
+            x += wort - abst
+    out.append('\\end{tikzpicture}')
+    with open(os.path.join(ziel_dir, 'tafel.tex'), 'w', encoding='utf-8') as f:
+        f.write('\n'.join(out) + '\n')
 
 
 def fantasy_en(basis):

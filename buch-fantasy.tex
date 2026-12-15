@@ -233,6 +233,13 @@
 \begin{multicols}{2}\raggedright
 \input{build/fantasy/\sprache/alphabet}
 \end{multicols}
+% Rätseltafel, unkommentiert auf der letzten Seite: ein Kästchen je Initiale auf dem fetten Weg (build/fantasy/*/tafel.tex)
+\clearpage\thispagestyle{empty}\markboth{}{}
+\vspace*{\fill}
+% Gibt es den Stein mit der Tafel (bilder/raetselstein-<sprache>.png, Jan mit Gemini), steht er hier, sonst die gezeichnete Tafel
+\IfFileExists{bilder/raetselstein-\sprache.png}{{\centering\includegraphics[width=\linewidth,height=0.95\textheight,keepaspectratio]{bilder/raetselstein-\sprache.png}\par}}%
+  {{\centering\input{build/fantasy/\sprache/tafel}\par\vspace{3\baselineskip}\pentagrammvignette\par}}
+\vspace*{\fill}
 % Die Elemente, das Orakel und die Wege erklärt jetzt der Reisende in „Des Rätsels Lösung“; vorerst nicht im Buch
 % \input{kapitel/fantasy/\sprache/anhang-orakel}
 % \input{kapitel/fantasy/\sprache/wege}

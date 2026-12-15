@@ -9,8 +9,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
-- **Titelseiten der Bücher** (PR #175, nur Fantasy-Ausgabe): wie der Einband der kleinen Bücher: ein Rahmen aus keltischem
-  Flechtwerk (TikZ-Bibliothek `celtic`), darin Titel, Herkunft und das Brett mit der Ecke des Hofes in Schwarz; beim Buch
+- **Titelseiten der Bücher** (PR #175, nur Fantasy-Ausgabe): wie der Einband der kleinen Bücher: ein Rahmen wie ein Buchdeckel
+  (doppelte Linie, Kartusche mit eingezogenen Ecken, Knoten aus der TikZ-Bibliothek `celtic`; zur Wahl auch ein schmales
+  Flechtband oder Ecken aus `pgfornament`, `\rahmenvariante` a/b/c), darin Titel, Herkunft und das Brett mit der Ecke des Hofes in Schwarz; beim Buch
   der Begegnungen das ganze Brett. Ohne Seitenzahl.
 - **Rätseltafel** (PR #174, nur Fantasy-Ausgabe): letzte Seite, unkommentiert: 60 leere Kästchen in fünf Zeilen nach Wörtern,
   für die Initialen auf dem fetten Weg; darunter die Schlussvignette. Erzeugt von `tools/fantasy.py`, das den Satz gegen die

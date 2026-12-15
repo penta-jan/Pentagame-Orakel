@@ -22,6 +22,10 @@
 % (ohne \epigraph: dessen leere Quellenzeile kostete eine Zeile)
 \newcommand{\motto}[1]{\par\vspace{0.2\baselineskip}{\raggedleft\small\itshape #1\par}\vspace{0.6\baselineskip}}
 \usepackage{xcolor}
+% Die Buchstaben der Begegnungen (A–U) in Rot, damit man sie von den Nummern der Geschichten (1–60) unterscheidet:
+% in der Überschrift, im Inhaltsverzeichnis, im Kopf, in den Verweisen und im Verzeichnis nach Figuren.
+\definecolor{begegnungsrot}{RGB}{170,30,30}
+\DeclareRobustCommand{\bbst}[1]{\textcolor{begegnungsrot}{#1}}
 \usepackage{tikz}
 \usepackage{amssymb}% \bigstar
 \usepackage[simple]{pentpack}% das Brett auf den Büchern in „Die fünf Bücher“
@@ -139,8 +143,8 @@
 % \begegnung{Buchstabe}{Titel}{Wer handelt an wem}{Urteil}
 \newcommand{\begegnung}[4]{%
   \par\ifgruppenkopf\global\gruppenkopffalse\else\clearpage\fi
-  \hypertarget{begegnung:#1}{}\phantomsection\addcontentsline{toc}{section}{\protect\nonumberline \texorpdfstring{\tocnr{#1}\enspace}{#1 }#2}\markboth{\kopfpaar{\elA}{\elB}}{#1\enspace #2}%
-  {\noindent\large\bfseries #1\enspace·\enspace #2\par}\nopagebreak
+  \hypertarget{begegnung:#1}{}\phantomsection\addcontentsline{toc}{section}{\protect\nonumberline \texorpdfstring{\tocnr{\bbst{#1}}\enspace}{#1 }#2}\markboth{\kopfpaar{\elA}{\elB}}{\bbst{#1}\enspace #2}%
+  {\noindent\large\bfseries \bbst{#1}\enspace·\enspace #2\par}\nopagebreak
   \motto{#4}\gdef\wer{#3}\noindent\ignorespaces}
 % Am Fuß der Begegnung: wer an wem handelt (rein technisch)
 % Ende wie im Orakel: nur die Verweise, ohne die kursive Zeile „wer an wem“
@@ -152,7 +156,7 @@
 \newcommand{\schlussstern}{\par\bigskip{\centering\pentagrammvignette\par}}
 \newcommand{\begegnungsende}[1]{\schlussstern\vfill{\centering\footnotesize #1\par}}
 \newcommand{\wer}{}
-\newcommand{\begegnungslink}[2]{\hyperlink{begegnung:#1}{\verznr{#1}\enspace #2}}
+\newcommand{\begegnungslink}[2]{\hyperlink{begegnung:#1}{\verznr{\bbst{#1}}\enspace #2}}
 
 % \geschichtenbuch{Grüne}{vom Meierhof}: eines der fünf Bücher mit je zwölf Geschichten, in der Farbe des Hofes
 % dessen, der sie beginnt (so verwahrt man sie in Pentagonien auf den fünf Höfen)
@@ -176,7 +180,7 @@
 \newcommand{\geschichtenlink}[2]{\hyperlink{geschichte:#1}{\verznr{#1}\enspace #2}}
 % Verweise zum Weiterlesen: nur Nummer bzw. Buchstabe
 \newcommand{\geschichtennr}[1]{\hyperlink{geschichte:#1}{#1}}
-\newcommand{\begegnungsnr}[1]{\hyperlink{begegnung:#1}{#1}}
+\newcommand{\begegnungsnr}[1]{\hyperlink{begegnung:#1}{\bbst{#1}}}
 % Am Ende jeder Geschichte die ergänzenden Begegnungen (die zwei übrigen Figuren)
 % Darüber, rein technisch: wer an wem handelt; dann der Hinweis auf die ergänzenden Begegnungen
 \newcommand{\ergaenzend}[1]{\schlussstern\vfill{\centering\footnotesize #1\par}}

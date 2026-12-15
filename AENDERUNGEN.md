@@ -9,6 +9,11 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **Gedruckt wird wieder Weg I** (PR #183, für den Probedruck): Die Fortsetzungen unter den Geschichten folgen Weg I (c-d-e /
+  c-e-d), denn auf ihm ergeben die Initialen den Heraklit-Satz (de und en). Weg II (nach Jahreszeiten) bleibt in
+  `fortsetzung.yaml`; Schalter `GEDRUCKTER_WEG` in `tools/fantasy.py`. Dazu Jans Overleaf-Änderungen ins Englische: 44 Pappel
+  statt Eiche, 56 „einverstanden“, „legte das Feuer“; „Die fünf Bücher“: „Er glüht förmlich für die Geschichte“, „süßer
+  Sommerwein“; „Des Rätsels Lösung“ ohne Spendenaufruf. Druckdateien neu.
 - **Umschlag Rücken 12 mm** (PR #181): nach der Druckdatenprüfung von WIRmachenDRUCK (Auftrag 755152-10) Doppelseite 348 × 245 mm
   (12 mm Rücken, 15 mm Beschnitt); `FRUECKEN = 12`.
 - **Fantasy-Ausgabe zum Probedruck** (PR #179): Umschlag `umschlag-fantasy.tex` (Hardcover A5, wie das Orakel): vorn die Karte

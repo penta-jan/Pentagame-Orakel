@@ -9,6 +9,12 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **Erzähler statt Anleitung** (PR #167): Jans neuer Schluss von „Die fünf Bücher“ (Fantasy-Ausgabe S. 12), korrigiert
+  („zur Hand“, „von zu Hause aus“, „beginnt auf einem der fünf Höfe“, die beiden Empfehlungen genau), ersetzt in der
+  Fantasy-Ausgabe die Einleitung von „Die fünf Helden“ (fuenf.tex) und „Wie man die Geschichten liest“ (lesen-allein.tex);
+  das Kapitel „Die fünf Helden“ beginnt nun gleich mit Bertas Porträt. Im Orakel mit Geschichten bleibt beides. en: der
+  Absatz übersetzt, und das Buch der Begegnungen steht wie im Deutschen vor dem Ritt zum Meierhof; Jans Overleaf-Änderungen nachgezogen
+  (Schmiede: „Wachs in die Ohren“; Rittergut: „mit geradezu eiserner Disziplin“).
 - **Mitten, Blaues Buch** (PR #166): de und en. 50 (S. 213) „ging am Bach entlang hinüber zum Abt“; 51 (S. 215) „quer
   übers Tal herübergeritten“; 53 (S. 219) „oben am Dorf vorbei“; 54 (S. 221) „vom Dorf den Weg herauf“; 55 (S. 223) „über
   den Bach herauf“; 56 (S. 225) „ging an den Obstgärten vorbei hinunter zur Schmiede“; 57 (S. 227) „ging hinunter zum

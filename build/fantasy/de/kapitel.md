@@ -478,7 +478,7 @@ Von da an ließ die Bäuerin jeden Abend spalten. Einmal, im Eifer, spaltete ihr
 ## 44 · Das Boot
 *Ritter → Bäuerin → Müllerin · VIII Erschließen · „Was schwierig schien, wird einmal federleicht.“*
 
-Nachts hatte der Sturm eine Eiche quer über den Weg zum Pass geworfen, auf dem Land der Bäuerin. Rüdiger kam oben am Dorf vorbei herüber und forderte, dass sie den Weg freimache. Sie stemmte sich mit dem Ochsen dagegen, doch der Stamm rührte sich nicht. Rüdiger ging einmal um ihn herum, überlegte kurz und sagte dann, sie solle ihn nicht wegräumen, sondern aushöhlen; ihr alter Einbaum auf dem Weiher sei ohnehin morsch.
+Nachts hatte der Sturm auf dem Land der Bäuerin eine Pappel quer über den Weg geworfen. Rüdiger kam zu ihr und forderte, dass sie den Weg freimache. Sie stemmte sich mit dem Ochsen dagegen, doch der Stamm rührte sich nicht. Rüdiger ging einmal um ihn herum, überlegte kurz und sagte dann, sie solle ihn nicht verfeuern, sondern aushöhlen; ihr alter Einbaum auf dem Weiher sei ohnehin morsch.
 
 Den Herbst über höhlten sie den Stamm mit dem Knecht der Bäuerin aus, mit Beil und Dechsel, Span um Span. Was nicht trug, fiel weg; was blieb, wurde dünn und leicht. Damit das Holz nicht riss, holte die Bäuerin bei der Müllerin Pech und strich es Schicht um Schicht hinein. Die Müllerin gab es ihr nicht gern, aber sie gab es.
 
@@ -612,11 +612,11 @@ Im Sommer stand der Hafer am Hang dicht und grün, und in Morganas Garten wuchse
 ## 56 · Die Rodung
 *Müllerin → Schmied → Bäuerin · VIII Erschließen · „Wer Land gewinnen will, muss das Feuer im Zaum halten.“*
 
-Ranken von Brombeeren und Schlehen wucherten hinter der Mühle zu einem Dickicht, so dicht, dass kein Mensch hindurchkam. Früher, das wusste Morgana noch, war dort eine Wiese gewesen, auf der Arnika blühte. Sie ging hinunter zur Schmiede und bat den Schmied um sein Feuer, um das Dickicht niederzubrennen, und der Schmied war sofort Feuer und Flamme.
+Ranken von Brombeeren und Schlehen wucherten hinter der Mühle zu einem Dickicht, so dicht, dass kein Mensch hindurchkam. Früher, das wusste Morgana noch, war dort eine Wiese gewesen, auf der Arnika blühte. Sie ging hinunter zur Schmiede und bat den Schmied um sein Feuer, um das Dickicht niederzubrennen, und er war natürlich sofort einverstanden.
 
 Doch bevor er anzünden durfte, schickte Morgana ihn zur Bäuerin. Er nahm sich Ochs und Pflug, ohne viel zu fragen, und zog damit rings um das Dickicht drei Furchen in den Boden, bis nichts Brennbares mehr darüber reichte.
 
-An einem windstillen Morgen zündete der Schmied an. Das Feuer fraß sich durch das Dickicht, laut und hoch, und blieb an den Furchen stehen. Morgana stand mit einem Eimer daneben und sah zu. »Nutze die Kraft, die dir zur Verfügung steht, aber setz ihr Grenzen«, sagte sie, mehr zu sich als zum Schmied. »Was du freilegen willst, braucht ein Feuer, das du nicht ganz beherrschst. Bestimme vorher, wo es enden soll; dann gehört das Gewonnene dir.«
+An einem windstillen Morgen legte der Schmied das Feuer. Es fraß sich durch das Dickicht, laut und hoch, und blieb an den Furchen stehen. Morgana stand mit einem Eimer daneben und sah zu. »Nutze die Kraft, die dir zur Verfügung steht, aber setz ihr Grenzen«, sagte sie, mehr zu sich als zum Schmied. »Was du freilegen willst, braucht ein Feuer, das du nicht ganz beherrschst. Bestimme vorher, wo es enden soll; dann gehört das Gewonnene dir.«
 
 Danach rodeten der Schmied und seine Gesellen die verkohlten Wurzelstöcke, einen nach dem anderen, und der Ochse der Bäuerin riss die letzten heraus. Zwei Sommer später blühte wieder Arnika auf der Wiese. Die Bäuerin, die ihren Pflug längst zurückhatte, kam vorbei und staunte. Auf dem Heimweg dachte sie an den Bauern im Nachbartal, der im selben Jahr Feuer gelegt und dabei seine eigene Scheune verloren hatte: »Wer die Kraft unkontrolliert entfesselt, zerstört mehr, als er gewinnt.«
 

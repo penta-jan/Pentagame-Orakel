@@ -18,7 +18,16 @@
 \usepackage{adjustbox}
 \usepackage{tikz}
 \usetikzlibrary{calc,celtic,decorations.text}
-\input{tex/wappen}% \wappenband: das Spruchband der Wappen, hier für den Titel
+\input{tex/wappen}% Farben und Linien wie beim Spruchband der Wappen
+% \titelband{Farbe}{Text}{y}{halbe Breite}{Schrift}: wie \wappenband, aber nach oben gewölbt
+\newcommand{\titelband}[5]{%
+  \foreach \s in {-1,1}
+    \filldraw[fill=#1!30!black!25, draw=#1!65!black, line width=0.8pt, line join=round]
+      (\s*#4-\s*0.2,#3+0.1) -- (\s*#4+\s*0.3,#3+0.01) -- (\s*#4+\s*0.13,#3-0.17) -- (\s*#4+\s*0.3,#3-0.35) -- (\s*#4-\s*0.2,#3-0.26) -- cycle;
+  \filldraw[fill=#1!12, draw=#1!65!black, line width=0.8pt, line join=round]
+    (-#4,#3+0.2) to[bend left=14] (#4,#3+0.2) -- (#4,#3-0.14) to[bend right=14] (-#4,#3-0.14) -- cycle;
+  \path[decorate, decoration={text along path, text align=center, text={|#5|#2}}]
+    (-#4+0.05,#3-0.035) to[bend left=14] (#4-0.05,#3-0.035);}
 \usepackage[simple]{pentpack}
 \usepackage{ifthen}
 \pagestyle{empty}
@@ -71,9 +80,9 @@
     \fill[pergament] (0,0) rectangle (\W,245);
     % die ganze Karte mit ihrem Rand auf dem Deckel, nicht umgeschlagen; ihre Mitte (das Dorf) mitten auf der Vorderseite
     \node[inner sep=0pt] at (\mv,128) {\includegraphics[width=136mm]{orakel-map.png}};
-    % Titel auf einem Spruchband wie bei den Wappen der Helden, vor den Bergen, oberhalb der Mühle (die liegt bei etwa 188 mm)
-    \begin{scope}[shift={(\mv,214)}, x=38mm, y=38mm]
-      \wappenband{band}{\titel}{0}{1.45}{\fontsize{20}{24}\selectfont\bfseries\color{tinte}}
+    % Titel auf einem nach oben gewölbten Spruchband wie bei den Wappen der Helden, über den Bergen der Karte, oberhalb der Mühle
+    \begin{scope}[shift={(\mv,196)}, x=38mm, y=38mm]
+      \titelband{band}{\titel}{0}{1.45}{\fontsize{20}{24}\selectfont\bfseries\color{tinte}}
     \end{scope}
     \node[fill=pergament, fill opacity=0.9, text opacity=1, rounded corners=1.5mm, inner xsep=5mm, inner ysep=2mm,
           text=tinte, font=\fontsize{13}{15}\selectfont\scshape] at (\mv,26) {Jan Suchanek};

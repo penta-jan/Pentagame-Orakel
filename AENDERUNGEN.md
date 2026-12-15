@@ -13,7 +13,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   mit dem Titel auf einem Spruchband wie bei den Wappen, oberhalb der Mühle, Rücken so groß wie möglich, hinten Klappentext und der
   Rätselstein; de und en. `make fantasy-druck` baut Innenteil (zweiseitig, 8 mm Bindekorrektur, DIV 14, 3 mm Beschnitt,
   128 Seiten) und Umschläge; Rücken laut Druckerei 15 mm (Kompakt-Buch, 60 g/m² Werkdruck mit 2,0-fachem Volumen; `FRUECKEN`); die Karte ganz mit ihrem
-  Rand auf dem Deckel, mittig unter dem Spruchband. Die Rahmen der Titelseiten stehen im Druck um die halbe
+  Rand auf dem Deckel, mittig unter dem Spruchband;
+  das Spruchband nach oben gewölbt, auf der Karte über den Bergen. Die Rahmen der Titelseiten stehen im Druck um die halbe
   Bindekorrektur nach außen.
 - **Druckfassung zweiseitig** (Fantasy-Ausgabe): Kopfzeile innen die Schilde, außen das Buch, damit das Buch auch auf den
   linken Seiten steht.

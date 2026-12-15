@@ -34,6 +34,7 @@
 % Fantasy-Ausgabe wird schwarzweiß gedruckt: alle Initialen schwarz (im Orakel in der Farbe des Elements)
 \colorlet{initialeHolz}{black}\colorlet{initialeFeuer}{black}\colorlet{initialeErde}{black}\colorlet{initialeMetall}{black}\colorlet{initialeWasser}{black}\colorlet{initialeDorf}{black}
 \usetikzlibrary{decorations.text}
+\usetikzlibrary{celtic}% Flechtwerk-Rahmen um die Titelseiten der Bücher (Andrew Stacey, celtic)
 \input{tex/wappen}
 % \kleinschild{Holz}: der Schild einer Figur in Zeilenhöhe (Kopfzeile, Verzeichnis); statt des Pentagramms der
 % Anfangsbuchstabe des Vornamens, damit man die Figuren auch im Schwarzweißdruck unterscheidet
@@ -167,9 +168,36 @@
 
 % \geschichtenbuch{Grüne}{vom Meierhof}: eines der fünf Bücher mit je zwölf Geschichten, in der Farbe des Hofes
 % dessen, der sie beginnt (so verwahrt man sie in Pentagonien auf den fünf Höfen)
+% Titelseiten der Bücher wie der Einband der kleinen Bücher in „Die fünf Bücher“: ein Rahmen aus Flechtwerk um die
+% Seite, darin Titel, Herkunft und das Brett mit der Ecke des Hofes in Schwarz (Jan, 15.12.2026). Der Rahmen wird
+% einmal gezeichnet und dann auf jede Titelseite gelegt (24 × 36 Felder zu 5 mm, das Band 4 Felder breit).
+\newsavebox{\buchrahmenbox}
+\renewcommand*{\partpagestyle}{empty}% keine Seitenzahl im Rahmen
+\newif\ifbuchrahmen
+\newcommand{\buchrahmen}{%
+  \ifbuchrahmen\else\global\buchrahmentrue
+    \global\sbox{\buchrahmenbox}{\begin{tikzpicture}[x=0.5cm, y=0.5cm,
+      celtic path/.style={draw, double=white, line width=1.2pt, double distance=1.1pt, line cap=round}]
+      \begin{scope}[even odd rule]% nur das Band: die Fäden im Inneren werden weggeschnitten
+        \clip (-1,-1) rectangle (25,37) (4.12,4.12) rectangle (19.88,31.88);
+        \CelticDrawPath{max steps=20000, width=24, height=36,
+          crossings={5:19,4,-; 5:19,32,-; 4,5:31,|; 20,5:31,|;}}
+      \end{scope}
+    \end{tikzpicture}}\fi
+  \begin{tikzpicture}[remember picture, overlay]
+    \node[inner sep=0] at (current page.center) {\usebox{\buchrahmenbox}};
+  \end{tikzpicture}}
+% Farbe des Bretts nach dem Namen des Buchs (Grüne, Rote, …; en: Green, Red, …); leer: das Buch der Begegnungen
+\expandafter\def\csname buchfarbeGrüne\endcsname{green}\expandafter\def\csname buchfarbeRote\endcsname{red}
+\expandafter\def\csname buchfarbeGelbe\endcsname{yellow}\expandafter\def\csname buchfarbeWeiße\endcsname{white}
+\expandafter\def\csname buchfarbeBlaue\endcsname{blue}
+\expandafter\def\csname buchfarbeGreen\endcsname{green}\expandafter\def\csname buchfarbeRed\endcsname{red}
+\expandafter\def\csname buchfarbeYellow\endcsname{yellow}\expandafter\def\csname buchfarbeWhite\endcsname{white}
+\expandafter\def\csname buchfarbeBlue\endcsname{blue}
+\newcommand{\buchbrett}[1]{\vspace{3\baselineskip}{\centering\resizebox{0.42\textwidth}{!}{\hofbrett{#1}}\par}}
 \newcommand{\geschichtenbuch}[2]{%
   \cleardoublepage\thispagestyle{empty}%
-  \setpartpreamble{\vspace{2\baselineskip}{\centering\itshape #2\par}}%
+  \setpartpreamble{\buchrahmen\vspace{2\baselineskip}{\centering\itshape #2\par}\buchbrett{\csname buchfarbe#1\endcsname}}%
   \addpart{\jesprache{Das #1 Buch}{The #1 Book}}}
 
 % Nummern 1–60 und Buchstaben A–U im Inhaltsverzeichnis rechtsbündig in gleich breitem Kasten, damit die Titel fluchten
@@ -213,7 +241,7 @@
 \markboth{\jesprache{Geschichten}{Stories}}{}
 \input{build/fantasy/\sprache/kapitel}
 \cleardoublepage
-\setpartpreamble{\vspace{2\baselineskip}{\centering\itshape\jesprache{aus dem Dorfkrug:\\ was die beiden anderen tun,\\ während die Geschichte geschieht}{from the village tavern:\\ what the other two do\\ while the story happens}\par}}
+\setpartpreamble{\vspace{2\baselineskip}{\centering\itshape\jesprache{aus dem Dorfkrug:\\ was die beiden anderen tun,\\ während die Geschichte geschieht}{from the village tavern:\\ what the other two do\\ while the story happens}\par\buchbrett{}\buchrahmen}}
 \addpart{\jesprache{Das Buch der Begegnungen}{The Book of Encounters}}
 \markboth{\jesprache{Begegnungen}{Encounters}}{}
 \input{build/fantasy/\sprache/begegnungen}

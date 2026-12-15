@@ -461,7 +461,8 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir, sprache='de'):
     schreibe_tafel(ziel_dir, sprache)
 
 
-# Rätseltafel (letzte Seite der Fantasy-Ausgabe): ein Kästchen je Initiale auf dem fetten Weg ab Geschichte 1,
+# Rätseltafel (letzte Seite der Fantasy-Ausgabe): ein Kästchen je Initiale auf dem fetten Weg ab Geschichte 1 (so wie er
+# unter den Geschichten gedruckt ist, also mit Weg II dessen erste Empfehlung),
 # zeilenweise nach Wörtern, ohne Kommentar. Der Satz steht hier nur, um Zeilen und Wortlängen zu bilden und um ihn
 # gegen die erzeugten Initialen zu prüfen; in das Buch kommen nur leere Kästchen.
 TAFEL = {'de': ['DER WEG HINAUF', 'UND HINAB IST', 'EIN UND DERSELBE', 'WAS DU SUCHST', 'BIST DU SELBST'],
@@ -474,7 +475,7 @@ def schreibe_tafel(ziel_dir, sprache):
     n, weg = 1, ''
     for _ in range(60):
         weg += ini[n - 1]
-        n = TAB[n]
+        n = TAB2[0][n] if TAB2 is not None else TAB[n]   # der gedruckte fette Weg (mit Weg II dessen erste Empfehlung)
     if weg != ''.join(zeilen).replace(' ', ''):
         print('WARNUNG: Rätseltafel (%s) passt nicht mehr zu den Initialen: %s' % (sprache, weg))
     b, h, abst, wort = 0.62, 0.84, 0.1, 0.42      # Kästchen etwa in den Proportionen eines Großbuchstabens (cm)

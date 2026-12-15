@@ -412,7 +412,7 @@ Im Herbst stand das Korn der Bäuerin dicht und hoch. Sie brachte der Müllerin 
 ## 38 · Das Härten
 *Ritter → Müllerin → Schmied · II Prüfen · „Abkühlung stählt.“*
 
-Rüdigers Klinge bog sich bei jedem harten Hieb. Er gab sie der Müllerin, denn man erzählte, das Wasser unter ihrem Mühlrad mache Eisen hart. Die Müllerin lachte, das Wasser allein könne gar nichts; sie trug die Klinge zum Schmied und bat ihn, sie in ihrem Wasser zu härten.
+Rüdigers Klinge bog sich bei jedem harten Hieb. Er gab sie der Müllerin, denn man erzählte, das Wasser unter ihrem Mühlrad mache Eisen hart. Die Müllerin lachte, das Wasser allein könne gar nichts; sie trug die Klinge hinab und über den Bach zum Schmied und bat ihn, sie in ihrem Wasser zu härten.
 
 Der Schmied murrte über die Arbeit, aber er tat es. Er glühte die Klinge, tauchte sie zischend in den Eimer der Müllerin, wärmte sie wieder an, sah auf die Farbe des Stahls und tauchte sie noch einmal. Den ganzen Tag ging es so, Hitze und Kälte, und jedes Mal musste er den Augenblick genau treffen.
 
@@ -425,7 +425,7 @@ Den Sommer über übte er jeden Tag. Einmal, als er sich in der Mittagshitze noc
 
 Ein sterbender Pilger hatte Rüdiger ein Kästchen anvertraut: Es solle dorthin, wo der Fluss ins Meer geht, in die Kapelle seiner Heimat. Rüdiger trug es ein Jahr mit sich, kam aber nie bis ans Meer. Schließlich gab er es der Müllerin, die das Wasser kannte wie keiner.
 
-Der Abt hörte davon. Eine Reliquie, sagte er, gehöre ins Kloster und nicht ins Wasser, und er forderte, dass sie es ihm übergebe. Die Müllerin weigerte sich. Sie flocht aus Binsen ein kleines Boot, legte das Kästchen hinein und murmelte vor sich hin.
+Der Abt hörte davon und stieg durch den Wald zur Mühle hinauf. Eine Reliquie, sagte er, gehöre ins Kloster und nicht ins Wasser, und er forderte, dass sie es ihm übergebe. Die Müllerin weigerte sich. Sie flocht aus Binsen ein kleines Boot, legte das Kästchen hinein und murmelte vor sich hin.
 
 Rüdiger stand neben ihr, als sie das Boot losließ. Er sah ihm nach, bis es hinter der Biegung verschwand, und fühlte sich zum ersten Mal seit einem Jahr leicht. Die Müllerin wandte sich zu ihm. »Lass dich tragen und gib weiter, was dir anvertraut ist«, sagte sie. »Manches Wertvolle findet nicht dort Ruhe, wo es entstanden ist, sondern weit davon entfernt. Wer begleitet, muss nicht festhalten.«
 
@@ -447,7 +447,7 @@ Rüdiger ließ die Truhe wieder schließen. Ein Jahr später, als Rüdiger sein 
 
 Für die neue Brücke brauchte das Dorf Bauholz, und Rüdiger hatte versprochen, es zu bringen. Er schlug eine Lärche im Wald des Klosters, oben am Bach. Doch der Stamm war zu schwer für jedes Gespann und der Bach zu flach, um ihn zu tragen. Tag für Tag stemmte sich Rüdiger mit Stangen dagegen und kam keine Elle weiter.
 
-Der Abt sah es sich an und schüttelte den Kopf. Dann ging er zur Müllerin und bat sie, an ihrer Klause über der Mühle den Bach zu stauen. Die Müllerin ließ das Wasser sich sammeln, drei Tage und drei Nächte, bis der Teich über die Ufer zu treten drohte.
+Der Abt sah es sich an und schüttelte den Kopf. Dann stieg er hinauf zur Müllerin und bat sie, an ihrer Klause über der Mühle den Bach zu stauen. Die Müllerin ließ das Wasser sich sammeln, drei Tage und drei Nächte, bis der Teich über die Ufer zu treten drohte.
 
 Rüdiger wurde ungeduldig und wollte schon wieder an den Stamm. Der Abt hielt ihn am Arm zurück. »Sammle dich, bevor du handelst«, sagte er. »Was in der Ruhe zusammenkommt, entfaltet später eine Kraft, die kein hastiger Anlauf hätte. Halte zurück, bis es genug ist; dann lass es mit einem Mal los.«
 
@@ -458,7 +458,7 @@ Am vierten Morgen zog die Müllerin das Schütz. Die Flut schoss herab, hob den 
 
 Die alte Linde am Dorfplatz war innen hohl, und bei jedem Sturm ächzte sie über den Dächern. Der Platz gehörte dem Kloster, und der Abt beschloss, sie fällen zu lassen. Rüdiger, der in seinem Leben schon viele Bäume gefällt hatte, nahm sich die Axt des Abts und zwei Brüder zur Hilfe. Er ging lange um die Linde herum, sah hinauf zu ihrer Krone und hinüber zu den Dächern.
 
-Da kam die Bäuerin gelaufen. Unter dieser Linde habe schon ihre Großmutter getanzt, und sie bat den Abt, das Fällen zu verbieten. Der Abt hörte sie an, doch er ließ sich nicht abbringen; lieber jetzt, sagte er, als im nächsten Sturm auf das Dach des Dorfkrugs.
+Da kam die Bäuerin vom Meierhof herübergelaufen. Unter dieser Linde habe schon ihre Großmutter getanzt, und sie bat den Abt, das Fällen zu verbieten. Der Abt hörte sie an, doch er ließ sich nicht abbringen; lieber jetzt, sagte er, als im nächsten Sturm auf das Dach des Dorfkrugs.
 
 Rüdiger schlug die Fallkerbe auf der Seite zum Platz hin. »Wenn etwas enden muss, bestimme, wie«, sagte er, ohne aufzusehen. Und als der Stamm zu knarren begann: »Ein Fall lässt sich nicht immer verhindern, wohl aber lenken: dorthin, wo er niemanden verletzt.«
 
@@ -469,7 +469,7 @@ Die Linde fiel quer über den leeren Platz, und kein Dach wurde berührt. Die B�
 
 Den ganzen Winter lieferte die Bäuerin dem Schmied Klafter um Klafter Holz für seinen Brennofen, ganze Rundlinge, so wie sie sie im Wald schlug. Das Feuer qualmte, und der Schmied fluchte jeden Morgen. Rüdiger, der bei ihm Ziegel für seinen Turm bestellt hatte und tagelang wartete, sah sich das eine Weile an.
 
-Dann ging er zur Bäuerin und forderte sie auf, das Holz zu spalten, bevor sie es bringe. Sie brauste auf, das sei Arbeit für einen ganzen Tag. Er nahm ihr Beil und zeigte es ihr: ein Rundling, vier Scheite, acht Scheite, und dazu Späne zum Anzünden.
+Dann ritt er quer übers Tal zur Bäuerin und forderte sie auf, das Holz zu spalten, bevor sie es bringe. Sie brauste auf, das sei Arbeit für einen ganzen Tag. Er nahm ihr Beil und zeigte es ihr: ein Rundling, vier Scheite, acht Scheite, und dazu Späne zum Anzünden.
 
 Am nächsten Morgen gab die Bäuerin dem Schmied einen Korb gespaltener Scheite. Das Feuer loderte auf, und zwei Tage später waren die Ziegel gebrannt. Rüdiger sah dem Schmied zu, der jede Stunde ein paar Scheite nachlegte. »Bereite vor, was die Wärme erhält«, sagte er zur Bäuerin. »Was zu grob ist, brennt schlecht; geteilt und zurechtgemacht, nährt es die Glut. Kleine, stetige Mühe hält ein Feuer, das lange gebrannt hat.«
 
@@ -478,7 +478,7 @@ Von da an ließ die Bäuerin jeden Abend spalten. Einmal, im Eifer, spaltete ihr
 ## 44 · Das Boot
 *Ritter → Bäuerin → Müllerin · VIII Erschließen · „Was schwierig schien, wird einmal federleicht.“*
 
-Der Sturm hatte eine Eiche quer über den Weg zum Pass geworfen, auf dem Land der Bäuerin. Rüdiger forderte, dass sie den Weg freimache. Sie stemmte sich mit dem Ochsen dagegen, doch der Stamm rührte sich nicht. Rüdiger ging einmal um ihn herum, überlegte kurz und sagte dann, sie solle ihn nicht wegräumen, sondern aushöhlen; ihr alter Einbaum auf dem Weiher sei ohnehin morsch.
+Der Sturm hatte eine Eiche quer über den Weg zum Pass geworfen, auf dem Land der Bäuerin. Rüdiger kam oben am Dorf vorbei herüber und forderte, dass sie den Weg freimache. Sie stemmte sich mit dem Ochsen dagegen, doch der Stamm rührte sich nicht. Rüdiger ging einmal um ihn herum, überlegte kurz und sagte dann, sie solle ihn nicht wegräumen, sondern aushöhlen; ihr alter Einbaum auf dem Weiher sei ohnehin morsch.
 
 Den Herbst über höhlten sie den Stamm mit dem Knecht der Bäuerin aus, mit Beil und Dechsel, Span um Span. Was nicht trug, fiel weg; was blieb, wurde dünn und leicht. Damit das Holz nicht riss, holte die Bäuerin bei der Müllerin Pech und strich es Schicht um Schicht hinein. Die Müllerin gab es ihr nicht gern, aber sie gab es.
 
@@ -489,9 +489,9 @@ Den alten Einbaum hatte die Bäuerin ans Ufer gezogen und dort liegen lassen. Im
 ## 45 · Die Wand
 *Ritter → Bäuerin → Abt · IX Festigen · „Wo Heimat ist, herrscht Ordnung.“*
 
-Der Graf befahl Rüdiger, den alten Wehrturm instand zu setzen, denn über den Pass könnten Plünderer kommen. Der Turm war halb verfallen. Zum Burgwerk war jeder Hof im Tal verpflichtet, und so forderte Rüdiger von der Bäuerin Knechte für den Bau. Sie schickte ihm zwei.
+Der Graf befahl Rüdiger, den alten Wehrturm instand zu setzen, denn über den Pass könnten Plünderer kommen. Der Turm war halb verfallen. Zum Burgwerk war jeder Hof im Tal verpflichtet, und so ritt Rüdiger hinüber zum Meierhof und forderte von der Bäuerin Knechte für den Bau. Sie schickte ihm zwei.
 
-Doch Steine hatte Rüdiger keine, und bauen konnte er nicht. Da ging die Bäuerin zum Abt: Der Turm schütze auch das Dorf, und sie bat ihn um Steine aus dem Klosterbruch und um seine Hilfe. Der Abt schickte Quader und ließ Rüdiger zeigen, wie man den Grund gräbt, den Mörtel anrührt und jede Lage richtet, bevor die nächste kommt.
+Doch Steine hatte Rüdiger keine, und bauen konnte er nicht. Da ging die Bäuerin flussabwärts zum Abt: Der Turm schütze auch das Dorf, und sie bat ihn um Steine aus dem Klosterbruch und um seine Hilfe. Der Abt schickte Quader und ließ Rüdiger zeigen, wie man den Grund gräbt, den Mörtel anrührt und jede Lage richtet, bevor die nächste kommt.
 
 Den ganzen Sommer stand Rüdiger beim ersten Hahnenschrei auf, setzte mit den Knechten Stein auf Stein und prüfte jede Lage mit dem Lot.
 
@@ -502,7 +502,7 @@ Einmal wollte Rüdiger an einem Tag zwei Lagen setzen. Am Morgen danach war die 
 ## 46 · Die Läuterung
 *Ritter → Schmied → Abt · X Umkehren · „Gutes ist noch besser ohne Schlechtes.“*
 
-Rüdiger kam aus einem schlechten Jahr zurück. Er war in den Krieg gezogen, und von seiner einst prächtigen Rüstung waren nur Stücke übrig, schartig und verbeult. Der Schmied wollte ihm daraus eine neue machen, mit ziselierten Rändern und einem Helm mit Federbusch. Rüdiger lehnte ab. Fester solle die neue Rüstung sein, sonst nichts.
+Rüdiger kam aus einem schlechten Jahr zurück. Er war in den Krieg gezogen, und von seiner einst prächtigen Rüstung waren nur Stücke übrig, schartig und verbeult. Er brachte sie unten am Dorf vorbei hinab in die Schmiede. Der Schmied wollte ihm daraus eine neue machen, mit ziselierten Rändern und einem Helm mit Federbusch. Rüdiger lehnte ab. Fester solle die neue Rüstung sein, sonst nichts.
 
 Der Schmied brummte enttäuscht, doch kam er dem nach. Er schmolz die Stücke, und aus der Glut floss die Schlacke ab, schwarz und schwer, bis nur reines Eisen blieb. Die Schlacke schaufelte er auf einen Karren und gab sie dem Abt, der seit Jahren den Weg zum Kloster befestigen wollte.
 
@@ -513,7 +513,7 @@ Im Herbst ging er den neuen Weg zum Kloster hinauf, der auch nach Regen trocken 
 ## 47 · Die Obacht
 *Ritter → Schmied → Bäuerin · XI Standhalten · „Manche Trennung bedarf der Bewachung.“*
 
-Im trockensten Sommer seit Jahren flogen die Funken aus der Esse des Schmieds weit hinaus. Rüdiger schlug zwischen der Schmiede und den Feldern einen breiten Streifen frei, riss Büsche und Gras aus, bis nur nackte Erde blieb. Der Schmied fauchte, das sei sein Holzplatz gewesen. Rüdiger ließ sich nicht beirren.
+Im trockensten Sommer seit Jahren flogen die Funken aus der Esse des Schmieds weit hinaus. Rüdiger kam über den Bach herab und schlug zwischen der Schmiede und den Feldern einen breiten Streifen frei, riss Büsche und Gras aus, bis nur nackte Erde blieb. Der Schmied fauchte, das sei sein Holzplatz gewesen. Rüdiger ließ sich nicht beirren.
 
 Jede Nacht saß er am Rand des Streifens und wachte. Der Schmied aber holte sich, wie jedes Jahr, Stroh von der Bäuerin, um sein Dach zu flicken, und stapelte es gleich hinter der Schmiede. Die Bäuerin gab es ihm gern und dachte nicht weiter darüber nach.
 

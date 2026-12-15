@@ -13,7 +13,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   („zur Hand“, „von zu Hause aus“, „beginnt auf einem der fünf Höfe“, die beiden Empfehlungen genau), ersetzt in der
   Fantasy-Ausgabe die Einleitung von „Die fünf Helden“ (fuenf.tex) und „Wie man die Geschichten liest“ (lesen-allein.tex);
   das Kapitel „Die fünf Helden“ beginnt nun gleich mit Bertas Porträt. Im Orakel mit Geschichten bleibt beides. en: der
-  Absatz übersetzt, und das Buch der Begegnungen steht wie im Deutschen vor dem Ritt zum Meierhof.
+  Absatz übersetzt, und das Buch der Begegnungen steht wie im Deutschen vor dem Ritt zum Meierhof; Jans Overleaf-Änderungen nachgezogen
+  (Schmiede: „Wachs in die Ohren“; Rittergut: „mit geradezu eiserner Disziplin“).
 - **Schlussvignette** (PR #165, Fantasy-Ausgaben): nach jeder Geschichte und jeder Begegnung ein kleines Pentagramm im
   Kreis, zentriert, mit etwas Abstand, vor den Verweisen. Keine Geschichte läuft über.
 - **Die Bücher kleiner** (PR #164, Fantasy-Ausgaben, S. 7–12): alle so groß wie das Buch der Abtei (12 % der

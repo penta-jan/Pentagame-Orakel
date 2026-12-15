@@ -9,6 +9,11 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **Titelseiten der Bücher** (PR #175, nur Fantasy-Ausgabe): wie der Einband der kleinen Bücher, jedes Buch mit eigenem
+  Rahmen und einem Anklang an sein Element: Grün Ranken (`pgfornament`), Rot eiserne Beschläge mit Nieten und Schließe,
+  Gelb Buchdeckel mit Kartusche und Knoten (`celtic`), Weiß eine Kette, Blau ein Wellenband, Begegnungen ein Flechtband.
+  Darin Titel, Herkunft und das Brett mit der Ecke des Hofes in Schwarz, bei den Begegnungen dasselbe Brett ganz weiß.
+  Ohne Seitenzahl.
 - **Rätseltafel** (PR #174, nur Fantasy-Ausgabe): letzte Seite, unkommentiert: 60 leere Kästchen in fünf Zeilen nach Wörtern,
   für die Initialen auf dem fetten Weg; darunter die Schlussvignette. Erzeugt von `tools/fantasy.py`, das den Satz gegen die
   Initialen prüft. Im Deutschen steht die Tafel auf einem behauenen Stein im Stil der Karte (`bilder/raetselstein-de.png`, Jan mit Gemini,

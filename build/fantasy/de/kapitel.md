@@ -20,7 +20,7 @@ Im Frühjahr überließ Berta dem Schmied den Weinberg am Südhang hinter seiner
 
 Zur Lese hingen an den Stöcken nur kleine Trauben, manche Beeren eingeschrumpft, manche verdorrt, die übrigen aber süß wie Honig. Berta ging mit dem Schmied die Reihen ab, und der Schmied ließ die Schultern hängen. Der Ritter, der vorbeikam, blieb eine Weile bei ihnen stehen. »Steh zu dem, was das Jahr dir bringt«, sagte er. »Du hast vorbereitet und gepflegt; dann kam die Hitze, die du nicht in der Hand hattest. Lies aus, was taugt.«
 
-Der Schmied las Beere um Beere aus, nur die besten, sorgfältiger, als man es ihm zugetraut hätte. Die Kelter aber stand im Kloster, drüben am Hang. Der Schmied bat den Ritter um ein Pferd und einen Wagen. Der Ritter zögerte erst, dann ließ er anspannen.
+Der Schmied las Beere um Beere aus, nur die besten, sorgfältiger, als man es ihm zugetraut hätte. Die Kelter aber stand im Kloster, drüben am Hang. Der Schmied stieg quer übers Tal hinauf zum Gut und bat den Ritter um ein Pferd und einen Wagen. Der Ritter zögerte erst, dann ließ er anspannen.
 
 Es wurde nur ein kleines Fass, aber ein Wein, von dem man im Dorf noch Jahre später sprach. Den ersten Krug brachte der Schmied dem Ritter aufs Gut, zum Dank für Pferd und Wagen. Der Ritter kostete und dachte: »Wer nur gute Jahre gelten lässt, verachtet die Hälfte seiner Arbeit.«
 
@@ -29,7 +29,7 @@ Es wurde nur ein kleines Fass, aber ein Wein, von dem man im Dorf noch Jahre sp�
 
 An einem Morgen im Frühsommer fand Berta unter der alten Eiche einen jungen Raben, der aus dem Nest gefallen war. Sie brachte ihn zum Schmied, denn in der Schmiede war es Tag und Nacht warm. Der Schmied zischte, er habe für so etwas keine Zeit, baute dann aber doch einen Vogelbauer und fütterte den Raben von der Spitze seiner Zange.
 
-Bald darauf kam die Müllerin. Ein Rabe gehöre nicht in eine Schmiede, knirschte sie, und wollte ihn mitnehmen. Der Schmied schob sie zur Tür hinaus. Am Abend ging ein Gewitter nieder, und im Dorf hieß es, die Müllerin habe es geschickt. Der Schmied saß die ganze Nacht beim Vogelbauer.
+Bald darauf kam die Müllerin herunter; im Dorf hatte man ihr von dem Raben erzählt. Ein Rabe gehöre nicht in eine Schmiede, knirschte sie, und wollte ihn mitnehmen. Der Schmied schob sie zur Tür hinaus. Am Abend ging ein Gewitter nieder, und im Dorf hieß es, die Müllerin habe es geschickt. Der Schmied saß die ganze Nacht beim Vogelbauer.
 
 Der Rabe wurde groß, aber er flog nie weiter als bis aufs Dach der Schmiede. Eines Tages stand die Müllerin wieder in der Tür. »Gib Schutz, solange er gebraucht wird, und nicht länger«, sagte sie zum Schmied. »Was du großziehst, muss bald allein durch das Wetter. Bleib in der Nähe, wenn es stürmt; den Flug selbst kannst du ihm nicht abnehmen.«
 
@@ -53,7 +53,7 @@ Berta wollte zum Neujahrsfest das ganze Dorf wärmen und ließ im Wald frisches 
 
 Die alte Frau schüttelte den Kopf, langsam, als habe sie diese Bitte schon oft gehört. »Lass dir Zeit, bevor du dich verschenkst«, sagte sie. »Deine Begeisterung drängt nach außen, aber sie ist noch nicht reif. Was du danach gibst, hält länger vor.«
 
-Als Berta mit der Müllerin zurückkam, stand der Schmied schon mit seinem Blasebalg am Feuer und trat ihn, dass Rauch und Funken stoben: Das grüne Holz sollte brennen, ob es wollte oder nicht. Die Müllerin hob die Hand und forderte ihn auf, aufzuhören. Er brummte verächtlich, doch er gehorchte. »Wer sich zu früh verschenkt, gibt Rauch statt Wärme«, erklärte sie ihm.
+Als Berta mit der Müllerin auf den Dorfplatz zurückkam, stand der Schmied schon mit seinem Blasebalg am Feuer und trat ihn, dass Rauch und Funken stoben: Das grüne Holz sollte brennen, ob es wollte oder nicht. Die Müllerin hob die Hand und forderte ihn auf, aufzuhören. Er brummte verächtlich, doch er gehorchte. »Wer sich zu früh verschenkt, gibt Rauch statt Wärme«, erklärte sie ihm.
 
 Berta stapelte das Holz sorgfältig unter das Vordach. Ein Jahr ging hin. Im nächsten Winter brannte es hell, und das Fest wurde das schönste seit Langem. Den Blasebalg hatte der Schmied diesmal in der Schmiede gelassen.
 
@@ -64,14 +64,14 @@ Der Bach fraß jedes Jahr ein Stück mehr von Bertas Kuhweide und legte es drüb
 
 Berta steckte die Ruten eine nach der anderen ins Ufer, eine Handbreit voneinander. Die Müllerin, die mitgekommen war, sah ihr zu. »Halte fest, was dich hält«, flüsterte sie ihr zu. »Gewissheiten gehen verloren, alte Bindungen lösen sich.«
 
-Als der Abt die Ruten sah, stieg er hinauf zur Mühle und schimpfte mit der Müllerin. Der Bach gehöre dem Kloster, polterte er, und niemand dürfe ihn ohne seine Erlaubnis anrühren. Die alte Frau hörte ihn an, ohne eine Miene zu verziehen: Wer am Bach wohne, müsse sein Ufer auch halten; so sei es immer gewesen. Er zog murrend ab.
+Als der Abt die Ruten sah, stieg er am Dorf vorbei hinauf zur Mühle und schimpfte mit der Müllerin. Der Bach gehöre dem Kloster, polterte er, und niemand dürfe ihn ohne seine Erlaubnis anrühren. Die alte Frau hörte ihn an, ohne eine Miene zu verziehen: Wer am Bach wohne, müsse sein Ufer auch halten; so sei es immer gewesen. Er zog murrend ab.
 
 Jahre gingen ins Land. Die Weiden wurden hoch, ihre Wurzeln hielten das Ufer, und drüben wuchs keine Kiesbank mehr. Einmal stand der Abt unten am Klosterufer, der noch immer seine Bögen schlug, nun aber zwischen festen Ufern; unter den Weidenwurzeln standen Forellen. Hätte er seinen Willen bekommen, wäre alles beim Alten geblieben: ein Bach, der frisst, und Kies, der liegt. Da kam ihm der Gedanke: Wer jede Veränderung seiner Heimat abwehrt, erstarrt mit ihr.
 
 ## 7 · Der Eckstein
 *Bäuerin → Abt → Ritter · VII Pflegen · „Feines wird aus Rohem.“*
 
-Berta brauchte einen Eckstein für die neue Brücke und bat den Abt, ihr einen aus dem Steinbruch des Klosters zu brechen. Den Hammer hatte sie schon mitgebracht.
+Berta brauchte einen Eckstein für die neue Brücke beim Dorf und bat den Abt, ihr einen aus dem Steinbruch des Klosters zu brechen. Den Hammer hatte sie schon mitgebracht.
 
 Der Abt nahm ihn ihr freundlich ab und legte ihn zur Seite. Er ging lange am Fels entlang, klopfte hier und da, bevor er stehen blieb. »Setz mit Geduld an der richtigen Stelle an«, sagte er. »Wer Ungeformtes ordnen will, braucht keine Gewalt, sondern Umsicht und Zeit.« Dann trieb er Holzkeile in einen Spalt, goss Wasser darüber und wartete.
 
@@ -82,7 +82,7 @@ Berta war empört. Der Ritter strich schweigend über den Stein. Dann sah er auf
 ## 8 · Der Acker
 *Bäuerin → Abt → Schmied · VIII Erschließen · „Gebrochener Boden nimmt die Wärme auf.“*
 
-Hinter der Klostermauer lag ein Stück Wald, das die Mönche vor Jahren gerodet, aber nie urbar gemacht hatten; überall steckten noch die alten Wurzelstöcke im Boden. Berta forderte, dass der Abt es ihr überlasse, und weil er nicht Nein sagen konnte, gruben ihre Knechte und die Brüder im Frühjahr an den Stöcken, bis ihnen die Hände schmerzten. Sie trieb sogar ihre Schweine darauf, die zwischen den Stöcken wühlten.
+Hinter der Klostermauer lag ein Stück Wald, das die Mönche vor Jahren gerodet, aber nie urbar gemacht hatten; überall steckten noch die alten Wurzelstöcke im Boden. Berta kam übers Tal herüber und forderte, dass der Abt es ihr überlasse, und weil er nicht Nein sagen konnte, gruben ihre Knechte und die Brüder im Frühjahr an den Stöcken, bis ihnen die Hände schmerzten. Sie trieb sogar ihre Schweine darauf, die zwischen den Stöcken wühlten.
 
 Doch die Stöcke saßen fest, und der Boden blieb kalt. Da ging der Abt den Hang hinunter zum Schmied und lieh sich seine Glut, einen eisernen Topf voll, den er vorsichtig über das Feld trug. Sie bohrten Löcher in die Stöcke, legten die Glut hinein und ließen sie tagelang schwelen, Stock um Stock, bis das Holz von innen ausgebrannt war. Dann rissen sie die Reste mit den Ochsen heraus und pflügten die Asche unter.
 
@@ -93,9 +93,9 @@ Als der Schmied kam, um seinen Topf zu holen, lag in einer der Furchen eine rost
 ## 9 · Der Damm
 *Bäuerin → Abt → Müllerin · IX Festigen · „Wer beharrlich baut, gewinnt ein Zuhause.“*
 
-Der Damm an Bertas Weiher war alt und undicht geworden, und jeden Sommer sank das Wasser tiefer, bis die Kühe am Ufer im Schlamm stecken zu bleiben drohten. Sie verlangte vom Abt, dass er ihn ihr neu baue. Er sagte zu, doch nur, wenn sie jeden Abend mitarbeite.
+Der Damm an Bertas Weiher war alt und undicht geworden, und jeden Sommer sank das Wasser tiefer, bis die Kühe am Ufer im Schlamm stecken zu bleiben drohten. Sie ging hinüber ins Kloster und verlangte vom Abt, dass er ihn ihr neu baue. Er sagte zu, doch nur, wenn sie jeden Abend mitarbeite.
 
-Den ganzen Sommer über schichteten sie Äste und Lehm, Nacht für Nacht. Die Müllerin, deren Teich oben am Bach lag, öffnete zweimal ihr Wehr, und das Hochwasser riss die halbe Arbeit fort. Beim zweiten Mal trat der Abt vor ihre Tür und verlangte, dass sie ihr Wehr geschlossen halte. Sie sah ihn an und hatte ein Einsehen.
+Den ganzen Sommer über schichteten sie Äste und Lehm, Nacht für Nacht. Die Müllerin, deren Teich oben am Bach lag, öffnete zweimal ihr Wehr, und das Hochwasser riss die halbe Arbeit fort. Beim zweiten Mal stieg der Abt am Dorf vorbei zur Mühle hinauf und trat vor ihre Tür und verlangte, dass sie ihr Wehr geschlossen halte. Sie sah ihn an und hatte ein Einsehen.
 
 Auf dem Rückweg war Berta müde und mutlos. Der Abt ging eine Weile schweigend neben ihr her. »Bleib bei der Sache«, sagte er dann. »Gute Arbeit verlangt Genauigkeit, und keine Nachlässigkeit bleibt ohne Folgen. Das fühlt sich vielleicht eng an. Aber die strenge Ordnung hat einen Sinn: Am Ende führt sie dir zu, was dich nährt.«
 
@@ -104,7 +104,7 @@ Als der Herbst kam, hielt der Damm, und der Weiher stieg wieder bis an die alte 
 ## 10 · Der Anker
 *Bäuerin → Ritter → Müllerin · X Umkehren · „Wer fest verankert ist, kann sich drehen.“*
 
-Berta wollte mit ihrem Boot weit hinaus auf ihren großen Weiher. Der Ritter riet ihr ab, denn im Herbst drehten die Winde schnell. Sie schlug seinen Rat aus, machte das Boot los und ruderte hinaus.
+Berta wollte mit ihrem Boot weit hinaus auf ihren großen Weiher. Der Ritter, der gerade vom Dorf herüberkam, riet ihr ab, denn im Herbst drehten die Winde schnell. Sie schlug seinen Rat aus, machte das Boot los und ruderte hinaus.
 
 Da ritt er talauf zur Müllerin und gab ihr ein langes Seil aus seinem Stall. Einen Anker hatte niemand im Dorf. Die Müllerin nahm eine alte Reuse, füllte sie mit Steinen und band das Seil daran. Dann lief sie zum Ufer, wo Berta gerade ablegte, und warf ihr den Korb ins Boot. »Er hält, wenn auch nicht auf Dauer«, murmelte sie.
 
@@ -115,7 +115,7 @@ Am Morgen stand der Ritter am Ufer, wo er genächtigt hatte. Berta legte an und 
 ## 11 · Die Narbe
 *Bäuerin → Ritter → Abt · XI Standhalten · „Alle Wunden heilt die Zeit.“*
 
-Am Rain zwischen Bertas Acker und dem Land des Ritters stand ein alter Birnbaum. Wem er gehörte, wusste niemand genau; Berta hatte schon als Kind seine Birnen gegessen. Im Frühjahr ließ sich der Ritter vom Abt die alte Grenzbeschreibung des Klosters zeigen, und darin stand, das Gut reiche bis zum Birnbaum. Zum Zeichen, dass der Baum ihm gehöre, nagelte er ein Hufeisen an den Stamm.
+Am Rain oberhalb des Dorfes, zwischen Bertas Acker und dem Land des Ritters, stand ein alter Birnbaum. Wem er gehörte, wusste niemand genau; Berta hatte schon als Kind seine Birnen gegessen. Im Frühjahr ließ sich der Ritter vom Abt die alte Grenzbeschreibung des Klosters zeigen, und darin stand, das Gut reiche bis zum Birnbaum. Zum Zeichen, dass der Baum ihm gehöre, nagelte er ein Hufeisen an den Stamm.
 
 Berta war außer sich und wollte das Eisen mit der Zange herausreißen. Der Abt hielt sie auf. »Kämpfe nicht, wachse«, sagte er. »Gegen eine harte Vorschrift oder einen starken Gegner richtest du mit Gewalt nichts aus. Nimm ihn in dein Leben auf, ohne dich ihm zu unterwerfen, und wachse weiter.«
 
@@ -126,9 +126,9 @@ Als viele Jahre später ein Sturm den Birnbaum fällte, stieß die Säge auf das
 ## 12 · Der Keller
 *Bäuerin → Ritter → Schmied · XII Umwälzen · „Trennung kann bewahren.“*
 
-Im heißesten Sommer seit Menschengedenken hieß es, Plünderer zögen durchs Land. Der Ritter forderte von Berta den Schlüssel zu ihrem Keller, um ihn für sie zu verwahren. Sie schloss die eisenbeschlagene Tür, doch gab sie ihm den Schlüssel nicht. Er drängte, er bat, und schließlich ging er.
+Im heißesten Sommer seit Menschengedenken hieß es, Plünderer zögen durchs Land. Der Ritter kam übers Tal und forderte von Berta den Schlüssel zu ihrem Keller, um ihn für sie zu verwahren. Sie schloss die eisenbeschlagene Tür, doch gab sie ihm den Schlüssel nicht. Er drängte, er bat, und schließlich ging er.
 
-Zwei Tage später kam der Schmied mit drei Gesellen an denselben Keller, erhitzt von der Esse und vom Feiern, denn ihnen war nach kühlem Wein. Da stellte sich der Ritter, der davon gehört hatte, vor die Tür. Er hielt ihrem Poltern und Toben stand und wich nicht, bis die vier schimpfend abzogen.
+Zwei Tage später kam der Schmied mit drei Gesellen an denselben Keller, erhitzt von der Esse und vom Feiern, denn ihnen war nach kühlem Wein. Da stellte sich der Ritter, der im Dorf davon gehört hatte, vor die Tür. Er hielt ihrem Poltern und Toben stand und wich nicht, bis die vier schimpfend abzogen.
 
 Am Abend öffnete Berta vorsichtig ihre Tür. Der Ritter lehnte erschöpft an der Wand. Er sah sie müde an, dann sagte er: »Schließ ab, was geschützt werden muss. Nicht jeder Aufruhr, der draußen tobt, muss zu dir herein.«
 

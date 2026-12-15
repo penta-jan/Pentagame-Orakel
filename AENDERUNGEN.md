@@ -9,6 +9,13 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **Mitten, Grünes Buch** (PR #NR): Bei jedem Ke- oder Wu-Schritt (auf dem Brett ein Sternweg) führt der Weg quer
+  übers Tal am Dorf vorbei; Anfänge und Enden bleiben auf den Höfen. de und en.
+  2 (S. 117) „stieg quer übers Tal hinauf zum Gut“; 3 (S. 119) „im Dorf hatte man ihr von dem Raben erzählt“;
+  5 (S. 123) „auf den Dorfplatz zurückkam“; 6 (S. 125) „am Dorf vorbei hinauf zur Mühle“; 7 (S. 127) „Brücke beim Dorf“;
+  8 (S. 129) „kam übers Tal herüber“; 9 (S. 131) „ging hinüber ins Kloster“, „am Dorf vorbei zur Mühle hinauf“;
+  10 (S. 133) „der gerade vom Dorf herüberkam“; 11 (S. 135) „Am Rain oberhalb des Dorfes“; 12 (S. 137) „kam übers Tal“,
+  „im Dorf davon gehört“.
 - **Schlussvignette** (PR #165, Fantasy-Ausgaben): nach jeder Geschichte und jeder Begegnung ein kleines Pentagramm im
   Kreis, zentriert, mit etwas Abstand, vor den Verweisen. Keine Geschichte läuft über.
 - **Die Bücher kleiner** (PR #164, Fantasy-Ausgaben, S. 7–12): alle so groß wie das Buch der Abtei (12 % der

@@ -9,6 +9,10 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
+- **Heraklit in den Initialen** (PR #169): Wer der fetten Empfehlung ab Geschichte 1 folgt, liest in den Initialen „Der Weg
+  hinauf und hinab ist ein und derselbe; was du suchst, bist du selbst“ (Heraklit, Diels B 60, und ein Nachsatz; genau
+  60 Buchstaben). Dafür beginnen 57 Geschichten anders, meist nur umgestellt (S. 113+2n); in 7 der Hammer ausdrücklich,
+  in 10 „um diese Zeit“ statt „im Herbst“. en folgt.
 - **Erzähler statt Anleitung** (PR #167): Jans neuer Schluss von „Die fünf Bücher“ (Fantasy-Ausgabe S. 12), korrigiert
   („zur Hand“, „von zu Hause aus“, „beginnt auf einem der fünf Höfe“, die beiden Empfehlungen genau), ersetzt in der
   Fantasy-Ausgabe die Einleitung von „Die fünf Helden“ (fuenf.tex) und „Wie man die Geschichten liest“ (lesen-allein.tex);

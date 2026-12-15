@@ -9,8 +9,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 15.12.2026
 
-- **Schlussstern** (PR #165, Fantasy-Ausgaben): nach jeder Geschichte und jeder Begegnung ein zentrierter ★ mit etwas
-  Abstand, vor den Verweisen. Keine Geschichte läuft über.
+- **Schlussvignette** (PR #165, Fantasy-Ausgaben): nach jeder Geschichte und jeder Begegnung ein kleines Pentagramm im
+  Kreis, zentriert, mit etwas Abstand, vor den Verweisen. Keine Geschichte läuft über.
 - **Die Bücher kleiner** (PR #164, Fantasy-Ausgaben, S. 7–12): alle so groß wie das Buch der Abtei (12 % der
   Satzhöhe); das Buch der Begegnungen zeigt das ganze Brett mit allen Feldern, alle weiß, ohne Markierung. Das Buch
   steht mit einem \bigskip gleich unter dem Text statt am Fuß der Seite.

@@ -145,7 +145,11 @@
 % Am Fuß der Begegnung: wer an wem handelt (rein technisch)
 % Ende wie im Orakel: nur die Verweise, ohne die kursive Zeile „wer an wem“
 % Vignette am Ende jeder Geschichte und Begegnung: ein Stern, mit etwas Abstand unter dem Text
-\newcommand{\schlussstern}{\par\bigskip{\centering$\bigstar$\par}}
+% (ein kleines Pentagramm im Kreis, wie das Brett auf den Büchern, eine Ecke oben)
+\newcommand{\pentagrammvignette}{\tikz[baseline=-0.5ex, line width=0.55pt, line join=round]{%
+  \draw (0,0) circle (0.62em);
+  \draw (90:0.62em) -- (234:0.62em) -- (18:0.62em) -- (162:0.62em) -- (306:0.62em) -- cycle;}}
+\newcommand{\schlussstern}{\par\bigskip{\centering\pentagrammvignette\par}}
 \newcommand{\begegnungsende}[1]{\schlussstern\vfill{\centering\footnotesize #1\par}}
 \newcommand{\wer}{}
 \newcommand{\begegnungslink}[2]{\hyperlink{begegnung:#1}{\verznr{#1}\enspace #2}}

@@ -159,13 +159,13 @@ Im Winter kam Sebald frierend ans Kloster, ohne Kohle für seine Esse und ohne M
 ## 15 · Der Meiler
 *Schmied → Abt → Bäuerin · III Begleiten · „Durch Verminderung gewinnen.“*
 
-Chorbrüder schichteten unten im Wald auf Geheiß des Abts einen Meiler aus Buchenholz, und der Abt schickte in die Schmiede nach Sebald, er solle ihn entzünden. Sebald feuerte ihn an, so eifrig, als wolle er den halben Wald anzünden. Sofort deckte der Abt den Holzstoß mit Erde und Grassoden ab, bis nur noch ein dünner Rauch aufstieg.
+Circa fünf Lagen Buchenholz hatten die Chorbrüder für den Meiler in ihrem Wald aufgeschichtet; nun war es Zeit für Sebald, ihn anzuzünden. Der Meiler war seiner, denn er brauchte die Kohle für seine Esse; weil er aber im Wald des Klosters stand, wachte der Abt mit darüber, dass kein Feuer ausbrach. Sebald feuerte ihn an, so eifrig, als wolle er den halben Wald anzünden. Sofort deckte der Abt den Holzstoß mit Erde und Grassoden ab, bis nur noch ein dünner Rauch aufstieg.
 
 Sebald betrachtete enttäuscht den qualmenden Hügel. Der Abt klopfte die letzte Sode fest. »Nimm etwas weg, damit das Wesentliche bleibt«, sagte er nach einer Weile, und als Sebald aufbrauste: »Nicht jede Glut muss auflodern; gedämpft und geduldig bewacht, wird sie dichter und stärker. Was du jetzt zurückhältst, trägt später weiter.«
 
 Tag und Nacht wachte der Abt beim Meiler. Am dritten Tag kam die Bäuerin mit einer schweren Kiepe Reisig vorbei, die sie noch am Bach entlang heimtragen musste, und bat ihn, ihr tragen zu helfen, nur bis zum Waldrand. Er verweigerte es ihr freundlich, aber bestimmt, denn der Meiler durfte keine Stunde unbewacht bleiben, und teilte stattdessen sein Brot mit ihr.
 
-Nach zwölf Tagen öffnete er den Meiler. Darin lag die Kohle, dicht und schwarz und schwer, genug für die Schmiede bis zum Frühjahr. Er gab auch der Bäuerin einen Teil davon für ihren Herd. Als sie am Abend daheim die erste Kohle auflegte und die Glut lange und ruhig brannte, dachte sie: »Wer nichts zurückhält, sieht alles in einem Strohfeuer vergehen.«
+Nach zwölf Tagen öffnete er den Meiler. Darin lag die Kohle, dicht und schwarz und schwer, genug für die Schmiede bis zum Frühjahr. Der Abt bekam einen Anteil, und davon gab er gern der Bäuerin etwas für ihren Herd. Als sie am Abend daheim die erste Kohle auflegte und die Glut lange und ruhig brannte, dachte sie: »Wer nichts zurückhält, sieht alles in einem Strohfeuer vergehen.«
 
 ## 16 · Die Jahresringe
 *Schmied → Bäuerin → Müllerin · IV Ergründen · „Alles hinterlässt Spuren.“*

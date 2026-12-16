@@ -263,8 +263,8 @@ FTEXTE = {
            'zurueck': 'Zurück: %s.',
            'bweiter': '\\textbf{Weiter im Buch der Begegnungen: Lies %s} oder %s.',
            'zuvor': 'Was geschah zuvor? Lies %s.',
-           'weiter': 'Wie geht es weiter? Lies %s.',
-           'weiterfett': '\\textbf{Wie geht es weiter? Lies im %(buch)s Buch die %(a)s} oder %(b)s.',
+           'weiter': 'Weiter: Lies %s.',
+           'weiterfett': '\\textbf{Weiter: Lies im %(buch)s Buch die %(a)s} oder %(b)s.',
            'buch': {'Holz': ('Grüne', 'Grünen', 'vom Meierhof'), 'Feuer': ('Rote', 'Roten', 'aus der Schmiede'),
                     'Erde': ('Gelbe', 'Gelben', 'aus dem Kloster'), 'Metall': ('Weiße', 'Weißen', 'vom Rittergut'),
                     'Wasser': ('Blaue', 'Blauen', 'aus der Mühle')},
@@ -273,8 +273,8 @@ FTEXTE = {
            'zurueck': 'Back: %s.',
            'bweiter': '\\textbf{On in the Book of Encounters: read %s}, or %s.',
            'zuvor': 'What happened before? Read %s.',
-           'weiter': 'What happens next? Read %s.',
-           'weiterfett': '\\textbf{What happens next? Read %(a)s in the %(buch)s Book}, or %(b)s.',
+           'weiter': 'Next: read %s.',
+           'weiterfett': '\\textbf{Next: read %(a)s in the %(buch)s Book}, or %(b)s.',
            'buch': {'Holz': ('Green', 'Green', 'from the Home Farm'), 'Feuer': ('Red', 'Red', 'from the Smithy'),
                     'Erde': ('Yellow', 'Yellow', 'from the Monastery'), 'Metall': ('White', 'White', "from the Knight's Estate"),
                     'Wasser': ('Blue', 'Blue', 'from the Mill')},
@@ -396,7 +396,7 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir, sprache='de'):
         # die erste Empfehlung fett, wie im Orakel: wer ihr immer folgt, liest alle sechzig
         # beide Empfehlungen beginnen mit derselben Figur (c), zeigen also ins selbe Buch
         assert T[nach_[0]]['elemente'][0] == T[nach_[1]]['elemente'][0] == c
-        # fett: „Wie geht es weiter? Lies im Gelben Buch die 29“, nicht fett: „oder 33“ (Jan, 14.12.2026)
+        # fett: „Weiter: Lies im Gelben Buch die 29“, nicht fett: „oder 33“ (Jan, 14.12.2026)
         ergaenzung += '\\\\ ' + ft['weiterfett'] % {'buch': ft['buch'][c][1], 'a': '\\geschichtennr{%d}' % nach_[0], 'b': '\\geschichtennr{%d}' % nach_[1]}
         wer = '%s, %s' % (gross(wer_satz(F[a], F[b], schritt(a, b))), wer_satz(F[b], F[c], schritt(b, c)))
         out.append('\\elemente{%s}{%s}{%s}' % (a, b, c))
@@ -513,18 +513,18 @@ def fantasy_en(basis):
 TEXTE = {
     'de': {'verb': {1: 'gibt', 4: 'nimmt von', 2: 'verlangt von', 3: 'widersetzt sich'},
            'dieweil2': 'Was tun %s und %s währenddessen? Lies %s oder %s.',
-           'dieweil3': 'Zurück zu %s, %s und %s: Lies %s oder %s.',
+           'dieweil3': 'Zurück: Lies %s oder %s.',
            'zuvor': 'Was geschah zuvor? Lies %s oder %s.',
            'steht': '%s steht für %s',
            'figur': '%s beginnt die Geschichten %s bis %s und die Begegnungen %s und %s.',
-           'weiter': 'Wie geht es weiter? Lies %s oder %s.'},
+           'weiter': 'Weiter: Lies %s oder %s.'},
     'en': {'verb': {1: 'gives to', 4: 'takes from', 2: 'demands of', 3: 'resists'},
            'dieweil2': 'What are %s and %s doing meanwhile? Read %s or %s.',
-           'dieweil3': 'Back to %s, %s and %s: read %s or %s.',
+           'dieweil3': 'Back: read %s or %s.',
            'zuvor': 'What happened before? Read %s or %s.',
            'steht': '%s stands for %s',
            'figur': '%s begins the stories %s to %s and the encounters %s and %s.',
-           'weiter': 'What happens next? Read %s or %s.'},
+           'weiter': 'Next: read %s or %s.'},
 }
 
 
@@ -609,7 +609,7 @@ def einzeln(sprache, basis):
             rest = [x for x in EL if x not in (a, b)]
             nummern = [m for m in sorted(T) if sorted(T[m]['elemente']) == sorted(rest)]
             links = [tlink(m) for m in nummern]
-            verweis = tx['dieweil3'] % (*(nenne(x) for x in rest), ', '.join(links[:-1]), links[-1])
+            verweis = tx['dieweil3'] % (', '.join(links[:-1]), links[-1])
             wer = gross(satz(F[a], F[b], s))
             with open(os.path.join(ziel_dir, 'paar-%s.tex' % k), 'w', encoding='utf-8') as f:
                 # unter der Begegnung das Allianzwappen der beiden; die Zeile „wer an wem“ entfällt im Buch

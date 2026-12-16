@@ -1,4 +1,4 @@
-# Reihenfolge der beiden Fortsetzungen („Wie geht es weiter? Lies X oder Y.“), erzeugt mit
+# Reihenfolge der beiden Fortsetzungen („Weiter: Lies X oder Y.“), erzeugt mit
 # tools/fortsetzung.py. Je Geschichte die zuerst genannte Fortsetzung; die zweite ist die andere
 # der beiden möglichen (c-d-e bzw. c-e-d). Wer immer der ersten folgt, liest alle 60 Geschichten,
 # ebenso, wer immer der zweiten folgt. Austauschbar: jede andere Tabelle mit dieser Eigenschaft.

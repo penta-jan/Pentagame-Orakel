@@ -513,14 +513,14 @@ def fantasy_en(basis):
 TEXTE = {
     'de': {'verb': {1: 'gibt', 4: 'nimmt von', 2: 'verlangt von', 3: 'widersetzt sich'},
            'dieweil2': 'Was tun %s und %s währenddessen? Lies %s oder %s.',
-           'dieweil3': 'Zurück zu %s, %s und %s: Lies %s oder %s.',
+           'dieweil3': 'Zurück: Lies %s oder %s.',
            'zuvor': 'Was geschah zuvor? Lies %s oder %s.',
            'steht': '%s steht für %s',
            'figur': '%s beginnt die Geschichten %s bis %s und die Begegnungen %s und %s.',
            'weiter': 'Weiter: Lies %s oder %s.'},
     'en': {'verb': {1: 'gives to', 4: 'takes from', 2: 'demands of', 3: 'resists'},
            'dieweil2': 'What are %s and %s doing meanwhile? Read %s or %s.',
-           'dieweil3': 'Back to %s, %s and %s: read %s or %s.',
+           'dieweil3': 'Back: read %s or %s.',
            'zuvor': 'What happened before? Read %s or %s.',
            'steht': '%s stands for %s',
            'figur': '%s begins the stories %s to %s and the encounters %s and %s.',
@@ -609,7 +609,7 @@ def einzeln(sprache, basis):
             rest = [x for x in EL if x not in (a, b)]
             nummern = [m for m in sorted(T) if sorted(T[m]['elemente']) == sorted(rest)]
             links = [tlink(m) for m in nummern]
-            verweis = tx['dieweil3'] % (*(nenne(x) for x in rest), ', '.join(links[:-1]), links[-1])
+            verweis = tx['dieweil3'] % (', '.join(links[:-1]), links[-1])
             wer = gross(satz(F[a], F[b], s))
             with open(os.path.join(ziel_dir, 'paar-%s.tex' % k), 'w', encoding='utf-8') as f:
                 # unter der Begegnung das Allianzwappen der beiden; die Zeile „wer an wem“ entfällt im Buch

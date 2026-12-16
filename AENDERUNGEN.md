@@ -11,6 +11,10 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 - **„Weiter: Lies …“** (PR #184): statt „Wie geht es weiter? Lies …“ unter allen Geschichten (Fantasy-Ausgabe und Orakel mit
   Geschichten), im Anhang und in der Leseanleitung; en „Next: read …“ statt „What happens next? Read …“.
+- **„Zurück: Lies …“** (PR #184, Orakel mit Geschichten): unter den Begegnungen statt „Zurück zu Abt, Ritter und Müllerin: Lies …“;
+  en „Back: read …“.
+- **Tripel 22** (S. 157): Gemüt „Glaube schenkt auch in bangen Zeiten Hoffnung.“ (ohne „neue“), damit die Seite nicht
+  überläuft; en „Faith brings hope even in anxious times.“
 ## 15.12.2026
 
 - **Gedruckt wird wieder Weg I** (PR #183, für den Probedruck): Die Fortsetzungen unter den Geschichten folgen Weg I (c-d-e /

@@ -13,6 +13,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Geschichten), im Anhang und in der Leseanleitung; en „Next: read …“ statt „What happens next? Read …“.
 - **„Zurück: Lies …“** (PR #184, Orakel mit Geschichten): unter den Begegnungen statt „Zurück zu Abt, Ritter und Müllerin: Lies …“;
   en „Back: read …“.
+- **Druckdateien in Graustufen** (PR #184): Der Probedruck ist 1/1-farbig bestellt; `make fantasy-druck` wandelt den Innenteil
+  mit Ghostscript in Graustufen (Initialen, rote Buchstaben, Bretter, Karte, Stein). Geprüft: keine Farbe auf allen 128 Seiten.
 - **Tripel 22** (S. 157): Gemüt „Glaube schenkt auch in bangen Zeiten Hoffnung.“ (ohne „neue“), damit die Seite nicht
   überläuft; en „Faith brings hope even in anxious times.“
 ## 15.12.2026

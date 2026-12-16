@@ -12,7 +12,8 @@
 #   make druck / en-druck   Druckvorlage des Buchs mit Geschichten: zweiseitig, 8 mm Bindekorrektur,
 #                   3 mm Beschnitt (main-geschichten-druck.pdf, main-en-geschichten-druck.pdf, 154 x 216 mm)
 #   make umschlag   Umschlag des Hardcovers (umschlag.pdf), Rücken 19 mm (Fadenheftung), RUECKEN=18 für Klebebindung
-#   make fantasy-druck   Fantasy-Ausgabe zum Druck: zweiseitig, 8 mm Bindekorrektur, 3 mm Beschnitt (main-fantasy-druck.pdf,
+#   make fantasy-druck   Fantasy-Ausgabe zum Druck: zweiseitig, 8 mm Bindekorrektur, 3 mm Beschnitt, in Graustufen
+#                   (Inhalt 1/1-farbig; braucht Ghostscript) (main-fantasy-druck.pdf,
 #                   main-fantasy-en-druck.pdf) und Umschläge (umschlag-fantasy-de.pdf, -en.pdf), Rücken FRUECKEN = 12 mm
 #   make pruefen    vergleicht die Sprachfassungen der Daten (fehlende und veraltete Übersetzungen)
 #   make abgleichen nach dem Übersetzen: heutigen deutschen Stand als übersetzt vermerken
@@ -106,7 +107,10 @@ fantasy-druck:
 	for s in "" "-en"; do \
 	  $(XELATEX) -jobname=main-fantasy$$s-a5 "\\def\\druck{1}\\input{main-fantasy$$s}" >/dev/null && \
 	  $(XELATEX) -jobname=main-fantasy$$s-a5 "\\def\\druck{1}\\input{main-fantasy$$s}" >/dev/null && \
-	  $(XELATEX) -jobname=main-fantasy$$s-druck "\\def\\quelle{main-fantasy$$s-a5}\\input{beschnitt}" >/dev/null || exit 1; done
+	  $(XELATEX) -jobname=main-fantasy$$s-beschnitt "\\def\\quelle{main-fantasy$$s-a5}\\input{beschnitt}" >/dev/null && \
+	  gs -q -dSAFER -dBATCH -dNOPAUSE -sDEVICE=pdfwrite -sColorConversionStrategy=Gray -dProcessColorModel=/DeviceGray \
+	    -dCompatibilityLevel=1.6 -dAutoRotatePages=/None -dDownsampleColorImages=false -dDownsampleGrayImages=false \
+	    -sOutputFile=main-fantasy$$s-druck.pdf main-fantasy$$s-beschnitt.pdf || exit 1; rm -f main-fantasy$$s-beschnitt.*; done
 	for s in de en; do $(XELATEX) -jobname=umschlag-fantasy-$$s "\\def\\ruecken{$(FRUECKEN)}\\def\\sprache{$$s}\\def\\variante{karte}\\input{umschlag-fantasy}" >/dev/null || exit 1; done
 
 pruefen:

@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 16.12.2026
 
-- **Graustufen-Druckdatei verlustfrei** (PR #NN): `make fantasy-druck` speichert die Bilder (Karte, Stein, Buch-Vignetten) nach der Umwandlung in Graustufen jetzt verlustfrei (Flate) statt als JPEG. Auflösung unverändert (399 bzw. 877 ppi); Datei ca. 6 MB statt 1,7 MB. Kein Text geändert.
+- **Graustufen-Druckdatei verlustfrei** (PR #186): `make fantasy-druck` speichert die Bilder (Karte, Stein, Buch-Vignetten) nach der Umwandlung in Graustufen jetzt verlustfrei (Flate) statt als JPEG. Auflösung unverändert (399 bzw. 877 ppi); Datei ca. 6 MB statt 1,7 MB. Kein Text geändert.
 
 - **Wieder Weg II, Heraklit neu verteilt** (PR #185): Gedruckt wird wieder Weg II (nach Jahreszeiten,
   `GEDRUCKTER_WEG = 'II'`); die Initialen sind entlang seiner fetten Empfehlung ab Geschichte 1 neu gesetzt, de und en

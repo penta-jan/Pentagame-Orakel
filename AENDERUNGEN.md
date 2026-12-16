@@ -9,6 +9,10 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 16.12.2026
 
+- **Wieder Weg II, Heraklit neu verteilt** (PR #185): Gedruckt wird wieder Weg II (nach Jahreszeiten,
+  `GEDRUCKTER_WEG = 'II'`); die Initialen sind entlang seiner fetten Empfehlung ab Geschichte 1 neu gesetzt, de und en
+  („Der Weg hinauf und hinab …“ / „The way up and the way down …“). Dafür beginnen 54 Geschichten (de) bzw. 53 (en) anders,
+  meist nur umgestellt. Druckdateien neu (Graustufen, 128 Seiten).
 - **„Weiter: Lies …“** (PR #184): statt „Wie geht es weiter? Lies …“ unter allen Geschichten (Fantasy-Ausgabe und Orakel mit
   Geschichten), im Anhang und in der Leseanleitung; en „Next: read …“ statt „What happens next? Read …“.
 - **„Zurück: Lies …“** (PR #184, Orakel mit Geschichten): unter den Begegnungen statt „Zurück zu Abt, Ritter und Müllerin: Lies …“;

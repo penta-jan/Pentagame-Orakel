@@ -7,6 +7,10 @@ PR #125; Umschlag auf Wunsch der Druckerei mit 18 mm Rücken, `make umschlag RUE
 Hier steht jede Änderung danach, damit man sie in den gedruckten Exemplaren nachschlagen kann.
 Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
+## 16.12.2026
+
+- **„Weiter: Lies …“** (PR #184): statt „Wie geht es weiter? Lies …“ unter allen Geschichten (Fantasy-Ausgabe und Orakel mit
+  Geschichten), im Anhang und in der Leseanleitung; en „Next: read …“ statt „What happens next? Read …“.
 ## 15.12.2026
 
 - **Gedruckt wird wieder Weg I** (PR #183, für den Probedruck): Die Fortsetzungen unter den Geschichten folgen Weg I (c-d-e /

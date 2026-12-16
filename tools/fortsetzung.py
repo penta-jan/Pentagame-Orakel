@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fortsetzungen der Fantasy-Geschichten: „Wie geht es weiter? Lies X oder Y.“
+"""Fortsetzungen der Fantasy-Geschichten: „Weiter: Lies X oder Y.“
 
 Regel des Inhalts: Wer zuletzt gehandelt hat (c), beginnt die nächste Geschichte mit den beiden,
 die zugesehen haben (d, e). Die beiden Empfehlungen sind also immer c-d-e und c-e-d. Offen ist nur,
@@ -307,7 +307,7 @@ def suche(start=0, basis=None):
 def schreibe(bits, regel, kommentar=''):
     erste = tabelle_aus_bits(bits)
     aus = [i for i, (x, y) in enumerate(zip(bits, symmetrisch(regel))) if x != y]
-    zeilen = ['# Reihenfolge der beiden Fortsetzungen („Wie geht es weiter? Lies X oder Y.“), erzeugt mit',
+    zeilen = ['# Reihenfolge der beiden Fortsetzungen („Weiter: Lies X oder Y.“), erzeugt mit',
               '# tools/fortsetzung.py. Je Geschichte die zuerst genannte Fortsetzung; die zweite ist die andere',
               '# der beiden möglichen (c-d-e bzw. c-e-d). Wer immer der ersten folgt, liest alle 60 Geschichten,',
               '# ebenso, wer immer der zweiten folgt. Austauschbar: jede andere Tabelle mit dieser Eigenschaft.',

@@ -110,6 +110,7 @@ fantasy-druck:
 	  $(XELATEX) -jobname=main-fantasy$$s-beschnitt "\\def\\quelle{main-fantasy$$s-a5}\\input{beschnitt}" >/dev/null && \
 	  gs -q -dSAFER -dBATCH -dNOPAUSE -sDEVICE=pdfwrite -sColorConversionStrategy=Gray -dProcessColorModel=/DeviceGray \
 	    -dCompatibilityLevel=1.6 -dAutoRotatePages=/None -dDownsampleColorImages=false -dDownsampleGrayImages=false \
+	    -dAutoFilterColorImages=false -dColorImageFilter=/FlateEncode -dAutoFilterGrayImages=false -dGrayImageFilter=/FlateEncode \
 	    -sOutputFile=main-fantasy$$s-druck.pdf main-fantasy$$s-beschnitt.pdf || exit 1; rm -f main-fantasy$$s-beschnitt.*; done
 	for s in de en; do $(XELATEX) -jobname=umschlag-fantasy-$$s "\\def\\ruecken{$(FRUECKEN)}\\def\\sprache{$$s}\\def\\variante{karte}\\input{umschlag-fantasy}" >/dev/null || exit 1; done
 

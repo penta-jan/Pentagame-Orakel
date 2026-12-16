@@ -220,7 +220,7 @@ TAB = _fs.lade_tabelle()
 # Gedruckt wird Weg I (c-d-e / c-e-d, fortsetzung.yaml: erste): Auf ihm ergeben die Initialen den Heraklit-Satz
 # (15.12.2026). Weg II (c-b-x / c-x-b, nach Jahreszeiten) bleibt in fortsetzung.yaml und tools/fortsetzung.py erhalten;
 # mit GEDRUCKTER_WEG = 'II' wird er wieder gedruckt (dann müssen die Initialen neu verteilt werden).
-GEDRUCKTER_WEG = 'I'
+GEDRUCKTER_WEG = 'II'
 
 
 def _weg1():

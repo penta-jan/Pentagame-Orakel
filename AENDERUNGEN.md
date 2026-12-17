@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 17.12.2026
 
-- **Skizze Entstehungsschema** (PR #NN): `skizzen/pentagonien-schema.tex` (TikZ, mit PDF) zeigt den Weg vom Pentagramm über Orakelsätze und Übertragung bis zu den Geschichten. Nicht im Buch; kein Text geändert.
+- **Skizze Entstehungsschema** (PR #187): `skizzen/pentagonien-schema.tex` (TikZ, mit PDF) zeigt den Weg vom Pentagramm über Orakelsätze und Übertragung bis zu den Geschichten. Nicht im Buch; kein Text geändert.
 
 ## 16.12.2026
 

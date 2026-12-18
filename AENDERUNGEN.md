@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 18.12.2026
 
-- **Orakel-W20 zum 3D-Druck** (PR #NN): `wuerfel/` mit OpenSCAD-Quelle, STL-Dateien (Körper und fünf Kantenleisten), Vorschau und Anleitung (de/en). Ein Ikosaeder mit fünf Kantenfarben; die drei Kanten der oberen Fläche, im Uhrzeigersinn gelesen, ergeben in einem Wurf eines der 60 Tripel. Nicht im Buch.
+- **Orakel-W20 zum 3D-Druck** (PR #190): `wuerfel/` mit OpenSCAD-Quelle, STL-Dateien (Körper und fünf Kantenleisten), Vorschau und Anleitung (de/en). Ein Ikosaeder mit fünf Kantenfarben; die drei Kanten der oberen Fläche, im Uhrzeigersinn gelesen, ergeben in einem Wurf eines der 60 Tripel. Nicht im Buch.
 
 ## 17.12.2026
 

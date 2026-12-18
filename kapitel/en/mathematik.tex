@@ -1,6 +1,130 @@
-% English version follows once the German text is approved.
 \addchap{The Mathematics of Pentagame}\markboth{The Mathematics of Pentagame}{\mbox{}}\label{kap:mathematik}
 
 \begin{einleitung}
-(English translation in preparation.)
+This appendix explains what mathematics lies behind the pictures of this book. Each thought is first given in words; readers who do not wish to follow the formulas below can skip them. The \textit{Pentagame Compendium} treats the mathematics of the game in more detail.
+\end{einleitung}
+
+\addsec{The circle of five}
+
+\begin{einleitung}
+Number the elements in the cycle of change: Wood 0, Fire 1, Earth 2, Metal 3, Water 4. After Water comes Wood again; so one counts modulo 5, as on a clock with five hours. The four directions are then steps: Nourishing +1, Receiving −1, Restraining +2, Confronting −2.
+\[
+  e \;\mapsto\; e + d \pmod 5, \qquad d \in \{+1,\,-1,\,+2,\,-2\}.
+\]
+This gives the numbers of this book. There are 20 pairs, because each of the five elements goes in four directions. There are 12 turns, because four first steps are each followed by three second steps; the second must not cancel the first. And there are 60 triples, because each turn can begin at each of the five elements.
+\[
+  5 \cdot 4 = 20, \qquad 4 \cdot 3 = 12 \quad (d_1 + d_2 \not\equiv 0), \qquad 5 \cdot 12 = 60 = 5 \cdot 4 \cdot 3.
+\]
+The last equation says more than it shows: every sequence of three different elements is exactly one triple.
+\end{einleitung}
+
+\addsec{Doubling}
+
+\begin{einleitung}
+If one multiplies every number by two, the circle becomes the star: whoever takes one step on the circle takes two after the doubling. The path Wood, Fire, Earth, Metal, Water then leads over the places of Wood, Earth, Water, Fire and Metal, in the order of restraining.
+\[
+  e \;\mapsto\; 2e \pmod 5: \qquad 0,1,2,3,4 \;\mapsto\; 0,2,4,1,3.
+\]
+Doubling also transforms the directions, one after the other: Nourishing becomes Restraining, Restraining becomes Receiving, Receiving becomes Confronting, and Confronting becomes Nourishing again. The four directions themselves form a circle.
+\[
+  +1 \;\xrightarrow{\;\cdot 2\;}\; +2 \;\xrightarrow{\;\cdot 2\;}\; -1 \;\xrightarrow{\;\cdot 2\;}\; -2 \;\xrightarrow{\;\cdot 2\;}\; +1 \pmod 5.
+\]
+\end{einleitung}
+
+\addsec{In the complex plane}
+
+\begin{einleitung}
+If the five elements are placed as points on the unit circle of the complex plane, each element is a fifth root of unity: a number that, multiplied by itself five times, gives 1.
+\[
+  \begin{gathered}
+  \omega = e^{2\pi i/5}: \\
+  \text{Wood} = 1,\quad \text{Fire} = \omega,\quad \text{Earth} = \omega^2, \\
+  \text{Metal} = \omega^3,\quad \text{Water} = \omega^4.
+  \end{gathered}
+\]
+The directions become rotations. Nourishing is multiplication by $\omega$, a rotation by 72°; Receiving is division by $\omega$. Restraining is multiplication by $\omega^2$, a rotation by 144°; Confronting is division by $\omega^2$. The five points hold one another in balance: their sum is zero, their centre of gravity the middle.
+\[
+  1 + \omega + \omega^2 + \omega^3 + \omega^4 = 0.
+\]
+If a direction is taken together with its reverse, the golden ratio $\varphi = \tfrac{1+\sqrt5}{2} \approx 1.618$ appears:
+\[
+  \begin{aligned}
+  \omega + \omega^{-1} &= 2\cos 72^\circ = \tfrac{1}{\varphi} \approx 0.618, \\
+  \omega^2 + \omega^{-2} &= 2\cos 144^\circ = -\varphi \approx -1.618.
+  \end{aligned}
+\]
+Both numbers are the solutions of the same equation $x^2 + x - 1 = 0$. The circle of nourishing and the star of restraining thus differ by exactly the golden ratio; in the pentagon it corresponds to the ratio of side to diagonal, $1 : \varphi$.
+\end{einleitung}
+
+\addsec{The Galois group}
+
+\begin{einleitung}
+Some numbers cannot be told apart by algebra. The equation $x^2 = 2$ has two solutions, $\sqrt2$ and $-\sqrt2$. Whoever calculates only with fractions, plus and times finds no true statement about the one that does not also hold for the other; only on the number line does one see which is positive. Such numbers are algebraic twins, and the exchanges between them form the \emph{Galois group} of the equation, named after Évariste Galois (1811–1832).
+
+The points $\omega$, $\omega^2$, $\omega^3$ and $\omega^4$ are such siblings: all of them solve the equation $x^4 + x^3 + x^2 + x + 1 = 0$. One may rename them as long as all rules of calculation are kept. Because $\omega^2$ is the square of $\omega$, renaming $\omega$ fixes all the others; so exactly four renamings are allowed. They form a circle: whoever turns $\omega$ into $\omega^2$ and repeats this obtains all four in turn.
+\[
+  \sigma\colon\ \omega \mapsto \omega^2: \qquad \sigma^2\colon \omega \mapsto \omega^4, \quad \sigma^3\colon \omega \mapsto \omega^3, \quad \sigma^4\colon \omega \mapsto \omega.
+\]
+This is the circle of the four directions from the section “Doubling”. The renaming $\sigma$ is neither a rotation nor a reflection of the picture: it leaves 1 in place and turns the circle into the star. In doing so it exchanges the two numbers of the previous section, $\tfrac1\varphi$ and $-\varphi$, and with them $\sqrt5$ and $-\sqrt5$. For algebra, circle and star are twins, two solutions of the same equation. Only someone who takes $\sqrt5$ as a known number, or who measures the figure, can tell them apart.
+\[
+  \sigma\bigl(\omega + \omega^{-1}\bigr) = \omega^2 + \omega^{-2}, \qquad \sigma\bigl(\sqrt5\bigr) = -\sqrt5.
+\]
+\end{einleitung}
+
+\addsec{The board: ten points}
+
+\begin{einleitung}
+Pentagame has ten points, five corners and five junctions. If one numbers them clockwise in steps of 36°, starting with the Wood corner, corner and junction alternate, and one counts modulo 10. The number $k$ of a point reveals both: even numbers are corners, odd ones junctions, and the element is $3k$ modulo 5. This works because $10 = 2 \cdot 5$ and 2 and 5 have no common divisor (Chinese remainder theorem).
+\[
+  \text{level}(k) = k \bmod 2, \qquad \text{element}(k) = 3k \bmod 5.
+\]
+The segments of the board are the steps $\pm1$ and $\pm2$ modulo 10, the same as in the pentagram, only on ten points: the board is the doubled pentagram. A step of 2 stays on the level and changes the element by 1; that is Nourishing or Receiving. A step of 1 changes the level and changes the element by 2; that is Restraining or Confronting. Reading the points in order gives the cycle of restraining twice: Wood, Metal, Fire, Water, Earth.
+
+The point $k + 5$ lies exactly opposite $k$. It has the same element, because $3 \cdot 5 = 15$ is divisible by 5, and lies on the other level, because 5 is odd. The shortest path there has three steps, two on one level and one across, all in the same direction; there are exactly six such paths, and they correspond to the six Yin turns.
+\[
+  5 = 2 + 2 + 1: \qquad (2,2,1),\ (2,1,2),\ (1,2,2),\ \text{and backwards}.
+\]
+In the complex plane the ten points lie on the tenth roots of unity $z = \zeta^k$ with $\zeta = e^{i\pi/5}$. Two powers say everything about a point: the fifth gives the level, the sixth the element. The map $z \mapsto z^6$ puts each junction onto the corner of its colour and so folds the board back onto the pentagram.
+\[
+  z^5 = (-1)^k = \begin{cases} +1 & \text{corner} \\ -1 & \text{junction} \end{cases}, \qquad z^6 = \omega^{3k} = \text{element}.
+\]
+On the flat board the junctions lie on a smaller circle, with radius $1/\varphi^2 \approx 0.382$. A junction is thus its corner, reflected through the centre and reduced twice by the golden ratio: $-z/\varphi^2$.
+\end{einleitung}
+
+\addsec{Why two levels are needed}
+
+\begin{einleitung}
+Five points, each connected to every other, cannot be drawn in the plane without a crossing; this complete graph is one of the two basic examples in Kuratowski’s theorem (1930). The reason can be counted. A network without crossings of $E$ edges between $V$ points divides the plane into $F$ faces, and Euler’s formula $V - E + F = 2$ holds. Every face has at least three sides, every edge borders two faces; from this it follows that there can be at most $3V - 6$ edges. For five points that is nine. The pentagram with its circle has ten.
+\[
+  3F \le 2E, \quad V - E + F = 2 \quad\Longrightarrow\quad E \le 3V - 6 = 9 < 10.
+\]
+Pentagame solves this by doubling the points. The antiprism has 10 vertices, 20 edges and 12 faces, two pentagons and ten triangles, and lies in space without crossings. Every point has exactly four neighbours, one in each direction; seen from any point, the board looks like the pentagram. Mathematically, Pentagame is a twofold covering of the pentagram.
+\[
+  10 - 20 + 12 = 2.
+\]
+If one glues together each pair of opposite points, the antiprism turns back into the pentagram, but now without crossings, on a surface called the projective plane. There it has six faces: five triangles and a pentagon.
+\[
+  5 - 10 + 6 = 1.
+\]
+The pentagram contains ten triangles, any three of its five points. Five of them are acute, five obtuse (see \hyperref[kap:muster]{“The Twelve Turns”}). Each acute triangle, the Yang triangle, appears twice on the board as a closed triangular face, interlocked at top and bottom; these are the ten triangles of the antiprism. Each obtuse one, the Yin triangle, does not close on the board: it leads from a point to its opposite. On the projective plane it is a path that goes once through the fold, like a path on a Möbius strip that arrives on the other side.
+\end{einleitung}
+
+\addsec{Triples and draws}
+
+\begin{einleitung}
+If all five pieces are drawn from the bag, there are $5! = 120$ orders. Each is either even or odd, depending on whether it is obtained from the basic order Wood, Fire, Earth, Metal, Water by an even or an odd number of exchanges of two pieces. A triple fixes the first three pieces. The other two, the complementary pair, can follow in two orders, and these differ by a single exchange: one is even, the other odd. So to each triple belongs exactly one even order of all five, and vice versa.
+\[
+  120 = 60 + 60, \qquad \text{60 triples} \;\longleftrightarrow\; \text{60 even orders}.
+\]
+The 60 even orders form a famous group, the alternating group $A_5$.
+\end{einleitung}
+
+\addsec{The icosahedron}
+
+\begin{einleitung}
+If one places a pentagonal pyramid on the top and on the bottom of an antiprism with equal edges, the icosahedron results, the twenty-faced solid with 12 vertices, 30 edges and 20 triangles. Apart from perspective, Pentagame is thus its middle part. The icosahedron can be rotated in 60 ways so that it lies in itself again, and these 60 rotations again form the group $A_5$, with as many elements as the oracle has triples.
+
+In 1884 Felix Klein showed in his \textit{Lectures on the Icosahedron and the Solution of Equations of the Fifth Degree} how closely this group is bound up with the number five. Equations up to the fourth degree can be solved with roots, like the quadratic equation with the formula from school. For the general equation of the fifth degree there is no such formula (Ruffini, Abel, Galois), and the reason is $A_5$: it is the smallest group that cannot be broken down into simpler steps. Up to four everything is solvable; at five something arises that can only be understood as a whole.
+
+Yet $A_5$ knows neither nourishing nor restraining; it exchanges the five elements without regard to their order. The order of Wu Xing is a small island in this large space.
 \end{einleitung}

@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 18.12.2026
 
-- **Wendungen: beide Tafeln nebeneinander** (PR #NN): Die Übersicht mit den Schaubildern der Wendungen im Pentagame (bisher eigenes Kapitel „Übersicht der Wendungen“ nach den Tripeln, `register.tex`) steht jetzt im Kapitel „Die zwölf Wendungen“ auf der rechten Seite neben der Namenstafel (links; S. 70/71 im Orakelbuch ohne Geschichten); neue Bildzeile „Dieselbe Tafel mit den Schaubildern …“. Das Kapitel „Übersicht der Wendungen“ entfällt. `main-en.tex`: Schalter `\mitgeschichten` wie im Deutschen standardmäßig aus.
+- **Wendungen: beide Tafeln nebeneinander** (PR #188): Die Übersicht mit den Schaubildern der Wendungen im Pentagame (bisher eigenes Kapitel „Übersicht der Wendungen“ nach den Tripeln, `register.tex`) steht jetzt im Kapitel „Die zwölf Wendungen“ auf der rechten Seite neben der Namenstafel (links; S. 70/71 im Orakelbuch ohne Geschichten); neue Bildzeile „Dieselbe Tafel mit den Schaubildern …“. Das Kapitel „Übersicht der Wendungen“ entfällt. `main-en.tex`: Schalter `\mitgeschichten` wie im Deutschen standardmäßig aus.
 
 ## 16.12.2026
 

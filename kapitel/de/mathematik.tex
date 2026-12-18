@@ -1,0 +1,130 @@
+\addchap{Die Mathematik des Pentagame}\markboth{Die Mathematik des Pentagame}{\mbox{}}\label{kap:mathematik}
+
+\begin{einleitung}
+Dieser Anhang erklärt, welche Mathematik hinter den Bildern dieses Buchs steht. Jeder Gedanke steht zuerst in Worten; die Formeln darunter kann überspringen, wer ihnen nicht folgen mag. Ausführlicher behandelt das \textit{Pentagame Compendium} die Mathematik des Spiels.
+\end{einleitung}
+
+\addsec{Der Kreis der Fünf}
+
+\begin{einleitung}
+Man nummeriert die Elemente im Wandlungskreis: Holz 0, Feuer 1, Erde 2, Metall 3, Wasser 4. Nach dem Wasser kommt wieder das Holz; man rechnet also modulo 5, wie auf einer Uhr mit fünf Stunden. Die vier Richtungen sind dann Schritte: Nähren +1, Annehmen −1, Bändigen +2, Sich stellen −2.
+\[
+  e \;\mapsto\; e + d \pmod 5, \qquad d \in \{+1,\,-1,\,+2,\,-2\}.
+\]
+Daraus ergeben sich die Zahlen dieses Buchs. Es gibt 20 Paare, denn jedes der fünf Elemente geht in vier Richtungen. Es gibt 12 Wendungen, denn auf vier erste Schritte folgen je drei zweite; der zweite darf den ersten nicht aufheben. Und es gibt 60 Tripel, denn jede Wendung kann bei jedem der fünf Elemente beginnen.
+\[
+  5 \cdot 4 = 20, \qquad 4 \cdot 3 = 12 \quad (d_1 + d_2 \not\equiv 0), \qquad 5 \cdot 12 = 60 = 5 \cdot 4 \cdot 3.
+\]
+Die letzte Gleichung sagt mehr, als sie zeigt: Jede Folge von drei verschiedenen Elementen ist genau ein Tripel.
+\end{einleitung}
+
+\addsec{Verdoppeln}
+
+\begin{einleitung}
+Nimmt man jede Nummer mal zwei, wird aus dem Kreis der Stern: Wer im Kreis einen Schritt weitergeht, geht nach der Verdopplung zwei. Der Weg Holz, Feuer, Erde, Metall, Wasser führt dann über die Plätze von Holz, Erde, Wasser, Feuer und Metall, in der Folge des Bändigens.
+\[
+  e \;\mapsto\; 2e \pmod 5: \qquad 0,1,2,3,4 \;\mapsto\; 0,2,4,1,3.
+\]
+Das Verdoppeln verwandelt auch die Richtungen, und zwar der Reihe nach: Nähren wird zu Bändigen, Bändigen zu Annehmen, Annehmen zu Sich stellen und Sich stellen wieder zu Nähren. Die vier Richtungen bilden selbst einen Kreis.
+\[
+  +1 \;\xrightarrow{\;\cdot 2\;}\; +2 \;\xrightarrow{\;\cdot 2\;}\; -1 \;\xrightarrow{\;\cdot 2\;}\; -2 \;\xrightarrow{\;\cdot 2\;}\; +1 \pmod 5.
+\]
+\end{einleitung}
+
+\addsec{In der komplexen Ebene}
+
+\begin{einleitung}
+Legt man die fünf Elemente als Punkte auf den Einheitskreis der komplexen Zahlenebene, so ist jedes Element eine fünfte Einheitswurzel: eine Zahl, die fünfmal mit sich selbst malgenommen 1 ergibt.
+\[
+  \begin{gathered}
+  \omega = e^{2\pi i/5}: \\
+  \text{Holz} = 1,\quad \text{Feuer} = \omega,\quad \text{Erde} = \omega^2, \\
+  \text{Metall} = \omega^3,\quad \text{Wasser} = \omega^4.
+  \end{gathered}
+\]
+Die Richtungen werden zu Drehungen. Nähren ist das Malnehmen mit $\omega$, eine Drehung um 72°; Annehmen ist das Teilen durch $\omega$. Bändigen ist das Malnehmen mit $\omega^2$, eine Drehung um 144°; Sich stellen ist das Teilen durch $\omega^2$. Die fünf Punkte halten einander das Gleichgewicht: Ihre Summe ist null, ihr Schwerpunkt die Mitte.
+\[
+  1 + \omega + \omega^2 + \omega^3 + \omega^4 = 0.
+\]
+Nimmt man eine Richtung mit ihrer Umkehrung zusammen, erscheint der Goldene Schnitt $\varphi = \tfrac{1+\sqrt5}{2} \approx 1{,}618$:
+\[
+  \begin{aligned}
+  \omega + \omega^{-1} &= 2\cos 72^\circ = \tfrac{1}{\varphi} \approx 0{,}618, \\
+  \omega^2 + \omega^{-2} &= 2\cos 144^\circ = -\varphi \approx -1{,}618.
+  \end{aligned}
+\]
+Beide Zahlen sind die Lösungen derselben Gleichung $x^2 + x - 1 = 0$. Der Kreis des Nährens und der Stern des Bändigens unterscheiden sich also genau um den Goldenen Schnitt; ihm entspricht im Fünfeck das Verhältnis von Seite und Diagonale, $1 : \varphi$.
+\end{einleitung}
+
+\addsec{Die Galois-Gruppe}
+
+\begin{einleitung}
+Manche Zahlen kann die Algebra nicht unterscheiden. Die Gleichung $x^2 = 2$ hat zwei Lösungen, $\sqrt2$ und $-\sqrt2$. Wer nur mit Brüchen, Plus und Mal rechnet, findet keine wahre Aussage über die eine, die nicht auch für die andere gilt; erst auf dem Zahlenstrahl sieht man, welche positiv ist. Solche Zahlen sind algebraische Zwillinge, und die Vertauschungen zwischen ihnen bilden die \emph{Galois-Gruppe} der Gleichung, benannt nach Évariste Galois (1811–1832).
+
+Die Punkte $\omega$, $\omega^2$, $\omega^3$ und $\omega^4$ sind solche Geschwister: Alle lösen die Gleichung $x^4 + x^3 + x^2 + x + 1 = 0$. Man darf sie umbenennen, solange alle Rechenregeln erhalten bleiben. Weil $\omega^2$ das Quadrat von $\omega$ ist, legt die Umbenennung von $\omega$ alle anderen fest; erlaubt sind daher genau vier Umbenennungen. Sie bilden einen Kreis: Wer $\omega$ zu $\omega^2$ macht und das wiederholt, erhält der Reihe nach alle vier.
+\[
+  \sigma\colon\ \omega \mapsto \omega^2: \qquad \sigma^2\colon \omega \mapsto \omega^4, \quad \sigma^3\colon \omega \mapsto \omega^3, \quad \sigma^4\colon \omega \mapsto \omega.
+\]
+Das ist der Kreis der vier Richtungen aus dem Abschnitt „Verdoppeln“. Die Umbenennung $\sigma$ ist keine Drehung und keine Spiegelung des Bildes: Sie lässt die 1 stehen und macht aus dem Kreis den Stern. Dabei vertauscht sie die beiden Zahlen des vorigen Abschnitts, $\tfrac1\varphi$ und $-\varphi$, und damit $\sqrt5$ und $-\sqrt5$. Für die Algebra sind Kreis und Stern Zwillinge, zwei Lösungen derselben Gleichung. Unterscheiden kann sie erst, wer $\sqrt5$ als bekannte Zahl voraussetzt oder wer die Figur ausmisst.
+\[
+  \sigma\bigl(\omega + \omega^{-1}\bigr) = \omega^2 + \omega^{-2}, \qquad \sigma\bigl(\sqrt5\bigr) = -\sqrt5.
+\]
+\end{einleitung}
+
+\addsec{Das Brett: zehn Punkte}
+
+\begin{einleitung}
+Das Pentagame hat zehn Punkte, fünf Ecken und fünf Kreuzungen. Nummeriert man sie im Uhrzeigersinn in Schritten von 36°, beginnend mit der Holz-Ecke, wechseln Ecke und Kreuzung einander ab, und man rechnet modulo 10. Die Nummer $k$ eines Punktes verrät beides: Gerade Nummern sind Ecken, ungerade Kreuzungen, und das Element ist $3k$ modulo 5. Das geht, weil $10 = 2 \cdot 5$ ist und 2 und 5 keinen gemeinsamen Teiler haben (chinesischer Restsatz).
+\[
+  \text{Ebene}(k) = k \bmod 2, \qquad \text{Element}(k) = 3k \bmod 5.
+\]
+Die Strecken des Bretts sind die Schritte $\pm1$ und $\pm2$ modulo 10, dieselben wie im Pentagramm, nur auf zehn Punkten: Das Brett ist das verdoppelte Pentagramm. Ein Schritt um 2 bleibt auf der Ebene und ändert das Element um 1; das ist Nähren oder Annehmen. Ein Schritt um 1 wechselt die Ebene und ändert das Element um 2; das ist Bändigen oder Sich stellen. Liest man die Punkte der Reihe nach, entsteht zweimal der Kreis des Bändigens: Holz, Metall, Feuer, Wasser, Erde.
+
+Der Punkt $k + 5$ liegt $k$ genau gegenüber. Er hat dasselbe Element, weil $3 \cdot 5 = 15$ durch 5 teilbar ist, und liegt auf der anderen Ebene, weil 5 ungerade ist. Der kürzeste Weg dorthin hat drei Schritte, zwei auf einer Ebene und einen hinüber, alle in dieselbe Richtung; es gibt genau sechs solche Wege, und sie entsprechen den sechs Yin-Wendungen.
+\[
+  5 = 2 + 2 + 1: \qquad (2,2,1),\ (2,1,2),\ (1,2,2),\ \text{und rückwärts}.
+\]
+In der komplexen Ebene liegen die zehn Punkte auf den zehnten Einheitswurzeln $z = \zeta^k$ mit $\zeta = e^{i\pi/5}$. Zwei Potenzen sagen alles über einen Punkt: Die fünfte gibt die Ebene, die sechste das Element. Die Abbildung $z \mapsto z^6$ legt jede Kreuzung auf die Ecke ihrer Farbe und faltet das Brett so auf das Pentagramm zurück.
+\[
+  z^5 = (-1)^k = \begin{cases} +1 & \text{Ecke} \\ -1 & \text{Kreuzung} \end{cases}, \qquad z^6 = \omega^{3k} = \text{Element}.
+\]
+Auf dem flachen Brett liegen die Kreuzungen auf einem kleineren Kreis, mit dem Radius $1/\varphi^2 \approx 0{,}382$. Eine Kreuzung ist also ihre Ecke, an der Mitte gespiegelt und zweimal um den Goldenen Schnitt verkleinert: $-z/\varphi^2$.
+\end{einleitung}
+
+\addsec{Warum es zwei Ebenen braucht}
+
+\begin{einleitung}
+Fünf Punkte, von denen jeder mit jedem verbunden ist, lassen sich in der Ebene nicht ohne Kreuzung zeichnen; dieser vollständige Graph ist eines der beiden Grundbeispiele im Satz von Kuratowski (1930). Der Grund lässt sich zählen. Ein kreuzungsfreies Netz aus $E$ Kanten zwischen $V$ Punkten teilt die Ebene in $F$ Flächen, und es gilt die Eulersche Formel $V - E + F = 2$. Jede Fläche hat mindestens drei Seiten, jede Kante grenzt an zwei Flächen; daraus folgt, dass es höchstens $3V - 6$ Kanten geben kann. Für fünf Punkte sind das neun. Das Pentagramm mit seinem Kreis hat zehn.
+\[
+  3F \le 2E, \quad V - E + F = 2 \quad\Longrightarrow\quad E \le 3V - 6 = 9 < 10.
+\]
+Das Pentagame löst das, indem es die Punkte verdoppelt. Das Antiprisma hat 10 Ecken, 20 Kanten und 12 Flächen, zwei Fünfecke und zehn Dreiecke, und liegt ohne Kreuzung im Raum. Jeder Punkt hat genau vier Nachbarn, einen in jeder Richtung; von jedem Punkt aus sieht das Brett also aus wie das Pentagramm. Mathematisch ist das Pentagame eine zweifache Überlagerung des Pentagramms.
+\[
+  10 - 20 + 12 = 2.
+\]
+Klebt man je zwei gegenüberliegende Punkte zusammen, entsteht aus dem Antiprisma wieder das Pentagramm, nun aber kreuzungsfrei auf einer Fläche, die man die projektive Ebene nennt. Es hat dort sechs Flächen: fünf Dreiecke und ein Fünfeck.
+\[
+  5 - 10 + 6 = 1.
+\]
+Das Pentagramm enthält zehn Dreiecke, je drei seiner fünf Punkte. Fünf davon sind spitz, fünf stumpf (siehe \hyperref[kap:muster]{„Die zwölf Wendungen“}). Jedes spitze Dreieck, das Yang-Dreieck, erscheint auf dem Brett zweimal als geschlossene Dreiecksfläche, oben und unten verschränkt; das sind die zehn Dreiecke des Antiprismas. Jedes stumpfe, das Yin-Dreieck, schließt sich auf dem Brett nicht: Es führt von einem Punkt zu seinem Gegenüber. Auf der projektiven Ebene ist es ein Weg, der einmal durch die Faltung geht, wie ein Weg auf einem Möbiusband, der auf der anderen Seite ankommt.
+\end{einleitung}
+
+\addsec{Tripel und Ziehungen}
+
+\begin{einleitung}
+Zieht man alle fünf Figuren aus dem Beutel, gibt es $5! = 120$ Reihenfolgen. Jede ist entweder gerade oder ungerade, je nachdem, ob man sie aus der Grundfolge Holz, Feuer, Erde, Metall, Wasser durch eine gerade oder eine ungerade Zahl von Vertauschungen zweier Figuren erhält. Ein Tripel legt die ersten drei Figuren fest. Die beiden übrigen, das ergänzende Paar, können in zwei Reihenfolgen folgen, und diese unterscheiden sich um eine einzige Vertauschung: Die eine ist gerade, die andere ungerade. Zu jedem Tripel gehört also genau eine gerade Reihenfolge aller fünf, und umgekehrt.
+\[
+  120 = 60 + 60, \qquad \text{60 Tripel} \;\longleftrightarrow\; \text{60 gerade Reihenfolgen}.
+\]
+Die 60 geraden Reihenfolgen bilden eine berühmte Gruppe, die alternierende Gruppe $A_5$.
+\end{einleitung}
+
+\addsec{Das Ikosaeder}
+
+\begin{einleitung}
+Setzt man auf ein Antiprisma mit gleich langen Kanten oben und unten je eine fünfseitige Pyramide, entsteht das Ikosaeder, der Zwanzigflächner mit 12 Ecken, 30 Kanten und 20 Dreiecken. Das Pentagame ist also, von der Perspektive abgesehen, sein Mittelstück. Das Ikosaeder lässt sich auf 60 Arten so drehen, dass es wieder in sich selbst liegt, und diese 60 Drehungen bilden wieder die Gruppe $A_5$, mit so vielen Elementen, wie das Orakel Tripel hat.
+
+Felix Klein hat 1884 in seinen \textit{Vorlesungen über das Ikosaeder und die Auflösung der Gleichungen vom fünften Grade} gezeigt, wie eng diese Gruppe mit der Zahl fünf verbunden ist. Gleichungen bis zum vierten Grad lassen sich mit Wurzeln lösen, wie die quadratische Gleichung mit der Formel aus der Schule. Für die allgemeine Gleichung fünften Grades gibt es keine solche Formel (Ruffini, Abel, Galois), und der Grund ist $A_5$: Sie ist die kleinste Gruppe, die sich nicht in einfachere Schritte zerlegen lässt. Bis vier ist alles auflösbar; bei fünf entsteht etwas, das sich nur als Ganzes verstehen lässt.
+
+Dabei kennt $A_5$ weder Nähren noch Bändigen; sie vertauscht die fünf Elemente ohne Rücksicht auf ihre Ordnung. Die Ordnung des Wu Xing ist in diesem großen Raum eine kleine Insel.
+\end{einleitung}

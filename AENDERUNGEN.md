@@ -9,7 +9,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 17.12.2026
 
-- **Skizze Entstehungsschema** (PR #187): `skizzen/pentagonien-schema.tex` (TikZ, mit PDF) zeigt den Weg vom Pentagramm über Orakelsätze und Übertragung bis zu den Geschichten. Nicht im Buch; kein Text geändert.
+- **„Die Elemente im Pentagame“ ausgebaut, Anhang „Die Mathematik des Pentagame“** (PR #189): neue Abschnitte „Das alte Bild und seine Grenze“, „Was das Pentagame hinzufügt“, „Heimkehr“, „Außen und innen“ (Himmelsstämme, 五合) mit neuem Bild (`\brettstaemme`); im Kapitel „Die zwölf Wendungen“ Absatz „Dreiecke auf dem Brett“; im Kapitel über die Elemente ein Satz zu den zwei Formen jedes Elements; neuer Anhang nach dem Nachwort (`kapitel/de/mathematik.tex`); Quellen: Klein 1884. `amsmath` geladen. Keine Sprüche geändert.
+
+- **Wendungen: beide Tafeln nebeneinander** (PR #188): Die Übersicht mit den Schaubildern der Wendungen im Pentagame (bisher eigenes Kapitel „Übersicht der Wendungen“ nach den Tripeln, `register.tex`) steht jetzt im Kapitel „Die zwölf Wendungen“ auf der rechten Seite neben der Namenstafel (links; S. 70/71 im Orakelbuch ohne Geschichten); neue Bildzeile „Dieselbe Tafel mit den Schaubildern …“. Das Kapitel „Übersicht der Wendungen“ entfällt. `main-en.tex`: Schalter `\mitgeschichten` wie im Deutschen standardmäßig aus.
 
 ## 16.12.2026
 

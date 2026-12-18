@@ -1170,7 +1170,15 @@ kapitel/de/brett.tex:
 - da48e68e77
 - ceb5fbb460
 - f2ab89621b
-- cf0f946383
+- 740913277a
+- c9f9c77987
+- ca26946155
+- 5f3ed1ac39
+- 44d3c7c732
+- 586c92111a
+- c734cc4a76
+- 8a56e87988
+- 708f703db1
 - 89e68f66f4
 kapitel/de/einfuehrung.tex:
 - 6ff7c690aa
@@ -1214,7 +1222,7 @@ kapitel/de/elemente.tex:
 - 670988a31d
 - 89a2adb464
 - b9d5e1e212
-- 8db8449d9c
+- 7a87761465
 - 2afd8bb6c4
 - f207e34e1d
 - 4b4b314278
@@ -1224,6 +1232,29 @@ kapitel/de/elemente.tex:
 - 4b958ee2d9
 - 8a9cbd9e97
 - a87d8a69ba
+kapitel/de/mathematik.tex:
+- 6dfa206839
+- 47f1d1b9de
+- 6245a8cd82
+- 0d19fb808b
+- 66819287a4
+- a837897df1
+- 166814f0f5
+- 5eb2fdc7e8
+- 43aceb5983
+- e24e53c687
+- c934cc8208
+- 4f4efbf864
+- 45ce97ee9c
+- 05250054c6
+- 845def404b
+- c9ce50f39e
+- eaa7b5ac82
+- 957475d2a0
+- b732309ed7
+- 31f32e435d
+- 7993319c8a
+- 5a4eb0743d
 kapitel/de/nachwort.tex:
 - 2bd1327b5c
 - f17e4abdf2
@@ -1254,7 +1285,7 @@ kapitel/de/quellen.tex:
 - dd4a5bb453
 - ef3bbf4e17
 - 5abb2a2504
-- afb0f2db8c
+- b078072858
 kapitel/de/register.tex:
 - c6d6be67b0
 - b5a94ad408
@@ -1321,7 +1352,8 @@ kapitel/de/wendungen.tex:
 - 3dff175efa
 - 740913277a
 - c63172fdb4
-- 240e0cbb90
+- 9213ea5475
+- 316884ba1f
 - b328876e69
 kapitel/fantasy/de/anhang-orakel.tex:
 - d4786726b0

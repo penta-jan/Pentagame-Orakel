@@ -1,4 +1,5 @@
 % Gemeinsame Präambel aller Sprachfassungen. Texte der Oberfläche: daten/<sprache>/oberflaeche.yaml
+\usepackage{amsmath,amssymb}% Formeln im mathematischen Anhang
 \usepackage{fontspec}
 \usepackage[headsepline]{scrlayer-scrpage}
 \pagestyle{scrheadings}
@@ -605,6 +606,23 @@
       \plinie{0}{2a}{-{Stealth[scale=1.2]}, line width=1.3pt, pfeilaussen, shorten <=\cvar, shorten >=\jvar}
         node[pos=0.4, anchor=west, xshift=7pt, font=\small, fill=white, inner sep=1pt] {−2 {\cjk 侮}};
     \fi
+  \end{pentdiag}}}
+
+% \brettstaemme: das farbige Brett mit den zehn Himmelsstämmen, außen (Ecken) Yang, innen (Kreuzungen) Yin;
+% hervorgehoben die fünf Verbindungen (五合), je von der Ecke zur Kreuzung, die sie bändigt
+\newcommand{\brettstaemme}{{%
+  \boardcoloured
+  \pentcolours[50]{green,red,yellow,white,blue}% Holz oben
+  \begin{pentdiag}[stops=50, radius=0.18\textwidth, background=white]
+    \draw[line width=2.6pt, black!70, cap=round, shorten <=\cvar, shorten >=\jvar] (0.center) -- (3a.center);
+    \draw[line width=2.6pt, black!70, cap=round, shorten <=\cvar, shorten >=\jvar] (4.center) -- (2a.center);
+    \draw[line width=2.6pt, black!70, cap=round, shorten <=\cvar, shorten >=\jvar] (3.center) -- (1a.center);
+    \draw[line width=2.6pt, black!70, cap=round, shorten <=\cvar, shorten >=\jvar] (2.center) -- (0a.center);
+    \draw[line width=2.6pt, black!70, cap=round, shorten <=\cvar, shorten >=\jvar] (1.center) -- (4a.center);
+    \pgfmathsetmacro{\zsc}{1.15*\cvar/1em}\pgfmathsetmacro{\zsj}{1.15*\jvar/1em}%
+    \foreach \pos/\el/\yang/\yin in {0/Holz/甲/乙,1/Wasser/壬/癸,2/Metall/庚/辛,3/Erde/戊/己,4/Feuer/丙/丁}{
+      \node[text=\el Zeichen, scale=\zsc, inner sep=0pt] at (\pos) {\cjk\yang};
+      \node[text=\el Zeichen, scale=\zsj, inner sep=0pt] at (\pos a) {\cjk\yin};}
   \end{pentdiag}}}
 
 % \richtungspaar{plus} bzw. {minus}: zwei kleine Bretter nebeneinander; plus = +1 und +2, minus = -1 und -2,

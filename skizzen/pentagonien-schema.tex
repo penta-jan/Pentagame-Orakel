@@ -1,0 +1,84 @@
+\documentclass[tikz,border=5mm]{standalone}
+\usepackage[ngerman]{babel}
+\usetikzlibrary{positioning,fit,calc}
+
+\begin{document}
+\begin{tikzpicture}[
+  font=\sffamily\small,
+  node distance=6mm and 8mm,
+  box/.style={draw, rounded corners, align=center, minimum width=34mm, minimum height=10mm},
+  breit/.style={box, minimum width=55mm},
+  schmal/.style={box, minimum width=50mm, minimum height=8mm},
+  filter/.style={box, minimum width=55mm, fill=black!8},
+  gruppe/.style={draw, dashed, rounded corners, inner xsep=3mm, inner ysep=5mm},
+  titel/.style={anchor=north west, font=\sffamily\footnotesize, inner sep=1mm},
+  >=stealth, thick
+]
+% Balken für die Filter: \balken{Länge in mm}
+\newcommand{\balken}[1]{\rule[0.2ex]{#1mm}{1.2ex}}
+
+% Pentagramm
+\node[box] (penta) {\textbf{Pentagramm}\\5 Elemente · 4 Richtungen};
+
+% Struktur
+\node[box, below=10mm of penta]   (wend)  {\textbf{12 Wendungen}\\2 Richtungen};
+\node[box, left=of wend]          (paare) {\textbf{20 Paare}\\Element + Richtung};
+\node[box, right=of wend]         (tri)   {\textbf{60 Tripel}\\5 Elemente × 12};
+\node[gruppe, fit=(paare)(tri)] (struktur) {};
+\node[titel] at (struktur.north west) {Struktur};
+
+% Bedeutungen
+\node[box, below=14mm of wend]    (tug)  {\textbf{Tugend}\\Güte, Anstand …};
+\node[box, left=of tug]           (mat)  {\textbf{Materie}\\Holz, Feuer, Erde …};
+\node[box, right=of tug]          (emo)  {\textbf{Emotion}\\Zorn, Freude …};
+\node[gruppe, fit=(mat)(emo)] (bed) {};
+\node[titel] at (bed.north west) {Traditionelle Bedeutungen};
+
+% Linker Strang: Orakel
+\node[breit, below=12mm of bed.south west, anchor=north west] (obj)
+  {\textbf{Materie → Objekte}\\Erde → Krug (das Bild)};
+\node[filter, below=of obj] (f1)
+  {\textbf{Filter: innere Konsistenz}\\[2pt]
+   \begin{tabular}{@{}l l l@{}}
+     innen & \balken{20} & sinnvoll?\\
+     außen & \balken{6}  & passt dazu?
+   \end{tabular}};
+\node[breit, below=of f1] (orakel) {\textbf{Orakel: 544 Sätze}\\Urteil, Bild, Sinn, Gemüt …};
+
+% Rechter Strang: Übertragung
+\node[schmal, below=12mm of bed.south east, anchor=north east, xshift=-3mm, yshift=-5mm] (pers) {Elemente → Personen, Höfe};
+\node[schmal, below=2mm of pers] (zug)  {Objekte → Zugehörigkeit};
+\node[schmal, below=2mm of zug]  (hand) {Richtungen → Handlungen};
+\node[schmal, below=2mm of hand] (verl) {Wendungen → Verläufe};
+\node[schmal, below=2mm of verl] (welt) {Welt: Tal, Hänge, Bach, Zeit};
+\node[gruppe, fit=(pers)(welt)] (ueb) {};
+\node[titel] at (ueb.north west) {Übertragung (Fantasy)};
+
+% Zusammenführung
+\coordinate (mitte) at ($(orakel.south)!0.5!(ueb.south)$);
+\node[filter, minimum width=80mm, below=14mm of mitte] (f2)
+  {\textbf{Filter: äußere Konsistenz tritt hinzu}\\[2pt]
+   \begin{tabular}{@{}l l l@{}}
+     innen & \balken{13} & sinnvoll in der Welt?\\
+     außen & \balken{20} & Physik, Geschichte, Charakter
+   \end{tabular}};
+\node[breit, minimum width=80mm, below=of f2] (gesch)
+  {\textbf{Geschichten aus Pentagonien}\\60 Geschichten · 20 Begegnungen · 6 Bücher};
+
+% Pfeile
+\draw[->] (penta) -- (struktur);
+\draw[->] (wend) -- (tri);
+\draw[->] (struktur) -- (bed);
+\draw[->] (bed.south) -- ++(0,-5mm) -| (obj.north);
+\draw[->] (bed.south) -- ++(0,-5mm) -| (ueb.north);
+\draw[->] (obj) -- (f1);
+\draw[->] (f1) -- (orakel);
+\draw[->] (obj.east) -- ++(4mm,0) |- (zug.west);
+\coordinate (rand) at ($(bed.east)+(6mm,0)$);
+\draw[->] (penta.east) -- (rand |- penta.east) -- (rand |- welt.east) -- (welt.east);
+\draw (orakel.south) |- ($(mitte)+(0,-6mm)$);
+\draw (ueb.south) |- ($(mitte)+(0,-6mm)$);
+\draw[->] ($(mitte)+(0,-6mm)$) -- (f2);
+\draw[->] (f2) -- (gesch);
+\end{tikzpicture}
+\end{document}

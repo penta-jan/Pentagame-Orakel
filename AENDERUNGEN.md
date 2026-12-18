@@ -7,6 +7,10 @@ PR #125; Umschlag auf Wunsch der Druckerei mit 18 mm Rücken, `make umschlag RUE
 Hier steht jede Änderung danach, damit man sie in den gedruckten Exemplaren nachschlagen kann.
 Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
+## 18.12.2026
+
+- **Wendungen: beide Tafeln nebeneinander** (PR #NN): Die Übersicht mit den Schaubildern der Wendungen im Pentagame (bisher eigenes Kapitel „Übersicht der Wendungen“ nach den Tripeln, `register.tex`) steht jetzt im Kapitel „Die zwölf Wendungen“ auf der rechten Seite neben der Namenstafel (links; S. 70/71 im Orakelbuch ohne Geschichten); neue Bildzeile „Dieselbe Tafel mit den Schaubildern …“. Das Kapitel „Übersicht der Wendungen“ entfällt. `main-en.tex`: Schalter `\mitgeschichten` wie im Deutschen standardmäßig aus.
+
 ## 16.12.2026
 
 - **Graustufen-Druckdatei verlustfrei** (PR #186): `make fantasy-druck` speichert die Bilder (Karte, Stein, Buch-Vignetten) nach der Umwandlung in Graustufen jetzt verlustfrei (Flate) statt als JPEG. Auflösung unverändert (399 bzw. 877 ppi); Datei ca. 6 MB statt 1,7 MB. Kein Text geändert.

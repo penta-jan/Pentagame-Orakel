@@ -9,6 +9,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 21.12.2026
 
+- **Labyrinth: neues Labyrinth (Seed 9350)** (PR #193): Der Weg führt erst nach einer ganzen Runde zum Ziel; im alten Labyrinth sah man es vom Raum davor schon direkt. Neue Einstellung `--inner-gap` (Rauten am Stern in den ersten vier Fünfteln nur als Seitenzweige), steht in der Maske; alte Masken bleiben gültig. Gleiche Geschichtenfolge am Weg (de 49 … 54, en 52 … 15), nur die Zahlen in den Räumen neu; Zahlen 9,6 pt. Abbruch mit Fehler, wenn eine Zahl nicht passt. Nicht im Buch.
+
 - **Labyrinth: Eingang oben, Geschichten am Weg in lesbarer Folge** (PR #192): Zeichnung um 180° gedreht (Eingang oben, wie die Tore von Druweiler). Die 27 Zahlen am Weg sind Nummern von Geschichten; neues `labyrinth/lesefolge.py` wählt sie so, dass sie sich der Reihe nach lesen (wer zuletzt gehandelt hat, beginnt; Jahreszeiten wie bei Weg II): de 49 Die Blüte … 54 Der Brunnen mit 6 statt 22 Brüchen, en 52 Die Probe … 15 Der Meiler mit 7 Brüchen. Masken neu, Labyrinth und Sprüche unverändert. Nicht im Buch.
 
 - **Labyrinth auf der Penrose-Parkettierung** (PR #191): neuer Ordner `labyrinth/` mit Generator (`penrose_maze.py`), Masken für de und en und den erzeugten TikZ-Dateien und PDFs (110 mm breit, A5; Seite 1 Labyrinth, Seite 2 Lösung). Die 27 Zahlen am Lösungsweg ergeben über die Buchstabenlisten „Der Weise sieht drinnen die Welt“ / „The wise knows the world indoors“ (Laozi, Daodejing 47). Noch nicht ins Buch eingebunden; sonst nichts geändert.

@@ -25,7 +25,7 @@ die nächste Geschichte, und die Jahreszeiten laufen möglichst vorwärts. Beste
 | Datei | Inhalt |
 |---|---|
 | `penrose_maze.py` | Erzeugt Labyrinth, Masken und TikZ-Datei (mit Selbstprüfungen) |
-| `maske-de.json`, `maske-en.json` | Masken: legen das Labyrinth fest (Seed 4 usw.) und welche Zahl in welchem Raum steht |
+| `maske-de.json`, `maske-en.json` | Masken: legen das Labyrinth fest (Seed 9350 usw.) und welche Zahl in welchem Raum steht |
 | `labyrinth-de.tex`, `labyrinth-en.tex` | Erzeugte TikZ-Dateien (`standalone`), Seite 1 Labyrinth, Seite 2 Lösung |
 | `labyrinth-de.pdf`, `labyrinth-en.pdf` | Daraus übersetzt, 110 mm breit (A5-Satzspiegel), Eingang oben |
 | `lesefolge.py` | Wählt die Geschichten am Weg so, dass sie sich der Reihe nach lesen (braucht `ortools`) |
@@ -53,6 +53,8 @@ Schlägt etwas fehl, bricht das Programm ab. Ein Lauf dauert etwa eine halbe Min
   der Kommentar nennt die größte Größe, die überall passt) bzw. oben in `penrose_maze.py`
   (`NUMBER_FONT`, `NUMBER_SCALE`).
 - **Breite der Zeichnung:** `DRAWING_WIDTH_MM = 110` oben in `penrose_maze.py`, oder einmalig `--width 140`.
+- **Form des Weges:** `--inner-gap 1.2` (Standard): In den ersten vier Fünfteln werden die Rauten am
+  Stern zuletzt und nur als Seitenzweige angelegt. Gehört wie der Seed zum Labyrinth und steht in der Maske.
 - **Drehung:** `ROTATE_DEG = 180` (Eingang oben, wie die Tore von Druweiler); die Zahlen bleiben aufrecht.
 - **Entwicklungsansicht:** `--mode develop` zeigt die Penrose-Rauten, färbt abgeschnittene Ecken
   blau und hinzugefügte Wände grün, mit kleinen Zahlen.

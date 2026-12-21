@@ -25,6 +25,8 @@ How it works
   along the maze as possible from where the route entered that wedge. Because
   a route never revisits a cell, the solution must enter each of the five
   wedges exactly once, in that order. Use --free to switch this off.
+* Route shape (--inner-gap, default 1.2): in the first four wedges the tiles
+  next to the goal room are carved last, as side branches only.
 * Goal room: it has exactly one door, added last, at the cell farthest along
   the maze (in the last wedge). A second door would be pointless, since you
   never leave the room once you are in it.
@@ -73,6 +75,7 @@ NUMBER_DIGIT_W = 0.575                # width of one digit, in em
 NUMBER_DIGIT_H = 0.661                # height of the digits, in em
 NUMBER_SCALE = 0.9                    # deploy: this fraction of the largest size that fits
 NUMBER_SIZE_DEVELOP = 6               # develop: fixed size in pt
+MIN_NUMBER_PT = 6                     # deploy: stop with an error below this size
 
 # ================================= Drawing size ===================================
 DRAWING_WIDTH_MM = 110   # width of the maze drawing; 110 mm fits an A5 text block
@@ -81,6 +84,7 @@ ROTATE_DEG = 180         # turn the drawing: 180 puts the entrance at the top (n
 # ==================================================================================
 
 PHI = (1 + 5 ** 0.5) / 2
+INNER_GAP = 1.2   # default for --inner-gap (see _carve_sectors); 0 switches it off
 
 
 # ----------------------------------------------------------------- tiling ---
@@ -134,7 +138,8 @@ def in_pentagon(z, R):
 # ------------------------------------------------------------------- maze ---
 
 class Maze:
-    def __init__(self, radius, algorithm, seed, sectors=True):
+    def __init__(self, radius, algorithm, seed, sectors=True, inner_gap=0.0):
+        self.inner_gap = inner_gap
         depth = 0
         while PHI ** depth * math.cos(math.pi / 10) < radius * 1.05:
             depth += 1
@@ -249,18 +254,44 @@ class Maze:
                         changed = True
         self.sector = sector
 
+        # Shape of the route: in fifths 0-3 the tiles closer than inner_gap to the star
+        # are carved last, as side branches only, so the route runs through the outer
+        # part of those fifths. A maze setting like the seed (stored in every mask).
+        from shapely.geometry import Polygon, Point
+        from shapely.ops import unary_union
+        star = unary_union([Polygon([(z.real, z.imag) for z in self.tiles[i][1]]) for i in self.room])
+        inner = {c for c in others if sector[c] < 4
+                 and star.distance(Point(self.centre(c).real, self.centre(c).imag)) < self.inner_gap}
+        self.inner = inner
         tree = set()
         for s in range(5):
-            cells = [c for c in others if sector[c] == s]
-            tree |= self._carve(cells, lambda c, s=s: [d for d in self._neighbours(c)
-                                                       if d != "room" and sector.get(d) == s], rng)
+            cells = [c for c in others if sector[c] == s and c not in inner]
+            nbf = lambda c, s=s: [d for d in self._neighbours(c)
+                                  if d != "room" and sector.get(d) == s and d not in inner]
+            if len(self._components(cells, nbf)) != 1:
+                raise ValueError("fifth %d falls apart without its inner tiles" % s)
+            tree |= self._carve(cells, nbf, rng)
+            # hang the inner tiles on as side branches
+            todo = [c for c in others if sector[c] == s and c in inner]
+            attached = set(cells)
+            while todo:
+                rng.shuffle(todo)
+                progress = False
+                for c in list(todo):
+                    opts = [d for d in self._neighbours(c) if d in attached and sector.get(d) == s]
+                    if opts:
+                        tree.add(frozenset((c, rng.choice(sorted(opts, key=str)))))
+                        attached.add(c); todo.remove(c); progress = True
+                if not progress:
+                    raise ValueError("inner tile cannot be attached")
         # chain the sectors: one gate s -> s+1, placed as far as possible along
         # the maze from where the route enters sector s; no gate from 4 back to 0
         entry = self.entrance
         for s in range(4):
             dist = self._tree_dist(entry, tree)
-            gates = [(c, d) for c in others if sector[c] == s
-                     for d in self._neighbours(c) if d != "room" and sector[d] == s + 1]
+            gates = [(c, d) for c in others if sector[c] == s and c not in inner
+                     for d in self._neighbours(c) if d != "room" and sector[d] == s + 1
+                     and d not in inner]
             if not gates:
                 sys.exit(f"error: sectors {s} and {s + 1} do not touch")
             best = max(dist[c] for c, _ in gates)
@@ -775,6 +806,10 @@ def write_tex(m, lines, sol, stats, args):
         uniform = args.number_size == "uniform"
         fits = fit_numbers(m, lines, args.edge, uniform=uniform, max_size=args.max_number_size)
         fit_max = min(sz for sz, _ in fits)  # largest size that fits in every room
+        if fit_max < MIN_NUMBER_PT:
+            tight = [m.display[i] for i, (sz, _) in enumerate(fits) if sz < MIN_NUMBER_PT]
+            sys.exit(f"error: room numbers would be only {fit_max:.1f} pt (no room for "
+                     f"{', '.join(tight[:5])}); choose another seed or a larger --width")
         num_size = round(fit_max * NUMBER_SCALE, 1)
         if uniform:
             roomnums = "\n  ".join(f"\\node[mazeroomnum] at {c(q)} {{{m.display[i - 1]}}};"
@@ -1037,7 +1072,8 @@ def fit_numbers(m, lines, edge_mm, margin=0.07, uniform=False, max_size=60.0):
 # using it rebuilds that exact maze and checks everything.
 
 MAZE_KEYS = ["radius", "algorithm", "seed", "free", "keep_stubs", "keep_acute",
-             "cut", "no_add", "spacious", "gap"]
+             "cut", "no_add", "spacious", "gap", "inner_gap"]
+MAZE_DEFAULTS_OLD = {"inner_gap": 0.0}  # masks made before a setting existed
 
 
 def drawing_span(m, lines):
@@ -1128,7 +1164,8 @@ def make_mask(route, letters, saying, n_rooms, seed, cramped=None, route_numbers
 def build_one(args, seed, quiet=False):
     """Build and check one maze. Returns (maze, path, wall lines, dead ends) or None."""
     say = (lambda *a: None) if quiet else print
-    m = Maze(args.radius, args.algorithm, seed, sectors=not args.free)
+    m = Maze(args.radius, args.algorithm, seed, sectors=not args.free,
+             inner_gap=getattr(args, "inner_gap", INNER_GAP))
     path, dead = m.route()
     if not args.keep_stubs:
         nstubs, rooms, dead = m.remove_stubs()
@@ -1168,6 +1205,9 @@ def main(argv=None):
                     help=f"width of the drawing in mm (default {DRAWING_WIDTH_MM}, fits A5)")
     ap.add_argument("--edge", type=float, default=None,
                     help="tile edge length in mm (overrides --width)")
+    ap.add_argument("--inner-gap", type=float, default=INNER_GAP,
+                    help=f"fifths 1-4: tiles closer than this to the star are only side branches "
+                         f"(default {INNER_GAP}; 0 = off)")
     ap.add_argument("--free", action="store_true",
                     help="no sector chain: the route need not visit all five sides")
     ap.add_argument("--keep-stubs", action="store_true",
@@ -1214,10 +1254,10 @@ def main(argv=None):
         with open(args.mask) as f:
             mask = json.load(f)
         for k in MAZE_KEYS:
-            setattr(args, k, mask["maze"][k])  # the mask fixes the maze
+            setattr(args, k, mask["maze"].get(k, MAZE_DEFAULTS_OLD.get(k)))  # the mask fixes the maze
         args.rooms = None
         print(f"mask {args.mask}: maze fixed to " +
-              ", ".join(f"{k}={mask['maze'][k]}" for k in MAZE_KEYS))
+              ", ".join(f"{k}={getattr(args, k)}" for k in MAZE_KEYS))
     if args.make_mask and not (args.letters and args.saying):
         sys.exit("error: --make-mask needs --letters and --saying")
     if args.rooms is not None and args.keep_stubs:

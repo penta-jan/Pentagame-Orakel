@@ -77,6 +77,7 @@ NUMBER_SIZE_DEVELOP = 6               # develop: fixed size in pt
 # ================================= Drawing size ===================================
 DRAWING_WIDTH_MM = 110   # width of the maze drawing; 110 mm fits an A5 text block
 PDF_BORDER_MM = 1        # white margin around the drawing in the PDF
+ROTATE_DEG = 180         # turn the drawing: 180 puts the entrance at the top (numbers stay upright)
 # ==================================================================================
 
 PHI = (1 + 5 ** 0.5) / 2
@@ -835,7 +836,7 @@ def write_tex(m, lines, sol, stats, args):
 \definecolor{{mazethincol}}{{HTML}}{{E3ECEF}}
 
 \tikzset{{
-  maze/.style       = {{x={args.edge:.4f}mm, y={args.edge:.4f}mm}},  % tile edge; drawing {args.edge * drawing_span(m, lines):.1f} mm wide
+  maze/.style       = {{x={args.edge:.4f}mm, y={args.edge:.4f}mm, rotate={ROTATE_DEG}}},  % tile edge; drawing {args.edge * drawing_span(m, lines):.1f} mm wide
   mazewall/.style   = {{draw=mazeink, line width=1.2pt, line join=round, line cap=round}},
   mazechord/.style  = {{draw={chordcol}, line width=1.2pt, line cap=round}},      % replaced acute corners
   mazeadded/.style  = {{draw={addcol}, line width=1.2pt, line join=round, line cap=round}}, % added walls
@@ -1077,7 +1078,7 @@ def check_mask(numbers, letters, saying, route):
     return problems
 
 
-def make_mask(route, letters, saying, n_rooms, seed, cramped=None):
+def make_mask(route, letters, saying, n_rooms, seed, cramped=None, route_numbers=None):
     """Choose the number shown in each room. Route rooms get numbers whose
     letters spell the saying; the other numbers are shuffled onto the other
     rooms. `cramped` lists rooms from tightest to roomiest: where there is a
@@ -1097,8 +1098,17 @@ def make_mask(route, letters, saying, n_rooms, seed, cramped=None):
         if want.count(ch) > len(free_by_letter[ch]):
             sys.exit(f"error: the letter list has too few '{ch}' for this saying")
     numbers = [0] * n_rooms
+    if route_numbers:  # chosen elsewhere (e.g. lesefolge.py): check and take them as they are
+        if len(route_numbers) != len(route) or len(set(route_numbers)) != len(route_numbers):
+            sys.exit("error: --route-numbers needs one distinct number per route room")
+        for room, ch, num in zip(route, want, route_numbers):
+            if letters[num - 1].upper() != ch:
+                sys.exit(f"error: number {num} is '{letters[num - 1]}', the saying needs '{ch}' there")
+            free_by_letter[ch].remove(num)
+            numbers[room - 1] = num
     # route rooms, tightest first: take a one-digit number for the letter if any
-    for room, ch in sorted(zip(route, want), key=lambda rc: rank.get(rc[0], 0)):
+    for room, ch in sorted(((r, c) for r, c in zip(route, want) if not numbers[r - 1]),
+                           key=lambda rc: rank.get(rc[0], 0)):
         pool = free_by_letter[ch]
         short = [x for x in pool if x < 10]
         pick = short[0] if short and cramped else pool[0]
@@ -1186,6 +1196,9 @@ def main(argv=None):
                     help="write a mask for this maze from --letters and --saying, and use it")
     ap.add_argument("--letters", help="60 comma-separated letters: number n -> letter n")
     ap.add_argument("--saying", help="text the route should spell (spaces/punctuation ignored)")
+    ap.add_argument("--route-numbers",
+                    help="with --make-mask: the numbers for the route rooms, in walking order "
+                         "(e.g. from lesefolge.py); otherwise they are picked at random")
     ap.add_argument("--mask-seed", type=int, default=1,
                     help="which of the many valid masks to make (default 1)")
     ap.add_argument("--no-tint", action="store_true", help="no tile tints, walls only")
@@ -1237,8 +1250,9 @@ def main(argv=None):
         m.display = ["00"] * len(m.room_labels)  # rank rooms by room for a two-digit number
         caps = fit_numbers(m, lines, args.edge, uniform=False, max_size=args.max_number_size)
         cramped = sorted(range(1, len(caps) + 1), key=lambda r: caps[r - 1][0])
+        fixed = [int(x) for x in args.route_numbers.split(",")] if args.route_numbers else None
         numbers = make_mask(on_route, letters, args.saying, len(m.room_labels), args.mask_seed,
-                            cramped)
+                            cramped, fixed)
         mask = {
             "about": "Room -> shown number for penrose_maze.py. 'numbers'[r-1] is the number "
                      "shown in room r; the rooms on the route, in walking order, show numbers "

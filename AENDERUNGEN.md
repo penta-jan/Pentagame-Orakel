@@ -7,6 +7,10 @@ PR #125; Umschlag auf Wunsch der Druckerei mit 18 mm Rücken, `make umschlag RUE
 Hier steht jede Änderung danach, damit man sie in den gedruckten Exemplaren nachschlagen kann.
 Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
+## 21.12.2026
+
+- **Labyrinth auf der Penrose-Parkettierung** (PR #191): neuer Ordner `labyrinth/` mit Generator (`penrose_maze.py`), Masken für de und en und den erzeugten TikZ-Dateien und PDFs (110 mm breit, A5; Seite 1 Labyrinth, Seite 2 Lösung). Die 27 Zahlen am Lösungsweg ergeben über die Buchstabenlisten „Der Weise sieht drinnen die Welt“ / „The wise knows the world indoors“ (Laozi, Daodejing 47). Noch nicht ins Buch eingebunden; sonst nichts geändert.
+
 ## 17.12.2026
 
 - **„Die Elemente im Pentagame“ ausgebaut, Anhang „Die Mathematik des Pentagame“** (PR #189): neue Abschnitte „Das alte Bild und seine Grenze“, „Was das Pentagame hinzufügt“, „Heimkehr“, „Außen und innen“ (Himmelsstämme, 五合) mit neuem Bild (`\brettstaemme`); im Kapitel „Die zwölf Wendungen“ Absatz „Dreiecke auf dem Brett“; im Kapitel über die Elemente ein Satz zu den zwei Formen jedes Elements; neuer Anhang nach dem Nachwort (`kapitel/de/mathematik.tex`); Quellen: Klein 1884. `amsmath` geladen. Keine Sprüche geändert.

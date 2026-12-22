@@ -19,6 +19,8 @@
 \colorlet{hauswand}{black!48}      % Wände im Schacht
 \colorlet{hausrand}{black!32}      % Außenkante der Böden
 \colorlet{hausgitter}{black!65}
+\colorlet{glasgitter}{black!42}     % Gitter im gläsernen Würfel
+\newcommand{\glasblass}{.13}        % dort Deckkraft der Nummern, die nicht gewählt sind (0: unsichtbar)
 \colorlet{hausnachbar}{magenta!85!black}
 \colorlet{hausbuchstabe}{black}
 % Elementnamen als Etikett wie \element im Buch (tex/praeambel.tex); im Buch gilt der dortige Stil
@@ -239,13 +241,13 @@
 % \pentaglas oder \pentaglas[{1,2,3}]; die Tiefe versetzt um 2/5 nach rechts und 1/5 nach oben,
 % dadurch fällt keine der 125 Raummitten auf eine andere.
 \newcommand{\glasW}{1.24}   % Kantenlänge eines Raums (cm)
-\newcommand{\glasgrund}{black}\newcommand{\glasueber}{}\newcommand{\glasunter}{}
+\newcommand{\glasdeckt}{1}\newcommand{\glashof}{.72}\newcommand{\glasueber}{}\newcommand{\glasunter}{}
 \newcommand{\glas@flaeche}[5]{\path[draw=#1,draw opacity=#2,line width=#3,fill=#4,fill opacity=#5]}
 \newcommand{\pentaglas}[1][]{\begingroup
 \def\haus@o{#1}\ifx\haus@o\@empty\haus@wahlfalse\else\haus@wahltrue\haus@drei#1\relax\fi
 \begin{tikzpicture}[x={(\glasW cm,0cm)},y={(-.4*\glasW cm,-.2*\glasW cm)},z={(0cm,\glasW cm)},line join=round]
 \foreach \i in {0,...,4}{\fill[hausschacht] (\i,\i,0)--(\i+1,\i,0)--(\i+1,\i+1,0)--(\i,\i+1,0)--cycle;}
-\foreach \i in {0,...,5}\foreach \j in {0,...,5}{\draw[black!24,line width=.25pt]
+\foreach \i in {0,...,5}\foreach \j in {0,...,5}{\draw[glasgitter,line width=.35pt]
   (\i,0,\j)--(\i,5,\j) (0,\i,\j)--(5,\i,\j) (\i,\j,0)--(\i,\j,5);}
 \glasueber
 % nur der gewählte Raum und seine Nachbarn werden als Körper gezeichnet, in voller Größe
@@ -264,8 +266,8 @@
 \draw[black!70,line width=.6pt] (0,0,5)--(5,0,5)--(5,0,0)--(5,5,0)--(0,5,0)--(0,5,5)--cycle (0,5,5)--(5,5,5)--(5,0,5) (5,5,5)--(5,5,0);
 \foreach \c in {0,...,4}\foreach \b in {0,...,4}\foreach \a in {0,...,4}{
   \haus@art{\a}{\b}{\c}\ifnum\hausart=0 \haus@rolle{\a}{\b}{\c}\haus@nr{\a}{\b}{\c}
-    \def\gs{\glasgrund}\def\gzahl{.72}\def\gf{white}\ifhaus@wahl\ifcase\hausrolle\def\gs{black!55}\or\def\gs{white}\def\gzahl{1}\def\gf{black}\fi\fi
-    \node[font=\sffamily\bfseries\small,text=\gs,inner sep=.7pt,circle,fill=\gf,fill opacity=\gzahl,text opacity=1] at (\a+.5,\c+.5,\b+.5){\hausnr};\fi}
+    \def\gs{black}\def\gto{\glasdeckt}\def\gzahl{\glashof}\def\gf{white}\ifhaus@wahl\ifcase\hausrolle\def\gto{\glasblass}\def\gzahl{0}\or\def\gs{white}\def\gzahl{1}\def\gf{black}\fi\fi
+    \node[font=\sffamily\bfseries\small,text=\gs,inner sep=.7pt,circle,fill=\gf,fill opacity=\gzahl,text opacity=\gto] at (\a+.5,\c+.5,\b+.5){\hausnr};\fi}
 \glasunter
 \foreach \i in {0,...,4}{
   \haus@etikett[font=\sffamily\scriptsize,minimum width=1cm,anchor=east]{([xshift=-.08cm]0,5,\i+.5)}{\i}
@@ -281,7 +283,7 @@
   \glas@flaeche{#1}{1}{.9pt}{#1}{.28} (1,0,1)--(1,1,1)--(1,1,0)--(1,0,0)--cycle;
   \glas@flaeche{#1}{1}{.9pt}{#1}{.22} (0,1,1)--(1,1,1)--(1,1,0)--(0,1,0)--cycle;\end{scope}}
 % \pentaglasweg: von 13 über das Inverse 40 zu den vier Fortsetzungen 41, 42 (gleiches Stockwerk), 39, 45
-\newcommand{\pentaglasweg}{\begingroup\def\glasgrund{black!42}%
+\newcommand{\pentaglasweg}{\begingroup\def\glasdeckt{\glasblass}\def\glashof{0}%
   \def\glasueber{\glasraum{hausnachbar}{3}{2}{0}\glasraum{hausnachbar}{3}{0}{2}\glasraum{black!55}{3}{2}{1}%
     \glasraum{hausnachbar}{3}{4}{2}\glasraum{black}{1}{2}{3}\glasraum{hausnachbar}{3}{2}{4}}%
   \def\glasunter{\begin{scope}[-{Stealth[length=6pt]},line width=1.3pt,shorten >=9pt,shorten <=9pt]

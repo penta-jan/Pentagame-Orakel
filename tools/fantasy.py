@@ -412,17 +412,14 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir, sprache='de'):
     out = []
     for a in EL:
         zeilen = []
-        vorher = [None, None]
         for nr in sorted(T):
             t = T[nr]
             if t['elemente'][0] == a:
                 # im Verzeichnis der kleine Schild der Figur statt ihres Namens
-                n1, n2, n3 = ('\\figur{%s}' % x for x in t['elemente'])
-                z1 = '\\dito' if n1 == vorher[0] else n1
-                z2 = '\\dito' if (n1, n2) == tuple(vorher) else n2
-                vorher = [n1, n2]
-                zeilen.append('%s & %s & %s & \\geschichtenlink{%d}{%s}\\\\' % (z1, z2, n3, nr, t['titel']))
-        out.append('\\verzeichnisgruppe{%s}' % F[a]['name'])
+                # und daneben die drei Farben in Worten, denn gedruckt wird schwarzweiß
+                zeilen.append(' & '.join(['\\figur{%s}' % x for x in t['elemente']] + ['\\farbe{%s}' % x for x in t['elemente']])
+                              + ' & \\geschichtenlink{%d}{%s}\\\\' % (nr, t['titel']))
+        out.append('\\verzeichnisgruppe{%s}{%s}' % (F[a]['name'], a))
         out += zeilen
         out.append('\\verzeichnisende')
     out.append('\\begegnungsverzeichnis')
@@ -430,7 +427,7 @@ def schreibe_tex(F, H, P, T, K, W, Z, ziel_dir, sprache='de'):
         for i, s in enumerate(SCHRITTE):
             b = ziel(a, s)
             k = '%s-%s' % (a, b)
-            out.append('%s & %s & \\begegnungslink{%s}{%s}\\\\' % ('\\dito' if i else '\\figur{%s}' % a, '\\figur{%s}' % b, buchstabe[k], P[k]['titel']))
+            out.append('\\figur{%s} & \\figur{%s} & \\farbe{%s} & \\farbe{%s} & \\begegnungslink{%s}{%s}\\\\' % (a, b, a, b, buchstabe[k], P[k]['titel']))
     out.append('\\verzeichnisende')
     with open(os.path.join(ziel_dir, 'verzeichnis.tex'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(out) + '\n')
@@ -621,7 +618,8 @@ def einzeln(sprache, basis):
         PO = lade(pp)
         alle = []
         for a in EL:
-            roh = re.sub(r'\*(.+?)\*', r'\\emph{\1}', tex(PO[a]['text'].strip()))
+            roh = re.sub(r'\*\*(.+?)\*\*', r'\\textbf{\1}', tex(PO[a]['text'].strip()))  # **fett**, *kursiv*
+            roh = re.sub(r'\*(.+?)\*', r'\\emph{\1}', roh)
             alle.append(re.sub(r'^(\S+ \S+)', r'\\textsc{\1}', roh))
             text = initiale(roh, a)
             titel = '%s %s' % (F[a]['name'], F[a]['vorname'])

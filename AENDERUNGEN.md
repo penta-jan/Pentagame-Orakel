@@ -9,6 +9,12 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 22.12.2026
 
+- **Fantasy-Ausgabe: Farben in Worten** (Jan nach dem Probedruck; PR #197, de und en): Im Schwarzweißdruck fehlte jeder Hinweis,
+  welche Figur welche Farbe hat. Die fünf Biographien enden jetzt mit „Ihre Farbe ist **Grün**“ usw. (auch im Orakel mit
+  Geschichten; `portraets.yaml` kennt dafür `**fett**`). Das Verzeichnis nach Figuren ist einspaltig und nennt neben den Schilden die
+  Farben („rot weiß gelb – 20 – Die Pflugschar“), ohne Unterführungszeichen, drei statt zwei Seiten (weiterhin 128 Seiten). Kleine
+  Schilde: Rand beim Ritter und beim Abt dunkler.
+
 - **Korrekturen nach dem Probedruck der Fantasy-Ausgabe** (PR #197, de und en): Auf den Titelseiten der sechs Bücher stand der
   Rahmen 5 mm weiter außen als Titel und Brett; jetzt mittig um beide (`xshift` in `\buchrahmen`, nur Druckfassung). Umschlag: Karte
   und Spruchband 5 mm vom Rücken weggerückt, weil der Falz dort rund 8 mm wegnimmt, Karte 128 statt 136 mm breit; Rückseite

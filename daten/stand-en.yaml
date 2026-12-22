@@ -1119,11 +1119,11 @@ daten/fantasy/de/kapitel.yaml:
   8.text: effeaa5778
   9.text: 26f0f87277
 daten/fantasy/de/portraets.yaml:
-  Erde.text: 12898730c8
-  Feuer.text: 00621247fe
-  Holz.text: 53fe01bccf
-  Metall.text: cbab2d4219
-  Wasser.text: bf6cbb7006
+  Erde.text: 90d85b1d1f
+  Feuer.text: 3fdd2eeefb
+  Holz.text: 928acf5a24
+  Metall.text: 08c4bce724
+  Wasser.text: 81eab48221
 daten/fantasy/de/szenen.yaml:
   Erde-Feuer.ding: 084f04b73a
   Erde-Feuer.text: 405a44288a

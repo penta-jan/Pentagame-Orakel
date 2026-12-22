@@ -1,0 +1,80 @@
+% Entstehungsschema (Kapitel „Von den Sprüchen zu den Geschichten“): vom Pentagramm über Sprüche und
+% Übertragung zu den Geschichten aus Pentagonien. Nach skizzen/pentagonien-schema.tex.
+% \schemat{deutsch}{englisch}: Text in der Sprache des Buchs
+\newif\ifschemaen \newcommand{\schemaenglisch}{en}\ifx\sprache\schemaenglisch\schemaentrue\fi
+\newcommand{\schemat}[2]{\ifschemaen#2\else#1\fi}
+\newcommand{\entstehungsschema}{%
+\begin{tikzpicture}[
+  font=\sffamily\small,
+  node distance=5mm and 5mm,
+  box/.style={draw, rounded corners, align=center, minimum width=36mm, minimum height=10mm},
+  breit/.style={box, minimum width=57mm},
+  schmal/.style={box, minimum width=52mm, minimum height=7.5mm},
+  filter/.style={box, minimum width=57mm, fill=black!8},
+  gruppe/.style={draw, dashed, rounded corners, inner xsep=2mm, inner ysep=5mm},
+  titel/.style={anchor=north west, font=\sffamily\footnotesize, inner sep=1mm},
+  >=stealth, thick
+]
+\newcommand{\balken}[1]{\rule[0.2ex]{##1mm}{1.2ex}}% Gewicht im Filter, nur zur Anschauung
+\node[box] (penta) {\textbf{\schemat{Pentagramm}{Pentagram}}\\\schemat{5 Elemente · 4 Richtungen}{5 elements · 4 directions}};
+% Struktur
+\node[box, below=9mm of penta] (wend) {\textbf{\schemat{12 Wendungen}{12 turns}}\\\schemat{2 Richtungen}{2 directions}};
+\node[box, left=of wend] (paare) {\textbf{\schemat{20 Paare}{20 pairs}}\\\schemat{Element + Richtung}{element + direction}};
+\node[box, right=of wend] (tri) {\textbf{\schemat{60 Tripel}{60 triples}}\\\schemat{5 Elemente × 12}{5 elements × 12}};
+\node[gruppe, fit=(paare)(tri)] (struktur) {};
+\node[titel] at (struktur.north west) {\schemat{Struktur}{Structure}};
+% Bedeutungen
+\node[box, below=13mm of wend] (tug) {\textbf{\schemat{Tugend}{Virtue}}\\\schemat{Güte, Anstand …}{kindness, propriety …}};
+\node[box, left=of tug] (mat) {\textbf{\schemat{Materie}{Matter}}\\\schemat{Holz, Feuer, Erde …}{wood, fire, earth …}};
+\node[box, right=of tug] (emo) {\textbf{\schemat{Emotion}{Emotion}}\\\schemat{Zorn, Freude …}{anger, joy …}};
+\node[gruppe, fit=(mat)(emo)] (bed) {};
+\node[titel] at (bed.north west) {\schemat{Traditionelle Bedeutungen}{Traditional meanings}};
+% Linker Strang: Orakel
+\node[breit, below=11mm of bed.south west, anchor=north west] (obj)
+  {\textbf{\schemat{Materie → Objekte}{Matter → objects}}\\\schemat{Erde → Krug (das Bild)}{earth → jug (the image)}};
+\node[filter, below=of obj] (f1)
+  {\textbf{\schemat{Filter: innere Konsistenz}{Filter: inner consistency}}\\[2pt]
+   \begin{tabular}{@{}l l l@{}}
+     \schemat{innen}{inner} & \balken{20} & \schemat{sinnvoll?}{sensible?}\\
+     \schemat{außen}{outer} & \balken{6}  & \schemat{passt dazu?}{does it fit in?}
+   \end{tabular}};
+\node[breit, below=of f1] (orakel) {\textbf{\schemat{Orakel: 544 Sätze}{Oracle: 544 sentences}}\\\schemat{Urteil, Bild, Sinn, Gemüt …}{judgment, image, meaning …}};
+% Rechter Strang: Übertragung
+\node[schmal, below=11mm of bed.south east, anchor=north east, xshift=-2mm, yshift=-5mm] (pers) {\schemat{Elemente → Personen, Höfe}{Elements → people, homes}};
+\node[schmal, below=1.5mm of pers] (zug) {\schemat{Objekte → Zugehörigkeit}{Objects → belongings}};
+\node[schmal, below=1.5mm of zug] (hand) {\schemat{Richtungen → Handlungen}{Directions → actions}};
+\node[schmal, below=1.5mm of hand] (verl) {\schemat{Wendungen → Verläufe}{Turns → courses of events}};
+\node[schmal, below=1.5mm of verl] (welt) {\schemat{Welt: Tal, Hänge, Bach, Zeit}{World: valley, stream, time}};
+\node[gruppe, fit=(pers)(welt)] (ueb) {};
+\node[titel] at (ueb.north west) {\schemat{Übertragung (Fantasy)}{Transfer (fantasy)}};
+% Zusammenführung
+\coordinate (mitte) at ($(orakel.south)!0.5!(ueb.south)$);
+\node[filter, minimum width=82mm, below=12mm of mitte] (f2)
+  {\textbf{\schemat{Filter: äußere Konsistenz tritt hinzu}{Filter: outer consistency joins in}}\\[2pt]
+   \begin{tabular}{@{}l l l@{}}
+     \schemat{innen}{inner} & \balken{13} & \schemat{sinnvoll in der Welt?}{does it make sense in the world?}\\
+     \schemat{außen}{outer} & \balken{20} & \schemat{Physik, Geschichte, Charakter}{physics, history, character}
+   \end{tabular}};
+\node[breit, minimum width=82mm, below=of f2] (gesch)
+  {\textbf{\schemat{Geschichten aus Pentagonien}{Tales from Pentagonia}}\\\schemat{60 Geschichten · 20 Begegnungen · 6 Bücher}{60 stories · 20 encounters · 6 books}};
+% Pfeile
+\draw[->] (penta) -- (struktur);
+\draw[->] (wend) -- (tri);
+\draw[->] (struktur) -- (bed);
+\draw[->] (bed.south) -- ++(0,-5mm) -| (obj.north);
+\draw[->] (bed.south) -- ++(0,-5mm) -| (ueb.north);
+\draw[->] (obj) -- (f1);
+\draw[->] (f1) -- (orakel);
+\draw[->] (obj.east) -- ++(4mm,0) |- (zug.west);
+\coordinate (rand) at ($(bed.east)+(4mm,0)$);
+\draw[->] (penta.east) -- (rand |- penta.east) -- (rand |- welt.east) -- (welt.east);
+\draw (orakel.south) |- ($(mitte)+(0,-6mm)$);
+\draw (ueb.south) |- ($(mitte)+(0,-6mm)$);
+\draw[->] ($(mitte)+(0,-6mm)$) -- (f2);
+\draw[->] (f2) -- (gesch);
+\end{tikzpicture}}
+% \schemabild: so groß, wie Satzspiegel und Bildzeile es erlauben
+\newcommand{\schemabild}{\sbox{\hausbox}{\entstehungsschema}%
+  \sbox{\hausbox}{\resizebox{\linewidth}{!}{\usebox{\hausbox}}}%
+  \ifdim\ht\hausbox>\dimexpr\textheight-2.2\baselineskip\relax
+    \resizebox{!}{\dimexpr\textheight-2.2\baselineskip}{\usebox{\hausbox}}\else\usebox{\hausbox}\fi}

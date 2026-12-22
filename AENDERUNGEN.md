@@ -20,7 +20,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 - **Begegnung M (Abt–Bäuerin, „Der feste Grund“) ganz neu** (Jan; PR #201, de und en; S. 95): Statt des verweigerten Nachtlagers an der
   Klosterpforte bringt die Bäuerin junge Eichen für den lehmigen Hang unter dem Kloster. Der Abt lässt ihn nicht umpflügen; gemeinsam
   setzen sie die Bäumchen einzeln in den festen Boden, und Jahre später hält der Hang im Sturm jede Eiche. Grund: Die alte Geschichte
-  hatte mit dem Spruch nichts zu tun, und das Kloster liegt nicht am Heimweg der Bäuerin. `welt.md` ergänzt.
+  hatte mit dem Spruch nichts zu tun, und das Kloster liegt nicht am Heimweg der Bäuerin. `welt.md` ergänzt. Danach von Jan
+  verbessert („rumpelte er“, „schickte er nach der Spitzhacke“, „beim Meierhof“); en nachgezogen (PR #202).
 
 - **Bild „Keller-Bibliothek“ abgelegt** (PR #198): `skizzen/keller-bibliothek.png` (2116 × 1634 Pixel) zur späteren Verwendung, nirgends
   eingebunden. Schnitt durch einen unterirdischen Bau nach dem Würfel aus „Die Nachbarn“, Vorderseite (Ende = Wasser): beleuchtete

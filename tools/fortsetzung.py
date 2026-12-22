@@ -394,8 +394,19 @@ def bilder():
     print('build/fantasy/zifferblatt-*.tex, build/fantasy/*/fortsetzung.tex')
 
 
+def mal(n, sprache):
+    """Zahlwort: 2 → „zweimal“ / “twice”; ab 21 in Ziffern."""
+    if sprache == 'de':
+        w = ('kein ein zwei drei vier fünf sechs sieben acht neun zehn elf zwölf dreizehn vierzehn fünfzehn sechzehn '
+             'siebzehn achtzehn neunzehn zwanzig').split()
+        return w[n] + 'mal' if n < len(w) else '%d-mal' % n
+    w = ('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen '
+         'seventeen eighteen nineteen twenty').split()
+    return {1: 'once', 2: 'twice'}.get(n) or (w[n] if n < len(w) else str(n)) + ' times'
+
+
 def zahlen():
-    """Makros für den Anhang, je Sprache: build/fantasy/<sprache>/fortsetzung.tex"""
+    """Makros für das Kapitel „Die Pfade“, je Sprache: build/fantasy/<sprache>/fortsetzung.tex"""
     erste = lade_tabelle()
     if not erste:
         return
@@ -422,9 +433,10 @@ def zahlen():
                 return sum(1 for n, m in f.items() if None not in (zt[n][1], zt[m][0]) and (zt[m][0] - zt[n][1]) % 4 == 3)
             q1, q2 = runde(w[0]), runde(w[1])
             z += ['\\newcommand{\\fswegzweierste}{%s}' % ' → '.join(map(str, q1 + [q1[0]])),
-                  '\\newcommand{\\fswegzweizweite}{%s}' % ' → '.join(map(str, q2 + [q2[0]])),
-                  '\\newcommand{\\fswegeinszurueck}{%d %s %d}' % (zurueck(erste), und, zurueck(zweite(erste))),
-                  '\\newcommand{\\fswegzweizurueck}{%d %s %d}' % (zurueck(w[0]), und, zurueck(w[1]))]
+                  '\\newcommand{\\fswegzweizweite}{%s}' % ' → '.join(map(str, q2 + [q2[0]]))]
+            for name, tabellen in (('eins', (erste, zweite(erste))), ('zwei', w[:2])):
+                for welche, f in zip(('erste', 'zweite'), tabellen):
+                    z.append('\\newcommand{\\fsweg%szurueck%s}{%s}' % (name, welche, mal(zurueck(f), sp)))
         ziel = os.path.join(WURZEL, 'build', 'fantasy', sp)
         os.makedirs(ziel, exist_ok=True)
         with open(os.path.join(ziel, 'fortsetzung.tex'), 'w', encoding='utf-8') as f:

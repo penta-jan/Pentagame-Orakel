@@ -9,6 +9,18 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 22.12.2026
 
+- **Fantasy-Ausgabe: Farben in Worten** (Jan nach dem Probedruck; PR #197, de und en): Im Schwarzweißdruck fehlte jeder Hinweis,
+  welche Figur welche Farbe hat. Die fünf Biographien enden jetzt mit „Ihre Farbe ist **Grün**“ usw. (auch im Orakel mit
+  Geschichten; `portraets.yaml` kennt dafür `**fett**`). Das Verzeichnis nach Figuren ist einspaltig und nennt neben den Schilden die
+  Farben („rot weiß gelb – 20 – Die Pflugschar“), ohne Unterführungszeichen, drei statt zwei Seiten (weiterhin 128 Seiten). Kleine
+  Schilde: Rand beim Ritter und beim Abt dunkler.
+
+- **Korrekturen nach dem Probedruck der Fantasy-Ausgabe** (PR #197, de und en): Auf den Titelseiten der sechs Bücher stand der
+  Rahmen 5 mm weiter außen als Titel und Brett; jetzt mittig um beide (`xshift` in `\buchrahmen`, nur Druckfassung). Umschlag: Karte
+  und Spruchband 5 mm vom Rücken weggerückt, weil der Falz dort rund 8 mm wegnimmt, Karte 128 statt 136 mm breit; Rückseite
+  spiegelbildlich. Klappentext mit deutscher Silbentrennung (gedruckt: „Dor-fkrug“, „vielle-icht“). Nicht in der Vorabfassung,
+  betrifft nur den Probedruck 755152-10.
+
 - **„Die Pfade“: neuer Schlussabsatz** (Jan, Overleaf; en PR #196): „Und schließlich gibt es immer noch die Möglichkeit …“ am Ende von „Der Weg der Zuschauer“. Englisch nachgezogen, ebenso eine Kleinigkeit im Anhang („As early as 1884“). Englisch damit auf dem Stand des Deutschen.
 
 - **Nachbarn, Inverses und drei neue Kapitel** (PR #194): Unter jedem Tripel stehen jetzt „Die Nachbarn: …“ (die sechs Tripel, die sich in genau einem Element unterscheiden; Reihenfolge Anfang −/+, Mitte −/+, Ende −/+) und „Das Inverse: …“ (rückwärts gelesen); das Inverse auch unter allen Paaren, Wendungen und Richtungen. Berechnet in `tools/buch.py`; die drei Fußzeilen der Tripel stehen kleiner und am Seitenfuß, keine Seite läuft über. Neues Kapitel **„Die Nachbarn“** nach den Tripeln: das Achsenkreuz (Tripel = Kette abc, + im Uhrzeigersinn, − dagegen), dann das Haus der 60 Tripel als massiver, gläserner und in Stockwerke zerlegter Würfel, immer mit Tripel 13 (`tex/haus.tex`). Neues Kapitel **„Die Pfade“**: „Wege durch die Geschichten“ für das Orakelbuch, im Haus neu gelesen, dazu ein Rundgang von Nachbar zu Nachbar. Davor neues Kapitel **„Von den Sprüchen zu den Geschichten“**: wie die „Geschichten aus Pentagonien“ entstanden sind, mit dem Entstehungsschema aus `skizzen/` (`tex/schema.tex`) und Tripel 13 als Beispiel. Alle Aussagen und den Rundgang rechnet `tools/nachbarn.py` nach. De und en. Keine Sprüche geändert.

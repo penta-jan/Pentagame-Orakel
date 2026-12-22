@@ -32,13 +32,18 @@
 \usepackage{ifthen}
 \pagestyle{empty}
 \def\spde{de}\ifx\sprache\spde\newcommand{\jesprache}[2]{#1}\else\newcommand{\jesprache}[2]{#2}\fi
+% Silbentrennung im Klappentext (sonst trennt TeX deutsche Wörter englisch: „Dor-fkrug“)
+\ifx\sprache\spde\usepackage[ngerman]{babel}\else\usepackage[british]{babel}\fi
+\ifx\sprache\spde\AtBeginDocument{\hyphenation{schlauen Meier-hof}}\fi% nicht „schlau-en“, „Mei-erhof“
 % Maße in mm, Ursprung links unten im Datenformat
 \pgfmathsetmacro{\R}{\ruecken}
 \pgfmathsetmacro{\xr}{15+153}                         % Rücken beginnt (Endformat hinten 153 mm breit)
 \pgfmathsetmacro{\xv}{\xr+\R}                         % Vorderseite beginnt
 \pgfmathsetmacro{\W}{336+\R}
-\pgfmathsetmacro{\mv}{\xv+153/2}                      % Mitte der Vorderseite
-\pgfmathsetmacro{\mh}{15+153/2}                       % Mitte der Rückseite
+% Mitte der sichtbaren Deckelfläche: der Falz nimmt am Rücken rund 8 mm weg, daher vorn und hinten 5 mm vom Rücken
+% weggerückt (gemessen am Probedruck, 22.12.2026)
+\pgfmathsetmacro{\mv}{\xv+153/2+5}                    % Mitte der Vorderseite
+\pgfmathsetmacro{\mh}{15+153/2-5}                     % Mitte der Rückseite
 \definecolor{pergament}{RGB}{243,237,224}
 \definecolor{tinte}{RGB}{52,40,30}
 \definecolor{leder}{RGB}{118,42,32}
@@ -79,10 +84,10 @@
     % ---------- Variante Karte
     \fill[pergament] (0,0) rectangle (\W,245);
     % die ganze Karte mit ihrem Rand auf dem Deckel, nicht umgeschlagen; ihre Mitte (das Dorf) mitten auf der Vorderseite
-    \node[inner sep=0pt] at (\mv,122.5) {\includegraphics[width=136mm]{orakel-map.png}};
+    \node[inner sep=0pt] at (\mv,122.5) {\includegraphics[width=128mm]{orakel-map.png}};
     % Titel auf einem nach oben gewölbten Spruchband wie bei den Wappen der Helden, über den Bergen der Karte, oberhalb der Mühle
-    \begin{scope}[shift={(\mv,190.5)}, x=38mm, y=38mm]
-      \titelband{band}{\titel}{0}{1.45}{\fontsize{20}{24}\selectfont\bfseries\color{tinte}}
+    \begin{scope}[shift={(\mv,186.5)}, x=35.8mm, y=35.8mm]
+      \titelband{band}{\titel}{0}{1.45}{\fontsize{18.8}{22.6}\selectfont\bfseries\color{tinte}}
     \end{scope}
     % kein Autorname vorn (Jan, 15.12.2026); er steht auf dem Rücken
     % Rücken: so groß, wie der Rücken es zulässt (Schrifthöhe = Rücken weniger je 1,8 mm), höchstens 190 mm lang

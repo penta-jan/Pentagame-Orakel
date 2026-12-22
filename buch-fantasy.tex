@@ -41,8 +41,11 @@
 % \kleinschild{Holz}: der Schild einer Figur in Zeilenhöhe (Kopfzeile, Verzeichnis); statt des Pentagramms der
 % Anfangsbuchstabe des Vornamens, damit man die Figuren auch im Schwarzweißdruck unterscheidet
 \newcommand{\anfangHolz}{B}\newcommand{\anfangFeuer}{S}\newcommand{\anfangErde}{A}\newcommand{\anfangMetall}{R}\newcommand{\anfangWasser}{M}
+% Rand in der Farbe der Figur; beim Ritter und beim Abt dunkler, sonst ist er im Graustufendruck kaum zu sehen (Probedruck 22.12.2026)
+\colorlet{schildrandHolz}{Holz!65!black}\colorlet{schildrandFeuer}{Feuer!65!black}\colorlet{schildrandErde}{Erde!40!black}
+\colorlet{schildrandMetall}{black!75}\colorlet{schildrandWasser}{Wasser!65!black}
 \DeclareRobustCommand{\kleinschild}[1]{\begin{tikzpicture}[x=0.42em,y=0.42em,baseline=-0.25em]
-  \path[fill=#1!25, draw=#1!65!black, line width=0.35pt, line join=round]
+  \path[fill=#1!25, draw=schildrand#1, line width=0.45pt, line join=round]
     (-1,1.1) -- (1,1.1) -- (1,0.1) .. controls (1,-0.75) and (0.45,-1.1) .. (0,-1.4)
     .. controls (-0.45,-1.1) and (-1,-0.75) .. (-1,0.1) -- cycle;
   \node[font=\fontsize{6.2}{6.2}\selectfont\bfseries, text=black, inner sep=0pt] at (0,0.02) {\csname anfang#1\endcsname};
@@ -240,8 +243,9 @@
 \newcommand{\buchrahmen}[1]{% #1: Farbe des Buchs (green, …; leer: Begegnungen)
   \sbox{\buchrahmenbox}{\begin{tikzpicture}\csname rahmen@#1\endcsname\end{tikzpicture}}%
   \begin{tikzpicture}[remember picture, overlay]
-    % in der Druckfassung um die halbe Bindekorrektur nach außen, damit der Rahmen auf der sichtbaren Seite mittig steht
-    \node[inner sep=0] at ([xshift=\ifdefined\druck 4mm\else 0mm\fi]current page.center) {\usebox{\buchrahmenbox}};
+    % in der Druckfassung 1 mm nach innen: dort liegt die Mitte des Satzspiegels (BCOR 8 mm, DIV 14: Rand innen 18, außen 20 mm),
+    % auf die Titel und Brett zentriert sind (Probedruck 22.12.2026)
+    \node[inner sep=0] at ([xshift=\ifdefined\druck -1mm\else 0mm\fi]current page.center) {\usebox{\buchrahmenbox}};
   \end{tikzpicture}}
 % Farbe des Bretts nach dem Namen des Buchs (Grüne, Rote, …; en: Green, Red, …); leer: das Buch der Begegnungen
 \expandafter\def\csname buchfarbeGrüne\endcsname{green}\expandafter\def\csname buchfarbeRote\endcsname{red}
@@ -283,16 +287,15 @@
 % Alphabetisches Verzeichnis (Anhang)
 \newcommand{\alphabetbuchstabe}[1]{\par\pagebreak[2]\medskip\noindent{\bfseries #1}\par\nopagebreak}
 \newcommand{\alphabeteintrag}[2]{\noindent\hangindent=1em #1\nobreak\dotfill\nobreak\,#2\par}
-% Unterführungszeichen im Verzeichnis
-% Unterführungszeichen: im deutschen Satz das öffnende Anführungszeichen „ (in der Schweiz »); mittig unter dem Schild
-\newcommand{\dito}{\jesprache{„}{”}}% en: ditto mark wie ein schließendes Anführungszeichen
-
 % Verzeichnis: wer mit wem
-% zweispaltig (multicols um das ganze Verzeichnis): enge Schildspalten, Nummern und Buchstaben rechtsbündig
+% einspaltig: Schilde, daneben die Farben in Worten (Schwarzweißdruck), Nummern und Buchstaben rechtsbündig
 \DeclareRobustCommand{\verznr}[1]{\makebox[1.1em][r]{#1}}
-\newcommand{\verzeichnisgruppe}[1]{\par\medskip\noindent{\scshape #1}\par\nopagebreak\smallskip\noindent\begingroup\setlength{\tabcolsep}{0.1em}\begin{tabular}[t]{@{}*{3}{>{\centering\arraybackslash}p{0.95em}}@{\hspace{0.5em}}l@{}}}
+\newcommand{\farbeHolz}{\jesprache{grün}{green}}\newcommand{\farbeFeuer}{\jesprache{rot}{red}}\newcommand{\farbeErde}{\jesprache{gelb}{yellow}}
+\newcommand{\farbeMetall}{\jesprache{weiß}{white}}\newcommand{\farbeWasser}{\jesprache{blau}{blue}}
+\newcommand{\farbe}[1]{\csname farbe#1\endcsname}
+\newcommand{\verzeichnisgruppe}[2]{\par\medskip\noindent{\scshape #1}, \textbf{\farbe{#2}}\par\nopagebreak\smallskip\noindent\begingroup\setlength{\tabcolsep}{0.1em}\begin{tabular}[t]{@{}*{3}{>{\centering\arraybackslash}p{1.1em}}@{\hspace{1.2em}}*{3}{p{3.5em}}@{\hspace{1em}}l@{}}}
 \newcommand{\verzeichnisende}{\end{tabular}\endgroup\par}
-\newcommand{\begegnungsverzeichnis}{\par\medskip\noindent{\scshape\jesprache{Die Begegnungen}{The Encounters}}\par\nopagebreak\smallskip\noindent\begingroup\setlength{\tabcolsep}{0.1em}\begin{tabular}[t]{@{}*{2}{>{\centering\arraybackslash}p{0.95em}}@{\hspace{0.5em}}l@{}}}
+\newcommand{\begegnungsverzeichnis}{\par\medskip\noindent{\scshape\jesprache{Die Begegnungen}{The Encounters}}\par\nopagebreak\smallskip\noindent\begingroup\setlength{\tabcolsep}{0.1em}\begin{tabular}[t]{@{}*{2}{>{\centering\arraybackslash}p{1.1em}}@{\hspace{1.2em}}*{2}{p{3.5em}}@{\hspace{1em}}l@{}}}
 
 \begin{document}
 \frontmatter
@@ -313,9 +316,9 @@
 \addchap{\jesprache{Anhang: Verzeichnis nach Figuren}{Appendix: Index by Characters}}
 \markboth{\jesprache{Anhang: Verzeichnis nach Figuren}{Appendix: Index by Characters}}{}
 \jesprache{Wer zuerst handelt, steht links; dann die zweite und die dritte Figur.}{Whoever acts first stands on the left; then the second and the third character.}
-{\raggedcolumns\begin{multicols}{2}\raggedright
+{\small\raggedright\raggedbottom
 \input{build/fantasy/\sprache/verzeichnis}
-\end{multicols}}
+\clearpage}
 \addchap{\jesprache{Anhang: Verzeichnis nach Titeln}{Appendix: Index by Titles}}
 \markboth{\jesprache{Anhang: Verzeichnis nach Titeln}{Appendix: Index by Titles}}{}
 \jesprache{Alle Geschichten (Zahlen) und Begegnungen (Buchstaben), nach dem Alphabet, ohne den Artikel.}{All stories (numbers) and encounters (letters), in alphabetical order, without the article.}

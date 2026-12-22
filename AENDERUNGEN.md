@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 22.12.2026
 
-- **Inhaltsverzeichnis des Orakelbuchs: Titel fluchten** (Jan; PR #NNN, de und en, auch mit Geschichten): Buchstaben, Zahlen und
+- **Inhaltsverzeichnis des Orakelbuchs: Titel fluchten** (Jan; PR #200, de und en, auch mit Geschichten): Buchstaben, Zahlen und
   Schritte (+1, −2) stehen rechtsbündig in einem gleich breiten Kasten wie in der Fantasy-Ausgabe (`\tocnr` in `tex/praeambel.tex`,
   Breite = VIII). Kein Text geändert, Umfang unverändert.
 

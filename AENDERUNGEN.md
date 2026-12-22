@@ -13,7 +13,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Weil alle drei Achsen im Kreis laufen, ist das Haus der Tripel ein dreidimensionaler Torus, der Würfel nur dessen Aufschnitt zwischen
   Wasser und Holz; dreimal geradeaus führt zurück (13 → 58 → 7 → 13). Nicht in der Vorabfassung.
 
-- **Begegnung M (Abt–Bäuerin, „Der feste Grund“) ganz neu** (Jan; PR #NNN, de und en; S. 95): Statt des verweigerten Nachtlagers an der
+- **Begegnung M (Abt–Bäuerin, „Der feste Grund“) ganz neu** (Jan; PR #201, de und en; S. 95): Statt des verweigerten Nachtlagers an der
   Klosterpforte bringt die Bäuerin junge Eichen für den lehmigen Hang unter dem Kloster. Der Abt lässt ihn nicht umpflügen; gemeinsam
   setzen sie die Bäumchen einzeln in den festen Boden, und Jahre später hält der Hang im Sturm jede Eiche. Grund: Die alte Geschichte
   hatte mit dem Spruch nichts zu tun, und das Kloster liegt nicht am Heimweg der Bäuerin. `welt.md` ergänzt.

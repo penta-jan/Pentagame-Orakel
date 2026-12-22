@@ -92,13 +92,14 @@ Erde-Wasser:
 
     Der Abt ging zurück und griff zur Schaufel. Mit den Brüdern schichtete er Erde und Rasensoden, die ganze Nacht, bis ein Wall um die Wiesen lag. Am Morgen rauschte das Wasser davor, bewegt und doch ruhig, und kam nicht weiter. Der Abt stützte sich auf die Schaufel und dachte: »{S2}«
 Erde-Holz:
-  ding: Nachtlager
+  ding: Hang
   text: |
-    Mitten auf dem Heimweg vom Markt geriet die Bäuerin in die Dunkelheit. Spät am Abend klopfte sie an die Klosterpforte und bat um ein Nachtlager. Doch nach dem Abendgebet blieb die Pforte geschlossen; so wollte es die Regel, für jeden, der kam.
+    Mit einem Karren voll junger Eichen kam die Bäuerin im Herbst am Dorfteich vorbei zum Kloster herauf. Sie hatte sie aus den Eicheln ihrer alten Eiche gezogen; nun sollten sie den Hang unter dem Kloster halten, an dem der Bach jedes Frühjahr nagte. Doch der Lehm war so fest, dass ihr Spaten kaum eine Handbreit eindrang. »{S1}«, schimpfte sie. Morgen komme sie mit Ochsen und Pflug wieder.
 
-    Der Abt reichte ihr Brot und einen Krug Bier durch das Gitter; über dem Tal stand der volle Mond. Es fiel ihm schwer. »{S2}«, stöhnte er leise, mehr zu sich als zu ihr. »{L4}«
+    Der Abt stellte sich ihr in den Weg. Sei der Hang erst umgepflügt, rutsche er beim nächsten Regen in den Bach. »{S2}«, entgegnete er. Dann holte er die Spitzhacke aus dem Steinbruch und brach Loch um Loch in den Lehm, keines größer als nötig. Die Bäuerin füllte Laub und schwarze Erde aus ihrem Garten hinein und setzte die Bäumchen, und der Abt trat den Boden ringsum wieder fest.
 
-    Die Bäuerin zog weiter, zu Fuß im Mondschein, und zeterte über Stock und Stein. Als sie um Mitternacht ihren Hof erreichte, war sie müde, aber nichts war ihr geschehen. Am nächsten Sonntag brachte sie dem Abt den Krug zurück und sagte: »{S1}«
+    Viele Jahre später fuhr ein Sturm durchs Tal und warf auf dem Meierhof zwei Pappeln um. Am Hang unter dem Kloster aber stand jede Eiche. Die Bäuerin klopfte an einen der Stämme, sah den Abt an und sagte: »{L4}«
+
 Metall-Wasser:
   ding: Fass Wein
   text: |

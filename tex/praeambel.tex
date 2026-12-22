@@ -556,7 +556,12 @@
 % Unterüberschrift erscheint im Inhaltsverzeichnis und in den PDF-Lesezeichen. Für den Druck: \tocfeinfalse
 \newif\iftocfein \tocfeintrue
 \AtBeginDocument{\iftocfein\setcounter{tocdepth}{\subsectiontocdepth}\fi}
-\newcommand\verztoc[2]{\iftocfein\phantomsection\addcontentsline{toc}{section}{\ifx\relax#1\relax\else#1\texorpdfstring{\enspace}{ }\fi #2}\fi}
+% Nummern, Buchstaben und Schritte stehen rechtsbündig in einem gleich breiten Kasten, damit die Titel fluchten (wie in der
+% Fantasy-Ausgabe); Breite = breiteste Nummer (VIII)
+\newlength\tocnrbreite
+\AtBeginDocument{\settowidth\tocnrbreite{VIII}}
+\DeclareRobustCommand\tocnr[1]{\makebox[\tocnrbreite][r]{#1}}
+\newcommand\verztoc[2]{\iftocfein\phantomsection\addcontentsline{toc}{section}{\ifx\relax#1\relax\else\texorpdfstring{\tocnr{#1}\enspace}{#1 }\fi #2}\fi}
 \newcommand\verz[3]{\edef\verz@tmp{\noexpand\verztoc{#1}{\unexpanded{#2}}\noexpand\addtocontents{ver}{\noexpand\verzeile{#1}{\unexpanded{#2}}{#3}{\noexpand\thepage}}}\verz@tmp}
 % \subsection* landet bei feinem Verzeichnis ebenfalls im Inhaltsverzeichnis
 \NewCommandCopy\subsection@orig\subsection

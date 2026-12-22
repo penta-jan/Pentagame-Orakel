@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 22.12.2026
 
-- **Orakelbuch: Doppelungen und Widersprüche bereinigt** (Jan; PR #NNN, de und en; nur erklärende Texte, keine Sprüche):
+- **Orakelbuch: Doppelungen und Widersprüche bereinigt** (Jan; PR #203, de und en; nur erklärende Texte, keine Sprüche):
   - „Anhang: Wege durch die Geschichten“ gestrichen (stand nur im Orakel mit Geschichten, dort hinten); er wiederholte „Die Pfade“.
     Übernommen: jede Geschichte hat genau zwei Vorgänger („Was geschah zuvor?“).
   - „Die Pfade“: im Buch mit Geschichten stimmt jetzt, wo die Empfehlungen stehen; „In der ersten Runde … zweimal …, in der zweiten

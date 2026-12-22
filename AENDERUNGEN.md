@@ -9,6 +9,11 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 22.12.2026
 
+- **Bild „Keller-Bibliothek“ abgelegt** (PR #NNN): `skizzen/keller-bibliothek.png` (2116 × 1634 Pixel) zur späteren Verwendung, nirgends
+  eingebunden. Schnitt durch einen unterirdischen Bau nach dem Würfel aus „Die Nachbarn“, Vorderseite (Ende = Wasser): beleuchtete
+  Kammern = Tripel, zugemauerte Nischen = leere Felder, rechts der Schacht; in Kammer 41 ein Geheimgang hinter dem Bücherregal.
+  Mit Gemini gezeichnet, danach von Hand nach dem Würfel berichtigt.
+
 - **Fantasy-Ausgabe: Farben in Worten** (Jan nach dem Probedruck; PR #197, de und en): Im Schwarzweißdruck fehlte jeder Hinweis,
   welche Figur welche Farbe hat. Die fünf Biographien enden jetzt mit „Ihre Farbe ist **Grün**“ usw. (auch im Orakel mit
   Geschichten; `portraets.yaml` kennt dafür `**fett**`). Das Verzeichnis nach Figuren ist einspaltig und nennt neben den Schilden die

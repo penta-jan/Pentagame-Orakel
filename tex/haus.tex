@@ -4,6 +4,7 @@
 %   \pentawuerfel[{1,2,3}]{5}  massiver Würfel aus 5 (4, 3) Elementen
 %   \pentaglas[{1,2,3}]        gläserner Würfel; \pentaglasweg: vier Fortsetzungen über das Inverse
 %   \pentahaus[{1,2,3}]        fünf Stockwerke; \pentahausrundgang: Rundgang aus tex/rundgang.tex
+%   \pentaachsen               Achsenkreuz und Drehsinn zum Erklären
 %   \pentarose                 Achsen als Windrose, passend zu den Würfeln
 \providecolor{Holz}{rgb}{0,0.7,0}
 \providecolor{Feuer}{rgb}{0.85,0,0}
@@ -67,6 +68,28 @@
     \node at (.8,0){$a+$}; \node at (-.8,0){$a-$}; \node at (0,.66){$b+$}; \node at (.04,-.68){$b-$};
     \node at (-1.5*\haus@dx,-1.42*\haus@dy){$c+$}; \node at (1.5*\haus@dx,1.42*\haus@dy){$c-$};
   \end{scope}}
+% \pentaachsen: das Achsenkreuz groß, mit dem Tripel abc in der Mitte; daneben der Wandlungskreis mit + und −
+\newcommand{\pentaachsen}{\begin{tikzpicture}[font=\sffamily\small]
+  \begin{scope}[line width=1.1pt,-{Stealth[length=7pt]}]
+    \draw (-1.75,0)--(1.75,0); \draw (0,-1.6)--(0,1.6); \draw (1.1,1.1)--(-1.1,-1.1);
+  \end{scope}
+  \node[circle,draw,line width=.8pt,fill=white,inner sep=2pt,font=\normalsize] at (0,0) {$abc$};
+  \node[right] at (1.75,0) {$a+$}; \node[left] at (-1.75,0) {$a-$};
+  \node[above] at (0,1.6) {$b+$}; \node[below] at (0,-1.6) {$b-$};
+  \node[below left,inner sep=1pt] at (-1.1,-1.1) {$c+$}; \node[above right,inner sep=1pt] at (1.1,1.1) {$c-$};
+  \begin{scope}[font=\sffamily\scriptsize]
+    \node[below] at (1.25,-.03) {\uiHausAnfang}; \node[left] at (-.03,1.2) {\uiHausMitte};
+    \node[left] at (-.85,-.75) {\uiHausEnde};
+  \end{scope}
+  \begin{scope}[shift={(5.6,0)}]
+    \foreach \e [count=\i from 0] in {Holz,Feuer,Erde,Metall,Wasser}{%
+      \begin{scope}[shift={(90-72*\i:1.2)}]\elementkreis{.3cm}{0}{\e}\end{scope}}
+    \draw[line width=1.1pt,-{Stealth[length=7pt]}] (128:1.72) arc[start angle=128,end angle=52,radius=1.72];
+    \node at (90:1.98) {$+$};
+    \draw[line width=1.1pt,-{Stealth[length=7pt]}] (52:.62) arc[start angle=52,end angle=128,radius=.62];
+    \node at (90:.36) {$-$};
+  \end{scope}
+\end{tikzpicture}}
 % Einzeln verwendbar, passend zu den Würfeln
 \newcommand{\pentarose}{\begin{tikzpicture}\haus@rose{\wuerfelK}{\wuerfelH}\end{tikzpicture}}
 

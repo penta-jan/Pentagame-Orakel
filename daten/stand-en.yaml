@@ -92,7 +92,10 @@ daten/de/oberflaeche.yaml:
   texte.Ecke: 20018cc220
   texte.ErgaenzendePaare: 62370e3771
   texte.ErgaenztTripel: 12ff74f21e
+  texte.HausAnfang: 8b15a1b3de
+  texte.HausEnde: 920e9c468e
   texte.HausLegende: e8917efdec
+  texte.HausMitte: 649ad24628
   texte.ImLicht: 65150bdc3d
   texte.ImSchatten: e878d0e67e
   texte.Kreuzung: 2d5c7049dd
@@ -1261,18 +1264,23 @@ kapitel/de/mathematik.tex:
 kapitel/de/nachbarn.tex:
 - cae5bb46e2
 - c3c4364ca7
-- 5eb95719fc
-- a91d8df3f6
-- 09a4d5ebf7
+- 2c5a2bad16
+- 02a9de332e
+- 2dcfb36e7b
+- 5184e35463
+- dacd14ffcd
+- d3c9527998
+- f64e4eb5ef
+- 47fef9e787
 - 905c4b8f7a
 - 0028f03d6f
-- 6fb1c92114
-- 365c2538d6
-- 24f34e4e8d
+- 114ed436b6
+- 074e33be05
+- c2c658a9e2
 - fc12008b48
 - a329bba295
 - 44416f71d2
-- 56ff6d3bff
+- b9ea4b7a87
 - a96d016383
 - dd0567ed06
 - d50c206eb9

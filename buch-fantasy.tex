@@ -240,8 +240,9 @@
 \newcommand{\buchrahmen}[1]{% #1: Farbe des Buchs (green, …; leer: Begegnungen)
   \sbox{\buchrahmenbox}{\begin{tikzpicture}\csname rahmen@#1\endcsname\end{tikzpicture}}%
   \begin{tikzpicture}[remember picture, overlay]
-    % in der Druckfassung um die halbe Bindekorrektur nach außen, damit der Rahmen auf der sichtbaren Seite mittig steht
-    \node[inner sep=0] at ([xshift=\ifdefined\druck 4mm\else 0mm\fi]current page.center) {\usebox{\buchrahmenbox}};
+    % in der Druckfassung 1 mm nach innen: dort liegt die Mitte des Satzspiegels (BCOR 8 mm, DIV 14: Rand innen 18, außen 20 mm),
+    % auf die Titel und Brett zentriert sind (Probedruck 22.12.2026)
+    \node[inner sep=0] at ([xshift=\ifdefined\druck -1mm\else 0mm\fi]current page.center) {\usebox{\buchrahmenbox}};
   \end{tikzpicture}}
 % Farbe des Bretts nach dem Namen des Buchs (Grüne, Rote, …; en: Green, Red, …); leer: das Buch der Begegnungen
 \expandafter\def\csname buchfarbeGrüne\endcsname{green}\expandafter\def\csname buchfarbeRote\endcsname{red}

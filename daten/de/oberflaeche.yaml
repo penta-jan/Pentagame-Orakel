@@ -12,6 +12,12 @@ texte:
   AlleSechsTripel: 'Die zugehörigen sechs Tripel:'
   ErgaenztTripel: 'Die sechs Tripel, die dieses Paar ergänzt:'
   ErgaenzendePaare: 'Die ergänzenden Paare:'
+  DieNachbarn: 'Die Nachbarn:'
+  DasInverse: 'Das Inverse:'
+  HausAnfang: Anfang
+  HausMitte: Mitte
+  HausEnde: Ende
+  HausLegende: '$a$ Anfang,\enspace $b$ Mitte,\enspace $c$ Ende'
   AlleFuenfTripel: 'Die zugehörigen fünf Tripel:'
   AlleFuenfPaare: 'Die zugehörigen fünf Paare:'
   DieVierPaare: 'Die zugehörigen vier Paare:'

@@ -25,7 +25,7 @@ Das Buch besteht aus drei Teilen: Gerüst, Daten und Fließtext.
 | `schachtel/` | Faltschachtel für die Karten, einseitig und zweiseitig (erzeugt) |
 | `klang/` | Klang-App: Spruch hören, Synth, Beat, Drone; installierbar als PWA |
 | `erkennung/` | Prototyp: Karte per Foto erkennen (Python, OpenCV) |
-| `tools/` | Erzeuger: `buch.py` (Einträge), `karten.py`, `schachtel.py`, `klang.py`, `pruefe.py` |
+| `tools/` | Erzeuger: `buch.py` (Einträge), `karten.py`, `schachtel.py`, `klang.py`, `pruefe.py`, `nachbarn.py` (Haus der Tripel: prüft und schreibt `tex/rundgang.tex`) |
 | `work/` | Hilfsdateien (Antiprisma) |
 
 ### Die Daten

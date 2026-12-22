@@ -7,6 +7,10 @@ PR #125; Umschlag auf Wunsch der Druckerei mit 18 mm Rücken, `make umschlag RUE
 Hier steht jede Änderung danach, damit man sie in den gedruckten Exemplaren nachschlagen kann.
 Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
+## 22.12.2026
+
+- **Nachbarn, Inverses und zwei neue Kapitel** (PR #194, Entwurf): Unter jedem Tripel stehen jetzt „Die Nachbarn: …“ (die sechs Tripel, die sich in genau einem Element unterscheiden; Reihenfolge Anfang −/+, Mitte −/+, Ende −/+) und „Das Inverse: …“ (rückwärts gelesen); das Inverse auch unter allen Paaren, Wendungen und Richtungen. Berechnet in `tools/buch.py`; die drei Fußzeilen der Tripel stehen kleiner und am Seitenfuß, keine Seite läuft über. Neues Kapitel **„Die Nachbarn“** nach den Tripeln: das Achsenkreuz (Tripel = Kette abc, + im Uhrzeigersinn, − dagegen), dann das Haus der 60 Tripel als massiver, gläserner und in Stockwerke zerlegter Würfel, immer mit Tripel 13 (`tex/haus.tex`). Neues Kapitel **„Die Pfade“**: „Wege durch die Geschichten“ für das Orakelbuch, im Haus neu gelesen, dazu ein Rundgang von Nachbar zu Nachbar. Davor neues Kapitel **„Von den Sprüchen zu den Geschichten“**: wie die „Geschichten aus Pentagonien“ entstanden sind, mit dem Entstehungsschema aus `skizzen/` (`tex/schema.tex`) und Tripel 13 als Beispiel. Alle Aussagen und den Rundgang rechnet `tools/nachbarn.py` nach. De und en. Keine Sprüche geändert.
+
 ## 21.12.2026
 
 - **Labyrinth: neues Labyrinth (Seed 9350)** (PR #193): Der Weg führt erst nach einer ganzen Runde zum Ziel; im alten Labyrinth sah man es vom Raum davor schon direkt. Neue Einstellung `--inner-gap` (Rauten am Stern in den ersten vier Fünfteln nur als Seitenzweige), steht in der Maske; alte Masken bleiben gültig. Gleiche Geschichtenfolge am Weg (de 49 … 54, en 52 … 15), nur die Zahlen in den Räumen neu; Zahlen 9,6 pt. Abbruch mit Fehler, wenn eine Zahl nicht passt. Nicht im Buch.

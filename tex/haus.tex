@@ -1,0 +1,296 @@
+% Das Haus der 60 Tripel (Kapitel „Die Nachbarn“ und „Die Pfade“): 5 x 5 x 5 Plätze, 60 Räume.
+% Achsen: a (Anfang) nach rechts, b (Mitte) nach oben, c (Ende) nach vorne.
+% Elemente: 0 Holz, 1 Feuer, 2 Erde, 3 Metall, 4 Wasser. Auswahl z. B. {1,2,3} = Tripel 13.
+%   \pentawuerfel[{1,2,3}]{5}  massiver Würfel aus 5 (4, 3) Elementen
+%   \pentaglas[{1,2,3}]        gläserner Würfel; \pentaglasweg: vier Fortsetzungen über das Inverse
+%   \pentahaus[{1,2,3}]        fünf Stockwerke; \pentahausrundgang: Rundgang aus tex/rundgang.tex
+%   \pentaachsen               Achsenkreuz und Drehsinn zum Erklären
+%   \pentarose                 Achsen als Windrose, passend zu den Würfeln
+\providecolor{Holz}{rgb}{0,0.7,0}
+\providecolor{Feuer}{rgb}{0.85,0,0}
+\providecolor{Erde}{rgb}{1,0.93,0}
+\providecolor{Metall}{rgb}{1,1,1}
+\providecolor{Wasser}{rgb}{0,0,0.75}
+
+% --- Farben: hier ändern -------------------------------------------------
+\colorlet{hausraum}{white}        % alle Räume gleich: kein Element wird bevorzugt
+\colorlet{hausleer}{black!13}      % leere Felder: a = b oder b = c
+\colorlet{hausschacht}{black!72}   % Schächte: a = c
+\colorlet{hauswand}{black!48}      % Wände im Schacht
+\colorlet{hausrand}{black!32}      % Außenkante der Böden
+\colorlet{hausgitter}{black!65}
+\colorlet{glasgitter}{black!42}     % Gitter im gläsernen Würfel
+\newcommand{\glasblass}{.13}        % dort Deckkraft der Nummern, die nicht gewählt sind (0: unsichtbar)
+\colorlet{hausnachbar}{magenta!85!black}
+\colorlet{hausbuchstabe}{black}
+% Elementnamen als Etikett wie \element im Buch (tex/praeambel.tex); im Buch gilt der dortige Stil
+\providecommand{\elementfill}{35}\providecommand{\elementframe}{65}
+\pgfkeysifdefined{/tikz/element/.@cmd}{}{\tikzset{element/.style={
+  fill=#1!\elementfill, draw=#1!\elementframe!black, rounded corners=2pt,
+  inner xsep=2pt, inner ysep=1pt, line width=0.4pt, minimum width=12ex}}}
+\providecommand{\hauslegende}{\ifcsname uiHausLegende\endcsname\uiHausLegende\else $a$ Anfang,\enspace $b$ Mitte,\enspace $c$ Ende\fi}
+% --- Maße (cm) -----------------------------------------------------------
+\newcommand{\hausW}{1.42}  % Breite eines Raums
+\newcommand{\hausK}{0.40}  % Versatz je Reihe
+\newcommand{\hausH}{0.47}  % Tiefe eines Raums auf dem Papier
+\newcommand{\hausV}{2.72}  % Abstand der Stockwerke
+\newcommand{\hausT}{0.13}  % Dicke der Böden
+
+\makeatletter
+\def\haus@el#1{\ifcase#1 Holz\or Feuer\or Erde\or Metall\or Wasser\fi}
+% \haus@etikett[Optionen]{Position}{Nummer}; nimmt \elnameHolz usw. (Sprache des Buchs), falls vorhanden
+\newcommand{\haus@etikett}[3][]{\edef\haus@e{\haus@el{#3}}%
+  \node[element=\haus@e,minimum width=1.02cm,font=\sffamily\scriptsize,text=black,#1] at #2
+    {\vphantom{Äg}\ifcsname elname\haus@e\endcsname\csname elname\haus@e\endcsname\else\haus@e\fi};}
+% Nummer des Tripels = 12a + Stelle der Wendung; Schritte p, q im Nährungskreis
+\def\haus@nr#1#2#3{\pgfmathtruncatemacro\hausnr{12*#1+{{0,0,0,0,0},{0,1,2,3,0},{0,7,9,0,8},{0,10,0,12,11},{0,0,5,6,4}}[mod(#2-#1+5,5)][mod(#3-#2+5,5)]}}
+\def\haus@bu#1#2{\pgfmathtruncatemacro\haus@i{4*#1+{0,0,2,3,1}[mod(#2-#1+5,5)]}%
+  \edef\hausbu{\ifcase\haus@i A\or B\or C\or D\or E\or F\or G\or H\or I\or K\or L\or M\or N\or O\or P\or Q\or R\or S\or T\or U\fi}}
+% \haus@art{a}{b}{c}: 0 Raum, 1 leer, 2 Schacht
+\def\haus@art#1#2#3{\def\hausart{0}%
+  \ifnum#1=#2 \def\hausart{1}\fi \ifnum#2=#3 \def\hausart{1}\fi \ifnum#1=#3 \def\hausart{2}\fi}
+% \haus@rolle: 0 nichts, 1 gewählt, 2 a-Nachbar, 3 b-Nachbar, 4 c-Nachbar
+\def\haus@rolle#1#2#3{\def\hausrolle{0}\ifhaus@wahl
+  \ifnum#1=\hA \ifnum#2=\hB \ifnum#3=\hC \def\hausrolle{1}\else\def\hausrolle{4}\fi
+    \else\ifnum#3=\hC \def\hausrolle{3}\fi\fi
+  \else\ifnum#2=\hB \ifnum#3=\hC \def\hausrolle{2}\fi\fi\fi\fi}
+% Vorzeichen: der nächste freie Platz vorwärts ist +, der andere −
+\def\haus@vz#1#2{\def\hausvz{+}\foreach \s in {1,...,4}{%
+  \pgfmathtruncatemacro\t{mod(#1+\s,5)}%
+  \ifnum\t=#2\relax\breakforeach\else
+    \ifnum\t=\hA\else\ifnum\t=\hB\else\ifnum\t=\hC\else\gdef\hausvz{$-$}\fi\fi\fi\fi}}
+\newif\ifhaus@wahl \newif\ifhaus@weg
+% Achsenkreuz als kleine Windrose; #1, #2 = Richtung der c-Achse
+\def\haus@rose#1#2{%
+  \pgfmathsetmacro\haus@dx{.5*#1/veclen(#1,#2)}\pgfmathsetmacro\haus@dy{.5*#2/veclen(#1,#2)}%
+  \begin{scope}[x={(1cm,0cm)},y={(0cm,1cm)},z={(0cm,0cm)},line width=.6pt,-{Stealth[length=4pt]},
+    every node/.style={font=\sffamily\scriptsize,inner sep=0pt}]
+    \draw (-.58,0)--(.58,0); \draw (0,-.52)--(0,.52); \draw (\haus@dx,\haus@dy)--(-\haus@dx,-\haus@dy);
+    \filldraw[-,fill=white] (0,0) circle (.055);
+    \node at (.8,0){$a+$}; \node at (-.8,0){$a-$}; \node at (0,.66){$b+$}; \node at (.04,-.68){$b-$};
+    \node at (-1.5*\haus@dx,-1.42*\haus@dy){$c+$}; \node at (1.5*\haus@dx,1.42*\haus@dy){$c-$};
+  \end{scope}}
+% \pentaachsen: das Achsenkreuz groß, mit dem Tripel abc in der Mitte; daneben der Wandlungskreis mit + und −
+\newcommand{\pentaachsen}{\begin{tikzpicture}[font=\sffamily\small]
+  \begin{scope}[line width=1.1pt,-{Stealth[length=7pt]}]
+    \draw (-1.75,0)--(1.75,0); \draw (0,-1.6)--(0,1.6); \draw (1.1,1.1)--(-1.1,-1.1);
+  \end{scope}
+  \node[circle,draw,line width=.8pt,fill=white,inner sep=2pt,font=\normalsize] at (0,0) {$abc$};
+  \node[right] at (1.75,0) {$a+$}; \node[left] at (-1.75,0) {$a-$};
+  \node[above] at (0,1.6) {$b+$}; \node[below] at (0,-1.6) {$b-$};
+  \node[below left,inner sep=1pt] at (-1.1,-1.1) {$c+$}; \node[above right,inner sep=1pt] at (1.1,1.1) {$c-$};
+  \begin{scope}[font=\sffamily\scriptsize]
+    \node[below] at (1.25,-.03) {\uiHausAnfang}; \node[left] at (-.03,1.2) {\uiHausMitte};
+    \node[left] at (-.85,-.75) {\uiHausEnde};
+  \end{scope}
+  \begin{scope}[shift={(5.6,0)}]
+    \foreach \e [count=\i from 0] in {Holz,Feuer,Erde,Metall,Wasser}{%
+      \begin{scope}[shift={(90-72*\i:1.2)}]\elementkreis{.3cm}{0}{\e}\end{scope}}
+    \draw[line width=1.1pt,-{Stealth[length=7pt]}] (128:1.72) arc[start angle=128,end angle=52,radius=1.72];
+    \node at (90:1.98) {$+$};
+    \draw[line width=1.1pt,-{Stealth[length=7pt]}] (52:.62) arc[start angle=52,end angle=128,radius=.62];
+    \node at (90:.36) {$-$};
+  \end{scope}
+\end{tikzpicture}}
+% Einzeln verwendbar, passend zu den Würfeln
+\newcommand{\pentarose}{\begin{tikzpicture}\haus@rose{\wuerfelK}{\wuerfelH}\end{tikzpicture}}
+
+\newcommand{\haus@zeichne}[1][]{%
+\begingroup
+\def\haus@o{#1}\ifx\haus@o\@empty\haus@wahlfalse\else\haus@wahltrue\fi
+\begin{tikzpicture}[x={(\hausW cm,0cm)},y={(-\hausK cm,-\hausH cm)},z={(0cm,\hausV cm)},
+  line join=round, gitter/.style={draw=hausgitter,line width=.35pt},
+  boden/.style={cm={1,0,\hausK/\hausH*.62,.62,(0,0)},inner sep=0pt,font=\sffamily\bfseries\large},
+  marke/.style={cm={1,0,\hausK/\hausH*.62,.62,(0,0)},inner sep=0pt,font=\sffamily\footnotesize}]
+\pgfmathsetmacro\haus@d{\hausT/\hausV}
+\foreach \b in {0,...,4}{
+  \edef\be{\haus@el{\b}}
+  % Kanten des Bodens
+  \fill[hausrand] (0,5,\b)--(5,5,\b)--(5,5,\b-\haus@d)--(0,5,\b-\haus@d)--cycle;
+  \fill[hausrand!70!black] (5,5,\b)--(5,0,\b)--(5,0,\b-\haus@d)--(5,5,\b-\haus@d)--cycle;
+  \foreach \c in {0,...,4}\foreach \a in {0,...,4}{
+    \haus@art{\a}{\b}{\c}\haus@rolle{\a}{\b}{\c}
+    \ifcase\hausart
+      \haus@nr{\a}{\b}{\c}
+      \colorlet{hf}{hausraum}
+      \ifhaus@wahl\ifcase\hausrolle\or\colorlet{hf}{black}\fi\fi
+      \path[gitter,fill=hf] (\a,\c,\b)--(\a+1,\c,\b)--(\a+1,\c+1,\b)--(\a,\c+1,\b)--cycle;
+      \ifhaus@weg\def\hausrolle{9}\fi
+      \ifcase\hausrolle
+        \ifhaus@wahl\node[boden,black!55] at (\a+.5,\c+.5,\b){\hausnr};
+        \else\node[boden] at (\a+.5,\c+.5,\b){\hausnr};\fi
+      \or\node[boden,white] at (\a+.5,\c+.5,\b){\hausnr};
+      \or\or\or\else\fi
+      \ifnum\hausrolle>1 \ifnum\hausrolle<9
+        \node[boden] at (\a+.36,\c+.5,\b){\hausnr};
+        \ifcase\hausrolle\or\or\haus@vz{\hA}{\a}\def\hx{a}\or\haus@vz{\hB}{\b}\def\hx{b}\or\haus@vz{\hC}{\c}\def\hx{c}\fi
+        \node[marke,hausnachbar] at (\a+.78,\c+.5,\b){\hx\hausvz};
+      \fi\fi
+    \or
+      \path[gitter,fill=hausleer] (\a,\c,\b)--(\a+1,\c,\b)--(\a+1,\c+1,\b)--(\a,\c+1,\b)--cycle;
+    \or
+      \begin{scope}
+        \clip (\a,\c,\b)--(\a+1,\c,\b)--(\a+1,\c+1,\b)--(\a,\c+1,\b)--cycle;
+        \fill[hausschacht] (\a,\c,\b)--(\a+1,\c,\b)--(\a+1,\c+1,\b)--(\a,\c+1,\b)--cycle;
+        \fill[hauswand] (\a,\c,\b)--(\a+1,\c,\b)--(\a+1,\c,\b-\haus@d)--(\a,\c,\b-\haus@d)--cycle;
+        \fill[hauswand!70] (\a,\c,\b)--(\a,\c+1,\b)--(\a,\c+1,\b-\haus@d)--(\a,\c,\b-\haus@d)--cycle;
+      \end{scope}
+      \path[gitter] (\a,\c,\b)--(\a+1,\c,\b)--(\a+1,\c+1,\b)--(\a,\c+1,\b)--cycle;
+    \fi}
+  % Umrisse der Nachbarn und Verbindungen über die leeren Felder
+  \ifhaus@wahl
+    \foreach \c in {0,...,4}\foreach \a in {0,...,4}{
+      \haus@art{\a}{\b}{\c}\haus@rolle{\a}{\b}{\c}
+      \ifnum\hausart=0 \ifnum\hausrolle>1
+        \draw[hausnachbar,line width=1.5pt] (\a,\c,\b)--(\a+1,\c,\b)--(\a+1,\c+1,\b)--(\a,\c+1,\b)--cycle;
+      \fi\else
+        \ifnum\b=\hB
+          \ifnum\c=\hC \pgfmathtruncatemacro\zw{\a>\hamin && \a<\hamax}\ifnum\zw=1
+            \draw[hausnachbar,line width=1.5pt] (\a,\c+.5,\b)--(\a+1,\c+.5,\b);\fi\fi
+          \ifnum\a=\hA \pgfmathtruncatemacro\zw{\c>\hcmin && \c<\hcmax}\ifnum\zw=1
+            \draw[hausnachbar,line width=1.5pt] (\a+.5,\c,\b)--(\a+.5,\c+1,\b);\fi\fi
+        \else\ifnum\a=\hA\ifnum\c=\hC
+          \draw[hausnachbar,densely dashed,line width=.9pt] (\a,\c,\b)--(\a+1,\c,\b)--(\a+1,\c+1,\b)--(\a,\c+1,\b)--cycle;
+        \fi\fi\fi
+      \fi}
+  \fi
+  \ifhaus@weg
+    \begin{scope}[hausnachbar,line width=1.5pt,line cap=round]\csname hausweg\b\endcsname\end{scope}
+    \foreach \c in {0,...,4}\foreach \a in {0,...,4}{\haus@art{\a}{\b}{\c}\ifnum\hausart=0 \haus@nr{\a}{\b}{\c}
+      \node[boden,fill=white,rounded corners=2pt,inner sep=1.2pt] at (\a+.5,\c+.5,\b){\hausnr};\fi}
+  \fi
+  % Paarbuchstaben und Namen
+  \foreach \i in {0,...,4}{\ifnum\i=\b\else
+      \def\hz{}\def\hy{}
+      \ifhaus@wahl\ifnum\b=\hB
+        \ifnum\i=\hA\def\hz{\fill[hausnachbar]}\fi \ifnum\i=\hC\def\hy{\fill[hausnachbar]}\fi\fi\fi
+      \haus@bu{\i}{\b}
+      \ifx\hz\@empty\node[font=\sffamily\small,hausbuchstabe,inner sep=0pt] at (\i+.5,5.44,\b){\hausbu};
+      \else\node[circle,fill=black,text=white,inner sep=1.1pt,font=\sffamily\bfseries\small] at (\i+.5,5.44,\b){\hausbu};\fi
+      \haus@bu{\b}{\i}
+      \ifx\hy\@empty\node[font=\sffamily\small,hausbuchstabe,inner sep=0pt] at (5.17,\i+.5,\b){\hausbu};
+      \else\node[circle,fill=black,text=white,inner sep=1.1pt,font=\sffamily\bfseries\small] at (5.17,\i+.5,\b){\hausbu};\fi
+    \fi
+    \haus@etikett[anchor=west]{(5.33,\i+.5,\b)}{\i}}
+  \ifhaus@weg\csname haustreppe\b\endcsname\fi
+  % Säule zum Stockwerk darüber (der nächste Boden verdeckt sie, wo er davor liegt)
+  \ifhaus@wahl\pgfmathtruncatemacro\zw{\b>=\hbmin && \b<\hbmax}\ifnum\zw=1
+    \fill[hausnachbar,opacity=.10] (\hA,\hC+1,\b)--(\hA+1,\hC+1,\b)--(\hA+1,\hC,\b)--(\hA+1,\hC,\b+1)--(\hA,\hC,\b+1)--(\hA,\hC+1,\b+1)--cycle;
+    \foreach \u/\v in {0/0,1/0,0/1,1/1}\draw[hausnachbar,line width=.6pt] (\hA+\u,\hC+\v,\b)--(\hA+\u,\hC+\v,\b+1);
+  \fi\fi
+  \haus@etikett[anchor=west,font=\sffamily\small,minimum width=1.22cm]{([yshift=4.25*\hausH cm]0,5,\b)}{\b}
+}
+\foreach \i in {0,...,4}{
+  \haus@etikett{(\i+.45,-.46,4)}{\i}
+}
+\begin{scope}[shift={([xshift=1.75cm,yshift=-.82cm]5,5,0)}]\haus@rose{\hausK}{\hausH}\end{scope}
+\node[font=\sffamily\scriptsize,anchor=west,inner sep=0pt] at ([yshift=-.75cm]0,5,0){\hauslegende};
+\end{tikzpicture}\endgroup}
+
+% Grenzen der Nachbarn je Achse (von/bis), vor \pentahaus berechnet
+\def\haus@grenzen#1#2#3{%
+  \foreach \w in {a,b,c}{\expandafter\gdef\csname h\w min\endcsname{9}\expandafter\gdef\csname h\w max\endcsname{-1}}%
+  \foreach \e in {0,...,4}{%
+    \ifnum\e=#2\else\ifnum\e=#3\else\haus@mm{a}{\e}\fi\fi
+    \ifnum\e=#1\else\ifnum\e=#3\else\haus@mm{b}{\e}\fi\fi
+    \ifnum\e=#1\else\ifnum\e=#2\else\haus@mm{c}{\e}\fi\fi}}
+\def\haus@mm#1#2{%
+  \ifnum#2<\csname h#1min\endcsname \expandafter\xdef\csname h#1min\endcsname{#2}\fi
+  \ifnum#2>\csname h#1max\endcsname \expandafter\xdef\csname h#1max\endcsname{#2}\fi}
+\def\haus@drei#1,#2,#3\relax{\gdef\hA{#1}\gdef\hB{#2}\gdef\hC{#3}\haus@grenzen{#1}{#2}{#3}}
+\newcommand{\pentahaus}[1][]{\def\haus@o{#1}\ifx\haus@o\@empty\haus@zeichne\else
+  \haus@drei#1\relax\haus@zeichne[{#1}]\fi}
+
+\newcommand{\pentahausrundgang}{\begingroup\haus@wegtrue\let\haus@o\@empty\haus@zeichne\endgroup}
+
+% --- Der massive Würfel ---------------------------------------------------
+\newcommand{\wuerfelW}{0.92}\newcommand{\wuerfelK}{0.44}\newcommand{\wuerfelH}{0.38}\newcommand{\wuerfelV}{0.80}
+\newcommand{\pentawuerfel}[2][]{\begingroup
+\def\haus@o{#1}\ifx\haus@o\@empty\haus@wahlfalse\else\haus@wahltrue\haus@drei#1\relax\fi
+\haus@wuerfel{#2}\endgroup}
+\newcommand{\haus@wuerfel}[1]{
+\pgfmathtruncatemacro\n{#1-1}%
+\begin{tikzpicture}[x={(\wuerfelW cm,0cm)},y={(-\wuerfelK cm,-\wuerfelH cm)},z={(0cm,\wuerfelV cm)},line join=round,
+  g/.style={draw=hausgitter,line width=.35pt},zahl/.style={inner sep=0pt,font=\sffamily\bfseries\normalsize},
+  oben/.style={zahl,cm={1,0,\wuerfelK/\wuerfelH*.62,.62,(0,0)}},
+  seite/.style={zahl,cm={.62,.62*\wuerfelH/\wuerfelK,0,1,(0,0)}}]
+\gdef\haus@raender{}\foreach \u in {0,...,\n}\foreach \v in {0,...,\n}{
+  \haus@fl{\u}{\n}{\v}\path[g,fill=hf] (\u,\v,#1)--(\u+1,\v,#1)--(\u+1,\v+1,#1)--(\u,\v+1,#1)--cycle;
+  \node[oben,text=\haus@tf] at (\u+.5,\v+.5,#1){\haustext};\haus@rand{(\u,\v,#1)--(\u+1,\v,#1)--(\u+1,\v+1,#1)--(\u,\v+1,#1)--cycle}
+  \haus@fl{\u}{\v}{\n}\path[g,fill=hf] (\u,#1,\v)--(\u+1,#1,\v)--(\u+1,#1,\v+1)--(\u,#1,\v+1)--cycle;
+  \node[zahl,text=\haus@tf] at (\u+.5,#1,\v+.5){\haustext};\haus@rand{(\u,#1,\v)--(\u+1,#1,\v)--(\u+1,#1,\v+1)--(\u,#1,\v+1)--cycle}
+  \haus@fl{\n}{\v}{\u}\path[g,fill=hf!92!black] (#1,\u,\v)--(#1,\u+1,\v)--(#1,\u+1,\v+1)--(#1,\u,\v+1)--cycle;
+  \node[seite,text=\haus@tf] at (#1,\u+.5,\v+.5){\haustext};\haus@rand{(#1,\u,\v)--(#1,\u+1,\v)--(#1,\u+1,\v+1)--(#1,\u,\v+1)--cycle}}
+\haus@raender
+\foreach \u in {0,...,\n}{
+  \haus@etikett[font=\sffamily\tiny,minimum width=.82cm,anchor=east]{([xshift=-.08cm]0,#1,\u+.5)}{\u}
+  \haus@etikett[font=\sffamily\tiny,minimum width=.82cm]{([yshift=-.24cm]\u+.5,#1,0)}{\u}
+  \haus@etikett[font=\sffamily\tiny,minimum width=.82cm,anchor=west]{([xshift=.1cm,yshift=-.08cm]#1,\u+.5,0)}{\u}}
+\draw[line width=.8pt] (0,0,#1)--(#1,0,#1)--(#1,0,0)--(#1,#1,0)--(0,#1,0)--(0,#1,#1)--cycle (0,#1,#1)--(#1,#1,#1)--(#1,0,#1) (#1,#1,#1)--(#1,#1,0);
+\end{tikzpicture}}
+% Feld a b c: leer, wenn zwei gleich sind; dunkel, wenn die beiden Achsen der Fläche gleich sind
+\def\haus@rand#1{\ifnum\hausrolle>1 \g@addto@macro\haus@raender{}\xdef\haus@raender{\unexpanded\expandafter{\haus@raender}%
+  \noexpand\draw[hausnachbar,line width=1.6pt] #1;}\fi}
+\def\haus@fl#1#2#3{\def\haustext{}\def\haus@tf{black}\def\hausrolle{0}\haus@art{#1}{#2}{#3}%
+  \ifnum\hausart=0 \haus@nr{#1}{#2}{#3}\edef\haustext{\hausnr}\colorlet{hf}{hausraum}\haus@rolle{#1}{#2}{#3}%
+    \ifhaus@wahl\def\haus@tf{black!55}\ifnum\hausrolle=1 \colorlet{hf}{black}\def\haus@tf{white}\fi\ifnum\hausrolle>1 \def\haus@tf{black}\fi\fi
+  \else\colorlet{hf}{hausleer}%
+    \ifnum\hausart=2 \colorlet{hf}{hausschacht}\fi\fi}
+
+% --- Der gläserne Würfel --------------------------------------------------
+% \pentaglas oder \pentaglas[{1,2,3}]; die Tiefe versetzt um 2/5 nach rechts und 1/5 nach oben,
+% dadurch fällt keine der 125 Raummitten auf eine andere.
+\newcommand{\glasW}{1.24}   % Kantenlänge eines Raums (cm)
+\newcommand{\glasdeckt}{1}\newcommand{\glashof}{.72}\newcommand{\glasueber}{}\newcommand{\glasunter}{}
+\newcommand{\glas@flaeche}[5]{\path[draw=#1,draw opacity=#2,line width=#3,fill=#4,fill opacity=#5]}
+\newcommand{\pentaglas}[1][]{\begingroup
+\def\haus@o{#1}\ifx\haus@o\@empty\haus@wahlfalse\else\haus@wahltrue\haus@drei#1\relax\fi
+\begin{tikzpicture}[x={(\glasW cm,0cm)},y={(-.4*\glasW cm,-.2*\glasW cm)},z={(0cm,\glasW cm)},line join=round]
+\foreach \i in {0,...,4}{\fill[hausschacht] (\i,\i,0)--(\i+1,\i,0)--(\i+1,\i+1,0)--(\i,\i+1,0)--cycle;}
+\foreach \i in {0,...,5}\foreach \j in {0,...,5}{\draw[glasgitter,line width=.35pt]
+  (\i,0,\j)--(\i,5,\j) (0,\i,\j)--(5,\i,\j) (\i,\j,0)--(\i,\j,5);}
+\glasueber
+% nur der gewählte Raum und seine Nachbarn werden als Körper gezeichnet, in voller Größe
+\ifhaus@wahl\foreach \c in {0,...,4}\foreach \b in {0,...,4}\foreach \a in {0,...,4}{
+  \haus@art{\a}{\b}{\c}\haus@rolle{\a}{\b}{\c}
+  \ifnum\hausart=0 \ifnum\hausrolle>0
+    \def\gs{hausnachbar}\def\go{.14}\def\gv{.2}\def\gr{.26}
+    \ifnum\hausrolle=1 \def\gs{black}\def\go{.5}\def\gv{.56}\def\gr{.62}\fi
+    \begin{scope}[shift={(\a,\c,\b)}]
+      \glas@flaeche{\gs}{1}{.9pt}{\gs}{\go} (0,0,1)--(1,0,1)--(1,1,1)--(0,1,1)--cycle;
+      \glas@flaeche{\gs}{1}{.9pt}{\gs}{\gr} (1,0,1)--(1,1,1)--(1,1,0)--(1,0,0)--cycle;
+      \glas@flaeche{\gs}{1}{.9pt}{\gs}{\gv} (0,1,1)--(1,1,1)--(1,1,0)--(0,1,0)--cycle;
+    \end{scope}\fi\fi}\fi
+\ifhaus@wahl\draw[hausnachbar,line width=1.3pt] (\hamin+.5,\hC+.5,\hB+.5)--(\hamax+.5,\hC+.5,\hB+.5)
+  (\hA+.5,\hcmin+.5,\hB+.5)--(\hA+.5,\hcmax+.5,\hB+.5) (\hA+.5,\hC+.5,\hbmin+.5)--(\hA+.5,\hC+.5,\hbmax+.5);\fi
+\draw[black!70,line width=.6pt] (0,0,5)--(5,0,5)--(5,0,0)--(5,5,0)--(0,5,0)--(0,5,5)--cycle (0,5,5)--(5,5,5)--(5,0,5) (5,5,5)--(5,5,0);
+\foreach \c in {0,...,4}\foreach \b in {0,...,4}\foreach \a in {0,...,4}{
+  \haus@art{\a}{\b}{\c}\ifnum\hausart=0 \haus@rolle{\a}{\b}{\c}\haus@nr{\a}{\b}{\c}
+    \def\gs{black}\def\gto{\glasdeckt}\def\gzahl{\glashof}\def\gf{white}\ifhaus@wahl\ifcase\hausrolle\def\gto{\glasblass}\def\gzahl{0}\or\def\gs{white}\def\gzahl{1}\def\gf{black}\fi\fi
+    \node[font=\sffamily\bfseries\small,text=\gs,inner sep=.7pt,circle,fill=\gf,fill opacity=\gzahl,text opacity=\gto] at (\a+.5,\c+.5,\b+.5){\hausnr};\fi}
+\glasunter
+\foreach \i in {0,...,4}{
+  \haus@etikett[font=\sffamily\scriptsize,minimum width=1cm,anchor=east]{([xshift=-.08cm]0,5,\i+.5)}{\i}
+  \haus@etikett[font=\sffamily\scriptsize,minimum width=1cm]{([yshift=-.28cm]\i+.5,5,0)}{\i}
+  \haus@etikett[font=\sffamily\tiny,minimum width=.8cm,anchor=west]{([xshift=.1cm,yshift=-.04cm-\i*.1cm]5,\i+.5,0)}{\i}}
+\begin{scope}[shift={([xshift=2.3cm,yshift=-1.1cm]5,5,0)}]\haus@rose{.4}{.2}\end{scope}
+\node[font=\sffamily\scriptsize,anchor=west,inner sep=0pt] at ([yshift=-.85cm]0,5,0){\hauslegende};
+\end{tikzpicture}\endgroup}
+
+% \glasraum{Farbe}{a}{b}{c}: ein Raum als gläserner Kasten
+\newcommand{\glasraum}[4]{\begin{scope}[shift={(#2,#4,#3)}]
+  \glas@flaeche{#1}{1}{.9pt}{#1}{.16} (0,0,1)--(1,0,1)--(1,1,1)--(0,1,1)--cycle;
+  \glas@flaeche{#1}{1}{.9pt}{#1}{.28} (1,0,1)--(1,1,1)--(1,1,0)--(1,0,0)--cycle;
+  \glas@flaeche{#1}{1}{.9pt}{#1}{.22} (0,1,1)--(1,1,1)--(1,1,0)--(0,1,0)--cycle;\end{scope}}
+% \pentaglasweg: von 13 über das Inverse 40 zu den vier Fortsetzungen 41, 42 (gleiches Stockwerk), 39, 45
+\newcommand{\pentaglasweg}{\begingroup\def\glasdeckt{\glasblass}\def\glashof{0}%
+  \def\glasueber{\glasraum{hausnachbar}{3}{2}{0}\glasraum{hausnachbar}{3}{0}{2}\glasraum{black!55}{3}{2}{1}%
+    \glasraum{hausnachbar}{3}{4}{2}\glasraum{black}{1}{2}{3}\glasraum{hausnachbar}{3}{2}{4}}%
+  \def\glasunter{\begin{scope}[-{Stealth[length=6pt]},line width=1.3pt,shorten >=9pt,shorten <=9pt]
+    \draw[black,densely dashed] (1.5,3.5,2.5)--(3.5,1.5,2.5);
+    \begin{scope}[hausnachbar]\draw (3.5,1.5,2.5)--(3.5,.5,2.5);\draw (3.5,1.5,2.5)--(3.5,4.5,2.5);
+    \draw (3.5,1.5,2.5)--(3.5,2.5,.5);\draw (3.5,1.5,2.5)--(3.5,2.5,4.5);\end{scope}\end{scope}
+    \foreach \x/\y/\zz/\t in {1/3/2/13,3/1/2/40,3/0/2/42,3/4/2/41,3/2/0/45,3/2/4/39}
+      \node[font=\sffamily\bfseries\small,circle,fill=white,inner sep=.8pt] at (\x+.5,\y+.5,\zz+.5){\t};}%
+  \pentaglas\endgroup}
+\makeatother

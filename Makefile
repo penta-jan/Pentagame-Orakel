@@ -38,7 +38,7 @@ $(EINTRAEGE_EN): $(DATEN_EN) tools/buch.py
 	python3 tools/buch.py en
 
 en: main-en.pdf
-main-en.pdf: main-en.tex buch.tex tex/praeambel.tex tex/sprache-en.tex $(wildcard kapitel/en/*.tex) pentpack.sty $(EINTRAEGE_EN)
+main-en.pdf: main-en.tex buch.tex tex/praeambel.tex tex/schema.tex tex/haus.tex tex/rundgang.tex tex/sprache-en.tex $(wildcard kapitel/en/*.tex) pentpack.sty $(EINTRAEGE_EN)
 	$(XELATEX) main-en.tex >/dev/null && python3 tools/register.py main-en en && $(XELATEX) main-en.tex >/dev/null
 
 FANTASY = build/fantasy/de/kapitel.tex
@@ -54,7 +54,7 @@ main-fantasy-en.pdf: main-fantasy-en.tex buch-fantasy.tex $(wildcard kapitel/fan
 	$(XELATEX) main-fantasy-en.tex >/dev/null && $(XELATEX) main-fantasy-en.tex >/dev/null
 
 buch: main.pdf
-main.pdf: main.tex buch.tex tex/praeambel.tex $(wildcard kapitel/de/*.tex) pentpack.sty $(EINTRAEGE)
+main.pdf: main.tex buch.tex tex/praeambel.tex tex/schema.tex tex/haus.tex tex/rundgang.tex $(wildcard kapitel/de/*.tex) pentpack.sty $(EINTRAEGE)
 	$(XELATEX) main.tex >/dev/null && python3 tools/register.py main de && $(XELATEX) main.tex >/dev/null
 
 # Vorderseiten, Rückseiten mit QR-Code zur Klang-App, beides abwechselnd für zweiseitigen Druck

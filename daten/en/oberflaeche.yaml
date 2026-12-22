@@ -10,6 +10,12 @@ texte:
   AlleSechsTripel: 'The six related triples:'
   ErgaenztTripel: 'The six triples this pair complements:'
   ErgaenzendePaare: 'The complementary pairs:'
+  DieNachbarn: 'The neighbours:'
+  DasInverse: 'The inverse:'
+  HausAnfang: beginning
+  HausMitte: middle
+  HausEnde: end
+  HausLegende: '$a$ beginning,\enspace $b$ middle,\enspace $c$ end'
   AlleFuenfTripel: 'The five related triples:'
   AlleFuenfPaare: 'The five related pairs:'
   DieVierPaare: 'The four related pairs:'

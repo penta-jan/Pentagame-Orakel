@@ -37,6 +37,25 @@ def ziel(a, s):
     return EL[(EL.index(a) + s) % 5]
 
 
+def nachbar(tripel, i, richtung):
+    """Nachbar eines Tripels: an Stelle i (0..2) im Wandlungskreis vor (+1) oder zurück (−1) bis zum nächsten freien Element."""
+    t = list(tripel)
+    while True:
+        t[i] = ziel(t[i], richtung % 5)
+        if t[i] not in tripel:
+            return t
+
+
+def nachbarn(tripel):
+    """Die sechs Nachbarn in der Reihenfolge a−, a+, b−, b+, c−, c+ (links, rechts, unten, oben, hinten, vorne)."""
+    return [nachbar(tripel, i, r) for i in range(3) for r in (-1, 1)]
+
+
+def inverse_wendung(w):
+    s1, s2 = WENDUNG[w]
+    return next(v for v, st in WENDUNG.items() if st == ((-s2) % 5, (-s1) % 5))
+
+
 def paarnummer(a, b):
     return 4 * EL.index(a) + SCHRITTE.index(schritt(a, b)) + 1
 
@@ -75,6 +94,7 @@ def tripel_liste(T):
 def tripel(T, Wd):
     out = []
     gruppe = None
+    nummer = {tuple(t['elemente']): n for n, t in T.items()}
     for n, t in tripel_liste(T):
         a, b, c = t['elemente']
         if a != gruppe:
@@ -90,6 +110,9 @@ def tripel(T, Wd):
         out.append('\\tripelgemuet{%s}' % t['gemuet'])
         d, e = [x for x in EL if x not in (a, b, c)]
         out.append('\\tripelergaenzung{%s}{%s}' % (d, e))
+        inv = nummer[(c, b, a)]
+        out.append('\\tripelnachbarn{%s}{\\hyperlink{spruch:%d}{\\textit{%d~%s}}}' % (
+            ' '.join('\\nachbarlink{%d}' % nummer[tuple(x)] for x in nachbarn((a, b, c))), inv, inv, T[inv]['titel']))
         out.append('\\spruch{%d}{%s}{%s}{%s}{%s %s}{%s}{%s}' % (n, a, b, c, t['wendung'], Wd[t['wendung']]['name'], t['titel'], t['urteil']))
         out.append('  {%s}' % t['licht'])
         out.append('  {%s}' % t['schatten'])
@@ -130,7 +153,9 @@ def paare(P, T, ui):
             out.append('  \\smallskip{\\small %s}\\par\\smallskip' % ui['texte']['ErgaenztTripel'])
             out.append('   \\begin{tabular*}{\\linewidth}{@{}l@{\\extracolsep{\\fill}}lllll@{}}')
             out.append('   %s' % ' & '.join(ergaenzt))
-            out.append('   \\end{tabular*}\\par}')
+            out.append('   \\end{tabular*}\\par')
+            out.append('  \\smallskip{\\small %s~\\hyperlink{paar:%s-%s}{\\textit{\\paarzeichenvon{%d}~%s}}}\\par}' % (
+                ui['texte']['DasInverse'], b, a, paarnummer(b, a), P['%s-%s' % (b, a)]['titel']))
             out.append('\\geschichtezu{paar-%s-%s}' % (a, b))
     return '\n'.join(out) + '\n'
 
@@ -154,6 +179,7 @@ def wendungen(Wd, T, R, ui):
              '\\linkteil',
              '{\\small %s}\\\\*[0.5ex] %s' % (ui['texte']['AlleFuenfTripel'],
                  ' \\hfill '.join(mischung(n, t) for n, t in sorted(T.items()) if t['wendung'] == w) + '\\par'),
+             '\\smallskip{\\small %s~\\hyperlink{muster:%s}{\\textit{%s.~%s}}}\\par' % (ui['texte']['DasInverse'], inverse_wendung(w), inverse_wendung(w), Wd[inverse_wendung(w)]['name']),
              '\\end{orakelblock}',
              '\\newpage']
         bloecke.append('\n'.join(z) + '\n')
@@ -202,6 +228,7 @@ def richtungen(R, ui):
              '  {%s}' % r['schatten'],
              '\\linkteil',
              '{\\small %s}\\\\*[0.5ex] %s' % (ui['texte']['AlleFuenfPaare'], ' \\hfill '.join(paarlink(a, ziel(a, s)) for a in EL) + '\\par'),
+             '\\smallskip{\\small %s~\\hyperlink{beziehung:%d}{\\textit{%s~%s}}}\\par' % (ui['texte']['DasInverse'], 5 - s, ZEICHEN[5 - s], R[5 - s]['name']),
              '\\end{orakelblock}',
              '\\newpage']
         bloecke.append('\n'.join(z) + '\n')

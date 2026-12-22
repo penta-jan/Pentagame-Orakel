@@ -84,12 +84,18 @@ daten/de/oberflaeche.yaml:
   texte.AlleSechsTripel: 0823fa54ec
   texte.DasBild: 06a12437a4
   texte.DasGemuet: 001ffd40fb
+  texte.DasInverse: b6c8d405fd
   texte.DerSinn: 0ef8a22a9d
+  texte.DieNachbarn: cbc5f2f15b
   texte.DieVierPaare: 17f8f0ec7a
   texte.Dreieck: b3914feebf
   texte.Ecke: 20018cc220
   texte.ErgaenzendePaare: 62370e3771
   texte.ErgaenztTripel: 12ff74f21e
+  texte.HausAnfang: 8b15a1b3de
+  texte.HausEnde: 920e9c468e
+  texte.HausLegende: e8917efdec
+  texte.HausMitte: 649ad24628
   texte.ImLicht: 65150bdc3d
   texte.ImSchatten: e878d0e67e
   texte.Kreuzung: 2d5c7049dd
@@ -1232,6 +1238,26 @@ kapitel/de/elemente.tex:
 - 4b958ee2d9
 - 8a9cbd9e97
 - a87d8a69ba
+kapitel/de/geschichten.tex:
+- 8dcc5f0179
+- 14c5f6966e
+- f3af3c5ced
+- e5299d1d75
+- 5c82aefad0
+- f41aac261b
+- d7738a2666
+- 42a50a951a
+- 0ad5bc02a9
+- 79c55849d5
+- a0cb7021bb
+- c2f922b7ca
+- 196a54cdb7
+- 61e86fb63b
+- ba9ffc76c5
+- d575c6e862
+- 89b952e70d
+- b4598d6455
+- fadd45ee3f
 kapitel/de/mathematik.tex:
 - 6dfa206839
 - 47f1d1b9de
@@ -1255,6 +1281,42 @@ kapitel/de/mathematik.tex:
 - 31f32e435d
 - 7993319c8a
 - 5a4eb0743d
+kapitel/de/nachbarn.tex:
+- cae5bb46e2
+- c3c4364ca7
+- 2c5a2bad16
+- 02a9de332e
+- 2dcfb36e7b
+- 5184e35463
+- dacd14ffcd
+- d3c9527998
+- f64e4eb5ef
+- 47fef9e787
+- 905c4b8f7a
+- 0028f03d6f
+- 114ed436b6
+- 074e33be05
+- c2c658a9e2
+- fc12008b48
+- a329bba295
+- 44416f71d2
+- b9ea4b7a87
+- a96d016383
+- dd0567ed06
+- d50c206eb9
+- 6bd7cb6a54
+- 5ab81d41ec
+- efa998b8db
+- 2fd184be6d
+- dd76cf255e
+- 83f6c2b9e0
+- 4c8eb084c9
+- b194b15eea
+- de1b8741e9
+- 32dbd51b11
+- 3b19ac7cdb
+- d5b418168a
+- aefdc35332
 kapitel/de/nachwort.tex:
 - 2bd1327b5c
 - f17e4abdf2
@@ -1279,6 +1341,35 @@ kapitel/de/paare.tex:
 - e94abaa749
 - f1ceefdf44
 - 89e68f66f4
+kapitel/de/pfade.tex:
+- 1faec7bd99
+- 266e65d56a
+- 4545d7a94e
+- 9313f9463d
+- 0b12a2f4c8
+- f1cc373499
+- 7382b8a99c
+- ba368ba699
+- fa7da19a0c
+- f6fb8f0730
+- 3c4435d74a
+- 1078ed3211
+- c4a908972f
+- 18dbbcde13
+- 86dae0deda
+- 3242bad138
+- cf64387c33
+- c804da4210
+- 55f140dd13
+- 4d415a2f03
+- 63d60fb367
+- a6c55f91e8
+- 697f27022f
+- 5ec92dc5f0
+- f1beed4971
+- 87475e0563
+- 9d69b51315
+- c162b958ca
 kapitel/de/quellen.tex:
 - 3b0cbde5f4
 - 29242a625b

@@ -27,7 +27,7 @@
 
 \usepackage{xcolor}
 \usepackage{tikz}
-\usetikzlibrary{arrows.meta,calc,decorations.pathmorphing,decorations.text,intersections}% die letzten für die Skizze des Tals
+\usetikzlibrary{arrows.meta,calc,decorations.pathmorphing,decorations.text,intersections,positioning,fit}% die letzten für die Skizze des Tals
 \usepackage[simple]{pentpack}  % github.com/penta-jan/pentpack.sty-2.0
 
 \newcommand{\ra}{\,$\rightarrow$\,\allowbreak}
@@ -60,6 +60,8 @@
     {\tikz[baseline=(e.base)] \node[element=#3, minimum width=0pt] (e) {\vphantom{Äg}#2};}%
     {\tikz[baseline=(e.base)] \node[element=#3] (e) {\vphantom{Äg}#2};}%
 }
+
+\input{tex/haus}% das Haus der 60 Tripel (\pentahaus, \pentaglas, \pentawuerfel)
 
 % ---------------------------------------------------------------
 % Pentagame-Brett (pentpack.sty, 50 Felder, vereinfacht)
@@ -380,8 +382,21 @@
 % \tripelergaenzung{D}{E}: die beiden übrigen Elemente; unter dem Tripel stehen die ergänzenden Paare D–E und E–D
 \newcommand{\dieergaenzung}{}
 \newcommand{\tripelergaenzung}[2]{\gdef\dieergaenzung{\paartitellink{#1}{#2} \& \paartitellink{#2}{#1}}}
+% \nachbartitel{13}: „13 Die Reife“ als Link (nur nach dem Kapitel der Tripel)
+\newcommand{\nachbartitel}[1]{\hyperlink{spruch:#1}{\textit{#1~\csname tripeltitel#1\endcsname}}}
+% \hausbild{Bild}: ganzseitiges Bild des Hauses, so groß, dass eine Bildzeile darunter passt
+\newsavebox{\hausbox}
+\newcommand{\hausbild}[1]{\sbox{\hausbox}{#1}%
+  \ifdim\ht\hausbox>\dimexpr\textheight-2.2\baselineskip\relax\resizebox{!}{\dimexpr\textheight-2.2\baselineskip}{\usebox{\hausbox}}\else\usebox{\hausbox}\fi}
+\input{tex/schema}% Entstehungsschema (\schemabild)
+\newcommand{\spruchzugabe}{1.2\baselineskip}% die Fußzeilen der Tripel dürfen eine Zeile tiefer reichen
+% \tripelnachbarn{Links auf die sechs Nachbarn}{Link auf das Inverse}: die beiden letzten Fußzeilen des Tripels
+\newcommand{\dienachbarn}{}\newcommand{\dasinverse}{}
+\newcommand{\tripelnachbarn}[2]{\gdef\dienachbarn{#1}\gdef\dasinverse{#2}}
+\newcommand{\nachbarlink}[1]{\hyperlink{spruch:#1}{\makebox[1.7em][c]{\textit{#1}}}}
 \newcommand{\spruch}[9]{%
-  \begin{orakelblock}
+  \begin{orakelblock}\enlargethispage{\spruchzugabe}
+   \expandafter\gdef\csname tripeltitel#1\endcsname{#6}%
    \verz{#1}{#6}{spruch:#1}\hypertarget{spruch:#1}{{\Large\bfseries #1}}\par
    \smallskip
    \tripelbrett{#2}{#3}{#4}{\tripelmuster#5\endtripelmuster}\par
@@ -389,7 +404,7 @@
    \mycombination{#2}{#3}{#4}\par
    \smallskip
    {\small\rlink{#2}{#3}\rlink{#3}{#4}\element{#4}}\par
-   \medskip
+   \smallskip
    {\large\bfseries #6}\par
    {\small\musterlink#5\endmusterlink:~\paartitellink{#2}{#3} \& \paartitellink{#3}{#4}}\par
    \smallskip
@@ -402,8 +417,10 @@
    \textbf{#7}\par
    \smallskip
    \lichtschatten{#8}{#9}
-   \ifx\dieergaenzung\empty\else\smallskip{\small\uiErgaenzendePaare~\dieergaenzung}\par\fi
-  \end{orakelblock}\gdef\dasbild{}\gdef\dervorgang{}\gdef\dasgemuet{}\gdef\dieergaenzung{}
+   \linkteil\smallskip
+   {\footnotesize\ifx\dieergaenzung\empty\else\uiErgaenzendePaare~\dieergaenzung\par\fi
+   \ifx\dienachbarn\empty\else\uiDieNachbarn~\dienachbarn\par\uiDasInverse~\dasinverse\par\fi}
+  \end{orakelblock}\gdef\dienachbarn{}\gdef\dasinverse{}\gdef\dasbild{}\gdef\dervorgang{}\gdef\dasgemuet{}\gdef\dieergaenzung{}
 }
 
 % \wandlungskreis[art]: die fünf Elemente im Kreis, Holz oben, im Uhrzeigersinn.

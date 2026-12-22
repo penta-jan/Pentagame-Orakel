@@ -9,6 +9,10 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 22.12.2026
 
+- **Inhaltsverzeichnis des Orakelbuchs: Titel fluchten** (Jan; PR #200, de und en, auch mit Geschichten): Buchstaben, Zahlen und
+  Schritte (+1, −2) stehen rechtsbündig in einem gleich breiten Kasten wie in der Fantasy-Ausgabe (`\tocnr` in `tex/praeambel.tex`,
+  Breite = VIII). Kein Text geändert, Umfang unverändert.
+
 - **„Die Nachbarn“: Der Würfel ist nur ein Schnitt** (PR #199, de und en): neuer Absatz am Ende von „Der gläserne Würfel“ (Jans Beobachtung).
   Weil alle drei Achsen im Kreis laufen, ist das Haus der Tripel ein dreidimensionaler Torus, der Würfel nur dessen Aufschnitt zwischen
   Wasser und Holz; dreimal geradeaus führt zurück (13 → 58 → 7 → 13). Nicht in der Vorabfassung.

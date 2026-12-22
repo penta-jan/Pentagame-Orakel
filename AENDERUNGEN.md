@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 22.12.2026
 
-- **„Die Nachbarn“: Der Würfel ist nur ein Schnitt** (PR #NNN, de und en): neuer Absatz am Ende von „Der gläserne Würfel“ (Jans Beobachtung).
+- **„Die Nachbarn“: Der Würfel ist nur ein Schnitt** (PR #199, de und en): neuer Absatz am Ende von „Der gläserne Würfel“ (Jans Beobachtung).
   Weil alle drei Achsen im Kreis laufen, ist das Haus der Tripel ein dreidimensionaler Torus, der Würfel nur dessen Aufschnitt zwischen
   Wasser und Holz; dreimal geradeaus führt zurück (13 → 58 → 7 → 13). Nicht in der Vorabfassung.
 

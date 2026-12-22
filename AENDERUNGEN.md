@@ -9,6 +9,10 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 22.12.2026
 
+- **„Die Nachbarn“: Der Würfel ist nur ein Schnitt** (PR #199, de und en): neuer Absatz am Ende von „Der gläserne Würfel“ (Jans Beobachtung).
+  Weil alle drei Achsen im Kreis laufen, ist das Haus der Tripel ein dreidimensionaler Torus, der Würfel nur dessen Aufschnitt zwischen
+  Wasser und Holz; dreimal geradeaus führt zurück (13 → 58 → 7 → 13). Nicht in der Vorabfassung.
+
 - **Bild „Keller-Bibliothek“ abgelegt** (PR #198): `skizzen/keller-bibliothek.png` (2116 × 1634 Pixel) zur späteren Verwendung, nirgends
   eingebunden. Schnitt durch einen unterirdischen Bau nach dem Würfel aus „Die Nachbarn“, Vorderseite (Ende = Wasser): beleuchtete
   Kammern = Tripel, zugemauerte Nischen = leere Felder, rechts der Schacht; in Kammer 41 ein Geheimgang hinter dem Bücherregal.

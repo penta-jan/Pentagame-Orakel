@@ -9,6 +9,17 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 22.12.2026
 
+- **Orakelbuch: Doppelungen und Widersprüche bereinigt** (Jan; PR #NNN, de und en; nur erklärende Texte, keine Sprüche):
+  - „Anhang: Wege durch die Geschichten“ gestrichen (stand nur im Orakel mit Geschichten, dort hinten); er wiederholte „Die Pfade“.
+    Übernommen: jede Geschichte hat genau zwei Vorgänger („Was geschah zuvor?“).
+  - „Die Pfade“: im Buch mit Geschichten stimmt jetzt, wo die Empfehlungen stehen; „In der ersten Runde … zweimal …, in der zweiten
+    nur einmal“ statt „2 und 1 Mal“ (Zahlwörter aus `tools/fortsetzung.py`); Verweis auf den mathematischen Anhang entfällt.
+  - „Die 20 Paare“: die Reihe aus dem *Suwen* steht nur noch bei den Elementen; „Gegenstück, das Inverse“.
+  - „Gefühle im Wandel“: „Die Sätze zum Gemüt folgen … erst Gleichgewicht, dann Übermaß“ statt „Die Sprüche … erst Licht, dann Schatten“.
+  - Einführung, „Im Spiel“: Der weiße Hase zieht über die rote und die gelbe **Ecke** (statt Kreuzung) zur weißen Ecke hinaus.
+  - „Die 60 Tripel“: neuer Absatz „Nachbarn und Inverses“ mit Verweis auf „Die Nachbarn“; dafür
+    entfällt im Absatz „Wendungen“ der Halbsatz, der den ersten Absatz wiederholte.
+
 - **Inhaltsverzeichnis des Orakelbuchs: Titel fluchten** (Jan; PR #200, de und en, auch mit Geschichten): Buchstaben, Zahlen und
   Schritte (+1, −2) stehen rechtsbündig in einem gleich breiten Kasten wie in der Fantasy-Ausgabe (`\tocnr` in `tex/praeambel.tex`,
   Breite = VIII). Kein Text geändert, Umfang unverändert.

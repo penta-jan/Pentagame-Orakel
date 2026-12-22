@@ -1216,7 +1216,7 @@ kapitel/de/einfuehrung.tex:
 - ad23d42753
 - db363225e0
 - f68fe227b9
-- 17088cad7a
+- 652fd98a76
 - c8ff55c310
 kapitel/de/elemente.tex:
 - 669427fa77
@@ -1233,10 +1233,10 @@ kapitel/de/elemente.tex:
 - f207e34e1d
 - 4b4b314278
 - 3cd12f3a5c
-- 4e6b0a0bee
+- 78aade945f
 - 4c49536308
 - 4b958ee2d9
-- 8a9cbd9e97
+- 6b154dc727
 - a87d8a69ba
 kapitel/de/geschichten.tex:
 - 8dcc5f0179
@@ -1332,10 +1332,10 @@ kapitel/de/nachwort.tex:
 kapitel/de/paare.tex:
 - c86d93e559
 - 27254a7d54
-- 8ea67f7aae
+- 5447d111a1
 - ad3018508f
 - 7253c1e28d
-- c2f669cfa3
+- 3125fc3a5d
 - 6d27f2f31e
 - b4a0128dc7
 - 67e551a042
@@ -1343,7 +1343,7 @@ kapitel/de/paare.tex:
 - f1ceefdf44
 - 89e68f66f4
 kapitel/de/pfade.tex:
-- 1faec7bd99
+- 189dfb964f
 - 266e65d56a
 - 4545d7a94e
 - 9313f9463d
@@ -1360,17 +1360,17 @@ kapitel/de/pfade.tex:
 - 86dae0deda
 - 3242bad138
 - cf64387c33
-- c804da4210
-- 55f140dd13
+- 1049a3eb56
+- b67f28337b
 - 4d415a2f03
 - 63d60fb367
 - a6c55f91e8
 - 697f27022f
-- 5ec92dc5f0
+- 7aa78f323e
 - f1beed4971
 - 87475e0563
 - 9d69b51315
-- f549eaa2be
+- d241cf7229
 - d94dc6cea9
 kapitel/de/quellen.tex:
 - 3b0cbde5f4
@@ -1410,7 +1410,8 @@ kapitel/de/tripel.tex:
 - 2c3c84134d
 - 36bb379dec
 - b94eb5a9de
-- 8e52ea3d63
+- df3e2800b7
+- a0935b93be
 - b42ca3bb46
 kapitel/de/verzeichnis.tex:
 - 075b610ad7
@@ -1556,7 +1557,7 @@ kapitel/fantasy/de/ursprung.tex:
 - 1eed046979
 - bc1616ce86
 kapitel/fantasy/de/wege.tex:
-- 355439084c
+- 3dc13ceca7
 - 4d415a2f03
 - 63d60fb367
 - a3cbd1e640

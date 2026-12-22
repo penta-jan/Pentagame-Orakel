@@ -1,5 +1,5 @@
 \addchap{Die Pfade}\markboth{Die Pfade}{\mbox{}}\label{kap:pfade}\verzkap{Die Pfade}
-\begingroup% \fsweg… gilt nur hier; der Anhang mit Geschichten lädt es selbst
+\begingroup% \fsweg… gilt nur hier
 \input{tex/rundgang}
 \input{build/fantasy/de/fortsetzung}
 
@@ -58,9 +58,9 @@ Nimmt der Neue den Platz am Ende ein ($c$‑$b$‑$d$ und $c$‑$b$‑$e$), so i
 \addsec{Zwei Runden durch die Geschichten}
 
 \begin{einleitung}
-In den \textit{Geschichten aus Pentagonien} stehen am Fuß jeder Seite zwei Empfehlungen, wo man weiterlesen kann. Es sind zwei der vier Fortsetzungen, eine erste, fett gedruckte, und eine zweite. Unter den Tripeln dieses Buches stehen sie nicht, denn ein Spruch ist für sich vollständig und braucht keine Fortsetzung. Weil Geschichte und Tripel dieselbe Nummer tragen, kann man den Empfehlungen aber auch hier folgen.
+In den \textit{Geschichten aus Pentagonien} stehen am Fuß jeder Seite zwei Empfehlungen, wo man weiterlesen kann. Es sind zwei der vier Fortsetzungen, eine erste, fett gedruckte, und eine zweite. \ifdefined\mitgeschichten In diesem Buch stehen sie unter den Geschichten, nicht unter den Tripeln, denn\else Unter den Tripeln dieses Buches stehen sie nicht, denn\fi{} ein Spruch ist für sich vollständig und braucht keine Fortsetzung. Weil Geschichte und Tripel dieselbe Nummer tragen, kann man den Empfehlungen aber auch \ifdefined\mitgeschichten von Spruch zu Spruch\else hier\fi{} folgen.
 
-Wer immer die erste nimmt, liest alle 60 und kommt wieder am Anfang an; ebenso, wer immer die zweite nimmt, auf einem anderen Weg. Von Nummer~1 aus sehen die beiden Runden so aus:
+Wer immer die erste nimmt, liest alle 60 und kommt wieder am Anfang an; ebenso, wer immer die zweite nimmt, auf einem anderen Weg. Jede Geschichte ist so genau einmal erste und genau einmal zweite Empfehlung und hat genau zwei Vorgänger; sie stehen unter „Was geschah zuvor?“. Von Nummer~1 aus sehen die beiden Runden so aus:
 \end{einleitung}
 
 \begin{quote}\small\raggedright
@@ -75,7 +75,7 @@ Die beiden Runden haben ein verschiedenes Wesen, und erst im Haus fällt es auf.
 
 Wer zwischen beiden wechselt, kommt von jedem Tripel zu jedem anderen, und zwar in höchstens acht Schritten, im Mittel in gut viereinhalb.
 
-\textbf{Der Lauf des Jahres.} Welche zwei der vier Fortsetzungen empfohlen werden, entscheidet der Kalender. Die meisten Geschichten beginnen und enden zu einer bestimmten Zeit des Jahres, und die nächste soll möglichst in derselben oder der folgenden Jahreszeit beginnen. Nur \fswegzweizurueck{} Mal führt der Weg in die Jahreszeit davor zurück.
+\textbf{Der Lauf des Jahres.} Welche zwei der vier Fortsetzungen empfohlen werden, entscheidet der Kalender. Die meisten Geschichten beginnen und enden zu einer bestimmten Zeit des Jahres, und die nächste soll möglichst in derselben oder der folgenden Jahreszeit beginnen. In der ersten Runde führt der Weg nur \fswegzweizurueckerste{} in die Jahreszeit davor zurück, in der zweiten nur \fswegzweizurueckzweite{}.
 \end{einleitung}
 
 \addsec{Warum keine einfache Regel?}
@@ -87,7 +87,7 @@ Näher läge noch $b$‑$c$‑$x$: Der Erste geht, die beiden anderen bleiben in
 \addsec{Der Weg der Zuschauer}
 
 \begin{einleitung}
-Es gäbe noch einen ganz anderen Weg: Wer zuletzt gehandelt hat, beginnt mit den beiden, die bisher zugesehen haben, $c$‑$d$‑$e$ oder $c$‑$e$‑$d$, als zöge man die fünf Spielfiguren ein Stück weiter. Mathematisch ist dieser Weg besonders schön (mehr dazu im \hyperref[kap:mathematik]{Anhang}); unter $2^{30}$ möglichen Tabellen gibt es $14\,241\,840$, bei denen die ersten und die zweiten Fortsetzungen je eine Runde durch das ganze Buch bilden. Doch dort wechseln zwei Elemente auf einmal, und das Stockwerk wechselt jedes Mal. Vom Jahr der Geschichten weiß dieser Weg auch nichts: \fswegeinszurueck{} Mal führt er in die Jahreszeit davor zurück. Darum ist er hier nicht gewählt.
+Es gäbe noch einen ganz anderen Weg: Wer zuletzt gehandelt hat, beginnt mit den beiden, die bisher zugesehen haben, $c$‑$d$‑$e$ oder $c$‑$e$‑$d$, als zöge man die fünf Spielfiguren ein Stück weiter. Mathematisch ist dieser Weg besonders schön; unter $2^{30}$ möglichen Tabellen gibt es $14\,241\,840$, bei denen die ersten und die zweiten Fortsetzungen je eine Runde durch das ganze Buch bilden. Doch dort wechseln zwei Elemente auf einmal, und das Stockwerk wechselt jedes Mal. Vom Jahr der Geschichten weiß dieser Weg auch nichts: In der ersten Runde führt er \fswegeinszurueckerste{} in die Jahreszeit davor zurück, in der zweiten \fswegeinszurueckzweite{}. Darum ist er hier nicht gewählt.
 
 Und schließlich gibt es immer noch die Möglichkeit, seinen ganz eigenen Weg durch die Geschichten zu bahnen; keiner der hier vorgeschlagenen Pfade ist wirklich besser als jeder andere. Nur du weißt, lieber Leser, wo du das Buch aufschlägst und warum; und nur du wirst erfahren, wohin es dich treiben oder lenken wird.
 \end{einleitung}

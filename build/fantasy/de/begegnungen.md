@@ -121,11 +121,11 @@ Agricola ging zurück und griff zur Schaufel. Mit den Brüdern schichtete er Erd
 ### M · Der feste Grund
 *Abt → Bäuerin · sich auflehnen · „Fester Boden hält die Wurzel.“*
 
-Mitten auf dem Heimweg vom Markt geriet die Bäuerin in die Dunkelheit. Spät am Abend klopfte sie an die Klosterpforte und bat um ein Nachtlager. Doch nach dem Abendgebet blieb die Pforte geschlossen; so wollte es die Regel, für jeden, der kam.
+Mit einem Karren voll junger Eichen kam die Bäuerin im Herbst am Dorfteich vorbei zum Kloster herauf. Sie hatte sie aus den Eicheln ihrer alten Eiche gezogen; nun sollten sie den Hang unter dem Kloster halten, an dem der Bach jedes Frühjahr nagte. Doch der Lehm war so fest, dass ihr Spaten kaum eine Handbreit eindrang. »Wer zu fest ist, lässt nichts Neues ein«, schimpfte sie. Morgen komme sie mit Ochsen und Pflug wieder.
 
-Agricola reichte ihr Brot und einen Krug Bier durch das Gitter; über dem Tal stand der volle Mond. Es fiel ihm schwer. »Wer überall nachgibt, kann nichts halten, wenn der Sturm kommt«, stöhnte er leise, mehr zu sich als zu ihr. »Gerade indem du festhältst, gibst du dem Neuen den Halt, den es zum Stehen braucht.«
+Agricola stellte sich ihr in den Weg. Sei der Hang erst umgepflügt, rutsche er beim nächsten Regen in den Bach. »Wer überall nachgibt, kann nichts halten, wenn der Sturm kommt«, entgegnete er. Dann holte er die Spitzhacke aus dem Steinbruch und brach Loch um Loch in den Lehm, keines größer als nötig. Die Bäuerin füllte Laub und schwarze Erde aus ihrem Garten hinein und setzte die Bäumchen, und Agricola trat den Boden ringsum wieder fest.
 
-Die Bäuerin zog weiter, zu Fuß im Mondschein, und zeterte über Stock und Stein. Als sie um Mitternacht ihren Hof erreichte, war sie müde, aber nichts war ihr geschehen. Am nächsten Sonntag brachte sie Agricola den Krug zurück und sagte: »Wer zu fest ist, lässt nichts Neues ein.«
+Viele Jahre später fuhr ein Sturm durchs Tal und warf auf dem Meierhof zwei Pappeln um. Am Hang unter dem Kloster aber stand jede Eiche. Die Bäuerin klopfte an einen der Stämme, sah Agricola an und sagte: »Gerade indem du festhältst, gibst du dem Neuen den Halt, den es zum Stehen braucht.«
 
 
 ## Ritter

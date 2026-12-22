@@ -74,7 +74,7 @@ Der Bach schwingt von der Müllerin hinüber zur Bäuerin, zurück unter das Klo
   Weidenwurzeln (6).
 - **Wege und Zeit.** Das Tal ist nicht klein: Von einer Seite zur anderen braucht man zu Fuß leicht einen halben
   Tag, darum reitet oder fährt man oft. Bei Nacht geht man viel langsamer und nur bei Mondschein; bei Neumond
-  bleibt man, wo man ist (Erde–Holz).
+  bleibt man, wo man ist.
 - **Höhen** (ungefähr, nirgends genannt): Talausgang mit der Schmiede um 500 m, das Dorf um 650 m, die Mühle am
   Talschluss um 800 m. Darüber Buchen, dann Fichten und Lärchen (41), über der Baumgrenze um 1800 m die
   **Almen**, der Pass auf gut 2000 m. Wein gedeiht gut nur unten am Südhang der Schmiede; der Hang des Ritters
@@ -294,7 +294,7 @@ allem, wo der Ritter dabei ist; Abt, Schmied und Ritter ohne Beiwort.
   Obstbäume (53, Begegnung R), die Wiese am Bach mit den Weiden (6) und den Schobern, Felder bis hinunter in die Aue.
   Ihr Land grenzt an die Klostermauer (Brombeeren, 34).
 - **Das Kloster** an der Westflanke im unteren Tal, auf einer Terrasse über dem Bach, der den Hang darunter
-  annagt (59), gegenüber dem Dorf; man geht vom Dorf „den Hang herauf“ (36, 46). Kirche, Kreuzgang,
+  annagt (59) und auf dem junge Eichen aus den Eicheln der Bäuerin den Lehm halten (Begegnung M), gegenüber dem Dorf; man geht vom Dorf „den Hang herauf“ (36, 46). Kirche, Kreuzgang,
   Schreibstube, Speicher, Stall, Scheune, Klostergarten an der Klostermauer, die Klosterwiese, gewässert über einen Graben vom
   Teich der Müllerin (31), Krypta, flacher Brunnen (25), die Kelter für das ganze Dorf (2).
   Der Abt leitet es; es gibt weitere Mönche. Neben dem Kloster kommt ein **kleiner Seitenbach** den Hang

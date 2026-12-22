@@ -1,0 +1,104 @@
+\addchap{Die Nachbarn}\markboth{Die Nachbarn}{\mbox{}}\label{kap:nachbarn}\verzkap{Die Nachbarn}
+
+\begin{einleitung}
+In diesem Buch stehen die 60 Tripel hintereinander, geordnet nach ihrem ersten Element und nach ihrer Wendung. Ein Buch hat nur eine Reihenfolge. Zwischen den Tripeln gibt es aber mehr Verwandtschaften, als eine Reihe zeigen kann. Darum stehen unter jedem Tripel zwei Zeilen: seine Nachbarn und sein Inverses. Dieses Kapitel erklärt sie.
+
+\textbf{Was ein Nachbar ist.} Zwei Tripel sind Nachbarn, wenn sie sich in genau einem Element unterscheiden. Drei Stellen lassen sich ändern: der Anfang, die Mitte und das Ende. Für jede Stelle stehen zwei Elemente bereit, nämlich die beiden, die im Tripel nicht vorkommen. So hat jedes Tripel sechs Nachbarn. Tripel 13, \textit{Die Reife}, besteht aus Feuer, Erde und Metall; frei sind Holz und Wasser:
+
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Stelle & zurück (−) & vor (+) & was bleibt\\
+\midrule
+Anfang $a$ & \nachbartitel{7} & \nachbartitel{58} & Erde, Metall\\
+Mitte $b$ & \nachbartitel{18} & \nachbartitel{23} & Feuer, Metall\\
+Ende $c$ & \nachbartitel{15} & \nachbartitel{14} & Feuer, Erde\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Welcher Nachbar vor und welcher zurück liegt, bestimmt der Wandlungskreis: Man geht von dem Element, das wechselt, im Kreis vor oder zurück, bis zum nächsten freien Element; die beiden anderen des Tripels überspringt man. In dieser Reihenfolge stehen die Nachbarn auch unter jedem Tripel: Anfang zurück und vor, Mitte zurück und vor, Ende zurück und vor.
+
+Wer den Anfang wechselt, behält das zweite Paar. Wer das Ende wechselt, behält das erste. Wer die Mitte wechselt, behält Anfang und Ziel und geht einen anderen Weg.
+\end{einleitung}
+
+\addsec{Der Würfel}
+
+\begin{einleitung}
+Weil ein Tripel drei Stellen hat, lässt es sich als Ort im Raum verstehen. Der Anfang läuft von links nach rechts, die Mitte von unten nach oben, das Ende von hinten nach vorne, jeweils in der Reihenfolge Holz, Feuer, Erde, Metall, Wasser. So entsteht ein Würfel aus fünf mal fünf mal fünf Plätzen, zusammen 125. Nicht jeder Platz ist ein Tripel, denn dessen drei Elemente müssen verschieden sein. Genau 60 Plätze sind Räume mit einer Nummer, die übrigen 65 bleiben leer.
+
+Von außen sieht man nur einen Teil. Auf den drei sichtbaren Seiten des Würfels liegen die 36 Räume, in denen das Wasser vorkommt. Nimmt man diese Schicht ab, bleibt ein kleinerer Würfel aus vier Elementen; auf ihm erscheinen die 18 Räume mit Metall, aber ohne Wasser. Darunter liegt der Kern aus Holz, Feuer und Erde mit den letzten 6. So steht jedes Tripel genau einmal auf einem der drei Würfel.
+\end{einleitung}
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\pentawuerfel[{1,2,3}]{5}\ \pentarose\par\medskip
+\scalebox{.8}{\pentawuerfel[{1,2,3}]{4}}\hfill\scalebox{.8}{\pentawuerfel[{1,2,3}]{3}}\par\smallskip
+{\small\itshape Oben der ganze Würfel, unten links ohne Wasser, unten rechts auch ohne Metall. Tripel 13 ist schwarz, seine Nachbarn sind umrandet. Schwarze Felder ohne Nummer sind Schächte.\par}
+\end{minipage}\end{center}
+
+\addsec{Der gläserne Würfel}
+
+\begin{einleitung}
+Die sechs Nachbarn sieht man erst, wenn die Wände durchsichtig werden. Dann steht jede Nummer in der Mitte ihres Raums, und die Nachbarn liegen um das Tripel wie die Himmelsrichtungen um einen Wanderer: links und rechts, unten und oben, hinten und vorne.
+\end{einleitung}
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\pentaglas[{1,2,3}]\par\smallskip
+{\small\itshape Tripel 13 und seine sechs Nachbarn. Am Boden die fünf Schächte.\par}
+\end{minipage}\end{center}
+
+\begin{einleitung}
+Nicht immer liegt ein Nachbar gleich nebenan. Von 13 nach 58 geht man über die Plätze von Erde und Metall hinweg, die im Tripel schon vergeben sind. Und weil der Wandlungskreis kein Ende hat, haben auch die Wände keines: Wer rechts beim Wasser hinausgeht, kommt links beim Holz wieder herein. Bei manchen Tripeln liegt der Nachbar „vor“ deshalb auf der anderen Seite des Hauses.
+
+Von jedem Raum erreicht man so jeden anderen, und zwar in höchstens vier Schritten.
+\end{einleitung}
+
+\addsec{Die fünf Stockwerke}
+
+\begin{einleitung}
+Zieht man den Würfel auseinander, werden aus ihm fünf Stockwerke, eines für jedes Element in der Mitte. Jetzt lassen sich auch die Paare ablesen. Jedes Tripel verbindet zwei von ihnen: Der Buchstabe unter der Spalte nennt das erste Paar, der Buchstabe rechts neben der Reihe das zweite. Tripel 13 steht in der Spalte E und in der Reihe I: \textit{Die Asche} und \textit{Das Gold}.
+\end{einleitung}
+
+\begin{figure}[p]\centering
+\hausbild{\pentahaus[{1,2,3}]}\par\smallskip
+{\small\itshape Das Haus der 60 Tripel, in Stockwerke zerlegt.\par}
+\end{figure}
+
+\begin{einleitung}
+\textbf{Die Stockwerke.} Auf jedem Stockwerk liegen zwölf Räume, und jede der zwölf \hyperref[kap:muster]{Wendungen} kommt dort genau einmal vor. Ein Stockwerk zeigt also alles, was einem Element in der Mitte widerfahren kann: Vier Paare führen zu ihm hin, vier von ihm fort. Das wären sechzehn Verbindungen, doch vier davon führten nur zurück, woher man kam.
+
+\textbf{Die Schächte.} Diese vier Umkehren sind die leeren Felder auf der Schräge. Sie bilden mit dem fünften, das zum Element des Stockwerks selbst gehört, eine Reihe von Schächten, die durch das ganze Haus gehen. Hier wären Anfang und Ende dasselbe. In den Schächten wohnt niemand: Ein Weg, der nur zurückführt, ist kein Tripel.
+
+\textbf{Die Säulen.} Räume, die übereinander liegen, haben denselben Anfang und dasselbe Ende. Jede dieser Säulen hat drei Räume; es sind die drei Umwege zwischen zwei Elementen. Von Holz zur Erde etwa führt \nachbartitel{1} über das Feuer, \nachbartitel{6} über das Wasser und \nachbartitel{11} über das Metall. Den geraden Weg geht das Paar \paartitellink{Holz}{Erde}.
+\end{einleitung}
+
+\addsec{Das Inverse}
+
+\begin{einleitung}
+Liest man ein Tripel rückwärts, erhält man sein Inverses. Aus Feuer, Erde, Metall wird Metall, Erde, Feuer, aus \nachbartitel{13} wird \nachbartitel{40}. Jedes Tripel hat genau ein Inverses, und keines ist sein eigenes; die 60 Tripel bilden also 30 Zweiergruppen.
+
+Im Haus ist das Inverse ein Spiegelbild. Die Mitte bleibt, darum liegt es auf demselben Stockwerk, den Schächten genau gegenüber. Würde man den Plan eines Stockwerks entlang der Schächte falten, läge jeder Raum auf seinem Inversen.
+
+Gegenüber heißt aber nicht nebenan. Über den Schacht führt kein Steg: Anfang und Ende lassen sich nicht einfach vertauschen; erst muss das eine seinen Platz räumen, damit das andere ihn einnehmen kann. Zu seinem Inversen sind es von jedem Tripel aus genau drei Schritte von Nachbar zu Nachbar.
+
+Auch Richtungen, Paare und Wendungen haben ein Inverses; es steht unter jeder von ihnen. Geht man einen Weg zurück, wird aus dem Nähren das Annehmen und aus dem Bändigen das Sich-Stellen, und die beiden Schritte einer Wendung vertauschen ihre Reihenfolge. So gehören je zwei Wendungen zusammen:
+
+\begin{center}\small
+\begin{tabular}{@{}ll@{\hspace{2.5em}}ll@{}}
+\toprule
+\multicolumn{2}{@{}l}{Yin} & \multicolumn{2}{l@{}}{Yang}\\
+\midrule
+\hyperlink{muster:I}{I}~–~\hyperlink{muster:IV}{IV} & \hyperlink{muster:III}{III}~–~\hyperlink{muster:VIII}{VIII} & \hyperlink{muster:II}{II}~–~\hyperlink{muster:XI}{XI} & \hyperlink{muster:VI}{VI}~–~\hyperlink{muster:VII}{VII}\\
+\hyperlink{muster:V}{V}~–~\hyperlink{muster:X}{X} & & \hyperlink{muster:IX}{IX}~–~\hyperlink{muster:XII}{XII} &\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Yin bleibt dabei Yin, und Yang bleibt Yang. Wer umkehrt, ändert die Richtung seines Weges, nicht dessen Art.
+\end{einleitung}
+
+\addsec{Wie man die Nachbarn liest}
+
+\begin{einleitung}
+Wer ein Tripel gezogen hat, kann es dabei belassen. Die beiden Zeilen darunter laden dazu ein, sich umzusehen. Die Nachbarn fragen: Was wäre, wenn nur eines anders wäre? Die ersten beiden nennen einen anderen Anfang, die mittleren einen anderen Weg zum selben Ziel, die letzten beiden einen anderen Ausgang. Das Inverse zeigt dieselbe Lage vom Ende her.
+\end{einleitung}

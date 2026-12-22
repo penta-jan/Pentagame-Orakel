@@ -84,12 +84,15 @@ daten/de/oberflaeche.yaml:
   texte.AlleSechsTripel: 0823fa54ec
   texte.DasBild: 06a12437a4
   texte.DasGemuet: 001ffd40fb
+  texte.DasInverse: b6c8d405fd
   texte.DerSinn: 0ef8a22a9d
+  texte.DieNachbarn: cbc5f2f15b
   texte.DieVierPaare: 17f8f0ec7a
   texte.Dreieck: b3914feebf
   texte.Ecke: 20018cc220
   texte.ErgaenzendePaare: 62370e3771
   texte.ErgaenztTripel: 12ff74f21e
+  texte.HausLegende: e8917efdec
   texte.ImLicht: 65150bdc3d
   texte.ImSchatten: e878d0e67e
   texte.Kreuzung: 2d5c7049dd
@@ -1255,6 +1258,37 @@ kapitel/de/mathematik.tex:
 - 31f32e435d
 - 7993319c8a
 - 5a4eb0743d
+kapitel/de/nachbarn.tex:
+- cae5bb46e2
+- c3c4364ca7
+- 5eb95719fc
+- a91d8df3f6
+- 09a4d5ebf7
+- 905c4b8f7a
+- 0028f03d6f
+- 6fb1c92114
+- 365c2538d6
+- 24f34e4e8d
+- fc12008b48
+- a329bba295
+- 44416f71d2
+- 56ff6d3bff
+- a96d016383
+- dd0567ed06
+- d50c206eb9
+- 6bd7cb6a54
+- 5ab81d41ec
+- efa998b8db
+- 2fd184be6d
+- dd76cf255e
+- 83f6c2b9e0
+- 4c8eb084c9
+- b194b15eea
+- de1b8741e9
+- 32dbd51b11
+- 3b19ac7cdb
+- d5b418168a
+- aefdc35332
 kapitel/de/nachwort.tex:
 - 2bd1327b5c
 - f17e4abdf2
@@ -1279,6 +1313,34 @@ kapitel/de/paare.tex:
 - e94abaa749
 - f1ceefdf44
 - 89e68f66f4
+kapitel/de/pfade.tex:
+- 1faec7bd99
+- 266e65d56a
+- 4545d7a94e
+- 9313f9463d
+- 0b12a2f4c8
+- f1cc373499
+- 7382b8a99c
+- ba368ba699
+- fa7da19a0c
+- f6fb8f0730
+- 3c4435d74a
+- 1078ed3211
+- 744d71dfd1
+- 18dbbcde13
+- 86dae0deda
+- 3242bad138
+- effa584f28
+- ceb7f11b28
+- 4d415a2f03
+- 63d60fb367
+- a6c55f91e8
+- 697f27022f
+- dd5f37b02b
+- f1beed4971
+- a5478d73bc
+- 9d69b51315
+- 3ea6b5b10d
 kapitel/de/quellen.tex:
 - 3b0cbde5f4
 - 29242a625b

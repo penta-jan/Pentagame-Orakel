@@ -9,7 +9,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
 ## 24.12.2026
 
-- **Nach der gedruckten Vorabfassung** (Jan; PR #NNN, de und en):
+- **Nach der gedruckten Vorabfassung** (Jan; PR #204, de und en):
   - **Kopfzeile tiefer**, in beiden Büchern: Die Farbfelder („Holz“ …) saßen nur 1,2 mm unter der Schnittkante und wurden angeschnitten;
     jetzt 6 mm (Geschichten 7,8 statt 3,6 mm). Der Satzspiegel bleibt, kein Umbruch ändert sich.
   - **Die 20 Paare:** Die Reihen der sechs Tripel ragten über den Satzspiegel (S. 94: bis in den Bund), und die ersten beiden klebten

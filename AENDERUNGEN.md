@@ -7,6 +7,17 @@ PR #125; Umschlag auf Wunsch der Druckerei mit 18 mm Rücken, `make umschlag RUE
 Hier steht jede Änderung danach, damit man sie in den gedruckten Exemplaren nachschlagen kann.
 Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
+## 24.12.2026
+
+- **Nach der gedruckten Vorabfassung** (Jan; PR #NNN, de und en):
+  - **Kopfzeile tiefer**, in beiden Büchern: Die Farbfelder („Holz“ …) saßen nur 1,2 mm unter der Schnittkante und wurden angeschnitten;
+    jetzt 6 mm (Geschichten 7,8 statt 3,6 mm). Der Satzspiegel bleibt, kein Umbruch ändert sich.
+  - **Die 20 Paare:** Die Reihen der sechs Tripel ragten über den Satzspiegel (S. 94: bis in den Bund), und die ersten beiden klebten
+    aneinander. Jetzt gleichmäßig verteilt auf Satzbreite (`tools/buch.py`).
+  - **„Die Pfade“ und „Die Mathematik des Pentagame“ nicht mehr im Orakelbuch**, sie sind für ein eigenes Buch vorgesehen. Die Dateien
+    bleiben; zum Ansehen `xelatex "\def\mitmathematik{1}\input{main}"`. Die Verweise in „Die Elemente im Pentagame“ und Felix Klein in
+    den Quellen entfallen.
+
 ## 22.12.2026
 
 - **Orakelbuch: Doppelungen und Widersprüche bereinigt** (Jan; PR #203, de und en; nur erklärende Texte, keine Sprüche):

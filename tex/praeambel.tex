@@ -12,6 +12,11 @@
 \cfoot*{\pagemark}
 \setkomafont{pageheadfoot}{\small\sffamily}
 \setkomafont{pagenumber}{\small\sffamily}
+% Kopfzeile näher an den Text und weg von der Schnittkante: Bisher saßen die Farbfelder nur 1,2 mm unter dem Rand und wurden
+% beim Beschneiden angeschnitten (Vorabfassung, 24.12.2026). Der Satzspiegel bleibt, wo er ist.
+\newlength\kopfabstand \setlength\kopfabstand{3mm}
+\addtolength{\topmargin}{\dimexpr\headsep-\kopfabstand\relax}
+\setlength{\headsep}{\kopfabstand}
 \input{tex/sprache-\sprache}% Babel und Silbentrennung der Sprache
 % \usepackage[a4paper,margin=2.5cm]{geometry}
 \usepackage{booktabs}

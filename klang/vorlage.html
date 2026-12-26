@@ -202,8 +202,10 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
           <button class="b sm" data-preset="house">House</button>
           <button class="b sm" data-preset="break">Breakbeat</button>
           <button class="b sm" data-preset="boombap">Hip-Hop</button>
+          <button class="b sm" data-preset="bar25">Bar 25</button>
           <button class="b sm" data-preset="leer" data-t="empty"></button>
         </div>
+        <div class="sgrid"><label class="sl">Swing <output id="o-swing"></output><input type="range" id="swing" min="50" max="75" step="1" value="50"></label></div>
         <div class="seqwrap"><div class="seqgrid" id="seqgrid"></div></div>
         <p class="note" data-t="beatNote"></p>
         <div class="trk" id="trk"></div>
@@ -226,6 +228,9 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
           <label class="sl"><span data-t="dec"></span> <output id="o-dec"></output><input type="range" id="s-dec" min="0.1" max="6" step="0.05" value="1.9"></label>
           <label class="sl">Echo <output id="o-echo"></output><input type="range" id="s-echo" min="0" max="0.8" step="0.01" value="0"></label>
           <label class="sl"><span data-t="etime"></span> <output id="o-etime"></output><input type="range" id="s-etime" min="0.05" max="1" step="0.01" value="0.36"></label>
+          <label class="sl"><span data-t="esync"></span>
+            <select id="s-esync"><option value="frei" data-t="free"></option><option value="0.25">1/16</option><option value="0.5">1/8</option><option value="0.75" data-t="d8"></option><option value="1">1/4</option><option value="1.5" data-t="d4"></option></select></label>
+          <label class="sl"><span data-t="hall"></span> <output id="o-hall"></output><input type="range" id="s-hall" min="0" max="1" step="0.01" value="0"></label>
         </div>
         <p class="sh">Filter</p>
         <div class="sgrid">
@@ -273,10 +278,11 @@ de:{title:'Pentagame-Orakel: Klang',
  chord:'Am Ende zusammen klingen lassen',modes:'60 Tonarten (Tripel transponiert)',lv:'Yin/Yang-Stufen (律 lǜ / 呂 lǚ)',rhy:'Schrittgröße als Zeit',
  vol:'Lautstärke',reg:'Lage',breath:'Atmen',detune:'Schwebung',fifth:'Quinte dazu',droneOn:'Drone an',droneOff:'Drone aus',asMel:'wie Melodie',okt:'Okt.',keynote:'Grundton',pickFirst:'Wähle zuerst ein Element.',
  presetsA:'Standardbeats',empty:'Leeren',
- beatNote:'Tippe auf ein Feld, um einen Schlag zu setzen oder zu löschen; tippe auf den Namen einer Spur, um ihren Klang einzustellen. Die Elementtöne klingen auf den Schritten 1, 5 und 9, mit „Schrittgröße als Zeit“ im Abstand von drei Sechzehnteln je Kreisschritt und sechs je Sternschritt.',
+ beatNote:'Tippe auf ein Feld, um einen Schlag zu setzen oder zu löschen; tippe auf den Namen einer Spur, um ihren Klang einzustellen. Die Elementtöne klingen auf den Schritten 1, 5 und 9, mit „Schrittgröße als Zeit“ im Abstand von drei Sechzehnteln je Kreisschritt und sechs je Sternschritt. „Swing“ verschiebt jede zweite Sechzehntel nach hinten; „Bar 25“ stellt einen tiefen, schwingenden Minimal-House-Groove mit Echo und Hall ein.',
  shape:'Klang formen',octave:'Oktave',octDown:'− Oktave',octUp:'+ Oktave',octDownA:'Eine Oktave tiefer',octUpA:'Eine Oktave höher',
  timbre:'Klangfarbe',bell:'Glocke',sine:'Sinus',tri:'Dreieck',saw:'Sägezahn',sq:'Rechteck',att:'Anschlag',dec:'Ausklang (Decay)',etime:'Echo-Zeit',
  type:'Typ',lp:'Tiefpass',hp:'Hochpass',bp:'Bandpass',notch:'Kerbfilter',res:'Resonanz (Q)',fenv:'Hüllkurve (Menge)',fdec:'Hüllkurve (Decay)',fkey:'Key-Tracking',open:'offen',
+ esync:'Echo im Takt',d8:'1/8 punktiert',d4:'1/4 punktiert',hall:'Hall',straight:'gerade',
  target:'Ziel',off:'aus',vib:'Tonhöhe (Vibrato)',trem:'Lautstärke (Tremolo)',wah:'Filter (Wah)',form:'Form',sync:'Sync',free:'frei',tonSync:'Ton',wahC:'Wah-Mitte 3 × Ton',lfoTonNote:'Sync zum Ton: Jeder Ton bekommt seinen eigenen LFO, dessen Rate ein Vielfaches seiner Tonhöhe ist. Bei ×1/128 und ×1/32 bleibt er langsam (Vibrato, Tremolo, Wah) und schwingt umso schneller, je höher der Ton; ab ×1/8 wird er hörbar und färbt den Klang wie FM, AM oder ein Filter. Die Anzeige gilt für den Grundton.',b8:'8 Takte',b4:'4 Takte',b2:'2 Takte',b1:'1 Takt',
  range:'Bereich',slow:'langsam (0,01–1 Hz)',mid:'mittel (0,1–20 Hz)',aud:'hörbar (20–2000 Hz)',depth:'Tiefe',reset:'Grundklang',
  share:'Link teilen',copied:'Link kopiert ✓',copyMe:'Link zum Kopieren:',tones:'Töne',footR:', alle Rechte vorbehalten',aboutL:'Über diese App',advL:'Adventskalender',
@@ -296,10 +302,11 @@ en:{title:'Pentagame Oracle: Sound',
  chord:'Let them sound together at the end',modes:'60 modes (triples transposed)',lv:'Yin/Yang pitches (律 lǜ / 呂 lǚ)',rhy:'Step size as time',
  vol:'Volume',reg:'Register',breath:'Breathing',detune:'Detune',fifth:'Add the fifth',droneOn:'Drone on',droneOff:'Drone off',asMel:'as melody',okt:'oct.',keynote:'Keynote',pickFirst:'Choose an element first.',
  presetsA:'Standard beats',empty:'Clear',
- beatNote:'Tap a cell to set or remove a hit; tap the name of a track to adjust its sound. The element tones sound on steps 1, 5 and 9; with “Step size as time” they are three sixteenths apart per circle step and six per star step.',
+ beatNote:'Tap a cell to set or remove a hit; tap the name of a track to adjust its sound. The element tones sound on steps 1, 5 and 9; with “Step size as time” they are three sixteenths apart per circle step and six per star step. “Swing” moves every second sixteenth later; “Bar 25” sets a deep, swinging minimal house groove with echo and reverb.',
  shape:'Shape the sound',octave:'Octave',octDown:'− Octave',octUp:'+ Octave',octDownA:'One octave lower',octUpA:'One octave higher',
  timbre:'Timbre',bell:'Bell',sine:'Sine',tri:'Triangle',saw:'Sawtooth',sq:'Square',att:'Attack',dec:'Decay',etime:'Echo time',
  type:'Type',lp:'Low-pass',hp:'High-pass',bp:'Band-pass',notch:'Notch',res:'Resonance (Q)',fenv:'Envelope (amount)',fdec:'Envelope (decay)',fkey:'Key tracking',open:'open',
+ esync:'Echo in time',d8:'dotted 1/8',d4:'dotted 1/4',hall:'Reverb',straight:'straight',
  target:'Target',off:'off',vib:'Pitch (vibrato)',trem:'Volume (tremolo)',wah:'Filter (wah)',form:'Shape',sync:'Sync',free:'free',tonSync:'tone',wahC:'Wah centre 3 × tone',lfoTonNote:'Sync to tone: each tone gets its own LFO whose rate is a multiple of its pitch. At ×1/128 and ×1/32 it stays slow (vibrato, tremolo, wah) and moves faster the higher the tone; from ×1/8 it becomes audible and colours the sound like FM, AM or a filter. The display refers to the keynote.',b8:'8 bars',b4:'4 bars',b2:'2 bars',b1:'1 bar',
  range:'Range',slow:'slow (0.01–1 Hz)',mid:'medium (0.1–20 Hz)',aud:'audible (20–2000 Hz)',depth:'Depth',reset:'Default sound',
  share:'Share link',copied:'Link copied ✓',copyMe:'Link to copy:',tones:'Tones',footR:', all rights reserved',aboutL:'About this app',advL:'Advent calendar',
@@ -324,7 +331,7 @@ de:{h:'Über diese App',s:[
  ['Die Töne',['Jedes Element hat seinen Ton aus der chinesischen Fünftonleiter: Erde gōng 宮, Metall shāng 商, Holz jué 角, Feuer zhǐ 徵 und Wasser yǔ 羽, hier auf C, D, E, G und A. Die Tonhöhe ist relativ; gōng ist der Grundton.',
   'Die Richtung eines Zugs bestimmt, wohin die Melodie geht: Nähren und Bändigen steigen zum nächsten passenden Ton, Annehmen und Sich stellen fallen. So klingt jedes Paar und jedes Tripel auf seine eigene Weise.',
   'Mit „60 Tonarten“ wird jedes Tripel nach seiner Wendung um null bis elf Halbtöne verschoben; die „Yin/Yang-Stufen“ legen es stattdessen auf die zwölf Stufen der alten chinesischen Tonreihe (律 lǜ und 呂 lǚ). „Schrittgröße als Zeit“ lässt Kreisschritte kurz und Sternschritte lang klingen.']],
- ['Spielen',['Der Loop wiederholt die Töne zu einem Beat, den du im Step-Sequencer selbst setzen kannst. Darunter liegen eine Drone auf dem Grundton der Auswahl und ein kleiner Synthesizer, mit dem sich Klangfarbe, Filter und Bewegung formen lassen. Deine Einstellungen bleiben in diesem Browser gespeichert.',
+ ['Spielen',['Der Loop wiederholt die Töne zu einem Beat, den du im Step-Sequencer selbst setzen kannst. Darunter liegen eine Drone auf dem Grundton der Auswahl und ein kleiner Synthesizer, mit dem sich Klangfarbe, Filter und Bewegung formen lassen. Swing, ein Echo im Takt und Hall geben dem Beat Raum; das Preset „Bar 25“ stellt einen tiefen, schwingenden Groove im Stil der Berliner Clubnächte ein. Deine Einstellungen bleiben in diesem Browser gespeichert.',
   'Mit „Link teilen“ gibst du eine Auswahl weiter: Der Link öffnet dieselben Farben in derselben Reihenfolge und damit denselben Spruch.',
   'Die App lässt sich auf dem Handy oder Rechner installieren und funktioniert danach auch ohne Netz. Es gibt kein Konto und keine Auswertung; nur die Schriften werden beim ersten Laden von Google Fonts geholt.']],
  ['Unterstützen',['Die App ist frei zugänglich und ohne Werbung. Wenn sie dir etwas bedeutet, kannst du das Projekt mit einer Spende über PayPal unterstützen; der Knopf dafür steht unter jedem Spruch neben „Link teilen“ und hier. PayPal öffnet sich in einem neuen Fenster, die App selbst gibt dabei nichts weiter.','@don']],
@@ -338,7 +345,7 @@ en:{h:'About this app',s:[
  ['The tones',['Each element has its tone from the Chinese pentatonic scale: Earth gōng 宮, Metal shāng 商, Wood jué 角, Fire zhǐ 徵 and Water yǔ 羽, here on C, D, E, G and A. Pitch is relative; gōng is the keynote.',
   'The direction of a move decides where the melody goes: Nourishing and Restraining rise to the next matching tone, Receiving and Confronting fall. So every pair and every triple has a sound of its own.',
   'With “60 modes” each triple is transposed by zero to eleven semitones according to its turn; “Yin/Yang pitches” instead place it on the twelve pitches of the old Chinese series (律 lǜ and 呂 lǚ). “Step size as time” makes circle steps short and star steps long.']],
- ['Playing',['The loop repeats the tones over a beat that you can set yourself in the step sequencer. Below it are a drone on the keynote of your choice and a small synthesiser for shaping timbre, filter and movement. Your settings are kept in this browser.',
+ ['Playing',['The loop repeats the tones over a beat that you can set yourself in the step sequencer. Below it are a drone on the keynote of your choice and a small synthesiser for shaping timbre, filter and movement. Swing, an echo in time and reverb give the beat space; the “Bar 25” preset sets a deep, swinging groove in the style of Berlin club nights. Your settings are kept in this browser.',
   'With “Share link” you can pass on a choice: the link opens the same colours in the same order, and so the same saying.',
   'You can install the app on a phone or computer, and it then works offline too. There is no account and no tracking; only the fonts are fetched from Google Fonts on first load.']],
  ['Support',['The app is free to use and has no adverts. If it means something to you, you can support the project with a donation via PayPal; the button is below every saying, next to “Share link”, and here. PayPal opens in a new window, and the app itself passes nothing on.','@don']],
@@ -365,7 +372,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const svg=document.getElementById('board'),out=document.getElementById('out');
 const C=260,R=185,pos={};
 EL.forEach((e,i)=>{const a=-Math.PI/2+i*2*Math.PI/5;pos[e]=[C+R*Math.cos(a),C+R*Math.sin(a)]});
-let hatBus,bus,trem,dly,fb,send,lfo,lfoP,lfoA,lfoF,lfoT0=0;
+let hatBus,bus,trem,dly,fb,send,lfo,lfoP,lfoA,lfoF,lfoT0=0,rev,revSyn,revPerc,perc;
 let sel=[],ctx=null,master=null,noise=null,timers=[],loopOn=false,loopTimer=null,nextT=0,stepI=0;
 function arrowPath(a,b,curve){const[x1,y1]=pos[a],[x2,y2]=pos[b];const dx=x2-x1,dy=y2-y1,L=Math.hypot(dx,dy),ux=dx/L,uy=dy/L,r=40;
  const sx=x1+ux*r,sy=y1+uy*r,ex=x2-ux*(r+6),ey=y2-uy*(r+6);
@@ -495,14 +502,16 @@ function current(){let mel=melody(sel).map(m=>m+12*OKT),label='';
    label=`${tx('modeOn')(TON[sel[0]][1],NN[st])}: ${l[0]} ${l[1]}, ${st%2?tx('yin'):tx('yang')} (${tx('tri3')(t.wr,j<6?'Yang':'Yin')})`}}
  return {mel,label}}
 function hz(m){return 440*2**((m-69)/12)}
-const SY={};const DEF={wave:'glocke',att:12,dec:1.9,cut:1,res:0.7,ftyp:'lowpass',fenv:0,fdec:0.3,fkey:0,echo:0,etime:0.36,lfot:'aus',lfow:'sine',lfos:'frei',lfor:'mittel',rate2:0.6,depth:0.4};
+const SY={};const DEF={wave:'glocke',att:12,dec:1.9,cut:1,res:0.7,ftyp:'lowpass',fenv:0,fdec:0.3,fkey:0,echo:0,etime:0.36,esync:'frei',hall:0,lfot:'aus',lfow:'sine',lfos:'frei',lfor:'mittel',rate2:0.6,depth:0.4};
 const IDS=Object.keys(DEF);const cutHz=v=>Math.round(40*Math.pow(16000/40,v));
 const LR={lang:[.01,1],mittel:[.1,20],audio:[20,2000]};
+// Echo-Zeit: frei oder im Takt (Bruchteil einer Viertel, z. B. 0.75 = punktierte Achtel)
+const echoT=()=>SY.esync&&SY.esync!=='frei'?Math.min(1.5,60/+document.getElementById('bpm').value*(+SY.esync)):SY.etime;
 const tonR=()=>(SY.lfos||'').startsWith('ton:')?+SY.lfos.slice(4):0;
 function lfoHz(){const sy=SY.lfos;if(tonR())return hz(sel.length?current().mel[0]:60+12*OKT)*tonR();if(sy==='frei'){const[a,b]=LR[SY.lfor];return a*Math.pow(b/a,SY.rate2)}const bpm=+document.getElementById('bpm').value;return bpm/60*(+sy)/4}
 function readSynth(){IDS.forEach(k=>{const el=document.getElementById('s-'+k);SY[k]=el.type==='range'?+el.value:el.value});
  const f=(k,t)=>{const o=document.getElementById('o-'+k);if(o)o.textContent=t};
- f('att',SY.att+' ms');f('dec',SY.dec.toFixed(2)+' s');f('cut',(SY.cut>=.999&&SY.ftyp==='lowpass')?(SY.lfot==='filter'?tx('wahC'):tx('open')):cutHz(SY.cut)+' Hz');f('res',SY.res.toFixed(1));f('fenv',(SY.fenv>0?'+':'')+SY.fenv.toFixed(1)+' '+tx('okt'));f('fdec',Math.round(SY.fdec*1000)+' ms');f('fkey',Math.round(SY.fkey*100)+' %');f('echo',Math.round(SY.echo*100)+' %');f('etime',Math.round(SY.etime*1000)+' ms');
+ f('att',SY.att+' ms');f('dec',SY.dec.toFixed(2)+' s');f('cut',(SY.cut>=.999&&SY.ftyp==='lowpass')?(SY.lfot==='filter'?tx('wahC'):tx('open')):cutHz(SY.cut)+' Hz');f('res',SY.res.toFixed(1));f('fenv',(SY.fenv>0?'+':'')+SY.fenv.toFixed(1)+' '+tx('okt'));f('fdec',Math.round(SY.fdec*1000)+' ms');f('fkey',Math.round(SY.fkey*100)+' %');f('echo',Math.round(SY.echo*100)+' %');f('etime',Math.round(echoT()*1000)+' ms');f('hall',Math.round(SY.hall*100)+' %');document.getElementById('s-etime').disabled=SY.esync!=='frei';
  {const h=lfoHz();f('rate',(tonR()?'×'+document.querySelector('#s-lfos option:checked').dataset.tr+' · ':'')+(h>=100?Math.round(h)+' Hz':h>=1?h.toFixed(2)+' Hz':h.toFixed(3)+' Hz · '+(1/h).toFixed(1)+' s'))}f('depth',Math.round(SY.depth*100)+' %');document.getElementById('s-rate2').disabled=document.getElementById('s-lfor').disabled=SY.lfos!=='frei';document.getElementById('lfo-ton-n').hidden=!tonR();
  try{localStorage.setItem('pento-synth',JSON.stringify(SY))}catch(e){}}
 function applySynth(){readSynth();if(!ctx)return;const t=ctx.currentTime,d=SY.depth,on=tonR()?'aus':SY.lfot;
@@ -510,7 +519,8 @@ function applySynth(){readSynth();if(!ctx)return;const t=ctx.currentTime,d=SY.de
  const hz0=lfoHz(),pmax=hz0>=20?1200:hz0<.5?400:80;lfoP.gain.setTargetAtTime(on==='pitch'?d*pmax:0,t,.02);
  lfoF.gain.setTargetAtTime(on==='filter'?d*2400:0,t,.02);
  lfoA.gain.setTargetAtTime(on==='amp'?d/2:0,t,.02);trem.gain.setTargetAtTime(on==='amp'?1-d/2:1,t,.02);
- send.gain.setTargetAtTime(SY.echo,t,.02);fb.gain.setTargetAtTime(SY.echo*.75,t,.02);dly.delayTime.setTargetAtTime(SY.etime,t,.05)}
+ send.gain.setTargetAtTime(SY.echo,t,.02);fb.gain.setTargetAtTime(SY.echo*.75,t,.02);dly.delayTime.setTargetAtTime(echoT(),t,.05);
+ revSyn.gain.setTargetAtTime(SY.hall,t,.05);revPerc.gain.setTargetAtTime(SY.hall*.5,t,.05)}
 function tone(m,t0,dur,lvl=.32){const f=hz(m),g=ctx.createGain(),flt=ctx.createBiquadFilter(),own=[g,flt];dur=Math.max(.08,dur*SY.dec/1.9);
  const open=SY.cut>=.999&&SY.ftyp==='lowpass',wah=open&&SY.lfot==='filter',q=wah?Math.max(SY.res,5):SY.res;
  // Tief-/Hochpass: Q ist die Resonanzspitze in dB; um die halbe Spitze leiser anschlagen, den Rest fängt der Limiter
@@ -534,11 +544,19 @@ function ac(){try{if(!ctx){ctx=new (window.AudioContext||window.webkitAudioConte
  const lim=ctx.createDynamicsCompressor();lim.threshold.value=-4;lim.knee.value=0;lim.ratio.value=20;lim.attack.value=.001;lim.release.value=.1;const outG=ctx.createGain();outG.gain.value=.85;master.connect(lim);lim.connect(outG);outG.connect(ctx.destination);
  hatBus=ctx.createGain();hatBus.gain.value=1;hatBus.connect(lim);bus=ctx.createGain();bus.gain.value=.8;trem=ctx.createGain();bus.connect(trem);trem.connect(master);
  dly=ctx.createDelay(1.5);fb=ctx.createGain();send=ctx.createGain();const lp=ctx.createBiquadFilter();lp.type='lowpass';lp.frequency.value=3500;
- trem.connect(send);send.connect(dly);dly.connect(lp);lp.connect(fb);fb.connect(dly);lp.connect(master);
+ // Dub-Echo: Wiederholungen werden oben und unten dünner
+ const hp=ctx.createBiquadFilter();hp.type='highpass';hp.frequency.value=180;
+ trem.connect(send);send.connect(dly);dly.connect(lp);lp.connect(hp);hp.connect(fb);fb.connect(dly);hp.connect(master);
+ // Hall: Faltung mit einem erzeugten Nachhall; Töne, Echo sowie Snare und Clap gehen hinein, Bassdrum und Bass nicht
+ rev=ctx.createConvolver();rev.buffer=nachhall(2.8);const revOut=ctx.createGain();revOut.gain.value=.8;rev.connect(revOut);revOut.connect(master);
+ revSyn=ctx.createGain();revSyn.gain.value=0;trem.connect(revSyn);hp.connect(revSyn);revSyn.connect(rev);
+ perc=ctx.createGain();perc.connect(master);revPerc=ctx.createGain();revPerc.gain.value=0;perc.connect(revPerc);revPerc.connect(rev);
  lfo=ctx.createOscillator();lfoP=ctx.createGain();lfoA=ctx.createGain();lfoF=ctx.createGain();lfo.connect(lfoP);lfo.connect(lfoA);lfo.connect(lfoF);lfoA.connect(trem.gain);lfo.start();
  applySynth();
  noise=ctx.createBuffer(1,ctx.sampleRate,ctx.sampleRate);const d=noise.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1}
  if(ctx.state==='suspended')ctx.resume();return true}catch(e){return false}}
+function nachhall(sek){const n=Math.floor(ctx.sampleRate*sek),b=ctx.createBuffer(2,n,ctx.sampleRate),an=ctx.sampleRate*.01;
+ for(let c=0;c<2;c++){const d=b.getChannelData(c);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/n,3.5)*Math.min(1,i/an)}return b}
 // Trommeln und Bass: nach dem Ende der Quelle alle Knoten des Schlags abhängen
 const fin=(src,...ns)=>{src.onended=()=>[src,...ns].forEach(n=>{try{n.disconnect()}catch(e){}})};
 function env(node,t,peak,dec,dest){const g=ctx.createGain();g.gain.setValueAtTime(peak,t);g.gain.setValueAtTime(peak,t+.004);g.gain.exponentialRampToValueAtTime(.001,t+.004+dec);node.connect(g);g.connect(dest||master);return g}
@@ -567,8 +585,8 @@ function kick(t){const P=DR.bd,o=ctx.createOscillator(),g=ctx.createGain(),f1=ki
  o.connect(g);g.connect(master);fin(o,g);o.start(t);o.stop(t+a+P.dec+.05)}
 function nz(t,type,freq,peak,dec,dest){const n=ctx.createBufferSource();n.buffer=noise;n.loopStart=0;const f=ctx.createBiquadFilter();f.type=type;f.frequency.value=freq;n.connect(f);fin(n,f,env(f,t,peak,dec,dest));n.start(t,Math.random()*.5);n.stop(t+dec+.03)}
 function hat(t,P,pk){nz(t,'highpass',P.pitch,pk*P.lvl,P.dec,hatBus)}
-function snare(t){const P=DR.sd,o=ctx.createOscillator();o.type='triangle';o.frequency.setValueAtTime(P.pitch,t);o.frequency.exponentialRampToValueAtTime(P.pitch*.68,t+.08);fin(o,env(o,t,.35*P.lvl,P.dec*.67));o.start(t);o.stop(t+P.dec+.05);if(P.snap)nz(t,'highpass',P.pitch*8.2,.32*P.lvl*P.snap,P.dec)}
-function clap(t){const P=DR.cp;[0,.012,.024].forEach(d=>nz(t+d,'bandpass',P.pitch,.28*P.lvl,P.dec))}
+function snare(t){const P=DR.sd,o=ctx.createOscillator();o.type='triangle';o.frequency.setValueAtTime(P.pitch,t);o.frequency.exponentialRampToValueAtTime(P.pitch*.68,t+.08);fin(o,env(o,t,.35*P.lvl,P.dec*.67,perc));o.start(t);o.stop(t+P.dec+.05);if(P.snap)nz(t,'highpass',P.pitch*8.2,.32*P.lvl*P.snap,P.dec,perc)}
+function clap(t){const P=DR.cp;[0,.012,.024].forEach(d=>nz(t+d,'bandpass',P.pitch,.28*P.lvl,P.dec,perc))}
 function bass(m,t){const o=ctx.createOscillator();o.type='sawtooth';o.frequency.value=hz(m);const f=ctx.createBiquadFilter();f.type='lowpass';const P=DR.bs;f.frequency.setValueAtTime(P.cut,t);f.frequency.exponentialRampToValueAtTime(Math.max(60,P.cut*.22),t+P.dec*.8);o.connect(f);fin(o,f,env(f,t,.22*P.lvl,P.dec));o.start(t);o.stop(t+P.dec+.03)}
 const ROWS=['bd','sd','cp','hh','oh','bs'].map(k=>[k]);
 const st=a=>{const r=Array(16).fill(0);a.forEach(i=>r[i]=1);return r};
@@ -576,7 +594,11 @@ const PRESETS={
  house:{bd:st([0,4,8,12]),sd:st([]),cp:st([4,12]),hh:st([0,1,3,4,5,7,8,9,11,12,13,15]),oh:st([2,6,10,14]),bs:st([2,6,10,14])},
  break:{bd:st([0,2,10,11]),sd:st([4,7,9,12,15]),cp:st([]),hh:st([0,2,4,6,8,10,12,14]),oh:st([]),bs:st([0,10])},
  boombap:{bd:st([0,7,10]),sd:st([4,12]),cp:st([12]),hh:st([0,2,4,6,8,10,12]),oh:st([14]),bs:st([0,7])},
+ bar25:{bd:st([0,4,8,12]),sd:st([]),cp:st([4,12]),hh:st([1,3,5,7,9,11,13,15]),oh:st([2,6,10,14]),bs:st([3,6,10,14])},
  leer:{bd:st([]),sd:st([]),cp:st([]),hh:st([]),oh:st([]),bs:st([])}};
+// Was ein Preset außer dem Muster einstellt. „Leeren“ ändert nur das Muster; die anderen setzen Swing und Trommelklang zurück.
+const PRESET_SET={bar25:{bpm:121,swing:58,dr:{bd:{dec:.5,pitch:48,sweep:1.3,stime:.08},cp:{pitch:2600,dec:.09,lvl:.6},hh:{dec:.03,pitch:8500,lvl:.75},oh:{dec:.14,pitch:7500,lvl:.6},bs:{dec:.32,cut:520,lvl:1.1}},
+ sy:{echo:.32,esync:'0.75',hall:.3}}};
 let PAT=JSON.parse(JSON.stringify(PRESETS.house));
 try{const sp=JSON.parse(localStorage.getItem('pento-beat')||'null');if(sp&&ROWS.every(([k])=>Array.isArray(sp[k])&&sp[k].length===16))PAT=sp}catch(e){}
 const savePat=()=>{try{localStorage.setItem('pento-beat',JSON.stringify(PAT))}catch(e){}};
@@ -594,7 +616,9 @@ const ahead=()=>document.hidden?1.6:.12;
 function sched(){if(!ctx)return;const s16=60/+document.getElementById('bpm').value/4;
  // nach Unterbrechung (Anruf, gesperrter Bildschirm) nicht alle verpassten Schläge auf einmal nachholen
  if(nextT<ctx.currentTime-.05)nextT=ctx.currentTime+.05;
- while(nextT<ctx.currentTime+ahead()){beat(stepI,nextT);nextT+=s16;stepI=(stepI+1)%16}
+ // Swing: jede zweite Sechzehntel rückt nach hinten (50 % gerade, 66 % triolisch)
+ const sw=s16*(2*SWING/100-1);
+ while(nextT<ctx.currentTime+ahead()){beat(stepI,nextT+(stepI%2?sw:0));nextT+=s16;stepI=(stepI+1)%16}
  if(timers.length>400)timers=timers.slice(-200)}
 // Bildschirm wach halten, solange Loop oder Drone klingen
 let wake=null;
@@ -637,11 +661,15 @@ async function share(){if(!sel.length)return;const url=location.href.split('#')[
 out.addEventListener('click',ev=>{if(ev.target.closest('#share'))share()});
 document.getElementById('rnd').addEventListener('click',zufall);
 // Optionen und Tempo bleiben im Browser gespeichert
-const OPTS=['chord','modes','lv','rhy'],bpmEl=document.getElementById('bpm');
+const OPTS=['chord','modes','lv','rhy'],bpmEl=document.getElementById('bpm'),swEl=document.getElementById('swing');
+let SWING=50;
+function setSwing(v){SWING=Math.max(50,Math.min(75,Math.round(+v)||50));swEl.value=SWING;document.getElementById('o-swing').textContent=SWING+' %'+(SWING===50?' ('+tx('straight')+')':'')}
 try{const o=JSON.parse(localStorage.getItem('pento-opts')||'null');if(o){OPTS.forEach(k=>{if(typeof o[k]==='boolean')document.getElementById(k).checked=o[k]});
- if(o.bpm>=+bpmEl.min&&o.bpm<=+bpmEl.max){bpmEl.value=o.bpm;document.getElementById('bpmv').textContent=bpmEl.value}}}catch(e){}
-const saveOpts=()=>{const o={bpm:+bpmEl.value};OPTS.forEach(k=>o[k]=document.getElementById(k).checked);try{localStorage.setItem('pento-opts',JSON.stringify(o))}catch(e){}};
+ if(o.bpm>=+bpmEl.min&&o.bpm<=+bpmEl.max){bpmEl.value=o.bpm;document.getElementById('bpmv').textContent=bpmEl.value}
+ if(o.swing>=50&&o.swing<=75)SWING=o.swing}}catch(e){}
+const saveOpts=()=>{const o={bpm:+bpmEl.value,swing:SWING};OPTS.forEach(k=>o[k]=document.getElementById(k).checked);try{localStorage.setItem('pento-opts',JSON.stringify(o))}catch(e){}};
 OPTS.forEach(k=>document.getElementById(k).addEventListener('change',saveOpts));bpmEl.addEventListener('change',saveOpts);
+setSwing(SWING);swEl.addEventListener('input',()=>setSwing(swEl.value));swEl.addEventListener('change',saveOpts);
 const lvUI=()=>{const m=document.getElementById('modes').checked,l=document.getElementById('lv');l.disabled=!m;l.closest('label').style.opacity=m?1:.45};lvUI();
 document.getElementById('modes').addEventListener('change',()=>{lvUI();info();if(sel.length===3)play()});
 document.getElementById('lv').addEventListener('change',()=>{info();if(sel.length===3)play()});
@@ -659,7 +687,12 @@ readSynth();
 (function dot(){const el=document.getElementById('lfodot');if(SY.lfot==='aus'||matchMedia('(prefers-reduced-motion: reduce)').matches){el.style.opacity=.2}else if(lfoHz()>12){el.style.opacity=(.3+.7*SY.depth).toFixed(2)}else{const ph=(performance.now()/1000*lfoHz())%1;el.style.opacity=(.25+.75*(.5+.5*Math.sin(ph*2*Math.PI))*SY.depth+.0).toFixed(2)}requestAnimationFrame(dot)})();
 buildSeq();
 document.getElementById('seqgrid').addEventListener('click',ev=>{const b=ev.target.closest('.sp');if(!b)return;const r=b.dataset.r,i=+b.dataset.i;PAT[r][i]=PAT[r][i]?0:1;b.setAttribute('aria-pressed',!!PAT[r][i]);savePat()});
-document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>{PAT=JSON.parse(JSON.stringify(PRESETS[b.dataset.preset]));syncSeq();savePat()}));
+function applyPreset(k){PAT=JSON.parse(JSON.stringify(PRESETS[k]));syncSeq();savePat();if(k==='leer')return;const S=PRESET_SET[k]||{};
+ setSwing(S.swing||50);DR=JSON.parse(JSON.stringify(DRDEF));if(S.dr)for(const q in S.dr)Object.assign(DR[q],S.dr[q]);saveDr();buildTrk();
+ if(S.bpm){bpmEl.value=S.bpm;document.getElementById('bpmv').textContent=S.bpm}
+ if(S.sy)for(const q in S.sy)document.getElementById('s-'+q).value=S.sy[q];
+ saveOpts();applySynth()}
+document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>applyPreset(b.dataset.preset)));
 function setOkt(d){OKT=Math.max(-2,Math.min(2,OKT+d));const v=document.getElementById('okt-v');v.textContent=(OKT>0?'+':OKT<0?'−':'')+Math.abs(OKT);
  document.getElementById('okt-down').disabled=OKT<=-2;document.getElementById('okt-up').disabled=OKT>=2;try{localStorage.setItem('pento-okt',OKT)}catch(e){}
  if(d){info();if(!loopOn)play()}}
@@ -675,7 +708,7 @@ DIDS.forEach(k=>{const el=document.getElementById('d-'+k);el.value=DD[k];el.addE
 document.getElementById('d-q').checked=!!DD.q;document.getElementById('d-q').addEventListener('change',e=>{DD.q=e.target.checked?1:0;droneUI();droneSet()});
 document.getElementById('drone').addEventListener('click',()=>{droneOn=!droneOn;if(droneOn)droneStart();else droneStop();droneUI();wakeSet()});
 droneUI();
-document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{LANG=b.dataset.lang;try{localStorage.setItem('pento-lang',LANG)}catch(e){}applyLang();setLoop(loopOn);droneUI();readSynth();buildSeq();buildTrk();setOkt(0)}));
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{LANG=b.dataset.lang;try{localStorage.setItem('pento-lang',LANG)}catch(e){}applyLang();setLoop(loopOn);droneUI();readSynth();buildSeq();buildTrk();setOkt(0);setSwing(SWING)}));
 }
 </script>
 <script>if('serviceWorker' in navigator && location.protocol.startsWith('http')){navigator.serviceWorker.register('sw.js').catch(()=>{})}</script>

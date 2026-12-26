@@ -107,6 +107,8 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
 .seqgrid .sp.q{background:var(--card)}
 .seqgrid .sp[aria-pressed=true]{background:var(--ink);border-color:var(--ink)}
 .seqgrid .sp[data-r=bs][aria-pressed=true]{background:var(--feuer);border-color:var(--feuer)}
+.seqgrid .sp[data-r=cg][aria-pressed=true]{background:var(--erde);border-color:var(--erde)}
+.seqgrid .sp[data-r=ak][aria-pressed=true]{background:var(--wasser);border-color:var(--wasser)}
 .seqgrid .sp.now{outline:2px solid var(--erde);outline-offset:1px}
 .seqgrid .sp:focus-visible{outline:3px solid var(--wasser);outline-offset:1px}
 .seqgrid .gap{margin-left:5px}
@@ -278,7 +280,7 @@ de:{title:'Pentagame-Orakel: Klang',
  chord:'Am Ende zusammen klingen lassen',modes:'60 Tonarten (Tripel transponiert)',lv:'Yin/Yang-Stufen (律 lǜ / 呂 lǚ)',rhy:'Schrittgröße als Zeit',
  vol:'Lautstärke',reg:'Lage',breath:'Atmen',detune:'Schwebung',fifth:'Quinte dazu',droneOn:'Drone an',droneOff:'Drone aus',asMel:'wie Melodie',okt:'Okt.',keynote:'Grundton',pickFirst:'Wähle zuerst ein Element.',
  presetsA:'Standardbeats',empty:'Leeren',
- beatNote:'Tippe auf ein Feld, um einen Schlag zu setzen oder zu löschen; tippe auf den Namen einer Spur, um ihren Klang einzustellen. Die Elementtöne klingen auf den Schritten 1, 5 und 9, mit „Schrittgröße als Zeit“ im Abstand von drei Sechzehnteln je Kreisschritt und sechs je Sternschritt. „Swing“ verschiebt jede zweite Sechzehntel nach hinten; „Bar 25“ stellt einen tiefen, schwingenden Minimal-House-Groove mit Echo und Hall ein.',
+ beatNote:'Tippe auf ein Feld, um einen Schlag zu setzen oder zu löschen; tippe auf den Namen einer Spur, um ihren Klang einzustellen. Die Elementtöne klingen auf den Schritten 1, 5 und 9, mit „Schrittgröße als Zeit“ im Abstand von drei Sechzehnteln je Kreisschritt und sechs je Sternschritt. „Swing“ verschiebt jede zweite Sechzehntel nach hinten; „Conga“ spielt reihum die Töne des Spruchs, „Dub-Akkord“ alle zugleich als kurzen Akkord ins Echo. „Bar 25“ stellt einen tiefen, schwingenden Minimal-House-Groove mit Echo und Hall ein.',
  shape:'Klang formen',octave:'Oktave',octDown:'− Oktave',octUp:'+ Oktave',octDownA:'Eine Oktave tiefer',octUpA:'Eine Oktave höher',
  timbre:'Klangfarbe',bell:'Glocke',sine:'Sinus',tri:'Dreieck',saw:'Sägezahn',sq:'Rechteck',att:'Anschlag',dec:'Ausklang (Decay)',etime:'Echo-Zeit',
  type:'Typ',lp:'Tiefpass',hp:'Hochpass',bp:'Bandpass',notch:'Kerbfilter',res:'Resonanz (Q)',fenv:'Hüllkurve (Menge)',fdec:'Hüllkurve (Decay)',fkey:'Key-Tracking',open:'offen',
@@ -294,7 +296,7 @@ de:{title:'Pentagame-Orakel: Klang',
  dirs:'Richtungen',fam:'Familie',mode:'Tonart',short:'kurz',long:'lang',up:'steigt ↗',down:'fällt ↘',more2:'Wähle eine zweite Farbe für ein Paar.',more3:'Wähle eine dritte Farbe für ein Tripel.',
  fams:['Gleichschritt','Gegenschritt','Wechselschritt'],
  modeOn:(p,n)=>`${p}-Modus auf ${n}`,semis:(w,k)=>`Wendung ${w} = ${k} Halbtöne über C`,yin:'Yin-Stufe 呂',yang:'Yang-Stufe 律',tri3:(w,y)=>`Wendung ${w}, ${y}-Dreieck`,
- rows:{bd:'Bassdrum',sd:'Snare',cp:'Clap',hh:'Hi-Hat',oh:'Offene HH',bs:'Bass'},stepN:'Schritt',trkReset:n=>`${n} zurücksetzen`,
+ rows:{bd:'Bassdrum',sd:'Snare',cp:'Clap',hh:'Hi-Hat',oh:'Offene HH',bs:'Bass',rm:'Rim',sh:'Shaker',cg:'Conga',ak:'Dub-Akkord'},tieCg:'Auf die Töne des Spruchs stimmen',melLoop:'Melodie im Loop spielen',stepN:'Schritt',trkReset:n=>`${n} zurücksetzen`,
  pitchEnv:'Pitch-Hüllkurve',envTime:'Hüllkurven-Zeit',tie:'Tie Pitch: auf Grundton des Spruchs stimmen',snap:'Rauschen (Snap)',colour:'Farbe',B:'H'},
 en:{title:'Pentagame Oracle: Sound',
  lead:'Choose two or three colours one after another. Each element has its tone from the Chinese pentatonic scale; Nourishing and Restraining rise, Receiving and Confronting fall. In the loop the tones sound on the first three beats of each bar.',
@@ -302,7 +304,7 @@ en:{title:'Pentagame Oracle: Sound',
  chord:'Let them sound together at the end',modes:'60 modes (triples transposed)',lv:'Yin/Yang pitches (律 lǜ / 呂 lǚ)',rhy:'Step size as time',
  vol:'Volume',reg:'Register',breath:'Breathing',detune:'Detune',fifth:'Add the fifth',droneOn:'Drone on',droneOff:'Drone off',asMel:'as melody',okt:'oct.',keynote:'Keynote',pickFirst:'Choose an element first.',
  presetsA:'Standard beats',empty:'Clear',
- beatNote:'Tap a cell to set or remove a hit; tap the name of a track to adjust its sound. The element tones sound on steps 1, 5 and 9; with “Step size as time” they are three sixteenths apart per circle step and six per star step. “Swing” moves every second sixteenth later; “Bar 25” sets a deep, swinging minimal house groove with echo and reverb.',
+ beatNote:'Tap a cell to set or remove a hit; tap the name of a track to adjust its sound. The element tones sound on steps 1, 5 and 9; with “Step size as time” they are three sixteenths apart per circle step and six per star step. “Swing” moves every second sixteenth later; “Conga” plays the tones of the reading in turn, “Dub chord” all of them at once as a short chord into the echo. “Bar 25” sets a deep, swinging minimal house groove with echo and reverb.',
  shape:'Shape the sound',octave:'Octave',octDown:'− Octave',octUp:'+ Octave',octDownA:'One octave lower',octUpA:'One octave higher',
  timbre:'Timbre',bell:'Bell',sine:'Sine',tri:'Triangle',saw:'Sawtooth',sq:'Square',att:'Attack',dec:'Decay',etime:'Echo time',
  type:'Type',lp:'Low-pass',hp:'High-pass',bp:'Band-pass',notch:'Notch',res:'Resonance (Q)',fenv:'Envelope (amount)',fdec:'Envelope (decay)',fkey:'Key tracking',open:'open',
@@ -318,7 +320,7 @@ en:{title:'Pentagame Oracle: Sound',
  dirs:'Directions',fam:'Family',mode:'Mode',short:'short',long:'long',up:'rises ↗',down:'falls ↘',more2:'Choose a second colour for a pair.',more3:'Choose a third colour for a triple.',
  fams:['Same step','Counter-step','Changing step'],
  modeOn:(p,n)=>`${p} mode on ${n}`,semis:(w,k)=>`turn ${w} = ${k} semitones above C`,yin:'Yin pitch 呂',yang:'Yang pitch 律',tri3:(w,y)=>`turn ${w}, ${y} triangle`,
- rows:{bd:'Bass drum',sd:'Snare',cp:'Clap',hh:'Hi-hat',oh:'Open HH',bs:'Bass'},stepN:'step',trkReset:n=>`Reset ${n}`,
+ rows:{bd:'Bass drum',sd:'Snare',cp:'Clap',hh:'Hi-hat',oh:'Open HH',bs:'Bass',rm:'Rim',sh:'Shaker',cg:'Conga',ak:'Dub chord'},tieCg:'Tune to the tones of the reading',melLoop:'Play the melody in the loop',stepN:'step',trkReset:n=>`Reset ${n}`,
  pitchEnv:'Pitch envelope',envTime:'Envelope time',tie:'Tie pitch: tune to the keynote of the reading',snap:'Noise (snap)',colour:'Colour',B:'B'}};
 const DON='https://www.paypal.com/ncp/payment/AYPMS7FFSSY36',donA=()=>`<a class="don" href="${DON}" target="_blank" rel="noopener">${tx('donate')}</a>`;
 const ABOUT={
@@ -331,7 +333,7 @@ de:{h:'Über diese App',s:[
  ['Die Töne',['Jedes Element hat seinen Ton aus der chinesischen Fünftonleiter: Erde gōng 宮, Metall shāng 商, Holz jué 角, Feuer zhǐ 徵 und Wasser yǔ 羽, hier auf C, D, E, G und A. Die Tonhöhe ist relativ; gōng ist der Grundton.',
   'Die Richtung eines Zugs bestimmt, wohin die Melodie geht: Nähren und Bändigen steigen zum nächsten passenden Ton, Annehmen und Sich stellen fallen. So klingt jedes Paar und jedes Tripel auf seine eigene Weise.',
   'Mit „60 Tonarten“ wird jedes Tripel nach seiner Wendung um null bis elf Halbtöne verschoben; die „Yin/Yang-Stufen“ legen es stattdessen auf die zwölf Stufen der alten chinesischen Tonreihe (律 lǜ und 呂 lǚ). „Schrittgröße als Zeit“ lässt Kreisschritte kurz und Sternschritte lang klingen.']],
- ['Spielen',['Der Loop wiederholt die Töne zu einem Beat, den du im Step-Sequencer selbst setzen kannst. Darunter liegen eine Drone auf dem Grundton der Auswahl und ein kleiner Synthesizer, mit dem sich Klangfarbe, Filter und Bewegung formen lassen. Swing, ein Echo im Takt und Hall geben dem Beat Raum; das Preset „Bar 25“ stellt einen tiefen, schwingenden Groove im Stil der Berliner Clubnächte ein. Deine Einstellungen bleiben in diesem Browser gespeichert.',
+ ['Spielen',['Der Loop wiederholt die Töne zu einem Beat, den du im Step-Sequencer selbst setzen kannst. Darunter liegen eine Drone auf dem Grundton der Auswahl und ein kleiner Synthesizer, mit dem sich Klangfarbe, Filter und Bewegung formen lassen. Swing, ein Echo im Takt und Hall geben dem Beat Raum, Congas und Dub-Akkorde spielen die Töne des Spruchs mit; das Preset „Bar 25“ stellt einen tiefen, schwingenden Groove im Stil der Berliner Clubnächte ein. Deine Einstellungen bleiben in diesem Browser gespeichert.',
   'Mit „Link teilen“ gibst du eine Auswahl weiter: Der Link öffnet dieselben Farben in derselben Reihenfolge und damit denselben Spruch.',
   'Die App lässt sich auf dem Handy oder Rechner installieren und funktioniert danach auch ohne Netz. Es gibt kein Konto und keine Auswertung; nur die Schriften werden beim ersten Laden von Google Fonts geholt.']],
  ['Unterstützen',['Die App ist frei zugänglich und ohne Werbung. Wenn sie dir etwas bedeutet, kannst du das Projekt mit einer Spende über PayPal unterstützen; der Knopf dafür steht unter jedem Spruch neben „Link teilen“ und hier. PayPal öffnet sich in einem neuen Fenster, die App selbst gibt dabei nichts weiter.','@don']],
@@ -345,7 +347,7 @@ en:{h:'About this app',s:[
  ['The tones',['Each element has its tone from the Chinese pentatonic scale: Earth gōng 宮, Metal shāng 商, Wood jué 角, Fire zhǐ 徵 and Water yǔ 羽, here on C, D, E, G and A. Pitch is relative; gōng is the keynote.',
   'The direction of a move decides where the melody goes: Nourishing and Restraining rise to the next matching tone, Receiving and Confronting fall. So every pair and every triple has a sound of its own.',
   'With “60 modes” each triple is transposed by zero to eleven semitones according to its turn; “Yin/Yang pitches” instead place it on the twelve pitches of the old Chinese series (律 lǜ and 呂 lǚ). “Step size as time” makes circle steps short and star steps long.']],
- ['Playing',['The loop repeats the tones over a beat that you can set yourself in the step sequencer. Below it are a drone on the keynote of your choice and a small synthesiser for shaping timbre, filter and movement. Swing, an echo in time and reverb give the beat space; the “Bar 25” preset sets a deep, swinging groove in the style of Berlin club nights. Your settings are kept in this browser.',
+ ['Playing',['The loop repeats the tones over a beat that you can set yourself in the step sequencer. Below it are a drone on the keynote of your choice and a small synthesiser for shaping timbre, filter and movement. Swing, an echo in time and reverb give the beat space, and congas and dub chords play along with the tones of the reading; the “Bar 25” preset sets a deep, swinging groove in the style of Berlin club nights. Your settings are kept in this browser.',
   'With “Share link” you can pass on a choice: the link opens the same colours in the same order, and so the same saying.',
   'You can install the app on a phone or computer, and it then works offline too. There is no account and no tracking; only the fonts are fetched from Google Fonts on first load.']],
  ['Support',['The app is free to use and has no adverts. If it means something to you, you can support the project with a donation via PayPal; the button is below every saying, next to “Share link”, and here. PayPal opens in a new window, and the app itself passes nothing on.','@don']],
@@ -560,7 +562,8 @@ function nachhall(sek){const n=Math.floor(ctx.sampleRate*sek),b=ctx.createBuffer
 // Trommeln und Bass: nach dem Ende der Quelle alle Knoten des Schlags abhängen
 const fin=(src,...ns)=>{src.onended=()=>[src,...ns].forEach(n=>{try{n.disconnect()}catch(e){}})};
 function env(node,t,peak,dec,dest){const g=ctx.createGain();g.gain.setValueAtTime(peak,t);g.gain.setValueAtTime(peak,t+.004);g.gain.exponentialRampToValueAtTime(.001,t+.004+dec);node.connect(g);g.connect(dest||master);return g}
-const DRDEF={bd:{lvl:1,att:0,dec:.35,pitch:45,sweep:1.74,stime:.12,tie:0},sd:{lvl:1,dec:.18,pitch:220,snap:1},cp:{lvl:1,dec:.16,pitch:1500},hh:{lvl:1,dec:.05,pitch:7000},oh:{lvl:1,dec:.2,pitch:7000},bs:{lvl:1,dec:.22,cut:900}};
+const DRDEF={bd:{lvl:1,att:0,dec:.35,pitch:45,sweep:1.74,stime:.12,tie:0},sd:{lvl:1,dec:.18,pitch:220,snap:1},cp:{lvl:1,dec:.16,pitch:1500},hh:{lvl:1,dec:.05,pitch:7000},oh:{lvl:1,dec:.2,pitch:7000},bs:{lvl:1,dec:.22,cut:900},
+ rm:{lvl:1,dec:.04,pitch:1700},sh:{lvl:1,dec:.06,pitch:6000},cg:{lvl:1,dec:.25,pitch:200,tie:1},ak:{lvl:1,dec:.35,cut:1400,mel:1}};
 let DR=JSON.parse(JSON.stringify(DRDEF)),TRK='bd';
 try{const d=JSON.parse(localStorage.getItem('pento-drums')||'null');if(d)for(const k in DRDEF)for(const q in DRDEF[k])if(d[k]&&typeof d[k][q]==='number')DR[k][q]=d[k][q]}catch(e){}
 const DRUI={
@@ -569,14 +572,18 @@ const DRUI={
  cp:[['lvl','vol',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.04,.8,.01,v=>Math.round(v*1000)+' ms'],['pitch','colour',500,5000,10,v=>v+' Hz']],
  hh:[['lvl','vol',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.01,.25,.005,v=>Math.round(v*1000)+' ms'],['pitch','colour',2500,14000,50,v=>v+' Hz']],
  oh:[['lvl','vol',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.05,1.2,.01,v=>Math.round(v*1000)+' ms'],['pitch','colour',2500,14000,50,v=>v+' Hz']],
- bs:[['lvl','vol',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.05,1.2,.01,v=>Math.round(v*1000)+' ms'],['cut','Filter',150,5000,10,v=>v+' Hz']]};
+ bs:[['lvl','vol',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.05,1.2,.01,v=>Math.round(v*1000)+' ms'],['cut','Filter',150,5000,10,v=>v+' Hz']],
+ rm:[['lvl','vol',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.01,.2,.005,v=>Math.round(v*1000)+' ms'],['pitch','colour',800,3500,10,v=>v+' Hz']],
+ sh:[['lvl','vol',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.02,.3,.005,v=>Math.round(v*1000)+' ms'],['pitch','colour',2000,12000,50,v=>v+' Hz']],
+ cg:[['lvl','vol',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.05,.8,.01,v=>Math.round(v*1000)+' ms'],['pitch','Pitch',100,400,1,v=>v+' Hz'],['tie','tieCg','chk']],
+ ak:[['lvl','vol',0,1.5,.01,v=>Math.round(v*100)+' %'],['dec','Decay',.08,1.5,.01,v=>Math.round(v*1000)+' ms'],['cut','Filter',300,5000,10,v=>v+' Hz'],['mel','melLoop','chk']]};
 const lab=k=>L[LANG][k]||k;
 function buildTrk(){const n=tx('rows')[TRK];let h=`<h3>${n}</h3><div class="sgrid">`;
  DRUI[TRK].forEach(([q,lb,a,b,st,fm])=>{if(a==='chk')h+=`<label class="sl chk wide"><input type="checkbox" data-q="${q}" ${DR[TRK][q]?'checked':''}> ${lab(lb)}</label>`;
   else h+=`<label class="sl">${lab(lb)} <output data-o="${q}">${fm(DR[TRK][q])}</output><input type="range" data-q="${q}" min="${a}" max="${b}" step="${st}" value="${DR[TRK][q]}"></label>`});
  h+=`</div><div class="ctrl" style="margin-top:8px"><button class="b sm" id="trk-reset">${tx('trkReset')(n)}</button></div>`;
  const el=document.getElementById('trk');el.innerHTML=h;tieUI()}
-function tieUI(){if(TRK!=='bd')return;const r=document.querySelector('#trk input[data-q=pitch]');if(r){r.disabled=!!DR.bd.tie;const o=document.querySelector('#trk output[data-o=pitch]');o.textContent=DR.bd.tie?tx('keynote'):DR.bd.pitch+' Hz'}}
+function tieUI(){if(TRK!=='bd'&&TRK!=='cg')return;const P=DR[TRK],r=document.querySelector('#trk input[data-q=pitch]');if(r){r.disabled=!!P.tie;const o=document.querySelector('#trk output[data-o=pitch]');o.textContent=P.tie?(TRK==='bd'?tx('keynote'):tx('tones')):P.pitch+' Hz'}}
 const saveDr=()=>{try{localStorage.setItem('pento-drums',JSON.stringify(DR))}catch(e){}};
 function kickHz(){if(DR.bd.tie&&sel.length){let f=hz(current().mel[0]);while(f>80)f/=2;while(f<40)f*=2;return f}return DR.bd.pitch}
 function kick(t){const P=DR.bd,o=ctx.createOscillator(),g=ctx.createGain(),f1=kickHz(),f0=f1*Math.pow(2,P.sweep),a=P.att/1000,pk=.9*P.lvl;
@@ -588,28 +595,45 @@ function hat(t,P,pk){nz(t,'highpass',P.pitch,pk*P.lvl,P.dec,hatBus)}
 function snare(t){const P=DR.sd,o=ctx.createOscillator();o.type='triangle';o.frequency.setValueAtTime(P.pitch,t);o.frequency.exponentialRampToValueAtTime(P.pitch*.68,t+.08);fin(o,env(o,t,.35*P.lvl,P.dec*.67,perc));o.start(t);o.stop(t+P.dec+.05);if(P.snap)nz(t,'highpass',P.pitch*8.2,.32*P.lvl*P.snap,P.dec,perc)}
 function clap(t){const P=DR.cp;[0,.012,.024].forEach(d=>nz(t+d,'bandpass',P.pitch,.28*P.lvl,P.dec,perc))}
 function bass(m,t){const o=ctx.createOscillator();o.type='sawtooth';o.frequency.value=hz(m);const f=ctx.createBiquadFilter();f.type='lowpass';const P=DR.bs;f.frequency.setValueAtTime(P.cut,t);f.frequency.exponentialRampToValueAtTime(Math.max(60,P.cut*.22),t+P.dec*.8);o.connect(f);fin(o,f,env(f,t,.22*P.lvl,P.dec));o.start(t);o.stop(t+P.dec+.03)}
-const ROWS=['bd','sd','cp','hh','oh','bs'].map(k=>[k]);
+// Rim: kurzer, trockener Klick; Shaker: Rauschen mit weichem Anschlag; Conga: gestimmt, reihum auf den Tönen des Spruchs
+function rim(t){const P=DR.rm,o=ctx.createOscillator();o.type='triangle';o.frequency.setValueAtTime(P.pitch,t);fin(o,env(o,t,.3*P.lvl,P.dec,perc));o.start(t);o.stop(t+P.dec+.03);nz(t,'bandpass',P.pitch*2.3,.22*P.lvl,.012,perc)}
+function shaker(t){const P=DR.sh,n=ctx.createBufferSource();n.buffer=noise;const f=ctx.createBiquadFilter();f.type='bandpass';f.frequency.value=P.pitch;f.Q.value=1.2;const g=ctx.createGain(),pk=.3*P.lvl;
+ g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(Math.max(.0002,pk),t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+.012+P.dec);n.connect(f);f.connect(g);g.connect(perc);fin(n,f,g);n.start(t,Math.random()*.5);n.stop(t+P.dec+.05)}
+function congaHz(i){const P=DR.cg;if(P.tie&&sel.length){const mel=current().mel,k=PAT.cg.slice(0,i).filter(Boolean).length;let f=hz(mel[k%mel.length]);while(f>330)f/=2;while(f<150)f*=2;return f}return P.pitch}
+function conga(t,f){const P=DR.cg,o=ctx.createOscillator();o.type='sine';o.frequency.setValueAtTime(f*1.3,t);o.frequency.exponentialRampToValueAtTime(f,t+.025);fin(o,env(o,t,.5*P.lvl,P.dec,perc));o.start(t);o.stop(t+P.dec+.05);nz(t,'bandpass',f*6,.08*P.lvl,.02,perc)}
+// Dub-Akkord: alle Töne des Spruchs zugleich, je zwei leicht verstimmte Sägezähne, durch einen sich schließenden Filter;
+// geht über den Synth-Bus, also in Echo und Hall
+function stab(mel,t){const P=DR.ak,f=ctx.createBiquadFilter(),g=ctx.createGain(),os=[];f.type='lowpass';f.Q.value=4;
+ f.frequency.setValueAtTime(P.cut,t);f.frequency.exponentialRampToValueAtTime(Math.max(150,P.cut*.3),t+P.dec);
+ mel.forEach(m=>[-7,7].forEach(d=>{const o=ctx.createOscillator();o.type='sawtooth';o.frequency.value=hz(m);o.detune.value=d;o.connect(f);o.start(t);o.stop(t+P.dec+.05);os.push(o)}));
+ const pk=Math.max(.0002,.32*P.lvl/Math.sqrt(os.length));g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(pk,t+.006);g.gain.exponentialRampToValueAtTime(.0001,t+P.dec);
+ f.connect(g);g.connect(bus);os[0].onended=()=>[...os,f,g].forEach(n=>{try{n.disconnect()}catch(e){}})}
+const ROWS=['bd','sd','cp','rm','hh','oh','sh','cg','bs','ak'].map(k=>[k]);
+// Muster ergänzen: fehlende Reihen (ältere gespeicherte Muster, Presets) leer
+const voll=p=>{ROWS.forEach(([k])=>{if(!Array.isArray(p[k])||p[k].length!==16)p[k]=Array(16).fill(0)});return p};
 const st=a=>{const r=Array(16).fill(0);a.forEach(i=>r[i]=1);return r};
 const PRESETS={
  house:{bd:st([0,4,8,12]),sd:st([]),cp:st([4,12]),hh:st([0,1,3,4,5,7,8,9,11,12,13,15]),oh:st([2,6,10,14]),bs:st([2,6,10,14])},
  break:{bd:st([0,2,10,11]),sd:st([4,7,9,12,15]),cp:st([]),hh:st([0,2,4,6,8,10,12,14]),oh:st([]),bs:st([0,10])},
  boombap:{bd:st([0,7,10]),sd:st([4,12]),cp:st([12]),hh:st([0,2,4,6,8,10,12]),oh:st([14]),bs:st([0,7])},
- bar25:{bd:st([0,4,8,12]),sd:st([]),cp:st([4,12]),hh:st([1,3,5,7,9,11,13,15]),oh:st([2,6,10,14]),bs:st([3,6,10,14])},
+ bar25:{bd:st([0,4,8,12]),sd:st([]),cp:st([4,12]),rm:st([10,15]),hh:st([1,3,5,7,9,11,13,15]),oh:st([2,6,10,14]),sh:st([0,2,4,6,8,10,12,14]),cg:st([1,7,9]),bs:st([3,6,10,14]),ak:st([6,14])},
  leer:{bd:st([]),sd:st([]),cp:st([]),hh:st([]),oh:st([]),bs:st([])}};
 // Was ein Preset außer dem Muster einstellt. „Leeren“ ändert nur das Muster; die anderen setzen Swing und Trommelklang zurück.
-const PRESET_SET={bar25:{bpm:121,swing:58,dr:{bd:{dec:.5,pitch:48,sweep:1.3,stime:.08},cp:{pitch:2600,dec:.09,lvl:.6},hh:{dec:.03,pitch:8500,lvl:.75},oh:{dec:.14,pitch:7500,lvl:.6},bs:{dec:.32,cut:520,lvl:1.1}},
+const PRESET_SET={bar25:{bpm:121,swing:58,dr:{bd:{dec:.5,pitch:48,sweep:1.3,stime:.08},cp:{pitch:2600,dec:.09,lvl:.6},hh:{dec:.03,pitch:8500,lvl:.75},oh:{dec:.14,pitch:7500,lvl:.6},bs:{dec:.32,cut:520,lvl:1.1},rm:{lvl:.7},sh:{lvl:.45},cg:{lvl:.8},ak:{dec:.3,cut:1500,mel:0}},
  sy:{echo:.32,esync:'0.75',hall:.3}}};
-let PAT=JSON.parse(JSON.stringify(PRESETS.house));
-try{const sp=JSON.parse(localStorage.getItem('pento-beat')||'null');if(sp&&ROWS.every(([k])=>Array.isArray(sp[k])&&sp[k].length===16))PAT=sp}catch(e){}
+let PAT=voll(JSON.parse(JSON.stringify(PRESETS.house)));
+try{const sp=JSON.parse(localStorage.getItem('pento-beat')||'null');if(sp&&['bd','sd','cp','hh','oh','bs'].every(k=>Array.isArray(sp[k])&&sp[k].length===16))PAT=voll(sp)}catch(e){}
 const savePat=()=>{try{localStorage.setItem('pento-beat',JSON.stringify(PAT))}catch(e){}};
 function buildSeq(){const g=document.getElementById('seqgrid');let h='<span></span>';for(let i=0;i<16;i++)h+=`<span class="num2${i%4===0&&i?' gap':''}">${i%4===0?i+1:''}</span>`;
  ROWS.forEach(([k])=>{const n=tx('rows')[k];h+=`<button class="rl" data-trk="${k}" aria-pressed="${k===TRK}">${n}</button>`;for(let i=0;i<16;i++)h+=`<button class="sp${Math.floor(i/4)%2?' q':''}${i%4===0&&i?' gap':''}" data-r="${k}" data-i="${i}" aria-pressed="${!!PAT[k][i]}" aria-label="${n}, ${tx('stepN')} ${i+1}"></button>`});g.innerHTML=h}
 function syncSeq(){document.querySelectorAll('#seqgrid .sp').forEach(b=>b.setAttribute('aria-pressed',!!PAT[b.dataset.r][+b.dataset.i]))}
 function showStep(i){document.querySelectorAll('#seqgrid .sp.now').forEach(b=>b.classList.remove('now'));if(i>=0)document.querySelectorAll(`#seqgrid .sp[data-i="${i}"]`).forEach(b=>b.classList.add('now'))}
-function beat(i,t){if(PAT.bd[i])kick(t);if(PAT.sd[i])snare(t);if(PAT.cp[i])clap(t);
+function beat(i,t){if(PAT.bd[i])kick(t);if(PAT.sd[i])snare(t);if(PAT.cp[i])clap(t);if(PAT.rm[i])rim(t);if(PAT.sh[i])shaker(t);if(PAT.cg[i])conga(t,congaHz(i));
  if(PAT.oh[i])hat(t,DR.oh,.38);else if(PAT.hh[i])hat(t,DR.hh,.45);
  timers.push(setTimeout(()=>{if(loopOn)showStep(i)},Math.max(0,(t-ctx.currentTime)*1000)));
  const mel=current().mel;if(mel.length>0&&PAT.bs[i])bass(mel[0]-24,t);
+ if(mel.length>0&&PAT.ak[i]){stab(mel,t);sel.forEach(e=>flash(e,Math.max(0,t-ctx.currentTime)))}
+ if(!DR.ak.mel)return;
  const u=document.getElementById('rhy').checked?3:4,j=offs().findIndex(x=>x*u===i);if(j>=0&&j<mel.length){tone(mel[j],t,.6,.26);flash(sel[j],Math.max(0,t-ctx.currentTime))}}
 // Im Hintergrund drosseln Browser Timer auf etwa 1 s; dann weiter vorausplanen, damit der Loop nicht abreißt
 const ahead=()=>document.hidden?1.6:.12;
@@ -687,7 +711,7 @@ readSynth();
 (function dot(){const el=document.getElementById('lfodot');if(SY.lfot==='aus'||matchMedia('(prefers-reduced-motion: reduce)').matches){el.style.opacity=.2}else if(lfoHz()>12){el.style.opacity=(.3+.7*SY.depth).toFixed(2)}else{const ph=(performance.now()/1000*lfoHz())%1;el.style.opacity=(.25+.75*(.5+.5*Math.sin(ph*2*Math.PI))*SY.depth+.0).toFixed(2)}requestAnimationFrame(dot)})();
 buildSeq();
 document.getElementById('seqgrid').addEventListener('click',ev=>{const b=ev.target.closest('.sp');if(!b)return;const r=b.dataset.r,i=+b.dataset.i;PAT[r][i]=PAT[r][i]?0:1;b.setAttribute('aria-pressed',!!PAT[r][i]);savePat()});
-function applyPreset(k){PAT=JSON.parse(JSON.stringify(PRESETS[k]));syncSeq();savePat();if(k==='leer')return;const S=PRESET_SET[k]||{};
+function applyPreset(k){PAT=voll(JSON.parse(JSON.stringify(PRESETS[k])));syncSeq();savePat();if(k==='leer')return;const S=PRESET_SET[k]||{};
  setSwing(S.swing||50);DR=JSON.parse(JSON.stringify(DRDEF));if(S.dr)for(const q in S.dr)Object.assign(DR[q],S.dr[q]);saveDr();buildTrk();
  if(S.bpm){bpmEl.value=S.bpm;document.getElementById('bpmv').textContent=S.bpm}
  if(S.sy)for(const q in S.sy)document.getElementById('s-'+q).value=S.sy[q];
@@ -702,7 +726,7 @@ document.getElementById('seqgrid').addEventListener('click',ev=>{const b=ev.targ
 const trkEl=document.getElementById('trk');
 trkEl.addEventListener('input',ev=>{const q=ev.target.dataset.q;if(!q)return;DR[TRK][q]=ev.target.type==='checkbox'?(ev.target.checked?1:0):+ev.target.value;
  const it=DRUI[TRK].find(x=>x[0]===q);const o=trkEl.querySelector(`output[data-o="${q}"]`);if(o&&it[5])o.textContent=it[5](DR[TRK][q]);tieUI();saveDr()});
-trkEl.addEventListener('change',ev=>{if(ev.target.type==='range'&&!loopOn&&ac()){const t=ctx.currentTime+.02;({bd:kick,sd:snare,cp:clap,hh:t=>hat(t,DR.hh,.45),oh:t=>hat(t,DR.oh,.38),bs:t=>bass((sel.length?current().mel[0]:60)-24,t)})[TRK](t)}});
+trkEl.addEventListener('change',ev=>{if(ev.target.type==='range'&&!loopOn&&ac()){const t=ctx.currentTime+.02;({bd:kick,sd:snare,cp:clap,hh:t=>hat(t,DR.hh,.45),oh:t=>hat(t,DR.oh,.38),bs:t=>bass((sel.length?current().mel[0]:60)-24,t),rm:rim,sh:shaker,cg:t=>conga(t,congaHz(0)),ak:t=>stab(sel.length?current().mel:[60,64,67],t)})[TRK](t)}});
 trkEl.addEventListener('click',ev=>{if(ev.target.id==='trk-reset'){DR[TRK]=JSON.parse(JSON.stringify(DRDEF[TRK]));saveDr();buildTrk()}});
 DIDS.forEach(k=>{const el=document.getElementById('d-'+k);el.value=DD[k];el.addEventListener('input',()=>{DD[k]=+el.value;droneUI();droneSet()})});
 document.getElementById('d-q').checked=!!DD.q;document.getElementById('d-q').addEventListener('change',e=>{DD.q=e.target.checked?1:0;droneUI();droneSet()});

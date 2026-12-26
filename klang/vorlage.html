@@ -112,7 +112,7 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
 .seqgrid .sp[data-v="2"]{box-shadow:inset 0 0 0 3px var(--bg)}
 .seqgrid .sp[data-v="3"]{opacity:.4}
 .tapmode{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:2px 0 10px;font-size:14px;color:var(--mute)}
-.tapmode button.b[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.tapmode button.b[aria-pressed=true],.presets button.b[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .seqgrid .sp.now{outline:2px solid var(--erde);outline-offset:1px}
 .seqgrid .sp:focus-visible{outline:3px solid var(--wasser);outline-offset:1px}
 .seqgrid .gap{margin-left:5px}
@@ -205,11 +205,11 @@ button.b.sm{min-height:40px;padding:6px 12px;font-size:15px}
       <details class="synth" id="beatbox">
         <summary>Beat</summary>
         <div class="presets" role="group" data-ia="presetsA">
-          <button class="b sm" data-preset="house">House</button>
-          <button class="b sm" data-preset="break">Breakbeat</button>
-          <button class="b sm" data-preset="boombap">Hip-Hop</button>
-          <button class="b sm" data-preset="bar25">Bar 25</button>
-          <button class="b sm" data-preset="sisyphos">Sisyphos</button>
+          <button class="b sm" data-preset="house" aria-pressed="false">House</button>
+          <button class="b sm" data-preset="break" aria-pressed="false">Breakbeat</button>
+          <button class="b sm" data-preset="boombap" aria-pressed="false">Hip-Hop</button>
+          <button class="b sm" data-preset="bar25" aria-pressed="false">Bar 25</button>
+          <button class="b sm" data-preset="sisyphos" aria-pressed="false">Sisyphos</button>
           <button class="b sm" data-preset="leer" data-t="empty"></button>
         </div>
         <div class="sgrid"><label class="sl">Swing <output id="o-swing"></output><input type="range" id="swing" min="50" max="75" step="1" value="50"></label></div>
@@ -709,7 +709,7 @@ try{const o=JSON.parse(localStorage.getItem('pento-opts')||'null');if(o){OPTS.fo
  if(o.swing>=50&&o.swing<=75)SWING=o.swing}}catch(e){}
 const saveOpts=()=>{const o={bpm:+bpmEl.value,swing:SWING};OPTS.forEach(k=>o[k]=document.getElementById(k).checked);try{localStorage.setItem('pento-opts',JSON.stringify(o))}catch(e){}};
 OPTS.forEach(k=>document.getElementById(k).addEventListener('change',saveOpts));bpmEl.addEventListener('change',saveOpts);
-setSwing(SWING);swEl.addEventListener('input',()=>setSwing(swEl.value));swEl.addEventListener('change',saveOpts);
+setSwing(SWING);swEl.addEventListener('input',()=>{setSwing(swEl.value);edited()});swEl.addEventListener('change',saveOpts);
 const lvUI=()=>{const m=document.getElementById('modes').checked,l=document.getElementById('lv');l.disabled=!m;l.closest('label').style.opacity=m?1:.45};lvUI();
 document.getElementById('modes').addEventListener('change',()=>{lvUI();info();if(sel.length===3)play()});
 document.getElementById('lv').addEventListener('change',()=>{info();if(sel.length===3)play()});
@@ -726,16 +726,21 @@ document.getElementById('s-reset').addEventListener('click',()=>{IDS.forEach(k=>
 readSynth();
 (function dot(){const el=document.getElementById('lfodot');if(SY.lfot==='aus'||matchMedia('(prefers-reduced-motion: reduce)').matches){el.style.opacity=.2}else if(lfoHz()>12){el.style.opacity=(.3+.7*SY.depth).toFixed(2)}else{const ph=(performance.now()/1000*lfoHz())%1;el.style.opacity=(.25+.75*(.5+.5*Math.sin(ph*2*Math.PI))*SY.depth+.0).toFixed(2)}requestAnimationFrame(dot)})();
 buildSeq();
-document.getElementById('seqgrid').addEventListener('click',ev=>{const b=ev.target.closest('.sp');if(!b)return;const r=b.dataset.r,i=+b.dataset.i;PAT[r][i]=PAT[r][i]===TAPV?0:TAPV;cell(b);savePat()});
+document.getElementById('seqgrid').addEventListener('click',ev=>{const b=ev.target.closest('.sp');if(!b)return;const r=b.dataset.r,i=+b.dataset.i;PAT[r][i]=PAT[r][i]===TAPV?0:TAPV;cell(b);edited();savePat()});
 // Was ein Tippen setzt: Schlag (wie bisher an/aus), laut oder leise
 let TAPV=1;
 document.querySelectorAll('.tapmode [data-v]').forEach(b=>b.addEventListener('click',()=>{TAPV=+b.dataset.v;document.querySelectorAll('.tapmode [data-v]').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
-function applyPreset(k){PAT=voll(JSON.parse(JSON.stringify(PRESETS[k])));syncSeq();savePat();if(k==='leer')return;const S=PRESET_SET[k]||{};
+let PRE='';try{PRE=localStorage.getItem('pento-preset')||''}catch(e){}
+function markPreset(k){PRE=k&&k!=='leer'?k:'';document.querySelectorAll('.presets [data-preset]').forEach(b=>{if(b.dataset.preset!=='leer')b.setAttribute('aria-pressed',b.dataset.preset===PRE)});
+ try{if(PRE)localStorage.setItem('pento-preset',PRE);else localStorage.removeItem('pento-preset')}catch(e){}}
+const edited=()=>{if(PRE)markPreset('')};
+function applyPreset(k){markPreset(k);PAT=voll(JSON.parse(JSON.stringify(PRESETS[k])));syncSeq();savePat();if(k==='leer')return;const S=PRESET_SET[k]||{};
  setSwing(S.swing||50);DR=JSON.parse(JSON.stringify(DRDEF));if(S.dr)for(const q in S.dr)Object.assign(DR[q],S.dr[q]);saveDr();buildTrk();
  if(S.bpm){bpmEl.value=S.bpm;document.getElementById('bpmv').textContent=S.bpm}
  if(S.sy)for(const q in S.sy)document.getElementById('s-'+q).value=S.sy[q];
  saveOpts();applySynth()}
 document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>applyPreset(b.dataset.preset)));
+markPreset(PRE);
 function setOkt(d){OKT=Math.max(-2,Math.min(2,OKT+d));const v=document.getElementById('okt-v');v.textContent=(OKT>0?'+':OKT<0?'−':'')+Math.abs(OKT);
  document.getElementById('okt-down').disabled=OKT<=-2;document.getElementById('okt-up').disabled=OKT>=2;try{localStorage.setItem('pento-okt',OKT)}catch(e){}
  if(d){info();if(!loopOn)play()}}
@@ -743,10 +748,10 @@ document.getElementById('okt-down').addEventListener('click',()=>setOkt(-1));doc
 buildTrk();
 document.getElementById('seqgrid').addEventListener('click',ev=>{const b=ev.target.closest('.rl');if(!b)return;TRK=b.dataset.trk;document.querySelectorAll('#seqgrid .rl').forEach(x=>x.setAttribute('aria-pressed',x===b));buildTrk()});
 const trkEl=document.getElementById('trk');
-trkEl.addEventListener('input',ev=>{const q=ev.target.dataset.q;if(!q)return;DR[TRK][q]=ev.target.type==='checkbox'?(ev.target.checked?1:0):+ev.target.value;
+trkEl.addEventListener('input',ev=>{const q=ev.target.dataset.q;if(!q)return;edited();DR[TRK][q]=ev.target.type==='checkbox'?(ev.target.checked?1:0):+ev.target.value;
  const it=DRUI[TRK].find(x=>x[0]===q);const o=trkEl.querySelector(`output[data-o="${q}"]`);if(o&&it[5])o.textContent=it[5](DR[TRK][q]);tieUI();saveDr()});
 trkEl.addEventListener('change',ev=>{if(ev.target.type==='range'&&!loopOn&&ac()){const t=ctx.currentTime+.02;({bd:kick,sd:snare,cp:clap,hh:t=>hat(t,DR.hh,.45),oh:t=>hat(t,DR.oh,.38),bs:t=>bass((sel.length?current().mel[0]:60)-24,t),rm:rim,sh:shaker,cg:t=>conga(t,congaHz(0)),ak:t=>stab(sel.length?current().mel:[60,64,67],t)})[TRK](t)}});
-trkEl.addEventListener('click',ev=>{if(ev.target.id==='trk-reset'){DR[TRK]=JSON.parse(JSON.stringify(DRDEF[TRK]));saveDr();buildTrk()}});
+trkEl.addEventListener('click',ev=>{if(ev.target.id==='trk-reset'){edited();DR[TRK]=JSON.parse(JSON.stringify(DRDEF[TRK]));saveDr();buildTrk()}});
 DIDS.forEach(k=>{const el=document.getElementById('d-'+k);el.value=DD[k];el.addEventListener('input',()=>{DD[k]=+el.value;droneUI();droneSet()})});
 document.getElementById('d-q').checked=!!DD.q;document.getElementById('d-q').addEventListener('change',e=>{DD.q=e.target.checked?1:0;droneUI();droneSet()});
 document.getElementById('drone').addEventListener('click',()=>{droneOn=!droneOn;if(droneOn)droneStart();else droneStop();droneUI();wakeSet()});

@@ -145,13 +145,13 @@ def paare(P, T, ui):
             vorn = [mischung(n, t, '0.42em') for n, t in sorted(T.items()) if t['elemente'][:2] == [a, b]]
             hinten = [mischung(n, t, '0.42em') for n, t in sorted(T.items()) if t['elemente'][1:] == [a, b]]
             out.append('  {{\\small %s}\\par\\smallskip' % ui['texte']['AlleSechsTripel'])
-            out.append('   \\begin{tabular*}{\\linewidth}{@{}l@{\\extracolsep{\\fill}}lllll@{}}')
+            out.append('   \\begin{tabular*}{\\linewidth}{@{}l@{\\extracolsep{\\fill}}l@{}l@{}l@{}l@{}l@{}}')
             out.append('   %s' % ' & '.join(vorn + hinten))
             out.append('   \\end{tabular*}\\par')
             rest = [x for x in EL if x not in (a, b)]
             ergaenzt = [mischung(n, t, '0.42em') for n, t in sorted(T.items()) if sorted(t['elemente']) == sorted(rest)]
             out.append('  \\smallskip{\\small %s}\\par\\smallskip' % ui['texte']['ErgaenztTripel'])
-            out.append('   \\begin{tabular*}{\\linewidth}{@{}l@{\\extracolsep{\\fill}}lllll@{}}')
+            out.append('   \\begin{tabular*}{\\linewidth}{@{}l@{\\extracolsep{\\fill}}l@{}l@{}l@{}l@{}l@{}}')
             out.append('   %s' % ' & '.join(ergaenzt))
             out.append('   \\end{tabular*}\\par')
             out.append('  \\smallskip{\\small %s~\\hyperlink{paar:%s-%s}{\\textit{\\paarzeichenvon{%d}~%s}}}\\par}' % (

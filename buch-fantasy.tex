@@ -120,6 +120,9 @@
 \cfoot*{\pagemark}
 \setkomafont{pageheadfoot}{\small\scshape}
 \setkomafont{pagenumber}{\small}
+% Kopfzeile näher an den Text und weiter weg von der Schnittkante, wie im Orakelbuch; der Satzspiegel bleibt, wo er ist
+\addtolength{\topmargin}{\dimexpr\headsep-3mm\relax}
+\setlength{\headsep}{3mm}
 \setkomafont{disposition}{\normalfont\bfseries}
 \RedeclareSectionCommand[beforeskip=0pt,afterskip=1.5\baselineskip]{chapter}
 \setlength{\parindent}{1.2em}

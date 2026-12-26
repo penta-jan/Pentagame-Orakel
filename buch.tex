@@ -20,9 +20,11 @@
 \input{kapitel/\sprache/tripel}
 \input{kapitel/\sprache/nachbarn}
 \input{kapitel/\sprache/geschichten}
-\input{kapitel/\sprache/pfade}
+% „Die Pfade“ und „Die Mathematik des Pentagame“ gehören nicht mehr zum Orakelbuch, sondern in ein eigenes Buch
+% (Jan, 24.12.2026). Zum Ansehen: xelatex "\def\mitmathematik{1}\input{main}"
+\ifdefined\mitmathematik\input{kapitel/\sprache/pfade}\fi
 \input{kapitel/\sprache/nachwort}
-\input{kapitel/\sprache/mathematik}
+\ifdefined\mitmathematik\input{kapitel/\sprache/mathematik}\fi
 \input{kapitel/\sprache/quellen}
 \input{kapitel/\sprache/verzeichnis}
 \end{document}

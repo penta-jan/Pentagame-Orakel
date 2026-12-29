@@ -23,6 +23,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   `reisefuehrer.yaml`), dazu in Kapitel 1 „Baukunst und Universitäten“. Regel: Grundriss immer ein Fünfstern; das erste Element des
   Tripels gibt den Baustoff (Holz; gebrannte Ziegel, Lava; Lehm, Fels; Kupfer, Eisen; Boote, Stelzen, Treibholz), die Wendung das
   Verhalten und die Form: spitze Dreiecke (II, VI, VII, IX, XI, XII) hoch und spitz, stumpfe (I, III, IV, V, VIII, X) flach und rund.
+- **Atlas: Fünfersystem** (Jan): Jahrfünfte und die Stockwerke von Ziegelstadt sind im Fünfersystem notiert (3443 = 498), also ohne die
+  Ziffern 5 bis 9; alle Angaben in Reiseführer, Kapitel 1 und Geschichte 59 angepasst, `tools/atlas.py` prüft es.
 - **Atlas: Wirtschaft und Verkehr** (Jan): neue Abschnitte in Kapitel 1 nach „Länder und Leute“: Stand der Technik, keine Kohle und kein
   Erdöl, Eisen selten, dafür Naturalien und Obsidian wertvoll; Segeln, Flussfahrt, Reiten, Segelwagen („Reisen“ heißt jetzt „Verkehr“).
   Dazu passend Eisen in den Ortstexten 21, 32, 51, 54 durch Bronze oder Metall ersetzt; 17 liefert auch Obsidian.

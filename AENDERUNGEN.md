@@ -25,6 +25,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Verhalten und die Form: spitze Dreiecke (II, VI, VII, IX, XI, XII) hoch und spitz, stumpfe (I, III, IV, V, VIII, X) flach und rund.
 - **Globus: Tunnel** (Jan): Der Tunnel zwischen Kupferhütte und Flussschwinde ist jetzt eingezeichnet (vorher eine gewöhnliche Straße);
   im Text von 46 steht, dass er nach Osten führt. Die Serpentinen dort gehören zum Passweg nach Norden, nach Bauplatz.
+- **Atlas: Steinmeer** (Jan): In Köhlerlichtung treffen sich Großer Strom und Quellenfluss, dort ist der Stein eingestürzt. Höhe und Gefälle
+  stehen im Kapitel. Die fünf Drachenvulkane haben Höhen, Tiamat ist mit 16.800 Fuß der höchste Berg des Mondes (vorher Kahlkopf).
+  Der Grund von Gehöft liegt hundert Fuß unter dem Stein.
 - **Atlas: Köhlerlichtung** (Jan): Der Strom fließt von Norden nach Süden durch die Spalte, eine Brücke gibt es nicht, zu den Segelwagen
   reitet man ein bis zwei Tage. Höhe berichtigt (600 statt 1.185 m, sonst läge der Grund der Spalte höher als das Steinmeer).
 - **Atlas: Wassersturz** (Jan): Die Stadt liegt am östlichen Ende des Wasserfalls, gewohnt wird in der Felswand an den Kehren, und die

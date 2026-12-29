@@ -1,4 +1,5 @@
 # Ortsbeschreibungen vor den Szenen. Entfernungen, Zeiten und Höhen stehen als Platzhalter darin
+# (sehenswert: eigener Absatz nach dem ersten; Regel für Baustoff und Form in kapitel/atlas/de/mond.tex, „Baukunst und Universitäten“)
 # und kommen aus wege.yaml. Ausgabe: python3 tools/reise.py 46
 # Im Szenentext selbst stehen Zeiten fest; bei einer Änderung des Maßstabs nachsehen unter „szene“.
 
@@ -35,11 +36,15 @@
 
     Zum Kräuterhaus sind es {meilen 26} Meilen. Man segelt {meilen 26 steinmeer} Meilen nach Süden bis zum Wassersturz, wo das Steinmeer aufhört und der Große Strom aus der Felswand bricht. Die meisten bleiben dort länger als geplant. Danach reitet man durch ein Stück Steppe, und dann beginnt der Wald, in dem man dem Pfad nicht immer trauen sollte. Er führt über einen Pass, {pass 26} Fuß hoch, bis unter die Gletscher. Das Ganze dauert {dauer 26}, und den größten Teil davon geht man zwischen Bäumen.
 
-    Die längste Reise geht zur Goldgießerei, {meilen 29} Meilen weit. {meilen 29 steinmeer} davon fährt man mit dem Segelwagen, quer über den Stein bis zur Blauen Quelle, wo Wein wächst und man alles trinken kann, was man auf dem Tafelberg vermisst hat. Danach geht man zu Fuß mit Eseln durch die Wüste, in der es streckenweise keinen Weg gibt, und reitet zuletzt durch Steppe. Man rechnet {dauer 29}, in der Flaute {flaute 29}.
+    Die längste Reise geht zur Goldgießerei, {meilen 29} Meilen weit. {meilen 29 steinmeer} davon fährt man mit dem Segelwagen, quer über den Stein bis zur Blauen Quelle, wo Wein wächst und man alles trinken kann, was man auf dem Tafelberg vermisst hat. Danach geht man zu Fuß mit Eseln durch die Wüste, in der es streckenweise keinen Weg gibt, und reitet zuletzt durch Steppe. Man rechnet {dauer 29}.
 
 55:
   name: Neustadt
   hoehe_m: 0
+  sehenswert: |
+    Zwischen den Kalkstufen steht der Weiße Turm, und er ist das einzige Bauwerk, das kein Feuer je zerstört hat. Es hat ihn auch niemand gemauert. Vor langer Zeit leitete man fünf heiße Quellen über ein Gerüst aus Zweigen, und das Wasser ließ seinen Kalk daran zurück. Die Zweige sind längst fort, der Turm wächst weiter, jedes Jahr um einen Finger, spitz und mit lauter Zapfen. Nach einem Brand ist er schwarz. Ein halbes Jahr später ist er wieder weiß, und dann feiert man.
+  baukunst: |
+    Die älteste Stadt der Inseln hat kein altes Haus und trotzdem Baugeschichte. Der Sakralbau brennt jedes Mal mit ab und wird jedes Mal im neuesten Stil wieder aufgebaut. Der jetzige ist der zwölfte, ein zurückhaltender Insularer Manierismus. Sein Vorgänger war Westienbarock, und niemand hat geweint. Gerechnet wird hier übrigens in Ausbrüchen, ein Jahrfünft ist die Zeit dazwischen. Eine Stadtmauer hielt man für sinnlos, denn woher soll der Feind kommen, der hier freiwillig einzieht. Auf der steinernen Mole steht ein Leuchtturm aus Holz. Er brennt jedes Mal als Erster, und nie finden die Schiffe besser heim als dann.
   text: |
     Neustadt ist die älteste Stadt auf den Südostinseln. Sie liegt an der Meerenge zwischen zwei von ihnen, und wer mit dem Schiff von Südostien nach Westien will, kommt hier vorbei und hält auch an, denn das Anlegen kostet nichts. Das Trinkwasser ist umsonst, und baden kann man auch. Überall zwischen den Häusern kommen heiße Quellen aus dem Boden, gluckern Tag und Nacht und riechen nach Ei. Am Ufer haben sie weiße Stufen aus Kalk gebaut, eine über der anderen. Die Häuser sind aus Holz und sehen aus, als wären sie gerade fertig geworden. Die Haustüren dagegen sind uralt. Dahinter liegen Rübenfelder, dann kommt der Wald, in dem es auch bei schönem Wetter tropft, und über dem Wald steht der Berg. Meistens raucht er nur. Die Winter sind mild, die Sommer frisch, der Nebel hält sich an keine Jahreszeit. Den großen Planeten sieht man von hier aus nie, und wer davon erzählt, gilt als Angeber.
 
@@ -55,7 +60,7 @@
   text: |
     Das Fährhaus steht in Nordostien an der Mündung des Kalten Flusses, und weiter nördlich hat sich noch niemand ein Haus gebaut, der es nicht bereut hätte. Das Land ist flach, voller kleiner Seen und mit Nadelwald bewachsen. An einigen Stellen kommt heißes Wasser aus dem Boden, und dort bleiben sogar die Farne den ganzen Winter grün. Im Sommer geht die Sonne wochenlang nicht unter, und man vergisst zu schlafen. Im Winter geht sie wochenlang nicht auf, und man vergisst aufzustehen. Es wird aber nicht so kalt, wie man denkt, meistens nur ein paar Grad unter null. Den großen Planeten sieht man hier nie.
 
-    Der Hafen ist der letzte vor dem Eis und fünf Monate im Jahr geschlossen. Wer sich verrechnet hat, bleibt bis zum Frühjahr. In der offenen Zeit fahren von hier die großen Schiffe, {meilen 49} Meilen über den Östlichen Ozean zur Hafenstadt in Drudien und ebenso weit über den Westlichen zur Hafenstadt in Westien. In beiden Fällen ist man {dauer 3} unterwegs. Näher liegt die neue Siedlung auf der Schlangeninsel, {meilen 24} Meilen im Osten. Dorthin sind es {dauer 24}.
+    Der Hafen ist der letzte vor dem Eis und fünf Monate im Jahr geschlossen. Wer sich verrechnet hat, bleibt bis zum Frühjahr. In der offenen Zeit fahren von hier die großen Schiffe, {meilen 49} Meilen über den Östlichen Ozean nach Drudhaven und ebenso weit über den Westlichen nach Westhaven. In beiden Fällen ist man {dauer 3} unterwegs. Näher liegt die neue Siedlung auf der Schlangeninsel, {meilen 24} Meilen im Osten. Dorthin sind es {dauer 24}.
 
     Der Kalte Fluss führt nach Westen zum Steinbruch, {meilen 23} Meilen weit. Im Sommer rudert man {sued 23} gegen die Strömung an. Im Winter ist der Fluss gefroren, man nimmt den Schlitten und braucht nur {nord 23}. Es ist die einzige Jahreszeit, in der man es hier eilig haben kann.
 
@@ -64,6 +69,10 @@
 57:
   name: Silberfurt
   hoehe_m: 700
+  sehenswert: |
+    Auf der Kiesbank steht der Glockenturm, schmal, spitz und ganz mit Silberblech beschlagen, das man aus falschen Münzen gewalzt hat. Er hat fünf Beine, und jedes steht in einem anderen Arm des Flusses. Seine Glocke läutet genau einmal am Tag, zur Mittagszeit. Gegossen ist sie ebenfalls aus falschem Geld, und deshalb klingt sie ein wenig nach Topfdeckel. Bei Sonne blendet der Turm so stark, dass die Schiffer ihn als Leuchtfeuer benutzen. Bei Regen läuft er an, und die Lehrlinge putzen ihn mit Asche.
+  baukunst: |
+    Weil der Fluss mitten hindurchgeht, hat Silberfurt zwei halbe Stadtmauern und auf jedem Ufer eine Burg. Früher beschossen sie einander, es traf aber immer nur Fische. Heute gehört die eine den Packleuten und die andere den Schiffern, und man lädt sich gegenseitig zu Hochzeiten ein. Der Sakralbau am Westufer ist frühe Ostiengotik aus dem 260. Jahrfünft, schmal, hoch und dunkel. Der am Ostufer ist frühe Ostiengotik aus dem 140. und sieht genau gleich aus. Sie sind zur selben Zeit gebaut worden, von zwei Brüdern. Die Ufer zählen nur verschieden.
   text: |
     Silberfurt liegt in Drudien auf beiden Ufern des Klaren Flusses, und bis man vom einen zum anderen kommt, vergeht ein halber Tag. Der Fluss tritt hier aus seiner Schlucht, hat auf einmal Platz und verteilt sich auf ein Kiesbett, das mehrere Meilen breit ist. Eine Brücke gibt es nicht. Durch die meisten Arme kann man waten, über den tiefsten setzt eine Fähre. Am Westufer kommen die Packtiere vom Steinmeer an, mit Waren, für die es hier noch gar keine Namen gibt. Am Ostufer liegen die Kähne, denn von hier an ist der Fluss schiffbar. Auf einer Kiesbank in der Mitte ist Markt. Man nimmt dort jedes Geld und traut keinem. In den flachen Armen stehen Schwärme von Fischen, die wie Spiegel blitzen, wenn sie wenden. Man isst sie mittags, gebraten, und wer etwas kaufen will, sollte bis dahin warten. Ringsum liegen Felder, so weit man sieht. Wind gibt es wenig, Regen auch, und in der Trockenzeit bekommt man von beidem gar nichts. Im Norden beginnt das Sonnengebirge. Der große Planet steht dicht über dem Horizont, als wäre er dort liegen geblieben.
 
@@ -76,18 +85,26 @@
 51:
   name: Wollmarkt
   hoehe_m: 600
+  sehenswert: |
+    Die Wollhalle hat ein Dach aus Filz, eine Handbreit dick, flach und rund wie ein Käse. Getragen wird es von fünf eisernen Bögen, die gebogen sind wie Schafscheren. Jedes Frühjahr legt man eine neue Schicht darauf, und unten schneidet man die älteste weg und macht Decken daraus. Es sind die besten der Stadt, denn sie haben dreißig Jahre lang Regen abgehalten. Innen ist es so weich und still, dass selbst Händler leiser reden. Man darf sich an die Wand lehnen. Manche schlafen dabei ein.
+  baukunst: |
+    Zur Brücke hin hat Wollmarkt eine Stadtmauer mit einem Tor, das genau so breit ist wie sieben Schafe. Danach richten sich hier alle Maße. Die Burg auf dem Berg ist seit langem verlassen, von unten sieht man aber noch Licht darin, das sind die Hirten. Der Sakralbau ist hohe Ostiengotik aus dem 277. Jahrfünft, mit Fenstern so schmal wie ein Webfaden und einem Teppich, der vom Eingang bis zum Altar reicht. Er wird seit der Gründung an einem Ende weitergeknüpft und am anderen aufgeribbelt. In der Mitte ist er immer am schönsten.
   text: |
     Wollmarkt ist eine kleine Stadt in Drudien, mit einer großen Brücke über den Klaren Fluss. An den Ufern liegen Felder, darüber steigen runde alte Berge auf, und auf ihren Hängen weiden so viele Schafe, dass man sie von weitem für Schnee hält. Es ist kühl, trocken und windig, auch im Sommer kommt man selten ins Schwitzen. Darum kauft hier jeder eine Decke, der nur auf der Durchreise ist. Der große Planet liegt genau auf dem Horizont. Die Leute behaupten, er stehe auf ihrem Berg.
 
     Das meiste kommt und geht auf dem Fluss. Nach Norden sind es {meilen 58} Meilen bis Klärteiche, flussab braucht man {dauer 58}. Flussauf, im Westen, liegt Silberfurt, {meilen 57} Meilen weit. Gegen den Strom braucht man {dauer 57}, von dort hierher nur {rueck 57}, und deshalb ist der Fisch, den man hier bekommt, geräuchert.
 
-    Zur Hafenstadt an der Küste sind es {meilen 49} Meilen nach Südosten. Die Straße fängt gut an und hört gut auf. Dazwischen liegt der Urwald, da gibt es nur einen Pfad, und man geht zu Fuß. Man rechnet {dauer 49}.
+    Nach Drudhaven an der Küste sind es {meilen 49} Meilen nach Südosten. Die Straße fängt gut an und hört gut auf. Dazwischen liegt der Urwald, da gibt es nur einen Pfad, und man geht zu Fuß. Man rechnet {dauer 49}.
 
     Die weiteste Reise geht nach Norden zum Wirtshaus an der Weggabelung, {meilen 36} Meilen. Man hat dabei beinahe alles, was es an Gelände gibt: Felder, Steppe, Berge, Wald, noch mehr Wald und zuletzt ein Stück Urwald. Das Pferd kann man reiten, führen oder verkaufen. Nach {dauer 36} ist man da und bestellt sich etwas.
 
 58:
   name: Klärteiche
   hoehe_m: 200
+  sehenswert: |
+    Auf dem obersten Teich schwimmt die Universität. Fünf lange, flache Boote sind mit dem Bug zueinander vertäut und bilden einen Stern, ringsum liegen auf Stelzen die Schlafhäuser. Man studiert hier Medizin, und es ist der einzige Ort in Klärteiche, an dem geflüstert wird. Vorlesungen gibt es, aber beim ersten Semester besteht der Unterricht daraus, einem Kranken zuzuhören und nichts zu sagen. Wer es eine Woche schafft, darf wiederkommen. Will eine Fakultät mit den anderen nichts mehr zu tun haben, macht sie die Leinen los und treibt hinaus. Am Abend rudert sie meistens zurück, denn die Küche ist auf dem mittleren Boot.
+  baukunst: |
+    Die Stadtmauer hat keine Tore mehr, dafür läuft oben Wasser. Man hat den Graben kurzerhand daraufgelegt, als niemand mehr angriff, und seither ist sie dichter als je zuvor. Am Marktplatz steht der Müllerpalast mit dreihundert Fenstern, für jedes Rad eines. Der Sakralbau stammt aus dem 201. Jahrfünft und zeigt den Drudischen Eklektizismus in seiner lautlosen Spielart: Die Wände sind mit Wolle gefüllt, und die Glocken haben Klöppel aus Holz. Man geht hinein, um einmal am Tag das eigene Atmen zu hören.
   text: |
     Klärteiche ist eine große Stadt in Drudien und die lauteste von allen. Sie liegt an der letzten Brücke über den Klaren Fluss, zwischen flachen Tafelbergen, und das Land ringsum besteht fast ganz aus Feldern. Was darauf wächst, wird hier gemahlen, und was in den Bergen geschoren wird, wird hier gewalkt und gefärbt. Dafür drehen sich dreihundert Mühlräder, Tag und Nacht. Das Wasser kommt aus dem Fluss, aber nicht von hier, wo er breit und voller Boote ist. Ein Graben holt es weit oberhalb ab und führt es viele Meilen am Hang entlang bis über die Stadt. Dort läuft es durch sieben Teiche, die übereinanderliegen wie die Stufen einer Treppe, dann in die Brunnen und dann auf die Räder. In den Gassen verständigt man sich durch Schreien. Oben an den Teichen spricht man unwillkürlich leiser. Es ist kühl, aber nie kalt. Der große Planet liegt genau auf dem Horizont.
 
@@ -114,6 +131,10 @@
 21:
   name: Der Wassersturz
   hoehe_m: 700
+  sehenswert: |
+    An der Kante steht ein Glockenturm, und seine Glocke hat noch nie jemand gehört. Der Turm ist aus schweren Balken, spitz, und mit fünf glühend aufgezogenen Eisenreifen zusammengehalten, sonst hätte ihn das Zittern längst zerlegt. Geläutet wird zu jeder vollen Stunde. Weil der Wasserfall lauter ist, legt man die Hand an einen der Reifen und spürt es. Dort stehen dann alle nebeneinander, die Treiber, die Händler und die Reisenden, und nicken sich zu, weil es elf ist.
+  baukunst: |
+    Eine Mauer braucht nur die Seite zur Kante, und die dient dazu, dass niemand hinunterfällt. Auf der anderen Seite steht ein Kastell mit fünf Ecken, in dem früher Soldaten wohnten. Sie verstanden die Befehle nicht und wurden mit der Zeit Gastwirte. Der Sakralbau liegt auf halber Höhe der Felswand, an der zwanzigsten Kehre. Er ist in den Stein gehauen, Steinmeersachlichkeit aus dem 240. Jahrfünft, und sein einziges Fenster geht auf das fallende Wasser. Gepredigt wird mit den Händen. Das dauert kürzer als anderswo und wird besser verstanden. Am Hafen leuchten nachts zwei Feuer auf einer kurzen Mole und zeigen den Segelwagen, wo man bremsen muss. Man sollte sie ernst nehmen.
   text: |
     Am Wassersturz hört das Steinmeer auf, und zwar plötzlich. Eben fährt man noch über glatten schwarzen Stein, dann kommt eine Mauer mit eisernen Ringen, an der die Segelwagen festgemacht werden, und dahinter geht es tausend Fuß senkrecht hinunter. Auf halber Höhe bricht der Große Strom aus der Wand. Er ist fünfhundert Meilen weit unter dem Stein geflossen, und hier stürzt er auf einer Breite von mehreren Meilen ins Freie und in die Große Schlucht. Das hört man einen Tag, bevor man ankommt. Vormittags steht ein Regenbogen davor, manchmal auch zwei. Es gibt keinen größeren Anblick auf dem ganzen Mond, und viele kommen nur seinetwegen und sagen hinterher, sie hätten geschäftlich zu tun gehabt.
 
@@ -128,18 +149,26 @@
 30:
   name: Palmenhafen
   hoehe_m: 0
+  sehenswert: |
+    An der Hafenstraße steht der Palast der Fünf Könige, mit fünf spitzen Türmen, Marmorsäulen und einem goldenen Tor. Könige hat es hier nie gegeben. Der Marmor ist bemaltes Holz, das Gold ist Messing, und hinter dem Tor kommt gleich wieder der Strand, denn der ganze Palast ist nur eine Fassade, die von hinten mit fünf Balken gestützt wird. Von vorn darf man ihn umsonst ansehen. Für die Rückseite bezahlt man Eintritt, und erstaunlicherweise sagen alle, das sei es wert gewesen.
+  baukunst: |
+    Die Stadtmauer von Palmenhafen ist gemalt. Aus der Ferne sieht man Zinnen und Kanonen, von nahem ein Tuch auf Stangen, das man bei Südwind einrollt. Über der Stadt liegt die Ruine einer Burg, die schon als Ruine gebaut wurde. Bei Mondschein kann man sie mieten. Der Sakralbau gibt sich als Hohe Ostiengotik aus, erstes Jahrfünft, mit Echtheitszertifikat. In Wahrheit hat ihn ein Zuckerbäcker entworfen, und zwar nicht schlecht. Echt sind die Mole und der Leuchtturm auf dem Felsen vor der Lücke im Ring. Da hört der Spaß auf, sagen die Leute, und das hört man hier sonst nie.
   text: |
     Palmenhafen liegt am inneren Ufer der Großen Ringinsel, und wer das erste Mal hinkommt, hält es für ein Versehen. Draußen ist das Meer kalt und grau, und der Nebel hört nicht auf. Dann fährt man durch eine Lücke im Ring, und auf einmal ist das Wasser warm wie in der Badewanne, denn unter der Lagune glüht noch ein alter Vulkan. Es gibt einen weißen Strand, Palmen, Musik an jeder Ecke und Getränke, die blau sind. Man sollte nicht zu genau hinsehen. Echt sind die Musik, die Butter und die zottigen Kühe, die über der Stadt im nassen Gras stehen. Altertümer kaufe man lieber woanders. Hinter dem Strand steigt der Wald an, kühl und voller Moos. Im Winter hat es drei Grad, im Sommer dreiundzwanzig. Den großen Planeten sieht man nie, man kann ihn aber als Anhänger kaufen.
 
     Man kommt nur mit dem Schiff hierher. Am nächsten liegen die Pfahlbauten an der Mündung des Großen Stroms, {meilen 35} Meilen im Südosten. Die Überfahrt dauert {dauer 35}. Man kann auch gleich in den Strom hineinfahren, bis zum Torfstich sind es {meilen 25} Meilen und {dauer 25}. Von dort kommen die Leute, die einmal im Leben warme Füße haben wollen.
 
-    Zur Hafenstadt in Westien fährt man {meilen 3} Meilen nach Nordosten und {dauer 3}. Auf dieser Strecke werden die meisten Briefe geschrieben, in denen steht, dass man das Geld auf See verloren hat.
+    Nach Westhaven fährt man {meilen 3} Meilen nach Nordosten und {dauer 3}. Auf dieser Strecke werden die meisten Briefe geschrieben, in denen steht, dass man das Geld auf See verloren hat.
 
     Zwei Reisen gehen über den offenen Ozean, beide {meilen 59} Meilen weit. Nach Norden kommt man zur neuen Siedlung auf der Schlangeninsel und braucht {dauer 24}. Nach Westen liegt Ziegelstadt auf der Großen Ziegeninsel, dorthin sind es {dauer 59}. Unterwegs kann es vorkommen, dass man Leuten begegnet, die man aus Palmenhafen kennt. Sie sind dann im Dienst.
 
 14:
   name: Speicherstadt
   hoehe_m: 0
+  sehenswert: |
+    Einer der dreihundert Speicher ist eine Universität, und zwar der höchste. Er ist aus dunkelroten, gebrannten Ziegeln, hat den Grundriss eines Sterns und läuft oben in fünf Spitzen aus, die man für Kamine hält. Aufbewahrt wird darin, was Leute gedacht, gesungen und behauptet haben. In jedem Zacken liegen Bücher bis unter das Dach, dazwischen hängen Masken, Fahnen, Hüte und eine Sammlung von neunhundert Arten, Guten Tag zu sagen. Man studiert hier die Menschen. Im Sommer wird gesammelt, im Winter wird geprüft, ob es stimmt. Dann lodert in jeder Zacke ein Streit, und wer nichts beizutragen hat, legt wenigstens Holz nach.
+  baukunst: |
+    Speicherstadt hat eine Mauer zum Meer und keine zum Land, denn von den Bergen ist noch nie jemand gekommen. Im Seekastell saß früher die Hafenwache. Heute kann man dort Dinge abgeben, die zu wertvoll sind, um sie zu behalten. Der Sakralbau ist hoher Insularer Manierismus aus dem 315. Jahrfünft, aus roten Ziegeln, mit sieben Stockwerken und einer Winde am Giebel. Von außen ist er von einem Speicher nicht zu unterscheiden, und es kommt vor, dass jemand Pfeffer anliefert. Am Ende der Großen Mole steht der Leuchtturm. Er hat drei Farben, für Kaufleute, für Fischer und für schwarze Segel.
   text: |
     Speicherstadt liegt genau am Äquator, im Süden der Schlangeninsel, und fast alles, was von der einen Hälfte des Mondes in die andere will, liegt hier erst einmal herum. Dreihundert Speicher stehen am Hafen, sieben Stockwerke hoch und schmal wie Bücher. Dahinter kommen Heuwiesen, dann der Urwald, dann die Berge, und über die Berge geht niemand. Es ist das ganze Jahr warm und feucht, das Wasser steigt und fällt um dreiundzwanzig Fuß, und bei Ebbe liegen die Schiffe schief im Schlick, was nur die Fremden beunruhigt. Am Strand schleppen Krabben trockenes Gras die Dünen hinauf und stapeln es über der Flutlinie. Man isst sie in scharfer Kakaosoße. An den Kais hört man alle Sprachen, die es gibt, und wer keine davon kann, zeigt auf den Ballen und hebt die Finger. Den großen Planeten sieht man nie. Vor Piraten wird gewarnt, aber nicht sehr.
 
@@ -163,9 +192,623 @@
 59:
   name: Ziegelstadt
   hoehe_m: 0
+  sehenswert: |
+    In den Alten Turm geht man nicht hinauf, sondern hinunter. Er ist fünfeckig, spitz und aus denselben hellen Ziegeln wie alle Häuser, aber innen hat man die versunkenen Stockwerke offen gehalten. Eine Treppe führt an zugemauerten Fenstern vorbei in immer frühere Zeiten. In Stock 3520 hängt noch eine Lampe, in Stock 3505 ist eine Küche, in der jemand gerade aufgestanden sein könnte. Bei 3491 steht das Wasser. Jeden Tag schöpft man so viel heraus, wie hineinläuft, und das schon länger, als irgendjemand Auskunft geben kann.
+  baukunst: |
+    Eine Stadtmauer besitzt Ziegelstadt, sie befindet sich allerdings etwa beim Stock 1200. Auch die Burg hat man seinerzeit nicht mitgebaut, was man heute bereut. Der Sakralbau wächst dagegen mit wie alle Häuser, und weil jedes Stockwerk im Geschmack seiner Zeit hinzukam, trägt er alle Stile übereinander. Sichtbar sind gerade fünf: Insularer Manierismus vom 408. bis zum 412. Jahrfünft. Nach oben wird es nicht besser, sagen die Kenner, aber die seien ja auch alle für unten. An der tiefen Rinne im Watt steht der Leuchtturm auf einem eigenen Sockel. Bei Ebbe geht der Wärter zu Fuß nach Hause, zwölf Stunden später schwimmt er zur Arbeit.
   text: |
     Ziegelstadt steht vor der Westspitze der Großen Ziegeninsel im Meer, auf einem Watt aus rotem Lehm. Alle Schiffe, die von Drudien aus weiter wollen als bis zum Horizont, machen hier Halt. Die Häuser sind aus hellen Ziegeln, hoch und schmal, und jedes hat fünf Stockwerke. Mehr werden es nie, obwohl an allen gebaut wird, denn der Boden ist weich, und was oben dazukommt, versinkt unten. Gezählt werden die Stockwerke von Anfang an. Wer ein Zimmer im 3534. Stock bekommt, braucht also nicht zu erschrecken, es liegt eine Treppe hoch. Statt der Straßen gibt es Kanäle. Einmal am Tag steigt das Wasser um dreiundzwanzig Fuß, dann fährt der Markt durch die Stadt, einige Hundert Boote, und man kauft vom Fenster aus. Man sollte einen Korb und eine lange Schnur dabeihaben. Zu empfehlen sind die Krebse, die in Lehm gebacken werden, man bekommt einen Ziegel dazu, um sie aufzuschlagen. Bei Ebbe wird in den Kanälen und draußen im Roten Watt Lehm gestochen. Dann könnte man fünfundzwanzig Meilen weit auf dem Meeresboden spazieren gehen, aber man sollte es nicht. In der Ferne liegen elf Halligen, flache grüne Inseln mit je einem Haus auf einem Hügel. Drüben auf dem festen Land rauchen die Ziegelöfen und dahinter ein Vulkan, das Ziegenhorn. Dann kommt gleich der Urwald, und wenn es regnet, was oft geschieht, werden alle Bäche rot. Im Winter hat es siebzehn Grad, im Sommer vierundzwanzig. Den großen Planeten sieht man nie. Eine Uhr braucht man auch nicht, man fragt, wie das Wasser steht.
 
-    Nach Drudien geht es nach Westen. Zur Großstadt sind es {meilen 60} Meilen. Die Überfahrt dauert im Nordwinter {nord 60}, im Nordsommer {sued 60}. Wer gleich in den Klaren Fluss hinein und weiter nach Klärteiche will, fährt {meilen 58} Meilen und {dauer 58}. Zur Hafenstadt an der Küste im Südwesten sind es {meilen 49} Meilen und {dauer 49}.
+    Nach Drudien geht es nach Westen. Zur Großstadt sind es {meilen 60} Meilen. Die Überfahrt dauert im Nordwinter {nord 60}, im Nordsommer {sued 60}. Wer gleich in den Klaren Fluss hinein und weiter nach Klärteiche will, fährt {meilen 58} Meilen und {dauer 58}. Nach Drudhaven an der Küste im Südwesten sind es {meilen 49} Meilen und {dauer 49}.
 
     Nach Osten kommt lange nichts. Zwei Reisen führen über den ganzen Ozean, und auf beiden wird die Verpflegung mit der Zeit eintönig. Zur neuen Siedlung im Norden der Schlangeninsel sind es {meilen 24} Meilen nach Nordosten und {dauer 24}. Palmenhafen liegt im Südosten, {meilen 30} Meilen weit. Dafür braucht man {dauer 30}, und wer zurückkommt, bringt meistens etwas mit, was er für alt hält.
+
+# ---- Westküste (29.12.2026) ----
+39:
+  name: Flößerdorf
+  hoehe_m: 24
+  sehenswert: |
+    Das Rathaus ist ein Floß. Es hat fünf Ecken, ein flaches Kupferdach und in der Mitte einen Ofen, und es liegt am Kai, solange nichts Wichtiges ansteht. Zweimal im Jahr macht man es los und fährt damit hinunter bis zur Mündung. Unterwegs wird verhandelt, denn aussteigen kann keiner. Bisher war man sich immer einig, bevor das Meer in Sicht kam. Zurück zieht man es mit Ochsen, und auf dem Kupferdach liegt dann feiner Sand aus den Bergen, in dem es manchmal glitzert. Davon wird das Dach geflickt.
+  baukunst: |
+    Flößerdorf hat eine Stadtmauer aus gestapelten Stämmen. Sie ist im Winter hoch und im Sommer niedrig, weil man sie zwischendurch verkauft. Die Brückenburg am anderen Ufer gehört einem Adelsgeschlecht, das behauptet, den Fluss erfunden zu haben. Der Sakralbau ist Nördlicher Historismus aus dem 371. Jahrfünft und tut, als wäre er ein viel älterer Bau, der einmal abgebrannt ist. Die verkohlten Balken hat man eigens bestellt. Im Inneren hängt ein Floß von der Decke. Darauf stehen die Namen derer, die nicht zurückgekommen sind, und einer ist durchgestrichen, weil er dann doch kam.
+  text: |
+    Flößerdorf liegt an der letzten Brücke über den Nordfluss, der hier schon eine halbe Meile breit ist und es nicht mehr eilig hat. An den Ufern sind Bergwiesen und Felder, dahinter steht der Nadelwald. Alles, was oben geschlagen wird, kommt hier vorbei, zusammengebunden zu Flößen, die so groß sind wie ein Dorfplatz. Manche haben ein Haus darauf, eine Feuerstelle und eine Ziege. Im Frühsommer steigt das Wasser auf das Dreifache und bringt Eisschollen, Baumstämme und gelegentlich einen Steg, den dann niemand vermisst haben will. Mit dem Hochwasser ziehen auch die Wanderfische herauf, von denen der ganze Fluss lebt. Zu essen gibt es Käse, der in Fichtenrinde gewickelt wird. Die Rinde isst man nicht mit, aber man wird gefragt. Vom großen Planeten sieht man nur einen hellen Schein im Osten, als wäre dort immer gerade jemand mit einer Lampe unterwegs.
+
+    Hinunter zum Meer geht es von allein. Weidenhafen liegt {meilen 6} Meilen im Nordwesten, und auf einem Floß oder in einem Boot ist man {dauer 6} unterwegs. Zurück braucht man mehr als doppelt so lang.
+
+    Flussauf, im Nordosten, kommt erst der Kornspeicher, {meilen 37} Meilen weit, und dann die Härterei, {meilen 38} Meilen. Im Sommer rudert man {dauer 37} bis zum einen und {dauer 38} bis zum anderen. Klüger ist es, auf den Winter zu warten. Dann friert der Fluss für drei Monate zu, und mit dem Schlitten sind es nur {nord 37} und {nord 38}.
+
+    Vom Kai unter der Brücke fahren auch Seeschiffe, nach Südwesten zur neuen Siedlung auf der Schlangeninsel. Das sind {meilen 24} Meilen und {dauer 24}, nach Hause ein paar Tage mehr. Über Land geht nur eine Straße fort, nach Südosten an den Rand der Nordberge, zum Bauplatz. Sie fängt als Landstraße an, wird zum Holzweg und dann zu einem Pfad, auf dem man das Packpferd führt. Der Pass ist {pass 45} Fuß hoch. Bis zum Ziel sind es {meilen 45} Meilen und {dauer 45}.
+
+37:
+  name: Der Kornspeicher
+  hoehe_m: 103
+  text: |
+    Der Kornspeicher ist das größte Gebäude im ganzen Nordwesten, und das Dorf daneben fällt einem erst beim zweiten Hinsehen auf. Er steht auf steinernen Pfeilern an der Brücke über den Nordfluss, damit weder das Hochwasser noch die Mäuse hineinkommen. Gefüllt wird er mit Gerste von den wenigen Feldern am Fluss und mit allem, was in guten Jahren übrig bleibt. In schlechten steht er offen. Wann ein schlechtes Jahr ist, entscheidet nicht der Preis, sondern ein Ausschuss alter Leute, der dafür in den Wald geht und nachsieht, wie viele Zapfen an den Bäumen hängen. Dort verstecken auch die Häher ihre Samen, zu Tausenden, und finden nur die Hälfte wieder. Es regnet oft, der Sommer ist kühl, und der große Planet liegt auf dem Horizont wie ein Laib Brot auf dem Brett. Man isst Gerstengrütze. Es gibt auch Gerstenbrot, Gerstensuppe und ein Getränk, das hier Kaffee genannt wird.
+
+    Das Dorf hat drei Straßen, und zwei davon sind der Fluss. Nach Westen fährt man hinunter bis Flößerdorf, {meilen 39} Meilen in {dauer 39}. Nach Osten geht es hinauf zur Härterei. Das sind nur {meilen 38} Meilen, aber gegen die Strömung werden daraus {dauer 38}. Vier Monate im Jahr liegt Eis auf dem Wasser, dann nimmt man den Schlitten und schafft es in {nord 38}.
+
+    Der dritte Weg führt nach Norden zum Fährhaus am Kalten Fluss, {meilen 22} Meilen weit. Man reitet durch einen Wald, der keine Lichtungen hat, und wechselt dann auf den Schlitten, denn {meilen 22 eis} Meilen liegen unter Eis, das auch im Sommer nicht taut. Die Reise dauert {dauer 22}. Proviant bekommt man am Speicher, gegen Unterschrift.
+
+38:
+  name: Die Härterei
+  hoehe_m: 266
+  text: |
+    Die Härterei liegt am Oberlauf des Nordflusses in einem Wald, der so dicht ist, dass man sie erst hört und dann sieht. Auf dem einen Ufer glühen die Essen, auf dem anderen stapelt sich das Holz, und dazwischen fließt das kälteste Wasser, in das man je eine Hand gesteckt hat. Darin wird der Stahl gehärtet. Es zischt den ganzen Tag, und über dem Dorf steht eine weiße Wolke, nach der sich die Schlittenfahrer richten. Mitten im Flussbett kommen heiße Quellen heraus. An ihnen leben Tiere, die zwischen heiß und eiskalt hin und her schwimmen und davon einen Panzer haben wie Glas. Man serviert sie mit einem Hammer. Gebadet wird nach derselben Methode, erst in der Quelle und dann im Fluss, und wer danach noch sprechen kann, darf sich zu den Einheimischen setzen. Vierzehn Meilen oberhalb stürzt der Fluss vierhundertfünfzig Fuß tief hinab. Durch die Furt kommt man nur im Herbst, sonst nimmt man das Boot oder geht übers Eis.
+
+    Abwärts geht es schnell. Zum Kornspeicher im Westen sind es {meilen 37} Meilen und {dauer 37}, bis Flößerdorf {meilen 39} und {dauer 39}. Fünf Monate im Jahr ist der Fluss gefroren, dann dauert es mit dem Schlitten ein wenig länger, aber man bleibt trocken.
+
+    Nach Nordwesten führt ein Weg bis ans Eismeer. Winterhafen ist {meilen 5} Meilen entfernt. Man reitet durch Wald, Tundra und Sumpf und dann noch einmal durch alle drei, zuletzt auf Dämmen. Das dauert {dauer 5}, dann riecht es nach Tang.
+
+    Die übrigen Wege gehen über die Nordberge. Zur warmen Mulde im Süden sind es {meilen 43} Meilen und {dauer 43}, mit einem Pass von {pass 43} Fuß und einem Stück Gletscher dahinter, über das man den Schlitten nimmt. Nach Hirtendorf im Südosten sind es {meilen 40} Meilen. Man führt die Esel über drei Pässe, der höchste liegt {pass 40} Fuß hoch, und nach {dauer 40} steht man auf einmal in der Sonne.
+
+40:
+  name: Hirtendorf
+  hoehe_m: 1036
+  text: |
+    Hirtendorf liegt auf der warmen Seite der Nordberge, {hoehe} Fuß über dem Meer, wo der Bergpfad aufhört und das Gras anfängt. Ringsum stehen Tafelberge, oben karg und windig, und dazwischen Schluchten, in denen es feucht ist und grün. Die Schafe sind immer dort, wo die Hirten gerade nicht sind. Man verständigt sich mit Pfiffen von Berg zu Berg, und weil jede Familie ihre eigenen hat, weiß das ganze Dorf am Abend, was es wo zu essen gibt. Meistens gibt es Käse, in der Pfanne gebraten, bis er quietscht. Unter den Weiden wohnt ein kleines nacktes Tier in Gängen, die niemand je ganz abgegangen ist. Je tiefer die Kammer liegt, desto wärmer ist sie, und desto vornehmer ist, wer darin schläft. Am Dorf entspringt der Quellenfluss, aus gleich zwei Armen. Wer das Wasser hier trinkt, trinkt es fünfhundert Meilen, bevor es unter dem Steinmeer verschwindet. Der große Planet steht als breite Scheibe im Südosten über der Steppe.
+
+    Dem Fluss kann man nach Süden folgen, bis zur Flussschwinde am Steinmeer. Es sind {meilen 42} Meilen, erst mit guter Straße, dann über einen Pass von {pass 42} Fuß und zuletzt hoch über einer Schlucht. Die Baumstämme schwimmen denselben Weg allein. Sie brauchen eine Woche, man selbst braucht {dauer 42}.
+
+    Nach Südosten geht es über die Wetterwand zum Kautschukmarkt, {meilen 8} Meilen. Die erste Hälfte steigt man mit Eseln durch die Berge, die zweite sitzt man im Kanu, denn hinter dem Gebirge liegt der größte Sumpf des Mondes. Nach {dauer 8} hat man beides satt.
+
+    Die warme Mulde liegt {meilen 43} Meilen im Westen, mitten im Eis, und ist trotzdem der nächste Nachbar. Man geht durch Wald, führt das Packpferd und überquert einen Pass, {pass 43} Fuß hoch. Das dauert {dauer 43}. Zur Härterei jenseits der Berge braucht man {dauer 38}, für {meilen 38} Meilen und drei Pässe, von denen immer mindestens einer zugeschneit ist.
+
+41:
+  name: Mühlenstadt
+  hoehe_m: 24
+  sehenswert: |
+    Die Universität erkennt man an der Kuppel. Sie ist flach und rund, aus grün gewordenem Kupfer, und darunter liegt ein fünfzackiger Hörsaal, in dessen Mitte ein großes Rad langsam durch den Fußboden kommt und in der Decke wieder verschwindet. Hier lernt man Technik. Eine Schleuse sammelt über Nacht das Wasser, am Morgen wird sie gezogen, und dann bewegt sich alles, die Webstühle, die Hämmer, der Speiseaufzug und die Tafel. Abends steht es still, und die Studenten gehen durch das Getriebe nach Hause. Geprüft wird nur eines: Der Prüfling baut etwas, und die Prüfer setzen sich darauf.
+  baukunst: |
+    Die Stadtmauer ist aus alten Mühlsteinen aufgeschichtet, rund auf rund, und wer gut klettert, kommt überall hinüber. Der Palast der Müllerkönige zeigt den Hohen Westienbarock des 341. Jahrfünfts. Alles daran ist geschwungen, sogar die Treppe, die sich so oft um sich selbst dreht, dass man unten nicht mehr weiß, ob man oben war. Der Sakralbau gegenüber ist später Westienbarock, also noch geschwungener. Vom Altar rieselt Mehl. Zum Erntefest backt man ihn in Originalgröße nach, und bis zum Abend steht dann meistens nur noch der Turm.
+  text: |
+    In Mühlenstadt ist alles ein wenig weiß. Vierhundert Mühlen stehen am Trockenfluss, auf beiden Ufern und dazwischen auf Schiffen, die mit Ketten festgemacht sind, und wenn der Wind richtig steht, liegt der Mehlstaub auf den Dächern, auf den Hüten und auf der Suppe. Ringsum wächst Weizen, bis zum Horizont und vermutlich auch dahinter. Der Fluss trocknet trotz seines Namens niemals aus. Wer ihn so genannt hat, muss von der falschen Seite gekommen sein. Obwohl der Äquator durch die Felder läuft, ist es das ganze Jahr kühl, und auf den Tafelbergen liegt morgens Nebel. Dort oben fangen Käfer ihr Trinkwasser mit dem Rücken. Das Brot ist berühmt. Es gibt neunzig Sorten, und wer in einem Gasthaus einfach nur Brot bestellt, gilt als Tourist und bekommt die Karte. Schlafen kann man gut, solange sich die Mühlen drehen. Bleiben sie nachts stehen, sitzt die ganze Stadt im Bett.
+
+    Der Fluss ist die beste Straße des Landes. Hinunter bis Deichstadt an der Küste sind es {meilen 9} Meilen in {dauer 9}. Dorthin fährt das Mehl, und von dort weiter über das Meer. Ein Teil der Schiffe legt gleich hier ab und fährt ohne Umladen bis Speicherstadt auf der Schlangeninsel, {meilen 14} Meilen nach Westen. Das dauert {dauer 14}, im Nordwinter eine Woche mehr.
+
+    Flussauf kommt zuerst Werftstadt, {meilen 44} Meilen im Nordosten. Gegen die Strömung sind es {dauer 44}, und unterwegs begegnen einem lauter neue Boote. Bis zum Jagdhaus am Fuß der Berge fährt man {meilen 48} Meilen und {dauer 48}. Dort endet die Schifffahrt und auch der Weizen.
+
+44:
+  name: Werftstadt
+  hoehe_m: 119
+  sehenswert: |
+    Die Schifferhalle sieht aus, als hätte jemand die Flotte zum Trocknen umgedreht. Fünf große Bootsrümpfe liegen kieloben im Kreis, mit dem Bug nach innen, und bilden zusammen ein flaches, rundes Dach, das mit hunderttausend Kupfernägeln beschlagen ist. Darunter wird getauft, geheiratet und getanzt. Die Rümpfe sind übrigens dicht. Sollte das Wasser je so hoch steigen, sagt man, dreht man das Dach einfach um und fährt damit weg. Einmal im Jahr wird ein Rumpf ausgewechselt, und der alte macht noch eine Reise bis ans Meer.
+  baukunst: |
+    Über der Schlucht liegt die Lindenburg, von der aus man jeden sieht, der den Fluss hinauf- oder hinunterwill. Die Burgherren lebten vom Zoll, bis jemand ein Boot erfand, das nachts leise fährt. Es war einer aus Werftstadt. Die Stadtmauer schließt die Schlucht an beiden Enden ab wie ein Paar Buchstützen. Der Sakralbau dazwischen ist früher Westienbarock aus dem 298. Jahrfünft und ganz aus Lindenholz geschnitzt, mit Engeln, die alle die Gesichter der Zunftmeister haben. Einer hat Zahnschmerzen. Im Turm hängt statt der Glocke ein Schiffsrumpf, auf den man mit einem Hammer schlägt.
+  text: |
+    Werftstadt riecht nach Lindenblüten und Teer. Die Stadt zieht sich eine Schlucht entlang, in der der Trockenfluss breit, tief und so gleichmäßig fließt, dass man ein halbfertiges Boot über Nacht ins Wasser legen kann. Eine hohe Brücke verbindet die beiden Seiten, darunter liegen die Helgen, einer neben dem anderen, und von oben sieht das aus wie ein Kamm. Gebaut werden Flussboote. Ein gutes braucht einen Sommer, ein sehr gutes braucht eine Linde, die der Urgroßvater gepflanzt hat, und die Leute nehmen das wörtlich. In den Stämmen brüten Enten. Ihre Küken springen am ersten Tag aus zwanzig Fuß Höhe in den Bach, und halb Werftstadt steht dabei und klatscht. Man trinkt Lindenblütentee mit Schnaps oder umgekehrt. Es ist kühl, und in der Schlucht wird es früh dunkel. Vom großen Planeten ist nur der Schein zu sehen, und auch der nur von der Brücke.
+
+    Flussab braucht man {dauer 41} bis Mühlenstadt, {meilen 41} Meilen im Südwesten. Flussauf, zum Jagdhaus im Osten, sind es {meilen 48} Meilen und {dauer 48}. Die Boote fahren in beide Richtungen, aber nur in der einen singen die Ruderer.
+
+    Es gibt auch zwei Straßen. Die nach Süden ist die bessere und führt über {meilen 16} Meilen bis Holzhafen an der Küste. Man fährt mit der Kutsche durch Felder und reitet zweimal durch ein Stück Tropenwald, das bisher noch niemand hat roden wollen, weil die Räuber darin die Wege in Ordnung halten. Das dauert {dauer 16}. Die nach Norden geht zum Bauplatz, {meilen 45} Meilen. Nach drei Tagen hören die Felder auf, dann wechseln Steppe und Wald so oft, dass man es irgendwann lässt, jedes Mal vom Pferd zu steigen. Man braucht {dauer 45}.
+
+48:
+  name: Das Jagdhaus
+  hoehe_m: 319
+  baukunst: |
+    Der alte Kern ist ein Jagdschloss im frühen Westienbarock, 303. Jahrfünft, mit hundert Zimmern und nur einem Ofen. Der Erbauer kam wie gesagt nur im Herbst. An der Fassade kämpfen zwei steinerne Hirsche, und beide sehen aus, als wären sie lieber woanders. Von der Mauer um den Park steht noch die Hälfte. Die andere steckt in den Häusern des Dorfes, wo man über manchem Herd ein Stück Geweih aus Sandstein findet. Die Schlosskapelle benutzt man als Räucherkammer. Der Weihrauch, sagen die Leute, sei früher auch nicht anders gewesen.
+  text: |
+    Das Jagdhaus gehörte einmal jemandem, der nur im Herbst kam. Inzwischen stehen dreitausend Leute darum herum, aber die Geweihe hängen noch. Es liegt am Oberlauf des Trockenflusses, wo die Felder Westiens aufhören und der dürre Wald beginnt, und lebt von Leder, Fellen und Wild. Im Herbst kämpfen in den Hügeln die Hirsche. Man hört sie nachts bis in die Schlafkammern. Die Kenner setzen übrigens nicht auf den stärksten, sondern auf den, der danebensteht und frisst, denn der ist im Frühjahr noch am Leben. Vor dem Haus liegt die Furt, eine Kiesschwelle, tausendfünfhundert Fuß breit. In der Trockenzeit reicht einem das Wasser bis zur Hüfte, in der übrigen Zeit wartet man auf die Trockenzeit. Dreißig Meilen flussauf stürzt der Fluss aus den Bergen. Empfohlen wird Hirsch in Wacholder, und wer drei Tage bleibt, kennt alle anderen Zubereitungen auch.
+
+    Hier beginnt die Schifffahrt. Werftstadt liegt {meilen 44} Meilen flussab, das sind {dauer 44}, und bis Mühlenstadt braucht man für {meilen 41} Meilen {dauer 41}. Zurück dauert es doppelt so lang. Nach Westhaven nimmt man die Straße nach Südwesten, {meilen 3} Meilen. Sie beginnt und endet mit Feldern, in der Mitte geht man durch Tropenwald, und nach {dauer 3} sieht man das Meer.
+
+    In die Berge führen zwei Wege, und beide sind schlecht. Zur Kupferhütte im Nordosten sind es nur {meilen 46} Meilen, aber zuletzt gibt es nichts als Geröll, durch das man die Esel führt. Man rechnet {tage 46} und nimmt Wasser mit. Zum Wachturm am Steinmeer geht es nach Osten, über die Westerberge und einen Pass von {pass 47} Fuß. {meilen 47} Meilen sind das. Davor und dahinter reitet man durch Steppe, oben sucht man sich den Weg selbst. Nach {dauer 47} steht man vor einer schwarzen Ebene und glaubt, man habe sich verlaufen.
+
+45:
+  name: Der Bauplatz
+  hoehe_m: 827
+  text: |
+    Am Bauplatz wird gebaut, und zwar schon ziemlich lange. Es entsteht eine Mauer. Sie zieht sich am Fuß einer hohen Felswand durch den Buschwald, ist an manchen Stellen dreißig Fuß hoch und an anderen erst eine Schnur, und auf die Frage, wozu sie dient, bekommt man eine Antwort, die mit dem Großvater anfängt. Man sollte sich dafür hinsetzen. Sicher ist, dass nirgends so gute Maurer und Zimmerleute ausgebildet werden, und wer etwas gelernt hat, geht damit fort und baut anderswo ein Haus. Das Dorf selbst besteht aus Gerüsten, zwischen denen man wohnt. An der Wand kleben Schwalbennester, Schicht auf Schicht, denn auch die Vögel lassen jede Lage erst trocknen. Gegessen wird an einem langen Tisch, immer mittags und immer Eintopf. Im Winter ist es mild, im Sommer heiß, und zur Schneeschmelze kommt der Bach aus der Wand herausgeschossen. Der große Planet steht dicht über dem Horizont, ungefähr da, wo die Mauer einmal hinkommen soll.
+
+    Trotz der einsamen Lage führen fünf Wege fort. Die beiden bequemsten gehen nach Süden. Bis Werftstadt sind es {meilen 44} Meilen, durch Wald und Steppe und zuletzt mit der Kutsche, zusammen {dauer 44}. Bis zur Kupferhütte sind es ebenso viele. Man reitet lange durch Steppe, steigt über einen Pass von {pass 46} Fuß und führt die Esel dann durch Geröll bis vor die Tür. Dafür rechnet man {dauer 46}.
+
+    Nach Nordwesten geht es durch Wald nach Flößerdorf, {meilen 39} Meilen und {dauer 39}. Zur warmen Mulde im Nordosten sind es {meilen 43}. Das letzte Drittel steigt man durch die Nordberge, der höchste Pass liegt auf {pass 43} Fuß, und nach {dauer 43} geht man durch eine Lücke im Eis in den Sommer.
+
+    Die weiteste Reise führt zu den Aschegärten, einer Oase im Steinmeer, {meilen 17} Meilen im Osten. Bis zur Flussschwinde ist man zu Fuß und zu Pferd unterwegs, dann steigt man auf den Segelwagen und fährt über Kautschukmarkt quer durch die schwarze Ebene. Im Nordwinter sind es {nord 17}, sonst {sued 17}. Ziegel nimmt man auf diesen Weg besser nicht mit.
+
+25:
+  name: Der Torfstich
+  hoehe_m: 105
+  sehenswert: |
+    Von der Universität sieht man nur einen niedrigen runden Wall mit einer Tür. Alles andere liegt darunter. Ein breiter Schacht geht durch den Torf und den Lehm und die rote Schicht mit dem Erz bis zum Fels, und von seinem Grund laufen fünf Gänge auseinander wie die Zacken eines Sterns. Man studiert hier die Erde und fängt oben an. Mit jedem Jahr zieht der Jahrgang ein Stockwerk tiefer, und wer ganz unten angekommen ist, wo ein kalter Brunnen mit Eisengeschmack liegt, ist Doktor. Hörsäle, Betten und die Mensa sind in den Fels gehauen. Fenster gibt es nicht. Vermisst werden sie erst ab dem dritten Jahr.
+  baukunst: |
+    Die Stadtmauer ist aus Torf gestochen und steht nur deshalb noch, weil das Heizen mit ihr verboten ist. Nach harten Wintern ist sie trotzdem dünner. Die Moorburg ist in all den Jahren so tief eingesunken, dass man heute durch das Dachfenster eintritt und nach unten geht, was hier niemand ungewöhnlich findet. Der Sakralbau stammt aus dem 134. Jahrfünft, ein stämmiges Stück Südromanik auf Eichenbohlen. In seinem Keller liegt ein Mann aus dem Moor, gut erhalten, mit Hut. Man hält ihn für den Stifter. Er sieht zufrieden aus.
+  text: |
+    Der Torfstich ist ein Ort, der von oben nach unten wächst. Seit Menschengedenken sticht man hier Torf, und wo er fort ist, bleibt ein schwarzer Graben, und in dem Graben steht Wasser. Über die Gräben führen Bretter. Man lernt schnell, nicht nebeneinander zu gehen. Auf der Heide ringsum trocknen die Soden in langen Reihen, im Hafen liegen die Kähne, und über allem hängt ein Rauch, den die Leute für frische Luft halten. Der Große Strom ist drei Viertel Meile breit, langsam und braun. Darüber führt die letzte Brücke vor dem Meer, eine Kette aus Schiffen mit Bohlen darauf. Kommt ein Segler, macht man sie in der Mitte auf, und wer gerade darübergeht, macht eine Pause. Im Sommer wird es nicht dunkel, im Winter nicht hell. Zu empfehlen ist der Fisch, drei Tage über Torf geräuchert. Er hält ein Jahr, und den Geruch hat man etwa genauso lang im Mantel.
+
+    Alle wichtigen Wege sind aus Wasser. Zu den Pfahlbauten an der Mündung fährt man {meilen 35} Meilen, das sind {dauer 35}. Von dort gehen die Schiffe aufs Meer. Einige fahren auch gleich von hier nach Palmenhafen auf der Großen Ringinsel, {meilen 30} Meilen nach Westen in {dauer 30}, und kommen in der Regel später zurück als geplant.
+
+    Flussauf liegt Brückenstadt, {meilen 10} Meilen im Nordosten, {dauer 10} gegen die Strömung. Bis zum Badehaus sind es {meilen 19} Meilen und {dauer 19}. Vier Monate im Jahr friert der Strom zu, das ist hier im Nordsommer. Dann nimmt man den Schlitten und ist in der halben Zeit da.
+
+    Zu Fuß geht man eigentlich nur nach Südosten, zum Kräuterhaus unter den Gletschern. Der Weg ist {meilen 26} Meilen lang und führt vom ersten bis zum letzten Tag durch Nadelwald. In der Mitte wird er zum Pfad. Man rechnet {dauer 26}, und wer Husten hat, geht ihn trotzdem.
+
+10:
+  name: Brückenstadt
+  hoehe_m: 24
+  sehenswert: |
+    Auf dem mittleren Pfeiler sitzt das Drehhaus, ein flaches, rundes Gasthaus aus Holz mit fünf Stuben. Es ruht auf einem einzigen eisernen Zapfen, und unten hängt ein Ruder im Strom. Ändert sich die Strömung, dreht sich das Haus mit. Wer mit Blick auf die Berge einschläft, kann mit Blick auf die Stadt aufwachen. Zweimal im Jahr, bei Hochwasser, macht es eine ganze Runde, und dann ist es ausgebucht. Die Wirtin findet ihre Speisekammer blind, weil sie weiß, dass nur alles andere sich bewegt.
+  baukunst: |
+    An jedem Ende der Brücke steht eine Burg, und beide beanspruchen die Mitte. Die Grenze ist ein Strich auf dem Pflaster, den in jeder Nacht jemand ein Stück verschiebt. Eine Stadtmauer brauchte man daneben nicht. Der Sakralbau steht auf Pfeiler dreißig, ist reine Südromanik aus dem 155. Jahrfünft und so schwer, dass man sagt, er halte die Brücke unten. Seine Mauern sind neun Fuß dick, die Fenster klein wie Handteller. Man heiratet hier gern, denn wenn das Eis kommt, wackelt alles, und wer dann noch Ja sagt, meint es ernst.
+  text: |
+    Den Großen Strom hört man in Brückenstadt, bevor man die Stadt sieht. Er ist zwei Drittel Meile breit, fünfzig Fuß tief und bringt Wasser vom anderen Ende des Mondes mit. Darüber führt die einzige feste Brücke. Sie hat einundsechzig Bögen, auf den Pfeilern stehen Häuser, und es gibt Leute, die auf der Brücke geboren werden, dort heiraten und das Festland für übertrieben halten. Wer hinüberwill, bezahlt am Tor. Wer nur bis zur Mitte will, um hinunterzuschauen, bezahlt auch. Am lautesten ist es im Winter, wenn das Eis kommt. Dann stellen sich alle an die Geländer und wetten, welcher Pfeiler am meisten zittert. Bisher haben sie jedes Mal gehalten. Auf den Feldern am Ufer wächst Getreide, dahinter beginnt der Wald, und die Winter sind kälter, als man es bei so viel Wasser erwartet. In den Bächen stehen Fische mit Saugmäulern und warten, dass etwas vorbeikommt. Man isst sie gebacken, mit dem Kopf nach oben.
+
+    Flussab braucht man {dauer 25} bis zum Torfstich, {meilen 25} Meilen im Südwesten. Zum Badehaus geht es flussauf, {meilen 19} Meilen nach Südosten und {dauer 19} gegen die Strömung. Wenn der Strom gefroren ist, im Nordsommer, fährt man beides mit dem Schlitten. Bergauf und bergab dauern dann gleich lang, was die Schiffer für einen Fehler halten.
+
+    Nach Norden führt die Handelsstraße nach Westhaven, {meilen 3} Meilen weit. Das Wort Straße gilt für die erste und die letzte Woche. Dazwischen geht man fünfhundert Meilen auf einem Pfad durch den Südwald, führt das Packpferd und trifft höchstens Leute, die in die andere Richtung wollen. Nach {dauer 3} riecht es nach Obst und nach Meer.
+
+19:
+  name: Das Badehaus
+  hoehe_m: 51
+  sehenswert: |
+    Becken eins ist das älteste, und angesehen haben muss man es, auch wenn man nicht hineingeht. Es ist ein Stern aus gehämmertem Kupfer, darüber steht eine hohe, spitze Haube, ebenfalls aus Kupfer, in der sich der Dampf sammelt. An ihr hängt das Becken an fünf Ketten. Wird das Wasser zu heiß, kurbelt der Bademeister es ein Stück höher, wird es zu kalt, lässt er es hinunter, und auf diese Weise haben schon fünf Leute gleichzeitig recht bekommen. Von der Spitze tropft es. Das bringt Glück, sagt der Bademeister, der auch die Handtücher verleiht.
+  baukunst: |
+    Die Stadtmauer des Badehauses ist innen hohl, und durch sie läuft das warme Wasser. Im Winter lehnt daran die halbe Stadt. Oben, wo die Schlucht aufhört, steht eine leere Burg. Ihre Ritter kamen im 120. Jahrfünft herunter, um das Badehaus zu erobern, und legten dafür die Rüstungen ab. Dabei blieb es. Der Sakralbau ist runde Südromanik, voller Dampf und mit so guter Akustik, dass man jedes Geständnis in der letzten Reihe versteht. Man flüstert daher, oder man singt gleich.
+  text: |
+    Am Badehaus kommt der Große Strom aus der Großen Schlucht, eiskalt und eine halbe Meile breit, und gleich daneben steigt heißes Wasser aus dem Boden. Verantwortlich dafür ist ein Vulkan im Süden, den man hier den Badeofen nennt. Das eigentliche Badehaus hat vierzig Becken, von lauwarm bis unvernünftig, und um das Haus herum liegt inzwischen eine kleine Stadt. Man sitzt bis zum Hals im Wasser, spricht über seine Knie und beschließt die besten Geschäfte des Landes. Im Winter baden auch die Tiere, in einem Teich hinter der Küche, alle Arten zugleich und jede in genau ihrem Abstand. Bei Nordwind hört man vierzehn Meilen flussauf den größten Wasserfall des Mondes. Man kann hingehen, es ist ein Tagesmarsch, und auf dem Rückweg freut man sich auf Becken siebzehn. Zum Frühstück gibt es Eier, die man an einer Schnur in die Quelle hängt. Der große Planet steht schräg über der Schlucht. Über den Strom setzt eine Fähre.
+
+    Von hier an ist der Strom schiffbar. Nach Brückenstadt sind es {meilen 10} Meilen und {dauer 10}, bis zum Torfstich {meilen 25} Meilen und {dauer 25}. In den vier kalten Monaten nimmt man den Schlitten.
+
+    Wer nach Norden will, steigt auf den Esel um. Der Weg zum Wassersturz folgt der Schlucht, {meilen 21} Meilen durch Wald und Steppe, meistens mit etwas Abstand zur Kante, und endet mit vierzig Kehren. Man rechnet {dauer 21}. Nach Nordosten geht es zum letzten Acker, {meilen 20} Meilen weit, über einen Pass von {pass 20} Fuß und ein Stück Gletscher. Nach {dauer 20} ist man dort und hat wieder schmutzige Füße.
+
+    Nach Westen gibt es noch einen Weg zur Küste, {meilen 16} Meilen bis Holzhafen. Das meiste davon ist ein Pfad durch den Südwald. Man braucht {dauer 16} und kommt mit neuen Knieschmerzen an, die man dann allerdings nicht mehr hier behandeln lassen kann.
+
+26:
+  name: Das Kräuterhaus
+  hoehe_m: 367
+  text: |
+    Das Kräuterhaus steht am Waldrand, wo der Gletscherfluss aus dem Kahlen Gebirge kommt. Hinter dem Haus fällt er in Stufen fünfhundert Fuß tief, milchig grau und mit großem Lärm. Im Winter friert er mitten im Fallen ein, und dann ist es so still, dass die Leute sich beim Reden anschauen. Vierzig wohnen hier. Sie sammeln, trocknen und mischen, was an den Hängen wächst, und unter dem Dach hängen so viele Bündel, dass Große gebückt gehen. Gegen fast alles gibt es etwas. Das meiste schmeckt so, dass man lieber wieder gesund wird. Woher sie wissen, was hilft, ist kein Geheimnis: Sie haben den Tieren zugesehen. In diesem Wald gibt es kleine Pflanzenfresser, die sich ihre Kräuter nach dem Befinden aussuchen und Wunden mit Harz verkleben. Gäste bekommen eine Suppe, die grün ist und dreimal nachgefüllt wird. Im Sommer ist es angenehm warm, der große Planet steht im Norden über den Bäumen, und die Gletscher sind so nah, dass man sie knacken hört.
+
+    Erreichbar ist das Haus von überall schlecht. Der nächste Ort ist der Torfstich im Südwesten, {meilen 25} Meilen durch Nadelwald, für die man {dauer 25} braucht. Zum Wassersturz im Norden sind es {meilen 21} Meilen. Es geht über einen Pass von {pass 21} Fuß, dann wochenlang auf einem Waldpfad, der streckenweise verschwindet, und am Ende die Kehren hinauf. Dafür rechnet man {dauer 21}. Wer oben gleich weiterfährt, kommt mit dem Segelwagen zur Sternwarte. Das sind dann {meilen 28} Meilen und {dauer 28}.
+
+    Nach Osten kommt man nur über das Eis. Zur Baumschule nimmt man den Schlitten, der oben am Waldrand wartet, und fährt fünfhundertfünfzig Meilen über Gletscher, auf denen nichts zu sehen ist als die eigene Spur. Alles zusammen sind es {meilen 53} Meilen und {dauer 53}. Zur Schutzhütte, noch weiter östlich, geht es über den zugefrorenen Teil des Großen Kratersees und über einen Pass von {pass 27} Fuß, {meilen 27} Meilen weit. Man ist {dauer 27} unterwegs und sollte vorher noch einmal Suppe nehmen.
+
+# ---- Ostküste (29.12.2026) ----
+32:
+  name: Fischerdorf
+  hoehe_m: 24
+  sehenswert: |
+    Im Fundhaus liegt alles, was je mit den Netzen heraufkam und kein Fisch war. Es ist ein flacher, runder Bau aus Lehm mit fünf Kammern: eine für Holz, eine für Eisen, eine für Schuhe, eine für Flaschenpost und eine für das, wofür es kein Wort gibt. In der Mitte steht eine Goldwaage. Wer beweisen kann, dass ihm etwas gehört, nimmt es mit, und alle anderen dürfen raten. In der fünften Kammer sitzen an Regentagen immer ein paar Leute und raten. Es sind viele Regentage.
+  baukunst: |
+    Die Stadtmauer hat ein eigenes Dach, damit die Wachen nicht nass werden, und weil das so praktisch war, hat man Läden hineingebaut. Vom Seeschloss auf der Insel im Eis weiß man, dass es prächtig ist. Es ist nur seit drei Generationen keiner mehr hingekommen. Der Sakralbau ist frühe Ostiengotik aus dem 188. Jahrfünft, mit steilen Dächern, an denen der Regen in fünfzig Wasserspeier läuft. Jeder hat das Gesicht eines anderen Fisches. Bei Wolkenbruch spielen sie zusammen eine Art Musik, und die Leute stellen sich mit Schirmen davor und hören zu.
+  text: |
+    In Fischerdorf regnet es. Es gibt Tage, an denen es nicht regnet, und die werden gefeiert. Der Ort liegt an der letzten Brücke über den Moorfluss, gleich unterhalb des großen Sees, auf dem auch im Sommer noch Eis schwimmt, und fast jedes Haus hat einen Schornstein, der nicht zum Heizen da ist. Hier wird geräuchert. Hering, Aal und ein Fisch mit Bart, der keinen richtigen Namen hat, hängen in langen Reihen im Rauch, und was fertig ist, geht in Fässern auf die halbe Welt. Salz ist teurer als Fisch, darum schließt man es ein und den Fisch nicht. Im Schlamm am Ufer stehen die Watvögel und sieben ihn durch, jede Art mit ihrer eigenen Maschenweite, und die Netzmacher schauen ihnen ab, was gerade gefangen wird. Um die längste Nacht herum geht die Sonne nicht auf, um den längsten Tag nicht unter. Den großen Planeten kennt man nur als Schein hinter den Wolken. Empfohlen wird ein Hut.
+
+    Flussab liegt Lagunenstadt, {meilen 31} Meilen im Südosten. Das Boot braucht {dauer 31} und kommt nie leer an. Flussauf fährt man nach Westen, {meilen 4} Meilen bis Brückendorf in {dauer 4} und {meilen 23} bis zum Steinbruch in {dauer 23}. Drei Monate im Jahr ist der Fluss zugefroren. Dann geht es mit dem Schlitten, und beide Reisen dauern nur halb so lang.
+
+    Die Töpferei auf Janistan ist {meilen 33} Meilen entfernt, nach Südosten über das Meer. Im Nordwinter sind es {nord 33}, im Nordsommer {sued 33}, und die Schiffe bringen von dort Salz und Tonkrüge mit. Zu Lande gibt es nur eine große Straße, nach Südwesten zum Wirtshaus in Ostien, {meilen 36} Meilen. Man reitet fast die ganze Zeit unter Bäumen und braucht {dauer 36}. Nach der dritten Woche hört der Regen auf. Man gewöhnt sich daran.
+
+4:
+  name: Brückendorf
+  hoehe_m: 76
+  text: |
+    Brückendorf besteht aus einer Brücke und tausend Leuten, die auf sie aufpassen. Sie ist aus Holz, fünfzehnhundert Fuß lang, und wird jedes Jahr zu einem Zehntel erneuert, so dass immer irgendwo gehämmert wird und niemand sagen kann, wie alt sie ist. Auf der einen Seite wächst Gerste bis ans Moor, auf der anderen das Moor bis an die Gerste. Dazwischen fließt der Moorfluss, dunkel wie Tee. Im Herbst kommt der Reif. Dann sind Brücke, Schilf und Bärte weiß, und die Pelzjäger ziehen los, denn die Otter tragen jetzt ihr dickes Fell. Es quillt im Wasser auf und hält jede Kälte ab. Sie frieren nur, wenn man sie auf dem Trockenen erwischt, und den Leuten im Dorf geht es ähnlich. Darum wird viel gebadet, meistens in sehr heißem Wasser. Zur Gerstensuppe gibt es Moorbeeren. Der Sommer hat neun Grad, und der große Planet liegt auf dem Horizont und sieht nicht wärmer aus.
+
+    Fast alles bewegt sich auf dem Fluss. Hinunter nach Fischerdorf sind es {meilen 32} Meilen, die man in {dauer 32} zurücklegt. Der Steinbruch liegt {meilen 23} Meilen flussauf im Südwesten. Im Sommer braucht man dafür {dauer 23}, im Winter mit dem Schlitten {nord 23}. Weil das Eis vier Monate liegt, ist der Winter die Zeit für Besuche.
+
+    Nach Nordosten gibt es noch einen Weg zum Winterhafen am Eismeer. Er führt in einem gewaltigen Bogen um die Sümpfe herum, durch Wald und noch einmal Wald, über vier Pässe, und ist {meilen 5} Meilen lang. Man rechnet {dauer 5}. Übers Meer wäre es viel kürzer. Trotzdem kommt alle paar Jahre jemand auf diesem Weg an, meistens im Frühjahr und meistens sehr gesprächig.
+
+23:
+  name: Der Steinbruch
+  hoehe_m: 49
+  baukunst: |
+    Die Dorfkirche, falls es eine ist, hat niemand gebaut. Beim Abbau blieb ein Kranz aus Basaltsäulen stehen, die sich nach oben neigen und sich beinahe berühren, und irgendwann hat jemand eine Bank hineingestellt. Gelehrte führen sie als Urform der Ostiengotik und datieren sie ins minus dritte Jahrfünft. Die Steinmetze sagen, sie seien es nicht gewesen. Eine Mauer um den Ort gibt es auch, und zwar eine erstaunlich gute. Es handelt sich um eine Bestellung, die nie abgeholt wurde.
+  text: |
+    Der Steinbruch ist ein Loch neben einem Fluss. Hier holt man seit so langer Zeit Basalt aus dem Boden, dass das halbe Land daraus besteht und dem Dorf langsam der Berg ausgeht. Die Säulen stehen sechseckig nebeneinander wie Orgelpfeifen. Man treibt nasse Keile hinein, geht essen, und wenn es knallt, ist einer herausgesprungen. Den Trick kennen auch die Vögel. Sie lassen harte Muscheln erst auf die heißen Steine an den Quellen fallen und dann ins kalte Wasser, bis die Schale springt. Eigentlich haben die Leute ihn von ihnen. Man kocht hier in den heißen Quellen, und zwar vor allem Knödel, die in Moos eingeschlagen werden. Ringsum ist nasser Wald, ein See ist auch in der Nähe. Der Moorfluss hat hier eine Furt, die aber nur im Herbst zu sehen ist. Im Sommer ist er so tief, dass man das Boot nimmt, im Winter so fest, dass man hinübergeht.
+
+    Die Steine reisen flussab und der Rest der Welt mit ihnen. Nach Brückendorf im Nordosten sind es {meilen 4} Meilen und {dauer 4}, nach Fischerdorf {meilen 32} Meilen und {dauer 32}. Weiter oben gibt es eine Schleppstelle hinüber zum Kalten Fluss. Auf ihm fährt man bis zum Fährhaus, {meilen 22} Meilen, durch Land, in dem niemand wohnt, und braucht {dauer 22}. In den vier Monaten, in denen alles gefroren ist, dauert es mit dem Schlitten eine Woche länger. Das ist immer noch kürzer als der Rückweg im Sommer.
+
+    Zwei Wege gehen über Land. Nach Südwesten kommt man zur Meteoritenschmiede, {meilen 18} Meilen, über einen Pass von {pass 18} Fuß, hinter dem es plötzlich trocken wird. Das dauert {dauer 18}. Zum Dreschplatz am Steinmeer sind es {meilen 13} Meilen nach Westen, fast nur Wald und davon das meiste auf einem Pfad. Nach {dauer 13} hört der letzte Baum auf, und man steht vor einer Ebene aus Stein, für die hier niemand Keile gebraucht hat.
+
+29:
+  name: Die Goldgießerei
+  hoehe_m: 791
+  text: |
+    Die Goldgießerei sieht nicht nach Gold aus. Sie liegt in Ostien am Fuß des Sonnengebirges, wo ein Bergfluss aus dem Tal kommt und die Grassteppe beginnt, und besteht aus niedrigen Häusern in der Farbe des Bodens. Der ist hart und rissig wie ein alter Teller. Das Gold wäscht man aus dem Fluss, schmilzt es in Tiegeln, die nicht größer sind als eine Faust, und gießt daraus Ringe, Ketten und Dukaten. Drei Leute können das wirklich gut. Die übrigen fünfhundert holen Holzkohle. Abgeschlossen wird nichts, denn weglaufen kann man nur in die Steppe, und dort hat Gold noch keinem etwas genützt. Es ist heiß und bleibt heiß, auch nachts, und ein Glas Wasser gilt als das passende Geschenk. An den Hauswänden kleben kugelrunde Nester aus Lehm. Die Vögel, die sie bauen, lassen sie in der Sonne brennen und vererben sie weiter, und man sagt, daher hätten die Leute das Handwerk. Gegessen wird Hirse aus goldenen Schüsseln. Ton war gerade keiner da.
+
+    Der bequemste Weg führt nach Süden bis Silberfurt, {meilen 57} Meilen. Man reitet durch Gras und Wald, steigt über einen Pass von {pass 57} Fuß und fährt das letzte Stück mit der Kutsche zwischen Feldern. Nach {dauer 57} kann man das Gold gegen Fisch tauschen. Zum Wirtshaus im Norden sind es {meilen 36} Meilen über drei Pässe, der höchste {pass 36} Fuß, und durch einen Wald, der immer dichter wird. Das dauert {dauer 36}.
+
+    Nach Westen liegt die Wüste. Zur Blauen Quelle am Steinmeer reitet man zuerst durch Steppe, die langsam aufgibt, dann geht man mit Eseln durch Sand und zwischendurch auch einmal ganz ohne Weg. Es sind {meilen 2} Meilen und {dauer 2}. Wer dort auf den Segelwagen steigt, kommt weiter bis zur Sternwarte, insgesamt {meilen 28} Meilen und {dauer 28}. Schmuck trägt man auf dieser Reise unter dem Hemd, nicht wegen der Räuber, sondern weil er in der Sonne zu heiß wird.
+
+18:
+  name: Die Meteoritenschmiede
+  hoehe_m: 1276
+  text: |
+    Die Meteoritenschmiede lebt von dem, was vom Himmel fällt. Sie liegt in Transwüstien, {hoehe} Fuß hoch, am Rand einer Steinwüste, in der jeder dunkle Brocken auffällt. Bei Tag sucht man sie ab, und bei Nacht sitzt man auf dem Dach und merkt sich, wohin etwas gefallen ist. Aus dem Eisen werden Klingen, schwarz mit hellen Streifen, und jede bekommt den Namen der Nacht, aus der sie stammt. Sie sind teuer. Warten muss man auch, denn der Himmel nimmt keine Bestellungen an. Ringsum stehen Dornbäume mit eisenhartem Holz, und in den Hügeln stoßen Tiere mit federnden Stirnen zusammen, dass man es meilenweit hört. Nach einer Woche weiß man nicht mehr, was Hammer ist und was Hornvieh. Der Fluss führt zur Schneeschmelze viel Wasser und im Winter kaum noch welches. Im Sommer sind es achtunddreißig Grad im Schatten, und neben der Esse gibt es keinen. Man trinkt gesalzene Buttermilch. Der große Planet steht im Südwesten, und auf einen Meteoriten von dort hoffen hier alle.
+
+    Zwei Wege gehen nach Osten und Norden über die Berge. Zum Wirtshaus sind es {meilen 36} Meilen, durch Steppe, Wald und zweimal hoch über das Sonnengebirge, bis auf {pass 36} Fuß. Man rechnet {dauer 36}. Der Steinbruch liegt {meilen 23} Meilen im Nordosten hinter einem niedrigeren Pass, und nach {dauer 23} regnet es.
+
+    Nach Westen geht es zum Dreschplatz am Steinmeer, {meilen 13} Meilen durch Steppe und Wald. Unterwegs watet man durch den Oasenfluss, was in fast allen Jahren gut geht. Das dauert {dauer 13}. Zu den Aschegärten zieht man am selben Fluss entlang nach Süden, durch Steppe und Wüste bis Steinhafen, und nimmt dort den Segelwagen. Für {meilen 17} Meilen braucht man {dauer 17}. Klingen werden dorthin nicht geliefert. Man verkauft Hacken.
+
+52:
+  name: Die Zollbrücke
+  hoehe_m: 24
+  sehenswert: |
+    Im Zollhaus zeigt man die Kammer der falschen Dinge. Sie ist rund und niedrig, und ihr Fußboden ist aus schwarzem Probierstein. Jede Münze, die je über die Brücke wollte, wurde darauf gestrichen, und die Striche sind alle noch da, Gold, Kupfer und viel Dazwischen, von der Mitte aus in fünf Zacken bis zur Wand. Ringsum stehen die Beschlagnahmungen: Bernstein aus Honig, ein Perlenkragen aus Fischaugen, das Horn eines Tieres, das es nicht gibt. Am meisten bewundert wird eine Zollquittung. Sie ist gefälscht und viel schöner als die echten.
+  baukunst: |
+    Eine Stadtmauer wäre hier überflüssig, es kommt ja ohnehin keiner vorbei. Man hat trotzdem eine gebaut, um das Tor verzollen zu können. Der Zollpalast neben dem alten Zollhaus ist ein langer Bau mit hundert Schaltern, von denen zwei geöffnet sind. Der Sakralbau daneben ist Südromanik aus dem 166. Jahrfünft. Die Säulen kamen damals aus dem Norden, wurden bei der Einfuhr einzeln geprüft, und eine liegt noch immer beim Amt. An ihrer Stelle stützt ein Zöllner das Gewölbe, aus Stein, aber sehr gut getroffen. Er hält die Hand auf.
+  text: |
+    An der Zollbrücke kommt niemand vorbei, und das ist der Sinn der Sache. Im Norden liegt ein See, im Süden liegt ein See, und dazwischen fließt der Eisfluss durch die einzige schmale Stelle weit und breit. Darüber steht die Brücke, und auf der Brücke steht ein Tisch. Verzollt wird nach einer Liste, die vierzig Seiten hat und in der auch Dinge vorkommen, die es schon lange nicht mehr gibt. Hafer ist frei, denn den baut man selbst an. Wein kostet am meisten, weil ihn die Zöllner am liebsten prüfen. Um das Zollhaus ist eine Kleinstadt entstanden, in der jeder entweder beim Zoll arbeitet oder jemanden kennt, der beim Zoll arbeitet. Im Winter prüfen die Leitkühe der wilden Herden das Eis erst mit dem Huf, bevor die anderen folgen dürfen. Die Zöllner halten das für ein Kompliment. Es ist kalt, es gibt viel Moos, und zum Haferbrei reicht man Butter, Honig und ein Formular.
+
+    Nach Osten geht es mit der Strömung, {meilen 50} Meilen bis Auswandererhafen in {dauer 50}. Seeschiffe kommen den Fluss herauf bis unter die Brücke. Mit ihnen fährt man auch gleich nach Neustadt auf den Südostinseln, {meilen 55} Meilen. Im Nordsommer dauert das {sued 55}, im Nordwinter fast doppelt so lang.
+
+    Flussauf fährt man nach Südwesten. Die Baumschule ist {meilen 53} Meilen entfernt, und weil der Eisfluss im Sommer kräftig ist, braucht man {dauer 53}. Bis zum Brunnenhaus sind es {meilen 54} Meilen und {dauer 54}. Wer mit jungen Bäumen zurückkommt, sollte sie vorher zählen. Wer mit Wasser zurückkommt, muss erklären, warum.
+
+53:
+  name: Die Baumschule
+  hoehe_m: 82
+  text: |
+    In der Baumschule stehen anderthalb Millionen Bäume, und die meisten reichen einem bis zum Knie. Der Ort liegt am Mittellauf des Eisflusses, bei einer Brücke, zwischen Birken und Kartoffelfeldern, und hat sich darauf verlegt, Apfel, Birne und Kirsche an Kälte zu gewöhnen. Von hundert Sämlingen erfrieren im ersten Winter neunzig. Die übrigen werden verkauft und wachsen überall. Bei den Kartoffeln geht es ähnlich zu. Auch die Frösche halten sich an die Regel: Im Winter frieren sie durch, hart wie Kiesel, und im Frühjahr tauen sie auf und machen weiter, wo sie aufgehört haben. Die Kinder legen sie so lange in eine Kiste, damit keiner darauf tritt. Die Blüte kommt spät, im Südsommer, und dauert neun Tage. Dann ist kein Zimmer zu bekommen. Es gibt Kartoffelkuchen mit Äpfeln, und zwar zum Mittag- und zum Abendessen. Der große Planet liegt auf dem Horizont hinter den Baumreihen und sieht aus wie ein sehr alter Apfel.
+
+    Zur Zollbrücke fährt man flussab, {meilen 52} Meilen nach Osten in {dauer 52}. Das Brunnenhaus liegt {meilen 54} Meilen flussauf. Im Sommer sind das {dauer 54}, im Winter mit dem Schlitten {sued 54}.
+
+    Wer in den Norden will, nimmt die lange Straße nach Siedlerhafen, {meilen 56} Meilen. Man geht vor allem durch Laubwald, führt das Packpferd und merkt jede Woche, dass es wärmer wird. Nach {dauer 56} steht man zwischen Kakaobäumen und hat zu viel an. Viele Setzlinge machen diesen Weg mit, in nasses Moos gewickelt.
+
+    Nach Südwesten geht es zum Kräuterhaus, {meilen 26} Meilen. Davon fährt man fünfhundertfünfzig mit dem Schlitten über Gletscher, auf denen es nichts zu verkaufen und nichts zu pflanzen gibt. Die Reise dauert {dauer 26}. Wer sie gemacht hat, bekommt hier einen Baum nach sich benannt. Es sind bisher elf.
+
+54:
+  name: Das Brunnenhaus
+  hoehe_m: 166
+  baukunst: |
+    Das Haus war einmal eine Burg, und den Brunnen hat man für den Fall einer Belagerung gegraben. Das Tor ist mit Eisen beschlagen und voller Brandflecken von Pfeilen, die nichts ausgerichtet haben. Drinnen fehlte es an nichts, und nach einem halben Jahr baten die Belagerer höflich um Wasser. Sie bekamen welches. Seither wird es verkauft. Eine kleine Kapelle im Hof, Südromanik aus dem 142. Jahrfünft, ist bis zum Dach bemoost und wird einmal im Jahr gekämmt.
+  text: |
+    Das Brunnenhaus steht am Grund der Moosschlucht, und unten ist es so grün, dass man am Abend grün aussieht. An den Wänden wächst Moos, auf den Dächern wächst Moos, und wer lange sitzen bleibt, sollte sich hin und wieder abklopfen. Oben an den Hängen ist es dagegen trocken und im Sommer richtig warm. Der Brunnen ist zweihundert Fuß tief. Sein Wasser hat jemand vor langer Zeit für gesund erklärt, und seither füllt man es in Krüge und verschickt es bis ans Meer. Ob es hilft, weiß niemand, geschadet hat es jedenfalls keinem. Das Heilmoos hilft wirklich, man legt es auf Wunden. In den Quelltümpeln lebt ein gepanzertes Tier, das sich so langsam bewegt, dass seine Feinde meistens vorher wieder gehen. Die Leute nehmen sich ein Beispiel daran. Durch die Furt im Eisfluss kommt man nur im Herbst, im Winter geht man übers Eis. Dazwischen hat man Zeit, und das Haus vermietet Zimmer.
+
+    Flussab liegt die Baumschule, {meilen 53} Meilen im Nordosten und {dauer 53} entfernt. Bis zur Zollbrücke sind es {meilen 52} Meilen und {dauer 52}. Fünf Monate im Jahr ist der Oberlauf gefroren, dann fahren Schlitten statt Booten.
+
+    Eine Straße führt nach Nordosten bis Drudhaven, {meilen 49} Meilen. Wald und Felder wechseln sich ab, die Wirtshäuser werden immer besser, und nach {dauer 49} ist man am Meer.
+
+    Nach Westen steigt man in die Berge. Zur Schutzhütte sind es {meilen 27} Meilen und {dauer 27}, zuerst durch Wald, dann über einen Pass von {pass 27} Fuß. Wer noch weiter will, zum Felsenkeller, hat den höchsten Pass des Mondes vor sich, dicht unter dem Kahlkopf. Oben ist die Luft so dünn, dass man für einen Satz zweimal stehen bleibt. Man fährt viel mit dem Schlitten, führt Esel und ist für {meilen 12} Meilen {dauer 12} unterwegs. Die meisten nehmen dafür Brunnenwasser mit. Es gefriert als Erstes.
+
+27:
+  name: Die Schutzhütte
+  hoehe_m: 2150
+  text: |
+    Die Schutzhütte ist das einzige Haus in einer Mulde voller Gras, {hoehe} Fuß hoch im Kahlen Gebirge. Rundherum liegt Eis, aber die Mulde ist warm und trocken, im Sommer sogar heiß, und das liegt am Grantler. So heißt der Vulkan im Nordwesten. Er raucht, brummt und lässt gelegentlich etwas fallen, und die beiden Leute, die das Haus bewirtschaften, sprechen von ihm wie von einem schwierigen Nachbarn. Offenes Feuer ist verboten. Das Gras brennt schon, wenn man es streng ansieht, und selbst ein Käfer kann gefährlich werden, denn die hiesigen mischen zwei Säfte im Hinterleib und schießen heißen Dampf. Gekocht wird im Keller, auf einer Steinplatte, unter der es ohnehin glüht. Es gibt Fladen und Dörrfleisch und Dörrfleisch mit Fladen. Tagsüber schläft hier fast alles, was lebt, und nachts hört man es dann durch das Gras laufen. Zwölf Betten sind vorhanden. Bezahlt wird mit Brennholz, was man nicht versteht, bis man den Winter erlebt hat.
+
+    Vier Wege kommen hier zusammen, und alle vier hat man sich verdient. Am leichtesten ist der zum Brunnenhaus im Südosten, {meilen 54} Meilen, über einen Pass von {pass 54} Fuß und dann hinunter in den Wald. Er dauert {dauer 54}.
+
+    Zum Felsenkeller im Nordwesten steigt man auf {pass 12} Fuß, fährt mit dem Schlitten über den Gletscher und führt danach die Esel durch lauter leere Täler. Das sind {meilen 12} Meilen und {dauer 12}. Zum Kräuterhaus im Südwesten geht es zweimal über das Eis, das zweite Mal über den Großen Kratersee, dessen eine Hälfte nie auftaut. Man braucht für {meilen 26} Meilen {dauer 26}.
+
+    Die weiteste Reise führt aus den Bergen hinaus nach Norden, durch Steppe, in der es keinen Weg gibt, bis zur Blauen Quelle und dann mit dem Segelwagen zu den Reisighütten. Es sind {meilen 34} Meilen, {dauer 34}. Von dort bringt man Reisig mit. Man ist sehr willkommen.
+
+# ---- Ozeane: Häfen und Inseln (29.12.2026) ----
+5:
+  name: Winterhafen
+  hoehe_m: 24
+  baukunst: |
+    Für eine Stadtmauer ist der Boden zu hart und der Feind zu faul. Im Winter baut man sich dafür eine Burg aus Eis, jedes Jahr nach einem neuen Plan, mit Rittersaal und Zugbrücke, und im Mai fährt sie aufs Meer hinaus. Der kleine Sakralbau ist aus Fichtenholz und Nördlicher Historismus wider Willen. Man hat im 210. Jahrfünft damit begonnen, und seitdem trocknet das Holz. Die Mole wird jeden Frühling neu gesetzt, weil das Eis die alte mitnimmt. Der Leuchtturm am Hafen brennt gerade dann, wenn kein Schiff kommt, den ganzen dunklen Winter über, für die Leute.
+  text: |
+    Winterhafen heißt so, weil man meistens den Winter hier verbringt, ob man will oder nicht. Der Hafen liegt am Rand des Nördlichen Eisschilds und ist fünf Monate im Jahr zugefroren. Fünfhundert Leute wohnen in Holzhäusern unter Fichten, die so langsam wachsen, dass Kinder sich nach zwanzig Jahren an demselben Ast stoßen. Im Sommer kommt die Sonne nicht zur Ruhe und im Winter nicht aus dem Bett. Dann schlafen auch die großen Tiere sieben Monate am Stück, und man geht auf Zehenspitzen an ihren Höhlen vorbei. Verkauft werden Felle und Eis. Das Eis sägt man in Blöcke, packt es in Moos und schickt es in Länder, in denen die Leute dafür Geld bezahlen, was man hier noch immer lustig findet. Die Küche ist einfach. Es gibt Fischsuppe, die im Herbst angesetzt und bis zum Frühjahr nie ganz ausgelöffelt wird. In den langen Nächten schnitzt jeder etwas, und deshalb hat der Ort mehr Löffel als alle anderen.
+
+    Sobald das Eis bricht, fahren die Schiffe. Nach Holzhafen in Westien sind es {meilen 16} Meilen und {dauer 16}, nach Siedlerhafen in Drudien {meilen 56} Meilen und {dauer 56}, einmal quer über das Nordmeer und dann den Ozean hinunter. Näher ist die Töpferei auf Janistan. Dorthin braucht man für {meilen 33} Meilen {dauer 33}, in den windigen Wochen im Herbst nur {flaute 33}.
+
+    Zu Lande geht es nach Südosten bis Weidenhafen, {meilen 6} Meilen, erst durch Tundra und dann durch immer höheren Wald. Man rechnet {dauer 6}. Die Härterei im Osten ist {meilen 38} Meilen entfernt. Dorthin reitet man auf Dämmen durch den Sumpf und auf Pfaden durch den Wald, {dauer 38} lang.
+
+    Nach Brückendorf in Nordostien gibt es ebenfalls einen Landweg. Er macht einen Umweg um das halbe Eis, {meilen 4} Meilen, und dauert {dauer 4}. Man geht ihn, wenn man das letzte Schiff verpasst hat und das nächste nicht abwarten will. Das nächste ist trotzdem früher da.
+
+6:
+  name: Weidenhafen
+  hoehe_m: 24
+  sehenswert: |
+    Der Weidenturm ist gewachsen. Fünf Weiden hat man im Kreis gepflanzt, die Stämme gegeneinandergeneigt und die Äste verflochten, immer eine Handbreit im Jahr, und inzwischen reicht er höher als die Masten. Keine der fünf könnte allein stehen. Innen führt eine Leiter aus lebendigen Zweigen hinauf, und im Frühjahr muss man sich durch das junge Laub schieben. Stirbt einmal ein Baum ab, halten ihn die vier anderen so lange fest, bis ein neuer nachgewachsen ist.
+  baukunst: |
+    Um Weidenhafen läuft eine Stadtmauer aus geflochtener Weide, mit Lehm bestrichen. Sie hat dreimal einer Belagerung standgehalten, weil die Belagerer nicht aufhören konnten, daran weiterzuflechten. Das Hafenschloss gibt vor, tausend Jahre alt zu sein, und ist Nördlicher Historismus aus dem 380. Jahrfünft. Die Risse sind aufgemalt. Auch der Sakralbau ahmt etwas Älteres nach, man weiß nur nicht mehr, was. Zwei Molen aus Reisigbündeln schützen die Einfahrt. Auf der südlichen steht der Leuchtturm, ein Korb auf einem hohen Mast, in dem nachts ein Feuer brennt, und alle paar Wochen flicht man einen neuen Korb.
+  text: |
+    Wer in Weidenhafen ankommt, sucht zuerst das Meer. Zu sehen ist nämlich nur der Nordfluss, eine halbe Meile breit und im Sommer noch viel breiter, denn dann steht das Wasser in den Auen und die Enten schwimmen zwischen den Bäumen. Das Meer kommt danach irgendwann. Der Hafen liegt am Rand davon, auf Pfosten, und zu ihm gehört eine Stadt aus Weiden. Zäune, Wiegen, Reusen und Stühle sind geflochten, einige Häuser auch. Selbst das Ufer hat man mit lebenden Ruten zusammengenäht, und seither bleibt es, wo es ist. Unter der Erde beschneiden Wühltiere die Wurzeln und machen sie damit nur dichter, weshalb man sie füttert statt jagt. Jeder Gast bekommt einen Korb in die Hand gedrückt und soll weiterflechten. Man hört erst auf, wenn man etwas anderes gefragt wird, und gefragt wird selten. Zu essen gibt es Neunaugen in Sauerrahm. Der große Planet ist von hier nicht zu sehen, und niemand vermisst ihn.
+
+    Drei Monate im Winter liegt Eis vor dem Hafen, in der übrigen Zeit gehen die Holzschiffe nach überallhin. Zur neuen Siedlung auf der Schlangeninsel sind es {meilen 24} Meilen und {dauer 24}. Nach Großstadt fährt man {meilen 60} Meilen quer durch das Nordmeer und ist {dauer 60} unterwegs. Zu den Pfahlbauten am anderen Ende der Küste sind es {meilen 35} Meilen. Das geht nur im Frühjahr und im Herbst, denn wenn der eine Hafen eisfrei ist, ist meistens der andere zugefroren. Man braucht {dauer 35} und eine gute Nase für Termine.
+
+    Flussauf kommt man in {dauer 39} nach Flößerdorf, {meilen 39} Meilen im Südosten. Im Winter dauert es mit dem Schlitten nur {nord 39}. Zurück fährt man auf einem Floß und braucht kein Ruder, höchstens ein Kissen.
+
+    Zum Winterhafen reitet man {meilen 5} Meilen nach Nordwesten, durch Wald, Sumpf und Tundra. Nach {dauer 5} ist man am Eis und versteht, warum es in Weidenhafen als mild gilt.
+
+9:
+  name: Deichstadt
+  hoehe_m: 24
+  sehenswert: |
+    Im Deich sitzen die Fünf Tore, eine Schleuse aus schwarzem Eichenholz in Form eines Sterns, mit einem steilen Holzturm in der Mitte. In jeder Zacke ist ein Tor, und jedes lässt sich erst schließen, wenn das vorige zu ist. Bei Sturmflut stehen fünf Leute an den Kurbeln, und der Fünfte wartet auf den Vierten und der Vierte auf den Dritten. Oben im Turm hängt eine Glocke, die das Wasser selbst läutet, sobald es zu hoch steht.
+  baukunst: |
+    Eine Stadtmauer hat es hier nie gegeben, denn der Deich hält auch Leute ab. Die Burg steht hinter ihm auf einem künstlichen Hügel, damit wenigstens der Graf trockene Füße behielt. Heute lagert dort der Lehm für den Notfall. Der Sakralbau ist mittlerer Westienbarock aus dem 344. Jahrfünft, sehr geschwungen, mit einem Kupferdach und einem Taufbecken, das mit dem Meeresspiegel steigt und fällt. Bis zum tiefen Wasser führt eine Mole, sieben Meilen lang, mit Bänken alle halbe Stunde. Am Ende steht der Leuchtturm. Der Wärter kommt einmal in der Woche zum Einkaufen und kennt jede Bank.
+  text: |
+    Deichstadt liegt tiefer als das Meer, und das ganze Leben dort richtet sich danach. Vor der Stadt zieht sich der Deich, dreißig Fuß hoch, mit Gras bewachsen und breit genug für zwei Wagen. Abends geht man darauf spazieren. Auf der einen Seite sieht man das Watt, das bei Ebbe sieben Meilen weit trockenfällt, auf der anderen die Dächer von siebzigtausend Leuten und dahinter Reisfelder, eines neben dem anderen wie Fensterscheiben. Hier teilt sich der Trockenfluss in so viele Arme, dass keine zwei Karten dieselbe Zahl angeben. In den Auen bauen auch die Tiere Dämme, große Sippen mit platten Schwänzen, und wenn sie sich mit dem Wasseramt über eine Stelle streiten, behalten sie meistens recht. Es ist warm, feucht und niemals ganz still, denn irgendwo pumpt immer jemand. Man isst Reis in allen Formen, auch als Nachtisch und als Schnaps. In jeder Küche hängt ein Beutel mit Lehm, falls es einmal tropft.
+
+    Als Hafen steht Deichstadt keinem anderen an dieser Küste nach. Die Schiffe nach Speicherstadt brauchen für {meilen 14} Meilen {dauer 14}, und von dort geht alles weiter in den Osten. Nach Lagunenstadt im hohen Norden sind es {meilen 31} Meilen und {dauer 31}, nach Auswandererhafen in Südostien ebenso viele. Im Nordsommer schafft man das in {sued 50}, im Nordwinter braucht man {nord 50}.
+
+    Flussauf fahren die Boote nach Mühlenstadt, {meilen 41} Meilen im Nordosten. Beladen und gegen die Strömung sind es {dauer 41}, zurück mit dem Mehl nicht einmal halb so viel.
+
+    Nach Westhaven gibt es eine Küstenstraße nach Süden, {meilen 3} Meilen lang. An beiden Enden rollt die Kutsche, in der Mitte geht man zu Fuß durch Tropenwald. Nach {dauer 3} ist man da und wundert sich, dass das Wasser unterhalb der Straße liegt.
+
+3:
+  name: Westhaven
+  hoehe_m: 24
+  sehenswert: |
+    Mitten in der Stadt liegt das Nest, ein rundes, niedriges Theater, das ganz aus Hecken geflochten ist. Fünf Eingänge führen hinein, dazwischen sitzt man in Mulden aus Weide und Moos. Gespielt wird unter freiem Himmel. Fängt es an zu regnen, und es fängt meistens an, ziehen die Zuschauer von fünf Seiten ein Dach aus alten Segeln zu, und die Vorstellung geht im Halbdunkel weiter. Auf der Bühne stehen nur Kinder. Wer sechzehn ist, muss ins Publikum und beim Dach helfen.
+  baukunst: |
+    Von der Stadtmauer sieht man nichts, denn sie ist zugewachsen. Man vermutet sie in der dicksten Hecke. Auch die Burg fand man erst vor drei Generationen wieder, beim Kirschenpflücken, mitsamt einem Burgvogt, der sich über den Besuch freute. Der Sakralbau ist sehr später Westienbarock aus dem 402. Jahrfünft, außen rosa, innen mit gemalten Vögeln und unter dem Dach mit echten. Zwei Molen umfassen die Flussmündung wie zwei Arme. Auf ihren Enden stehen ein großer und ein kleiner Leuchtturm, die von den Seeleuten Mutter und Kind genannt werden. Der kleine ist der ältere.
+  text: |
+    Westhaven versteckt sich hinter Hecken. Wer von See kommt, sieht zuerst nur Grün, dann einen Kirschbaum, dann einen Mast, und erst wenn man in den Südlichen Westfluss eingefahren ist, stehen auf einmal fünfzigtausend Leute am Ufer und rufen Preise. Jeder Acker und jeder Garten ist hier von einer Hecke umgeben, zwölf Fuß hoch und so dicht, dass die Vögel darin ganze Städte haben. Zieht ein Gewitter auf, rücken die Altvögel zusammen und breiten die Flügel aus, bis über der Kolonie ein Dach liegt. Die Leute machen es auf dem Markt genauso, allerdings mit Segeltuch. Es regnet oft und warm, und alles wächst. Verkauft werden Obst, Vieh und Getreide, gekauft wird Wein. Die Spezialität ist eine Pastete, in der sich je nach Jahreszeit etwas anderes befindet, und man erfährt es erst beim Essen. Der große Planet bleibt unsichtbar. Dafür sieht man an klaren Abenden sehr weit draußen die Dorcas-Inseln, oder man bildet es sich ein.
+
+    Der Fluss ist tief genug für Seeschiffe, und so liegen hier Masten zwischen Apfelbäumen. Nach Drudhaven auf der anderen Seite des Mondes sind es {meilen 49} Meilen und {dauer 49}. Die beiden Städte streiten seit jeher darüber, welche von ihnen zuerst so hieß. Zum Fährhaus im hohen Norden fährt man {meilen 22} Meilen, aber nur im Sommerhalbjahr, und braucht {dauer 22}. Palmenhafen ist {meilen 30} Meilen entfernt. Hin sind es {dauer 30}, zurück ein paar weniger, weil man leichter ist.
+
+    An Land führt die Küstenstraße nach Norden bis Deichstadt, {meilen 9} Meilen und {dauer 9}. Zum Jagdhaus im Nordosten sind es {meilen 48} Meilen, erst zwischen Hecken, dann durch Urwald und zuletzt wieder zwischen Feldern. Das dauert {dauer 48}. Nach Brückenstadt geht man nach Süden, {meilen 10} Meilen, von denen fünfhundert ein Waldpfad sind. Man rechnet {dauer 10} und nimmt Pasteten mit.
+
+16:
+  name: Holzhafen
+  hoehe_m: 24
+  sehenswert: |
+    In der Halle der Ringe tanzt man auf einem einzigen Stück Holz. Es ist die Scheibe eines Baumes, den vor Zeiten ein Sturm umgeworfen hat, vierzig Schritte breit, und darüber hat man ein flaches, rundes Dach mit fünf Säulen gesetzt. Der Fußboden hat über zweitausend Ringe. Breite Ringe sind nasse Jahre, schmale sind trockene, und eine schwarze Stelle ist ein Feuer, von dem sonst nichts bekannt ist. Jeder sucht sich zuerst sein Geburtsjahr. Es liegt immer viel weiter außen, als man gedacht hat.
+  baukunst: |
+    Die Stadtmauer weicht jedem alten Baum aus und hat deshalb einen Verlauf, den Fremde für Kunst halten. Der Palast der Holzgrafen ist ohne einen einzigen Nagel gebaut. Seit das bekannt ist, sucht jeder Besucher nach einem, und gelegentlich bringt einer einen mit. Der Sakralbau ist später Westienbarock aus dem 366. Jahrfünft, aber in Holz, jede Säule aus einer anderen Sorte. Man erkennt die Andächtigen daran, dass sie an den Säulen riechen. Als Leuchtturm dient der höchste Baum der Stadt. In der Krone hängt eine Laterne, und der Wärter ist abends schon unterwegs nach oben, wenn die anderen gerade zu Mittag gegessen haben.
+  text: |
+    In Holzhafen kommt das Holz mit dem Schiff. Das überrascht die meisten, denn über der Stadt stehen die ältesten Bäume des Mondes, so hoch, dass die Möwen auf halber Höhe umkehren. Aber gerade die rührt niemand an. Man lebt unter ihnen, baut um sie herum und hängt Laternen hinein, und der dickste hat eine Hausnummer. Was hier gesägt, gehobelt und verkauft wird, stammt von anderen Küsten: Zeder, Eisenholz, eine rote Sorte, die nach Pfeffer riecht. In den Lagern liegt Holz, das trocknen muss, bevor man es verwenden darf, manches zehn Jahre und manches fünfzig. Hinter der Stadt beginnen die Felder. Gelegentlich gehen Rüsseltiere hindurch, eine alte Kuh voran, auf einem Weg, den sie schon ging, bevor es die Felder gab. Man macht ihnen das Gatter auf. Abends sitzt man auf Balken und trinkt einen Schnaps, der in Fässern aus sieben verschiedenen Hölzern gelegen hat. Nach dem dritten schmeckt man alle sieben.
+
+    Bei Ebbe liegt das Watt sieben Meilen breit vor dem Hafen, und die Flöße warten draußen. Speicherstadt ist {meilen 14} Meilen entfernt, das sind {dauer 14}, im Nordsommer {sued 14}. Nach Winterhafen am Eis braucht man {dauer 5} für {meilen 5} Meilen. Die längste Fahrt geht nach Siedlerhafen in Drudien, {meilen 56} Meilen auf offener See. Hin hat man den Wind im Rücken und braucht {dauer 56}. Zurück sind es {rueck 56}, und das Schiff liegt tiefer.
+
+    Die Straße nach Norden ist gut und führt über {meilen 44} Meilen bis Werftstadt, durch Felder und zweimal durch Tropenwald. Darauf fährt man {dauer 44}. Nach Süden kommt man zu den Pfahlbauten, {meilen 35} Meilen, aber hinter den letzten Feldern verschwindet der Weg für hundert Meilen ganz. Man geht zu Fuß und braucht {dauer 35}.
+
+    Zum Badehaus im Südosten sind es {meilen 19} Meilen durch den Südwald, davon fünfhundert auf einem Pfad. Nach {dauer 19} riecht man nach Harz, und dann gibt es ja die Becken.
+
+35:
+  name: Die Pfahlbauten
+  hoehe_m: 31
+  sehenswert: |
+    Das Rathaus ist hoch, spitz und schief, und das seit der Gründung. Es steht auf den fünf ältesten Pfählen der Stadt, die im Schlamm nicht faulen, und auf jedem ruht eine Zacke. Bei Ebbe kann man darunter hindurchgehen und die Namen der Gründer lesen, die in das Holz geschnitten sind, unterhalb der Muscheln. Bei Flut liest man sie vom Boot aus rückwärts im Wasser. Einmal hat ein Baumeister vorgeschlagen, das Haus gerade zu richten. Er lebt jetzt in Holzhafen.
+  baukunst: |
+    Um die Pfahlbauten zieht sich eine Stadtmauer aus Pfählen, durch die das Wasser hindurchgeht und größere Fische nicht. Verteidigt wurde sie zuletzt gegen Treibeis. Burgen baut man auf Schlamm nur einmal. Die Spitze der letzten schaut noch heraus, und Möwen brüten darauf. Der Sakralbau zeigt, was die Südromanik kann, wenn sie Angst vor dem Untergehen hat: Er ist leicht, luftig und aus Schilf, ungefähr aus dem 180. Jahrfünft, das hier allerdings nur drei Jahre dauerte. Die Seezeichen der Mündung stehen auf Flößen, weil die Fahrrinne wandert. Der oberste Lotse verlegt sie jeden Morgen und sagt es nicht jedem.
+  text: |
+    An der Mündung des Großen Stroms weiß niemand genau, wo das Land aufhört. Der Strom bringt so viel Schlamm mit, dass jedes Jahr neue Inseln entstehen und alte verschwinden, und wer hier ein Grundstück kauft, sollte vorher nachsehen, ob es noch da ist. Deshalb haben die Leute auf Pfähle gebaut. Achtzehntausend wohnen über dem Wasser, im Sumpfwald, zwischen Bäumen, die selbst auf Stelzen stehen. Von Haus zu Haus führen Stege, unter den Stegen liegen Boote, und wenn die Flut kommt, hört man es unter dem Bett glucksen. An manchen Stämmen klettern Fische hinauf. Weiter oben wohnen Otter, darüber Vögel, jede Art in ihrem Stockwerk, und unter den Menschen ist es genauso: je höher das Haus, desto älter die Familie. Man isst Aal am Spieß und eine Suppe aus Muscheln, bei der man die Schalen einfach durch den Fußboden fallen lässt. Es ist feucht, mild und im Winter neblig. Vom großen Planeten sieht man an guten Tagen einen Schein über dem Wald.
+
+    Alles, was den Großen Strom herunterkommt, wird hier auf Seeschiffe umgeladen. Zum Torfstich sind es flussauf {meilen 25} Meilen und {dauer 25}. In den vier Monaten, in denen das Wasser zufriert, nimmt man den Schlitten und braucht {sued 25}. Dann ist auch der Hafen geschlossen. Das ist im Nordsommer, wenn es anderswo warm ist, und die Leute sind daran gewöhnt, dass ihnen das keiner glaubt.
+
+    Nach Palmenhafen fährt man in {dauer 30}, es sind {meilen 30} Meilen nach Nordwesten. Nach Großstadt geht es durch das Südmeer, {meilen 60} Meilen und {dauer 60}. Weidenhafen liegt {meilen 6} Meilen weit im Norden, und nur in den Wochen zwischen den Jahreszeiten sind beide Häfen offen. Die Überfahrt dauert {dauer 6}, und wer trödelt, bleibt ein halbes Jahr.
+
+    Zu Lande gibt es einen einzigen Weg, nach Norden bis Holzhafen, {meilen 16} Meilen. In der Mitte ist er hundert Meilen lang nur ein Gerücht. Man geht zu Fuß, {dauer 16} lang, und freut sich danach über Boden, der nicht schwankt.
+
+31:
+  name: Lagunenstadt
+  hoehe_m: 36
+  sehenswert: |
+    Aus der flachen Stadt ragt der Gartenturm. Er ist aus Schlamm gebaut, in Stufen, mit einem Grundriss wie ein Stern, und an seinen fünf Seiten ist jeweils eine andere Jahreszeit. Im Norden steht noch Salat, wenn man im Süden schon Kürbisse erntet. Bewässert wird er von oben. Jeder Besucher bekommt unten einen Eimer in die Hand und darf die Aussicht genießen, nachdem er ihn oben ausgegossen hat. Das Wasser läuft an allen Beeten vorbei wieder hinunter und wartet auf den Nächsten.
+  baukunst: |
+    Eine Mauer um hundert Inseln wäre ein Unsinn gewesen, darum steht hier eine einzelne Mauer von fünfzig Schritt Länge mitten im Wasser und erinnert daran, dass man es vorhatte. Die Burg liegt auf der einzigen Insel, die aus Fels ist. Ihre Besatzung baut Spargel an. Der Sakralbau ist ein Glanzstück des Nördlichen Historismus: Er wurde im 377. Jahrfünft so gebaut, wie man sich das 90. vorstellte, und seither gilt das 90. als sehr verspielt. Er schwankt etwas. Am Rand der Lagune stehen fünf kleine Leuchttürme auf Schilfinseln, und einmal im Jahr muss man nachsehen, wohin sie getrieben sind.
+  text: |
+    Lagunenstadt besteht aus Gärten, und dazwischen wohnen fünfzigtausend Leute. Hinter der Moorbucht liegen Hunderte kleiner Inseln im braunen Wasser. Die einen hat der Fluss gemacht, die anderen haben die Leute aus Schlamm und Schilf aufgeschichtet, und inzwischen kann man sie nicht mehr unterscheiden. Auf allen wächst Gemüse. Der Kohl wird so groß, dass man für einen einzigen zwei Mann und ein Boot braucht, und der Weg zur Schule führt an Rüben vorbei, die Preise gewonnen haben. Im Wasser gibt es Fische, die eigene Beete aus Algen anlegen und jäten. Vögel bauen schwimmende Nester und vertäuen sie am Schilf. Auch die Bewohner binden abends alles an. Zum Hafen fährt man durch eine Allee aus Stangen, die bei Ebbe wie ein Zaun mitten im Schlick stehen. Auf den Märkten hört man die Sprachen beider Ozeane, und man bekommt eine Suppe, in der alles ist, was heute reif wurde. Sie schmeckt nie zweimal gleich.
+
+    Lagunenstadt ist der große Hafen des Nordens. Der Moorfluss ist {meilen 32} Meilen weit bis Fischerdorf schiffbar und noch viel weiter, gegen die Strömung braucht man bis dorthin {dauer 32}. Im Winter liegt für zwei Monate Eis vor der Einfahrt, aber mit einem Lotsen kommt man fast immer durch. Zur Töpferei auf Janistan sind es {meilen 33} Meilen und {dauer 33}.
+
+    Zwei Fahrten gehen weiter. Nach Süden sind es {meilen 50} Meilen bis Auswandererhafen, im Nordwinter mit dem Wind {nord 50}, im Nordsommer {sued 50}. Nach Deichstadt in Westien fährt man ebenso weit, zuerst nach Nordosten durch das Nordmeer und dann hinunter in den Westlichen Ozean. Man braucht {dauer 9} und eine Mütze.
+
+    Zu Lande führt ein Weg nach Nordosten zum Fährhaus, {meilen 22} Meilen. Anfangs rollt man auf einer guten Straße durch Kohlfelder, dann führt man das Packpferd durch Nadelwald. Nach {dauer 22} ist man am letzten Haus vor dem Eis. Gemüse wird dort gern genommen.
+
+60:
+  name: Großstadt
+  hoehe_m: 24
+  sehenswert: |
+    Den Turm der Zugezogenen sieht man von jedem Viertel aus, und fertig ist er nie. Er hat fünf Seiten, und jede gehört Leuten aus einer anderen Gegend, die mit ihrem eigenen Baustoff mauern, zimmern oder hämmern: Lehm, Holz, Kupfer, gebrannte Ziegel und auf der Flussseite ein Stapel Boote. Zieht eine Seite an den anderen vorbei, legen diese sofort nach. Auf diese Weise ist er der höchste Turm des Mondes geworden, und von oben sieht man, dass sein Grundriss ein ziemlich gerader Stern ist, was unten jeden wundert.
+  baukunst: |
+    Fünf Stadtmauern hat Großstadt gebaut, jede weiter draußen als die vorige, und aus jeder ist die Stadt wieder herausgewachsen. Auf der innersten sitzt man heute beim Frühstück, die äußerste hat noch Wächter, die jeden grüßen. Im Alten Palast gibt es fünfhundert Zimmer, und bei jeder Führung hat jemand anders darin gewohnt. Der größte Sakralbau der Stadt ist ein Hauptwerk des Drudischen Eklektizismus, mit gotischen Fenstern, barocken Türmen und einem Dach, das eigentlich für ein anderes Gebäude bestimmt war. Er stammt aus dem 388. Jahrfünft oder aus allen davor. Zwei Leuchttürme bewachen die Einfahrt, einer auf jeder Mole, und blinken aus Eitelkeit nie gleichzeitig.
+  text: |
+    Großstadt hat hundertzwanzigtausend Einwohner und ungefähr ebenso viele Meinungen darüber, wo sie anfängt. Die Stadt liegt in Drudien am Klaren Golf, an der Mündung des Klaren Flusses, der sich hier in mehrere breite Arme teilt. Auf jedem Ufer steht ein Viertel, das sich für das eigentliche hält. Dazwischen liegen Wiesen, kurz und saftig grün, und darauf weiden Pferde. Man wundert sich, dass mitten in der größten Stadt des Mondes niemand darauf gebaut hat, bis im Nordwinter das Hochwasser kommt. Dann stehen die Pferde auf den Brücken und in den Hauseingängen, und alle tun, als wäre das immer so. Wenn das Wasser fällt, wachen im Schlamm die Lungenfische auf, die dort ein Jahr gewartet haben.
+
+    Zu kaufen gibt es alles. Man sollte allerdings wissen, in welcher Straße, denn es gibt eine nur für Schnüre und eine nur für Pfeffer, und in der Gasse der Spiegelmacher verläuft sich jeder. Man hört jede Sprache, sieht jede Art, sich einen Bart zu flechten, und an derselben Ecke riecht es nach frischem Brot, nach Fisch und nach Pferd. Gegessen wird im Stehen, mit den Fingern und zu jeder Stunde. Eine Spezialität hat die Stadt nicht, sie hat alle. Vom großen Planeten ist nur ein Schein am westlichen Himmel zu sehen, und auch der geht hinter den Laternen unter. Für den ersten Besuch nimmt man sich eine Woche vor. Die meisten, die das getan haben, wohnen noch hier.
+
+    Im Hafen liegen Schiffe von allen Küsten. Nach Ziegelstadt sind es {meilen 59} Meilen nach Osten, das ist der erste Halt für alles, was nach Westien will, und dauert {dauer 59}. Zu den Pfahlbauten fährt man durch das Südmeer, {meilen 35} Meilen und {dauer 35}, nach Weidenhafen durch das Nordmeer, {meilen 6} Meilen und {dauer 6}. Beide Fahrten gibt es nur, wenn drüben kein Eis liegt.
+
+    Flussauf fahren die Kähne nach Klärteiche, {meilen 58} Meilen und {dauer 58} gegen die Strömung. Zurück bringen sie das Mehl. Nach Siedlerhafen nimmt man die Straße nach Südosten, {meilen 56} Meilen. Sie ist breit und gut, bis auf vierzig Meilen Urwald in der Mitte, über deren Ausbau seit Generationen verhandelt wird. Man rechnet {dauer 56}.
+
+56:
+  name: Siedlerhafen
+  hoehe_m: 24
+  sehenswert: |
+    Das erste Haus der Stadt steht auch noch als Einziges an seiner alten Stelle. Es ist rund und niedrig und schwarz wie Kohle, denn die Siedler haben die Bretter angekohlt, bevor sie sie annagelten. Seitdem rührt sie kein Käfer an und kein Pilz. Innen liegen fünf Bänke um eine heiße Quelle. Dort wird beschlossen, wo als Nächstes gerodet wird und wo nicht. Jeder Neue bringt ein eigenes verkohltes Brett mit, und weil das Haus nicht größer werden darf, wird es immer dicker.
+  baukunst: |
+    Die Stadtmauer besteht aus angespitzten Stämmen und muss ständig versetzt werden, weil die Stadt wächst. An manchen Stellen treiben die Stämme aus, dort hat man jetzt eine Allee. Eine Burg ist geplant. Der Bauplatz wird bereits bewacht. Der Sakralbau ist ein offenes Dach auf fünf Pfosten, und unter jedem beten die Leute aus einer anderen Gegend auf ihre Weise und gleichzeitig. Fachleute sprechen vom Drudischen Eklektizismus im Naturzustand, erstes Jahrfünft, jedenfalls hiesiger Zählung. Eine Mole aus Baumstämmen reicht weit hinaus, und am Ende brennt ein Feuer in einem Korb. Den nennt man Leuchtturm, bis einer da ist.
+  text: |
+    In Siedlerhafen ist alles neu, bis auf den Wald. Der steht gleich hinter der letzten Straße, und die letzte Straße ist jedes Jahr eine andere. Man rodet, sät und baut, und wenn man eine Weile nicht hinsieht, wächst es wieder zu. In zwei Jahren wäre von der Stadt nichts mehr zu sehen, behaupten die Leute, und sie sagen es mit Stolz. Hilfe bekommen sie von wilden Weidetieren, die die Lichtungen offen halten. Zum Dank dürfen sie in der Hauptstraße schlafen. Es ist warm, feucht und laut, am lautesten nachts, wenn drüben alles ruft, was keinen Namen hat. Am Waldrand steigen heiße Quellen auf, und um den besten Platz darin streitet man sich mit den Wildschweinen. Getrunken wird Kakao, bitter und mit Pfeffer, aus Tassen ohne Henkel, denn der Töpfer mit den Henkeln ist noch nicht angekommen. Jede Woche legt ein Schiff mit neuen Siedlern an. Am Kai verkauft man ihnen Äxte. Ein Stück weiter kaufen die, die es sich anders überlegt haben, eine Fahrkarte.
+
+    Die meisten kommen aus dem Süden und haben dabei Neustadt gesehen, {meilen 55} Meilen im Südosten. Von dort hierher sind es {rueck 55}, in der anderen Richtung {dauer 55}. Weiter fahren die Schiffe nach Winterhafen am Eis, {meilen 5} Meilen und {dauer 5}, aber nur im Sommerhalbjahr, und nach Holzhafen in Westien. Dorthin sind es {meilen 16} Meilen und {dauer 16}, meistens gegen den Wind.
+
+    Großstadt liegt {meilen 60} Meilen im Nordwesten, {dauer 60} auf guter Straße mit einem Stück Urwald darin. Nach Silberfurt fährt man {meilen 57} Meilen nach Südwesten, fast alles mit der Kutsche durch Felder, und braucht {dauer 57}. Die lange Straße nach Süden führt durch Laubwald bis zur Baumschule, {meilen 53} Meilen, {dauer 53}. Auf ihr kommen einem die Obstbäume entgegen.
+
+49:
+  name: Drudhaven
+  hoehe_m: 24
+  sehenswert: |
+    Das Bienenhaus ist eine flache, runde Halle aus hellem Holz, und wer die Hand an die Wand legt, spürt sie summen. In den Wänden wohnen die Völker, hinter Scheiben aus dünnem Horn, und ihre Waben haben mit der Zeit die ganze Decke überzogen. Durch fünf Öffnungen im Dach fliegen sie ein und aus, für jede Himmelsrichtung eine und eine für den Rückweg. Man sitzt auf Bänken und wird ruhig, ob man will oder nicht. Im Sommer tropft es an einigen Stellen. Die Plätze darunter sind Jahre im Voraus vergeben.
+  baukunst: |
+    Die Stadtmauer ist mit Spalierobst bepflanzt und wird nicht mehr verteidigt, sondern geerntet. Oben liegt das Schloss der Honigfürsten, gelb, mit sechseckigen Zimmern, in denen kein Schrank gerade steht. Der Sakralbau stammt laut Inschrift aus dem 233. Jahrfünft und ist typischer Drudischer Eklektizismus. Jede Säule hat ein anderes Kapitell, und auf jedem sitzt eine andere Biene. Kerzen gibt es hier so viele, dass man ihn auf See für einen Leuchtturm hielt. Als dann ein richtiger gebaut wurde, fuhren die Schiffe weiter nach den Kerzen. Der Leuchtturm wird seither als Café geführt.
+  text: |
+    Drudhaven blüht. Das ist wörtlich gemeint und hört das ganze Jahr nicht auf, denn wenn die Kirschen fertig sind, kommen die Pfirsiche, und nach den Pfirsichen kommt etwas mit Dornen, das nachts duftet. Die Stadt liegt an der Mündung des Südlichen Küstenflusses zwischen Obstgärten und Blumenwiesen, und die Luft summt. Bestäuber gibt es in allen Größen, vom Käfer bis zum Vogel, und sie haben Vorfahrt, auch vor Kutschen. Von ihnen lebt der Honig, vom Honig die halbe Stadt. Man unterscheidet dreißig Sorten nach Monat und Hang und erkennt Fremde daran, dass sie einfach einen Löffel nehmen. Das Öl kommt aus denselben Gärten. Wer Heuschnupfen hat, sollte an Bord bleiben. Es ist warm, aber nie drückend, der Wind kommt vom Meer, und die Leute gehen langsam. Vom Planeten spricht niemand, weil ihn niemand sieht. Er blüht ja auch nicht.
+
+    Die großen Schiffe laufen bis in die Stadt. Nach Westhaven auf der anderen Seite sind es {meilen 3} Meilen und {dauer 3}. Man erkennt die Kisten dorthin daran, dass sie ein wenig tropfen. Zum Fährhaus im hohen Norden braucht man {dauer 22} für {meilen 22} Meilen, nach Ziegelstadt {meilen 59} Meilen lang {dauer 59}, im Nordsommer eine Woche weniger.
+
+    Von den drei Straßen ist die nach Süden die kürzeste, {meilen 50} Meilen bis Auswandererhafen. Sie führt an einer Stelle durch einen Sumpf, in dem sie nicht vorkommt, und dauert deshalb {dauer 50}. Nach Nordwesten geht es durch den Urwald nach Wollmarkt, {meilen 51} Meilen und auch {dauer 51}. Honig gegen Decken, das ist ein alter Handel.
+
+    Zum Brunnenhaus im Südwesten sind es {meilen 54} Meilen. Man fährt und reitet abwechselnd durch Wald und Felder und braucht {dauer 54}. Die Leute dort nehmen den Honig in ihr Wasser, und erst dann, sagt man hier, sei es wirklich gesund.
+
+50:
+  name: Auswandererhafen
+  hoehe_m: 24
+  sehenswert: |
+    Der Leuchtturm steht am Strand und ist aus Treibholz. Seine fünf Eckpfosten waren Weidenstämme, die das Hochwasser angespült hat, und eines Frühjahrs schlugen sie aus. Seither wächst er. Jedes Jahr sitzt die Laterne ein Stück höher, und der Wärter muss eine Sprosse anbauen. Wer auswandert, nagelt vorher ein Stück von zu Hause an die Wand, ein Brett, ein Tischbein, einen Löffel. So hat man die alte Heimat noch lange im Blick, wenn man schon weit draußen ist.
+  baukunst: |
+    Hier führt die Stadtmauer nur auf der Landseite entlang, und sie sollte die Leute drinnen halten. Das hat nicht geklappt. Von der Burg über dem Fluss sind zwei Türme und ein Tor übrig, durch das man heute zu den Fahrkarten geht. Der Sakralbau ist eine Notlösung der späten Südromanik aus dem 97. Jahrfünft, dick, niedrig und mit lauter Haken an den Wänden, an denen das Gepäck hängt. Gesegnet wird jeder, gleich wohin er fährt. Die Abschiedsmole ist eine halbe Meile lang, damit man möglichst lange winken kann, und am Schluss laufen immer ein paar Leute nebenher.
+  text: |
+    In Auswandererhafen ist jeder auf dem Sprung. Manche sind es seit dreißig Jahren. Die Stadt liegt in Südostien nahe der Mündung des Eisflusses, hat fünfundfünfzigtausend Einwohner und noch einmal tausend, die auf ein Schiff warten, und davon leben die Herbergen, die Wahrsagerinnen und ein Mann, der Koffer leichter macht. Verabschiedet wird jeden Tag, mit Musik. Es gibt Leute, die dafür angestellt sind zu winken, falls jemand allein fährt. Am Strand liegt Treibholz, ganze Stämme, die der Fluss aus den Bergen herunterbringt. Manche schlagen Wurzeln, bevor sie jemand wegträgt. Auf ihnen reisen auch Tiere mit, und nach jedem Hochwasser sitzt etwas im Auwald, das gestern noch nicht da war. Man erkennt darin eine gewisse Verwandtschaft. Die Sommer sind frisch, die Winter grau und mild, und immer weht Wind. Zum Abschied isst man Haferkuchen mit Speck, denn der hält sechs Wochen. Mit Glück ist man vorher da.
+
+    Die meisten fahren zuerst nach Neustadt, {meilen 55} Meilen über die Bucht. Das sind {dauer 55}, und das Anlegen ist dort umsonst. Von da geht es weiter nach Westien. Einige Schiffe fahren auch durch und erreichen Deichstadt nach {meilen 9} Meilen, das dauert {dauer 9}, im Nordwinter {nord 9}. Nach Norden, bis Lagunenstadt, sind es ebenso viele Meilen und {dauer 31}.
+
+    Flussauf liegt die Zollbrücke, {meilen 52} Meilen im Südwesten und {dauer 52} gegen die Strömung. Es ist die einzige Strecke, auf der man nur Leute trifft, die nach Hause wollen.
+
+    Die Küstenstraße führt nach Norden bis Drudhaven, {meilen 49} Meilen. An beiden Enden ist sie gut. In der Mitte geht man zu Fuß durch Wald und ein Stück Sumpf, und nach {dauer 49} ist man in einer Gegend, aus der kaum jemand auswandert.
+
+24:
+  name: Die neue Siedlung
+  hoehe_m: 24
+  sehenswert: |
+    Über dem Hafen steht ein schwarzer, spitzer Turm, den niemand gebaut hat. Man hat ihn gießen lassen. Als der Natternkopf das letzte Mal ausbrach, hatten die Siedler einen Graben in Form eines Sterns ausgehoben und mit Steinen hoch ummauert, und die Lava lief hinein. Später nahm man die Steine weg. Der Turm ist hundert Fuß hoch, hat keine Tür und keinen Raum und ist an windigen Tagen noch immer lauwarm. Eine Tafel für den Namen der Stadt ist angebracht. Sie ist leer.
+  baukunst: |
+    Mit der Stadtmauer hat man angefangen, bevor klar war, wo die Stadt aufhört. Sie umschließt jetzt ein Feld aus schwarzem Stein, auf dem niemand wohnt, und ist sehr beliebt zum Drachensteigen. Als Burg dient ein gestrandetes Schiff, das zu groß zum Wegschleppen war. Beim Sakralbau konnte man sich nicht einigen. Darum gibt es fünf, alle klein, alle aus dem dritten Jahrfünft und jeder in einem anderen Stil, darunter ein sehr reiner Nördlicher Historismus aus Kisten. Die Mole ist aus Lava und wuchs beim letzten Ausbruch um hundert Schritt, was die Hafenverwaltung als Eigenleistung verbucht hat.
+  text: |
+    Die neue Siedlung hat noch keinen richtigen Namen, weil sich zwanzigtausend Leute aus drei Ländern nicht einigen können. Sie liegt im Norden der Schlangeninsel auf einem Boden, der jünger ist als die meisten Bewohner. Der Natternkopf hat ihn ins Meer geschoben, schwarz und zerknittert wie ein Tuch, und als er kalt war, kamen die ersten Boote. Das Land ist umsonst. Dafür wächst darauf bisher nur Gras in den Ritzen, und jede Schaufel Erde kommt mit dem Schiff. Man verschenkt sie zur Hochzeit. Auf den Klippen sitzen Seevögel, Zehntausende, und düngen, so gut sie können. Zwischen den Häusern liegen Echsen auf den warmen Steinen und lassen sich nur mit Tang von der Stelle bewegen. Der Fluss hat sein Bett noch nicht gefunden und probiert jedes Jahr ein anderes. Deshalb gibt es hier Brücken, unter denen nichts fließt. Gegessen wird, was die Schiffe bringen, und gekocht wird es auf Steinen, die noch warm sind. Nach Süden steht das Gebirge. Hinter ihm liegt Speicherstadt, aber dorthin fährt man außen herum.
+
+    Leben kann die Siedlung davon, dass sie im Weg liegt. Wer aus dem Norden nach Westien will, macht hier Halt. Das Fährhaus ist {meilen 22} Meilen entfernt und {dauer 22} weit, Weidenhafen {meilen 6} Meilen und {dauer 6}, Flößerdorf {meilen 39} Meilen und {dauer 39}. Von dort kommen Holz, Steine, Korn und fast alle Verwandten. Im Nordwinter sind die ersten beiden Häfen zugefroren, dann wird es still, und man streitet wieder über den Namen.
+
+    Nach Süden fahren Schiffe bis Palmenhafen, {meilen 30} Meilen. Das dauert {dauer 30}. Quer über den Ozean nach Ziegelstadt sind es {meilen 59} Meilen, im Nordsommer {sued 59}, in den übrigen Zeiten {nord 59}. Ziegel sind sehr gefragt. Man baut damit Mauern um die Erde.
+
+33:
+  name: Die Töpferei
+  hoehe_m: 24
+  sehenswert: |
+    Der Blaue Turm besteht aus Krügen. Jeder Lehrling stellt seinen ersten gelungenen dazu, und mit Lehm verbunden und noch einmal gebrannt ist daraus ein spitzer Turm mit fünf Kanten geworden, höher als die Brennöfen. Er steht am Rand der Salzwiesen, und von See aus hält man ihn für ein Stück Himmel. Die Krüge haben ihre Öffnung nach außen. Bei Nordwind summt er, bei Sturm singt er, und die Fischer erkennen an der Tonlage, ob sie besser zu Hause bleiben. Nach unten hin sind die Krüge schief. Man hat eben dazugelernt.
+  baukunst: |
+    Eine Stadtmauer hat die Töpferei aus Versehen bekommen. Es sind die Scherben, die man hinter die Häuser wirft, inzwischen zwanzig Fuß hoch und bei Mondschein sehr schön. Die Burg der Salzherren steht auf einem Hügel im Watt und ist zweimal am Tag nicht zu erreichen, nämlich wenn die Flut da ist und wenn der Burgherr schläft. Der Sakralbau ist außen und innen mit blauen Kacheln verkleidet, spätester Nördlicher Historismus aus dem 395. Jahrfünft. Die Bilder darauf erzählen eine lange Geschichte. Beim Einbau sind sie durcheinandergeraten, und man findet sie so eigentlich besser. Auf der Mole steht ein Leuchtturm aus Ton, der innen glasiert ist und deshalb doppelt so weit strahlt.
+  text: |
+    Die Töpferei steht auf der größten Insel von Janistan, zwischen Salzwiesen und einem Vulkan, und eigentlich sind es sechzig Töpfereien und fünftausend Leute. Der Ton liegt vor der Tür. Bei Ebbe geht man mit dem Schlitten hinaus und sticht ihn, dann wird er geknetet, gedreht, gebrannt und mit einer Glasur überzogen, deren Blau es sonst nirgends gibt. Wie es gemacht wird, erzählt man gern, und jeder erzählt etwas anderes. Auch die Krabben formen am Strand Kugeln aus Schlick, eine wie die andere, und legen ihre Eier hinein. Sie müssen trocken sein, bevor die Flut kommt. Für die Lehrlinge gilt dasselbe. Was beim Brennen springt, wirft man hinter das Haus, und weil das schon lange so geht, besteht ein Teil der Insel inzwischen aus Scherben. Es ist kühl und nebelig, im Winter friert es. Aus den Salzwiesen kommt das Salz, ohne das im Norden kein Fisch geräuchert würde. Man isst Lamm, das schon gesalzen zur Welt kommt, von einem Teller, den man behalten darf.
+
+    Vom Festland sind es {meilen 31} Meilen bis Lagunenstadt und {dauer 31}. Nach Fischerdorf fährt man {meilen 32} Meilen, {dauer 32} lang, mit Salz an Bord und mit Fässern voll Fisch zurück. Nach Winterhafen sind es {meilen 5} Meilen durch das Nordmeer, das geht nur, solange dort kein Eis liegt, und dauert {dauer 5}.
+
+    Zwei Routen führen über den offenen Ozean. Nach Süden geht es an den Ziegeninseln vorbei bis Neustadt, {meilen 55} Meilen und {dauer 55}. Speicherstadt liegt {meilen 14} Meilen im Südosten, dazwischen kommen nur noch die Pentaden, auf denen niemand wohnt. Man braucht {dauer 14}. Zerbrechliches wird in Seegras gepackt, und die Reisenden machen es sich am besten daneben bequem.
+
+# ---- Steinmeer (29.12.2026) ----
+8:
+  name: Kautschukmarkt
+  hoehe_m: 680
+  sehenswert: |
+    Gleich hinter dem Markt, wo der Boden weich wird, wächst die Universität. Ihre Gründer pflanzten fünf Feigenbäume im Stern, und die ließen Wurzeln aus den Ästen herab, und daraus wurden neue Stämme und immer so weiter. Heute ist es ein einziger flacher Wald mit einem Dach aus Blättern. Die Hörsäle sind Lichtungen, die Wände sind Wurzeln, und die Türen muss man jedes Jahr nachschneiden. Man studiert hier, was lebt. Der Lehrplan richtet sich danach, was gerade blüht, schlüpft oder jemanden gebissen hat. Alle paar Jahre ist plötzlich ein Zimmer mehr da. Es bekommt, wer es zuerst findet und nicht vertrieben wird.
+  baukunst: |
+    Kautschukmarkt hat eine Stadtmauer aus lebenden Dornen, die gegossen wird. Zum Stein hin ist sie offen, denn von dort kommen die Kunden. Der Palast der Gummibarone federt ein wenig, wenn man ihn betritt, und Porzellan steht darin nur in den unteren Fächern. Der Sakralbau wechselt mitten im Schiff den Stil, vorn Steinmeersachlichkeit, hinten Ranken. Beides stammt aus dem 299. Jahrfünft. Man hatte zwei Baumeister gerufen, einen aus jeder Richtung, und beide waren pünktlich. Am Hafen steht ein niedriger Leuchtturm für die Segelwagen, dessen Feuer nach verbranntem Reifen riecht. Man findet ihn auch mit geschlossenen Augen.
+  text: |
+    In Kautschukmarkt hört der Sumpf auf, und der Stein fängt an. Auf der einen Seite der Stadt liegen Kanus, auf der anderen stehen Segelwagen, und dazwischen ist der Markt, eine halbe Meile lang und überdacht mit Blättern so groß wie Betten. Alles kommt aus den Nördlichen Sümpfen: Harz, Felle, Früchte ohne Namen und vor allem Kautschuk, zu schwarzen Kugeln gerollt. Daraus macht man die Reifen für die Segelwagen. Ohne ihn stünde auf dem ganzen Steinmeer jedes Rad still, und das wissen die Händler, man sieht es an ihren Hüten. Die Kinder spielen mit dem Abfall Ball, und zwar so gut, dass die Karawanen auf den Ausgang wetten. Es ist warm, im Sommer regnet es, und dann wächst sogar auf den Dächern etwas. Man isst kleine Bananen in Teig und einen gebackenen Fisch mit sehr breitem Gesicht. Der große Planet steht hoch am Himmel, beinahe zu hoch zum Hinsehen.
+
+    Gleich neben der Stadt geschieht das, weswegen die Fremden kommen. Der Große Strom fällt in einer kurzen Schlucht hundertfünfzig Fuß tief und verschwindet unter dem Stein. Man kann um sein Ende herumgehen und zurückschauen und findet es jedes Mal ein wenig unhöflich. Wer weiterwill, nimmt den Segelwagen. Steinhafen liegt {meilen 7} Meilen im Osten, das sind im Nordwinter {nord 7}, im Nordsommer {sued 7} und in der Flaute {flaute 7}. Quer über das ganze Steinmeer geht es zum Felsenkeller im Süden, {meilen 12} Meilen und {dauer 12}, zuletzt durch eine schmale Bucht zwischen Gletschern.
+
+    Nach Nordwesten steigt man ins Kanu. Man paddelt {meilen 40 sumpf} Meilen durch den Sumpf, immer den Strom hinauf, und schläft in Hängematten. Danach führt man Esel über die Wetterwand, der Pass ist {pass 40} Fuß hoch. Bis Hirtendorf sind es zusammen {meilen 40} Meilen und {dauer 40}. Die Hängematte sollte man behalten, oben gibt es allerdings nichts, woran man sie aufhängen könnte.
+
+42:
+  name: Die Flussschwinde
+  hoehe_m: 712
+  text: |
+    An der Flussschwinde fließt ein ganzer Fluss in ein Loch. Der Quellenfluss kommt durch eine lange Schlucht herunter, stürzt zweihundert Fuß tief unter die Kante des Steinmeers und ist weg. Es dröhnt, der Boden zittert ein wenig, und sonst passiert nichts. Vierhundert Meilen weiter kommt er wieder heraus, aber das muss man erst einmal wissen. Kurz vor dem Loch spannt sich eine Kette über das Wasser. An ihr sammeln sich die Baumstämme, die oben in den Bergen geschlagen wurden und allein hergeschwommen sind, und die Leute vom Lager holen sie mit langen Haken heraus. Sie gehen dabei auf den Stämmen spazieren, als wäre es Pflaster. Ein Stamm im Jahr entwischt, und dann wird gewettet, ob ihn unten jemand findet. In den Kiefern gleiten nachts kleine Hörnchen von Baum zu Baum, immer vom ältesten aus. Zu essen gibt es Pfannkuchen mit Speck, so groß wie Wagenräder. Man bekommt einen, auch wenn man zu zweit ist.
+
+    Weil es ringsum am meisten Holz gibt, ist hier auch der Westhafen des Steinmeers, und fast jeder, der aus Westien kommt, steigt an dieser Stelle um. Zum Wachturm fährt man an der Küste entlang nach Süden, {meilen 47} Meilen. Im Nordwinter dauert das {nord 47}, im Nordsommer {sued 47}. Zur Köhlerlichtung im Südosten sind es {meilen 15} Meilen und {dauer 15}. Man fährt dabei genau über dem Fluss, der unter einem denselben Weg nimmt, und kommt vermutlich später an als er.
+
+    Nach Norden gibt es einen Weg bis zu den Quellen, {meilen 40} Meilen bis Hirtendorf. Anfangs reitet man über der Schlucht durch Steppe, dann geht man durch Wald und über einen Pass von {pass 40} Fuß. Nach {dauer 40} ist man an der Quelle, und der Fluss ist auch dort schon so breit, dass man sich fragt, wo er das alles hernimmt.
+
+2:
+  name: Die Blaue Quelle
+  hoehe_m: 710
+  sehenswert: |
+    Der Turm der Jahrgänge ist aus Weinstockholz und Balken gebaut, schmal und spitz, und jedes Stockwerk ist ein Jahr. Auf fünf Fässern steht das nächste und immer so weiter. In guten Jahren sind die Räume hoch und haben ein Fenster, in schlechten muss man sich bücken. Der Kellermeister führt die Gäste von unten nach oben und lässt sie in jedem Stock probieren, und er sagt vorher nie, wie das Jahr war. Man soll selbst urteilen. Das Geländer hat man nachträglich angebracht.
+  baukunst: |
+    Unter der Felskante klebt die Weinburg an der Wand, so schmal, dass die Zimmer hintereinanderliegen und jeder durch jedes hindurchmuss. Die Stadtmauer umschließt nicht die Häuser, sondern die Weinberge. Man wusste, was man zu verlieren hatte. Der Sakralbau liegt am Ufer der Quelle und ist das älteste bekannte Beispiel der Steinmeersachlichkeit, laut Inschrift aus dem 111. Jahrfünft, laut Kellermeister eher ein guter 113er. Er besteht aus fünf Säulen ohne Dach. Betrachten soll man ihn im Wasser, denn dort hat er eines.
+  text: |
+    Die Blaue Quelle ist der stillste Ort am ganzen Steinmeer. Am Fuß der schwarzen Felskante liegt ein runder Teich, groß wie ein Marktplatz und so blau, dass man an Farbe denkt. Es bewegt sich nichts. Erst wenn man sieht, dass am anderen Ende ein Fluss herausläuft, breiter als manche Stadt, begreift man, was da von unten heraufkommt. Das ist der Klare Fluss. Er hat unter dem Stein den halben Mond durchquert und ist dabei sauber geworden. Oben auf der Kante liegt der Osthafen, unten an den Hängen wächst Wein, in Mauern gesetzt und mit Wurzeln, die bis zum Wasser reichen. Gelesen wird erst, wenn die wilden Bergziegen über die Mauer klettern, denn die fressen nur ganz reife Trauben. Das kostet einen Teil der Ernte und lohnt sich trotzdem. Ringsum ist Wüste, im Sommer achtunddreißig Grad. Man trinkt den Wein kalt, denn die Flaschen hängen an Schnüren im Teich, und zieht dabei gelegentlich die eines anderen herauf. Dazu gibt es Rosinenbrot.
+
+    Mit dem Segelwagen fährt man nach Norden bis Steinhafen, {meilen 7} Meilen an der Küste entlang. Im Nordsommer dauert das {sued 7}, im Nordwinter {nord 7}. Zum Gehöft, der Oase mitten auf dem Stein, sind es {meilen 1} Meilen nach Westen, für die man im Nordsommer {sued 1} braucht und sonst {nord 1}.
+
+    Die meisten Waren gehen nach Osten. Der Weg nach Silberfurt folgt dem Klaren Fluss, oder vielmehr der Schlucht, in der er unten entlangläuft und in die man mit den Eseln besser nicht hineinsieht. Es sind {meilen 57} Meilen durch Wüste und Steppe und zuletzt durch Felder, und nach {dauer 57} sieht man das Wasser wieder von nahem.
+
+    Zur Goldgießerei sind es ebenso viele Meilen, aber mitten durch die Wüste und über einen Pass von {pass 29} Fuß. Ein Stück weit gibt es keinen Weg, nur Leute, die behaupten, ihn zu kennen. Man rechnet {dauer 29} und nimmt mehr Wasser mit als Wein.
+
+7:
+  name: Steinhafen
+  hoehe_m: 787
+  sehenswert: |
+    Den Mastturm sehen die Segelwagen aus zwei Tagen Entfernung. Unten ist er ein Stern aus Sandstein, der aus einem einzigen Block gehauen wurde, und wer eine Fuge findet, bekommt ein Bier. Oben ragen fünf Schiffsmasten auf, zu einer Spitze zusammengebunden, und in der Spitze hängt eine Platte aus poliertem Kupfer. Tags fängt sie die Sonne ein, nachts ein Feuer. Lehrlinge dürfen hinauf, sobald sie einen Stein so glatt geschliffen haben, dass sich die Hafenmeisterin darin erkennt. Sie ist kurzsichtig.
+  baukunst: |
+    Die Stadtmauer von Steinhafen gilt als die beste des Mondes. Sie besteht aus so genau gehauenen Blöcken, dass kein Haar in die Fugen passt, und angegriffen wurde sie nie, vermutlich deshalb. Der Palast der Hafenmeister daneben hat glatte Wände, gerade Treppen und keinen einzigen Schnörkel. So sieht die Steinmeersachlichkeit aus, ein Stil, der alles weglässt, was der Wind sonst abreißt. Der Sakralbau aus dem 350. Jahrfünft ist ein leerer Raum mit einem Loch im Dach, durch das man den Planeten sieht. Draußen läuft eine Mole weit auf den schwarzen Stein hinaus. Fremde suchen dort immer das Wasser.
+  text: |
+    Steinhafen liegt an zwei Ufern, einem nassen und einem trockenen. Auf der einen Seite ist der See, in den der Oasenfluss mündet und aus dem nichts wieder herausläuft, auf der anderen beginnt das Steinmeer. Der Hafen ist der größte am ganzen Rand, mit Kaimauern, Kränen und einer Hafenmeisterin, vor der auch Kapitäne den Hut abnehmen. Hier werden die Segelwagen gebaut. Man hobelt, spannt und schmiert, und wenn ein neuer fertig ist, schiebt ihn die halbe Stadt über die Kante, und die andere Hälfte sagt, wie man es besser macht. Der Rest der Leute haut Stein. Die Häuser sind aus gelbem Sandstein, aus einem Stück und für die Ewigkeit gedacht, und in den weichen Fels dahinter meißeln Vögel ihre Höhlen, in die später Fledermäuse einziehen und zuletzt Schlangen. Man klopft an, bevor man hineinfasst. Gegessen wird Fisch aus dem See mit Brot, das so hart ist, dass man es im Notfall unter ein Rad legen kann. Der Planet steht hoch im Südwesten über den Masten.
+
+    Alle großen Wege fahren auf Reifen. An der Ostküste geht es nach Süden bis zur Blauen Quelle, {meilen 2} Meilen, im Nordwinter mit dem Wind in {nord 2}, im Nordsommer in {sued 2}. Nach Kautschukmarkt im Westen sind es {meilen 8} Meilen. Man braucht je nach Jahreszeit {nord 8} oder {sued 8} und bringt neue Reifen mit.
+
+    Zum Dreschplatz fährt man an der Nordküste entlang, an den Aschegärten vorbei und dann in die lange Bucht hinein, {meilen 13} Meilen und {dauer 13}. Außerdem kommt hier vorbei, wer von der Meteoritenschmiede zu den Aschegärten will oder von den Reisighütten zum Wirtshaus. Sie alle steigen in Steinhafen um, und deshalb gibt es hier mehr Gasthäuser als Steinmetze.
+
+13:
+  name: Der Dreschplatz
+  hoehe_m: 1314
+  text: |
+    Am Dreschplatz braucht man keinen Boden zu stampfen, er war schon da. Hier endet die nördlichste Bucht des Steinmeers, flach, schwarz und so glatt wie ein Teller, und gleich dahinter fangen die Kornfelder an. Zur Ernte fährt man die Garben einfach hinaus auf den Stein, treibt die Ochsen im Kreis darüber und wirft alles in die Luft. Den Rest macht der Wind. An solchen Tagen steht über der Bucht eine goldene Wolke, die man von den Segelwagen aus sieht, lange bevor man das Dorf sieht. In den Feldern hängen Falken in der Luft und warten auf die Vögel, die auf das Korn warten. Geschlafen wird im Stroh, auch von denen, die ein Bett hätten. Es gibt Fladenbrot, noch warm, mit Zwiebeln und viel zu viel Butter. {hoehe} Fuß hoch liegt der Ort und ist deshalb angenehm mild, auch wenn man das zur Dreschzeit niemandem erzählen darf. Der große Planet steht hoch im Süden, über der Bucht.
+
+    Das Korn verlässt den Ort auf Segelwagen. Steinhafen liegt {meilen 7} Meilen im Südosten. Im Nordwinter bläst der Wind aus der Bucht hinaus, und man ist in {nord 7} da, im Nordsommer kommt er einem entgegen, und es werden {sued 7}. Nach Südwesten fährt man zur Köhlerlichtung, {meilen 15} Meilen über den offenen Stein. Da ist der Unterschied noch größer: {nord 15} im Nordwinter, {sued 15} im Nordsommer.
+
+    Zwei Wege führen in die andere Richtung, unter Bäume. Zur Meteoritenschmiede im Osten sind es {meilen 18} Meilen durch Wald und Steppe. Unterwegs kommt eine Furt durch den Oasenfluss, bei der die Säcke auf den Kopf gehören. Das dauert {dauer 18}. Zum Steinbruch im Nordosten geht man {meilen 23} Meilen fast nur durch Wald, Laub zuerst und dann Nadeln, und jede Woche wird es ein wenig nasser. Nach {dauer 23} ist das Stroh in den Schuhen verfault.
+
+20:
+  name: Der letzte Acker
+  hoehe_m: 2044
+  text: |
+    Der letzte Acker ist genau das, ein Acker, und danach kommt keiner mehr. Er liegt {hoehe} Fuß hoch am Ende einer schmalen Steinbucht im Kahlen Gebirge, zwischen einer Salzwüste und den Gletschern, ist zweihundert Schritte lang und achtzig breit und wird von dreißig Leuten so gepflegt wie anderswo ein Museum. Der Boden kommt aus dem Tal, das Wasser vom Eis, und was wächst, ist Roggen. Man kennt die Halme persönlich. Leben kann man davon natürlich nicht. Gelebt wird vom Salz, das man in der Wüste nebenan mit der Hacke bricht und auf Segelwagen lädt. Alles andere ist hier gebraucht. Fast jedes Tier wohnt im Panzer, im Bau oder im Knochen eines anderen, und auch die Häuser sind aus Wagen gebaut, die es nicht mehr zurückgeschafft haben. Nach der Ernte backt man ein einziges Brot, und jeder bekommt ein Stück, Gäste auch. Es ist tagsüber heiß, nachts kalt und immer trocken. Der große Planet steht im Norden über der Bucht.
+
+    Mit dem Segelwagen fährt man zu den Aschegärten im Nordosten, einmal über das ganze Steinmeer, {meilen 17} Meilen weit. Im Nordsommer schiebt einen der Wind in {sued 17} hinüber. Im Nordwinter dauert es {nord 17}, denn der Wind weht dann genau in die Bucht hinein. Gemüse kommt auf demselben Weg zurück und wird bestaunt.
+
+    Zum Hirtenlager im Osten sind es {meilen 11} Meilen, zuerst mit Eseln durch die Berge und dann zu Pferd am Kratersee entlang. Das dauert {dauer 11}.
+
+    Nach Nordwesten geht es um die Gletscher herum zum Wassersturz, {meilen 21} Meilen, über einen Pass von {pass 21} Fuß. Man rechnet {dauer 21}. Ebenso lang braucht man nach Südwesten zum Badehaus, obwohl es {meilen 19} Meilen sind, denn hinter dem Eis reitet man schnell durch Wald. Nach dem Salz ist das heiße Wasser für viele der eigentliche Grund für die Reise.
+
+11:
+  name: Das Hirtenlager
+  hoehe_m: 1359
+  text: |
+    Das Hirtenlager liegt zwischen zwei Meeren, die beide keine sind. Im Norden endet eine schmale Bucht des Steinmeers, schwarz und trocken, im Süden beginnt der Große Kratersee, blau und eiskalt, und dazwischen ist gerade so viel Gras, dass sich ein paar tausend Schafe nicht auf die Füße treten. Am anderen Ufer sieht man eine weiße Wand. Dort hört das Wasser auf, und das Eis beginnt, und an stillen Abenden hört man es brechen, lange nachdem das Stück schon schwimmt. Die zweihundert Leute wohnen in Zelten, die sie zweimal im Jahr um eine Meile versetzen, aus Gewohnheit. Vereinzelt stehen uralte Bäume da, krumm und voller Kerben. In manche hat jemand etwas geschnitzt, aber das kann heute keiner mehr lesen. Auch ein großes Tier mit Hornplatten lebt hier, dem man sein Alter an den Narben ansieht. Man grüßt es. Getrunken wird Tee mit Butter und Salz, und dreimal abzulehnen gilt als Zusage. Der große Planet steht genau im Norden, wo die Segelwagen herkommen.
+
+    Zum Gehöft sind es {meilen 1} Meilen, aus der Bucht hinaus und dann über den offenen Stein. Mit dem Südwind im Nordsommer dauert es {sued 1}, im Nordwinter muss man kreuzen, was in einer Bucht von ein paar Meilen Breite sehr unterhaltsam ist, und braucht {nord 1}.
+
+    Nach Westen reitet man durch Steppe zum letzten Acker, {meilen 20} Meilen und {dauer 20}, zuletzt führt man Esel. Der Weg nach Osten ist schlimmer. Bis zum Felsenkeller sind es nur {meilen 12} Meilen Gebirge, aber zwischen zwei Pässen, der höhere {pass 12} Fuß, verliert sich der Pfad, und man sucht sich seinen eigenen. Das dauert {dauer 12}. Die Schafe schaffen es in der Hälfte, sagen aber nicht, wie.
+
+12:
+  name: Der Felsenkeller
+  hoehe_m: 1551
+  text: |
+    Im Felsenkeller ist es immer gleich kühl, und das ist hier eine Sensation. Die Mulde davor ist eine Steinwüste, im Sommer neununddreißig Grad heiß, und rundherum stehen Gletscher, die in der Sonne glänzen und nicht das Geringste daran ändern. In der Wand des alten Kraters liegen die Kammern, in den Fels gehauen und tief genug, dass man eine Jacke braucht. Zweihundert Leute bewahren darin Dinge auf, die ihnen andere anvertrauen: Käse, der reifen soll, Wein, Saatgut, Briefe, die erst in zwanzig Jahren geöffnet werden dürfen. Am besten ist der Käse. Er liegt neun Jahre und wird jede Woche gewendet, und man sollte sich setzen, bevor man ihn probiert. In den kleineren Höhlen lebt ein Tier, das es ebenso macht. Es trägt den Sommer lang Vorräte ein und verschließt den Eingang dann mit dem eigenen gepanzerten Rücken. Wer etwas abholen will und die Quittung verloren hat, muss beschreiben, wie es riecht.
+
+    Der Hafen liegt am Ende einer schmalen Bucht des Steinmeers. Mit dem Segelwagen fährt man nach Nordwesten, einmal quer hinüber bis Kautschukmarkt, {meilen 8} Meilen. Im Nordsommer dauert das {sued 8}, im Nordwinter {nord 8}.
+
+    Alles Übrige ist Gebirge. Zum Hirtenlager im Westen sind es {meilen 11} Meilen, die sich über zwei Pässe und {dauer 11} hinziehen. Zur Schutzhütte im Südosten braucht man für dieselbe Entfernung {dauer 27}. Es geht auf {pass 27} Fuß hinauf, dann mit dem Schlitten über den Gletscher und zuletzt hinunter in eine Mulde voller Gras.
+
+    Der dritte Weg führt am Kahlkopf vorbei, dem höchsten Berg des Mondes, bis zum Brunnenhaus. Er ist {meilen 54} Meilen lang und dauert {dauer 54}. Man wechselt viermal zwischen Esel und Schlitten und ist oben höher als die meisten Wolken. Käse kann man mitnehmen. Er übersteht es besser.
+
+15:
+  name: Die Köhlerlichtung
+  hoehe_m: 1185
+  text: |
+    Die Köhlerlichtung sieht man erst, wenn man fast hineinfährt. Mitten im schwarzen Stein öffnet sich eine Spalte, und unten ist alles grün. Auf dem Grund liegt dichter Buschwald, und hindurch läuft der Große Strom, der am einen Ende aus dem Fels kommt und am anderen wieder darin verschwindet. Dazwischen ist er für ein paar Tagesreisen an der frischen Luft. Er ist tief, schnell und so laut, dass die Vögel hier anders singen, nämlich höher. Unter den Bäumen stehen die Meiler, runde Haufen, aus denen es Tag und Nacht raucht, und an jedem sitzt jemand, der horcht. Ein guter Köhler hört, ob das Holz drinnen glüht oder brennt. Die Ameisen halten ihre Hügel genauso sorgfältig auf Wärme, und Echsen schmuggeln ihre Eier hinein. Überall wachsen Pilze. Man brät sie an der Glut und isst sie mit schwarzen Fingern, denn andere hat hier niemand. Der große Planet steht über dem Spalt wie ein Deckel, der nicht ganz passt.
+
+    Man ist schnell wieder oben, der Weg windet sich in Kehren die Wand hinauf bis zu den Segelwagen. Nach Nordwesten sind es {meilen 42} Meilen bis zur Flussschwinde, und unter einem kommt einem der Quellenfluss entgegen. Man braucht {dauer 42}. Nach Süden folgt man dem Großen Strom, ohne ihn zu sehen, {meilen 21} Meilen weit bis zum Wassersturz. Man rechnet {dauer 21}. Es ginge auch schneller, aber an der Kante muss man bremsen können.
+
+    Zum Dreschplatz fährt man nach Nordosten, {meilen 13} Meilen und {dauer 13}. Im Nordwinter ist man etwas schneller. Säcke mit Holzkohle fahren hin und Mehlsäcke zurück, und in der Flaute, mitten auf dem Stein, hat noch jeder einmal den falschen aufgemacht.
+
+1:
+  name: Das Gehöft
+  hoehe_m: 804
+  text: |
+    Am Gehöft braucht man keinen Kompass, man legt sich auf den Rücken. Der große Planet hängt fast senkrecht über einem, so breit wie eine Faust, und rührt sich nicht. Das liegt daran, dass man in der Mitte ist. In alle Richtungen ist es gleich weit bis zum Rand des Steinmeers, und die Leute hier halten das für ihr Verdienst. Sie wohnen am Grund eines alten Kraters. Als die Lava kam, hielt der Wall sie draußen, und drinnen blieb ein Stück Savanne stehen, mit Schirmbäumen, hohem Gras und Herden. Vierzig Leute gehören zum Hof, und wie sie miteinander verwandt sind, erklären sie jedem Gast am ersten Abend. Am zweiten erklären sie es noch einmal. Unter den Bäumen stehen Lehmkuppeln, die aussehen wie Backöfen. Darin brüten Vögel, viele Familien unter einem Dach, und wer auszieht, muss vorher ausbessern. Es gibt Eintopf aus einem Kessel, der noch nie leer war, und Wasser aus dem Brunnen, so viel man will. Beides kostet nichts. Man wird nur gefragt, wie es draußen ist.
+
+    Durch den Wall führen drei Tore, für jede Richtung eines. Durch das östliche fährt man zur Blauen Quelle, {meilen 2} Meilen. Mit dem Südwind im Nordsommer sind es {sued 2}, im Nordwinter {nord 2}, und in der Flaute sollte man noch bleiben. Durch das südliche geht es zum Hirtenlager, {meilen 11} Meilen, zuletzt durch eine schmale Bucht im Kahlen Gebirge. Dafür rechnet man {dauer 11}.
+
+    Durch das westliche kommt man am weitesten. Man segelt zur Flussschwinde, reitet durch eine Steppe ohne Weg, führt Esel in die Westerberge und geht am Schluss mit Lampen durch einen Tunnel, {meilen 46 gang} Meilen lang. Dahinter steht die Kupferhütte. Alles zusammen sind es {meilen 46} Meilen und {dauer 46}. Vom Hof ist noch niemand dort gewesen, aber man wird gebeten, Grüße auszurichten.
+
+34:
+  name: Die Reisighütten
+  hoehe_m: 694
+  text: |
+    Die Reisighütten stehen auf ein paar grünen Hügeln, um die die Lava herumgelaufen ist, und weil auf jedem Hügel nur Platz für wenige ist, hat das Dorf Lücken aus schwarzem Stein. Man besucht sich mit kleinen Wagen, die ein Bettlaken als Segel haben. Achtzig Leute leben hier, und sie leben von Gestrüpp. Es wächst so dicht, dass man es nicht betreten, sondern nur ernten kann, und daraus macht man Reisigbündel, Besen, Zäune und die Hütten selbst. Das Vorbild steht gleich daneben. Kleine Nager haben Haufen aufgetürmt, haushoch und ein paar hundert Jahre alt, mit Fluren, Kammern und Dutzenden von Untermietern. Man sagt, die erste Hütte sei einer gewesen, aus dem die Besitzer gerade verreist waren. Wasser gibt es nur nach dem Regen, dann gräbt jeder ein Loch und setzt sich daneben. Der Eintopf besteht aus Wurzeln und schmeckt nach Rauch, wie alles andere auch. Der große Planet steht hoch am Himmel. Gefegt wird jeden Tag, das ganze Dorf, auch der Stein.
+
+    Zu den Nachbarn ist es weit, egal zu welchen. Zum Wirtshaus in Ostien sind es {meilen 36} Meilen. Man segelt bis Steinhafen, reitet durch Steppe und führt die Esel zuletzt durch bewaldete Berge. Das dauert {dauer 36}, und am Ende gibt es Bier.
+
+    Zur Schutzhütte im Kahlen Gebirge fährt man über die Blaue Quelle, {meilen 27} Meilen nach Südosten. Nach dem Stein kommen Wüste, Steppe und Wald, zum Teil ohne Weg, und dann drei Pässe, der höchste {pass 27} Fuß. Man ist {dauer 27} unterwegs. Das Reisig auf dem Esel zündet man unterwegs besser nicht an, denn dort wird es erwartet.
+
+    Die weiteste Reise geht nach Nordwesten zur warmen Mulde. Sie führt über Kautschukmarkt, dann am Rand einer Steinbucht entlang und monatelang auf Waldpfaden in die Nordberge, {meilen 43} Meilen, und dauert {dauer 43}. Warum es diesen Weg gibt, weiß niemand mehr. Aber beide Enden halten ihn sauber.
+
+17:
+  name: Die Aschegärten
+  hoehe_m: 707
+  text: |
+    Die Aschegärten sind der einzige Ort auf dem Steinmeer, an dem man ein Salatblatt bekommt. Sie liegen am Fuß eines erloschenen Vulkans, dessen Hänge aus feiner grauer Asche bestehen, und in dieser Asche wächst alles. Man steckt einen Stock hinein und muss ihn drei Wochen später zurückschneiden. Schwierig ist nur das Wasser. Es kommt als Wolke, stößt an den Berg und regnet, und dann laufen hundertfünfzig Leute los und machen Rinnen auf. In Zisternen hält es bis zum nächsten Mal. Weiter oben ist Savanne, die alle paar Jahre brennt. Das ist nicht so schlimm, wie es aussieht. Vor den Flammen her jagen die Vögel, hinter ihnen kommen Käfer, die den Rauch über viele Meilen riechen, und nach dem ersten Regen ist der Hang grün, weil manche Samen nur nach einem Feuer aufgehen. Verkauft wird auch Bimsstein, der so leicht ist, dass man die Säcke anbinden muss. Man isst Tomaten, warm von der Pflanze, mit Salz. Der große Planet steht hoch im Südwesten.
+
+    Zum letzten Acker im Kahlen Gebirge fährt man {meilen 20} Meilen nach Südwesten, einmal der Länge nach über das Steinmeer. Je nach Jahreszeit sind es {sued 20} oder {nord 20}. Von dort stammt das Salz für die Tomaten.
+
+    Zur Meteoritenschmiede geht es über Steinhafen und dann am Oasenfluss entlang nach Norden, {meilen 18} Meilen, zuerst mit dem Segelwagen, dann zu Pferd durch Steppe und zu Fuß mit Eseln durch Wüste. Man braucht {dauer 18} und kann dort Hacken kaufen.
+
+    Und dann gibt es noch den Weg in den Westen, bis zum Bauplatz unter den Nordbergen, {meilen 45} Meilen. Man segelt über Kautschukmarkt bis zur Flussschwinde und reitet und geht von da an, {dauer 45} im Ganzen. Mitgenommen wird meistens Bimsstein. Einmal hat jemand Salat mitgenommen, und davon erzählt man heute noch.

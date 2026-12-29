@@ -16,6 +16,16 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Atlas und Geschichten stehen während der Entwicklung zusammen und sind für zwei Bücher vorbereitet (Schalter `\ohnegeschichten`
   und `\nurgeschichten` in `main-atlas.tex`). `daten/atlas/de/` ist ab jetzt die maßgebliche Fassung der Texte.
   Die bestehenden Bücher ändern sich nicht.
+- **Atlas: Reiseführertexte für alle 60 Kulissen** (Jan: erst die Beschreibungen, die Geschichten ruhen vorerst): 46 neue Texte in
+  `daten/atlas/de/reisefuehrer.yaml`. `tools/reise.py` setzt jetzt den Dativ („in fünf Tagen“); Gruppen ohne Karte beginnen nicht mehr
+  mit einer fast leeren Seite.
+- **Atlas: Sehenswürdigkeiten und fünf Universitäten** (Jan): Jede der 31 Städte hat einen Absatz „Sehenswert“ (`sehenswert` in
+  `reisefuehrer.yaml`), dazu in Kapitel 1 „Baukunst und Universitäten“. Regel: Grundriss immer ein Fünfstern; das erste Element des
+  Tripels gibt den Baustoff (Holz; gebrannte Ziegel, Lava; Lehm, Fels; Kupfer, Eisen; Boote, Stelzen, Treibholz), die Wendung das
+  Verhalten und die Form: spitze Dreiecke (II, VI, VII, IX, XI, XII) hoch und spitz, stumpfe (I, III, IV, V, VIII, X) flach und rund.
+- **Atlas: Baukunst** (Jan): 35 Orte, darunter alle Städte, haben einen Absatz über Stadtmauer, Burg oder Palast und Sakralbau, Häfen
+  dazu Leuchtturm oder Mole (`baukunst` in `reisefuehrer.yaml`); in Kapitel 1 die Zählung nach Jahrfünften und eine kleine Stilkunde.
+- **Atlas: „Hafenstadt in Westien“ heißt Westhaven, „Hafenstadt in Drudien“ heißt Drudhaven** (Jan).
 - **Quellen des Globus ins Repository gelegt** (Jan): `globus/` mit Programm, Texturen, Geländemodell und Arbeitsskripten, dazu
   `daten/atlas/de/grundlage/`. `make globus` baut `daten.json` und `namen.json` aus denselben Daten wie der Atlas; geprüft: bitgleich
   mit dem Artefakt vom 29.12.2026.

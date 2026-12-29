@@ -237,7 +237,7 @@ orte:
       - 9 Tage
       - 2 Wochen
   3:
-    name: Hafenstadt in Westien
+    name: Westhaven
     ort:
     - -106.5
     - -18.7
@@ -3155,7 +3155,7 @@ orte:
       - zu Fuß
       - zu Fuß mit Packpferd
   49:
-    name: Hafenstadt in Drudien
+    name: Drudhaven
     ort:
     - 111.1
     - -31.4

@@ -73,7 +73,7 @@ def weiter(n):
 def kulisse(n):
     o = dict(ORTE[n], wasser=ohne_erde(ORTE[n]['wasser']))
     o['liefert'], o['braucht'] = re.match(r'Liefert (.*?)\. Braucht (.*)\.$', o['handel']).groups()
-    z = ['\\kulisse{%d}{%s}{%s}{%s}' % (n, tex(o['name']), tex(LAND[n]), tex(o['art'])), '\\begin{steckbrief}']
+    z = ['\\kulisse{%d}{%s}{%s}' % (n, tex(o['name']), tex(o['art'] if LAND[n] == 'Inseln' else LAND[n] + ', ' + o['art'])), '\\begin{steckbrief}']
     for titel, k in ZEILEN:
         if k not in o: continue
         v = o[k]
@@ -84,7 +84,7 @@ def kulisse(n):
     for w in sorted(o['wege'], key=lambda w: w['meilen']):
         z.append('\\weg{%d}{%s}{%s}{%s}{%s}' % (w['ziel'], tex(ORTE[w['ziel']]['name']), '{:,}'.format(w['meilen']).replace(',', '.'), tex(w['dauer']), tex(', '.join(w['mittel']))))
     z.append('\\end{wegetafel}')
-    if n in reise.O: z += ['\\reisefuehrer', absaetze(reise.setze(n, reise.O[n]['text'])[0])]
+    if n in reise.O: z += ['\\reisefuehrer', re.sub(r'(^|\n\n)(Sehenswert|Baukunst): ', r'\1\\stichwort{\2}', absaetze('\n\n'.join(reise.absaetze(n))))]
     z.insert(1, '\\nochoffen{%d}{%d}' % (n not in reise.O, not geschichte(n)))
     return '\n'.join(z) + '\n'
 

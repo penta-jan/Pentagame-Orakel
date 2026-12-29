@@ -149,7 +149,6 @@ orte:
       meilen: 500
       dauer: 2 Wochen
       mittel:
-      - Pferd
       - Segelwagen
       jahreszeiten:
       - 2 Wochen
@@ -160,7 +159,6 @@ orte:
       meilen: 750
       dauer: 11 Tage
       mittel:
-      - Pferd
       - Segelwagen
       jahreszeiten:
       - 12 Tage
@@ -171,8 +169,8 @@ orte:
       meilen: 1100
       dauer: 7 Wochen
       mittel:
-      - Pferd
       - Segelwagen
+      - Pferd
       - zu Fuß mit Eseln
       - zu Fuß mit Lampen
       jahreszeiten:
@@ -231,7 +229,6 @@ orte:
       dauer: 11 Tage
       mittel:
       - Segelwagen
-      - Pferd
       jahreszeiten:
       - 2 Wochen
       - 9 Tage
@@ -781,7 +778,6 @@ orte:
       dauer: 12 Tage
       mittel:
       - Segelwagen
-      - Pferd
       jahreszeiten:
       - 3 Wochen
       - 7 Tage
@@ -983,7 +979,7 @@ orte:
     bild: Der Meiler
     lage: 'Oase im Steinmeer: eine Spalte, in der der unterirdische Strom ans Licht kommt'
     umgebung: lange grüne Schlucht mitten im schwarzen Lavastein; unten Buschwald und der Große Strom
-    wasser: 'Großer Strom, 12.000 m³/s, fast zweimal die Donau. Er kommt am einen Ende der Spalte aus dem Fels und verschwindet am anderen wieder: tief, kühl, schnell, 2.000 Fuß breit. Das Lauteste am Ort.'
+    wasser: 'Großer Strom, 12.000 m³/s, fast zweimal die Donau. Am nördlichen Ende der Spalte kommen er und der Quellenfluss aus dem Fels und vereinigen sich, am südlichen verschwindet das Wasser wieder: tief, kühl, schnell, 2.000 Fuß breit. Das Lauteste am Ort.'
     zone: am Äquator, warm, mit Trockenzeit
     planet: 62° hoch am Himmel
     pflanzen: Dichter Buschwald, viele Pilze
@@ -1129,7 +1125,6 @@ orte:
       meilen: 1000
       dauer: 3 Wochen
       mittel:
-      - Pferd
       - Segelwagen
       jahreszeiten:
       - 3 Wochen
@@ -1140,9 +1135,9 @@ orte:
       meilen: 600
       dauer: 4 Wochen
       mittel:
-      - Pferd
       - Segelwagen
       - zu Fuß mit Eseln
+      - Pferd
       jahreszeiten:
       - 4 Wochen
       - 4 Wochen
@@ -1152,8 +1147,8 @@ orte:
       meilen: 1500
       dauer: 7 Wochen
       mittel:
-      - Pferd
       - Segelwagen
+      - Pferd
       - zu Fuß mit Packpferd
       jahreszeiten:
       - 7 Wochen
@@ -1342,7 +1337,6 @@ orte:
       dauer: 3 Wochen
       mittel:
       - Segelwagen
-      - Pferd
       jahreszeiten:
       - 4 Wochen
       - 12 Tage
@@ -2259,9 +2253,9 @@ orte:
       meilen: 1100
       dauer: 10 Wochen
       mittel:
-      - Pferd
       - Segelwagen
       - zu Fuß mit Eseln
+      - Pferd
       - zu Fuß
       - Esel
       jahreszeiten:
@@ -2273,8 +2267,8 @@ orte:
       meilen: 950
       dauer: 7 Wochen
       mittel:
-      - Pferd
       - Segelwagen
+      - Pferd
       - zu Fuß mit Packpferd
       - zu Fuß mit Eseln
       jahreszeiten:
@@ -2286,8 +2280,8 @@ orte:
       meilen: 1600
       dauer: 3½ Monate
       mittel:
-      - Pferd
       - Segelwagen
+      - Pferd
       - zu Fuß
       - zu Fuß mit Packpferd
       - zu Fuß mit Eseln
@@ -3874,7 +3868,7 @@ orte:
     bild: Die Schwemme
     lage: Hafen an der Mündung (Klarer Fluss)
     umgebung: fast nur Kulturland; ursprünglich Laubwald
-    wasser: Klarer Fluss an der Mündung, 15.500 m³/s, ein majestätischer Strom wie der Mississippi, hier in mehreren breiten Armen mit Wiesen, die im Hochwasser untergehen.
+    wasser: Klarer Fluss an der Mündung, 15.500 m³/s, ein majestätischer Strom wie der Mississippi, hier in vier breiten Armen mit Wiesen, die im Hochwasser untergehen.
     zone: 6° Süd, kühl
     planet: knapp unter dem Horizont, nur sein Schein ist zu sehen
     pflanzen: Überschwemmungswiesen, kurz und üppig grün
@@ -4206,7 +4200,7 @@ namen:
     - -26.2
   - nr: P8
     name: Kahlkopf
-    text: Kahles Gebirge; höchster Berg des Mondes; nahe 12; rund 14.400 Fuß
+    text: Kahles Gebirge; höchster Berg des Festlands; nahe 12; rund 14.400 Fuß
     ort:
     - 40.3
     - -41.7
@@ -4303,31 +4297,31 @@ namen:
     - -0.0
   - nr: V11
     name: Fafnir
-    text: tätig; im Steinmeer, 9° Süd
+    text: tätig; im Steinmeer, 9° Süd; rund 15.900 Fuß
     ort:
     - -19.3
     - -9.1
   - nr: V12
     name: Ladon
-    text: erloschen; im Steinmeer, 1° Nord
+    text: erloschen; im Steinmeer, 1° Nord; rund 13.800 Fuß
     ort:
     - 36.2
     - 1.4
   - nr: V13
     name: Vritra
-    text: tätig; im Steinmeer, 13° Süd
+    text: tätig; im Steinmeer, 13° Süd; rund 15.100 Fuß
     ort:
     - -40.0
     - -12.5
   - nr: V14
     name: Nidhögg
-    text: erloschen; im Steinmeer, 4° Nord
+    text: erloschen; im Steinmeer, 4° Nord; rund 12.700 Fuß
     ort:
     - -38.3
     - 3.6
   - nr: V15
     name: Tiamat
-    text: tätig; im Steinmeer, 21° Süd
+    text: tätig; im Steinmeer, 21° Süd; rund 16.800 Fuß; höchster Berg des Mondes
     ort:
     - -27.0
     - -21.4

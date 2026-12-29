@@ -16,7 +16,7 @@ kulissen:
   12: "Junger Gebirgsfluss, 160 m³/s wie der Neckar, nur zur Schmelze reißend, im Winter fast trocken."
   13: "Kein Fluss am Ort, nur Bäche aus dem Wald. Der Oasenfluss ist gut zwei Wochen entfernt; auf dem Weg nach 18 geht man durch eine Furt."
   14: "Ein kräftiger Urwaldfluss, 140 m³/s, kurz und braun, mehrere Bäche; Regen genug."
-  15: "Großer Strom, 12.000 m³/s, fast zweimal die Donau. Er kommt am einen Ende der Spalte aus dem Fels und verschwindet am anderen wieder: tief, kühl, schnell, 2.000 Fuß breit. Das Lauteste am Ort."
+  15: "Großer Strom, 12.000 m³/s, fast zweimal die Donau. Am nördlichen Ende der Spalte kommen er und der Quellenfluss aus dem Fels und vereinigen sich, am südlichen verschwindet das Wasser wieder: tief, kühl, schnell, 2.000 Fuß breit. Das Lauteste am Ort."
   16: "Kein Fluss, nur Bäche (5 m³/s); das Holz kommt übers Meer."
   17: "Kein Fluss. Regenwasser, das sich am Berg staut, in Rinnen und Zisternen."
   18: "Nebenfluss des Oasenflusses, 260 m³/s, etwas mehr als der Main, zur Schmelze doppelt, im Winter ein Bach unter Eis."
@@ -61,7 +61,7 @@ kulissen:
   57: "Klarer Fluss, 13.000 m³/s, zweimal die Donau, im Nordwinter etwas mehr, sonst fast immer gleich. In der Schlucht eng und tief; an der Furt teilt er sich über ein meilenbreites Kiesbett in viele Arme. Die flachen kann man durchwaten, über den Hauptarm setzt ein Boot."
   58: "Klarer Fluss, 14.800 m³/s, gut zweimal die Donau: eine halbe Meile breit, 40 Fuß tief. Die Klärteiche speist nicht er selbst, sondern ein Graben von weit oberhalb. In den Seitenschluchten klare Bäche."
   59: "Kurze Urwaldflüsse, der größte 70 m³/s, nach jedem Regen lehmrot. Ringsum das Rote Watt, bei Ebbe bis 25 Meilen breit, mit Prielen und einer tiefen Rinne für die großen Schiffe."
-  60: "Klarer Fluss an der Mündung, 15.500 m³/s, ein majestätischer Strom wie der Mississippi, hier in mehreren breiten Armen mit Wiesen, die im Hochwasser untergehen."
+  60: "Klarer Fluss an der Mündung, 15.500 m³/s, ein majestätischer Strom wie der Mississippi, hier in vier breiten Armen mit Wiesen, die im Hochwasser untergehen."
 # Wasserfälle: [Fluss, Breitengrad, Längengrad, m³/s, Gefälle in Fuß auf rund zehn Meilen, Text]
 faelle:
   - [Großer Strom, -32.1, -42.3, 17500, 520, "Großer Strom, südlicher Rand des Steinmeers: Der ganze Strom bricht auf vielen Meilen Breite aus der Felswand und stürzt rund 500 Fuß in die Schlucht. 17.500 m³/s, siebenmal der Niagara. Am östlichen Ende liegt 21 Wassersturz, der Südhafen des Steinmeers"]

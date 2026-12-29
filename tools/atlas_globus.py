@@ -1,9 +1,9 @@
 """Übernimmt die Angaben des Artefakts „Globus von Pentagonien“ ins Repository:
 daten/atlas/de/globus.yaml (Steckbriefe, Wege, Handelsrouten, Namen) aus daten.json und namen.json des Globus.
 
-    python3 tools/atlas_globus.py <Ordner mit daten.json und namen.json>
+    python3 tools/atlas_globus.py globus      (macht tools/globus.py mit)
 
-globus.yaml nicht von Hand ändern; nach jeder Änderung am Globus neu übernehmen.
+globus.yaml nicht von Hand ändern; Quelle sind globus/daten.json und namen.json.
 """
 import json, math, os, sys, yaml
 

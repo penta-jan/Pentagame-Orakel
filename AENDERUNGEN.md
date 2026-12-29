@@ -16,6 +16,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Atlas und Geschichten stehen während der Entwicklung zusammen und sind für zwei Bücher vorbereitet (Schalter `\ohnegeschichten`
   und `\nurgeschichten` in `main-atlas.tex`). `daten/atlas/de/` ist ab jetzt die maßgebliche Fassung der Texte.
   Die bestehenden Bücher ändern sich nicht.
+- **Quellen des Globus ins Repository gelegt** (Jan): `globus/` mit Programm, Texturen, Geländemodell und Arbeitsskripten, dazu
+  `daten/atlas/de/grundlage/`. `make globus` baut `daten.json` und `namen.json` aus denselben Daten wie der Atlas; geprüft: bitgleich
+  mit dem Artefakt vom 29.12.2026.
 
 ## 24.12.2026
 

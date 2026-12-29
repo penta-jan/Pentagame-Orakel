@@ -4,7 +4,7 @@ name: Einträge erzeugen
 on:
   push:
     branches: [main]
-    paths: ['daten/**', 'tools/buch.py', 'tools/fantasy.py', 'tools/atlas.py', 'tools/reise.py', 'tools/klang.py']
+    paths: ['daten/**', 'tools/buch.py', 'tools/fantasy.py', 'tools/atlas.py', 'tools/globus.py', 'tools/reise.py', 'tools/klang.py']
   workflow_dispatch:
 permissions:
   contents: write
@@ -21,13 +21,13 @@ jobs:
         run: for s in daten/*/; do case "$(basename "$s")" in fantasy|atlas) continue;; esac; python3 tools/buch.py "$(basename "$s")"; done
       - name: Fantasy-Ausgabe
         run: python3 tools/fantasy.py
-      - name: Atlas
-        run: python3 tools/atlas.py
+      - name: Globus und Atlas
+        run: python3 tools/globus.py && python3 tools/atlas.py
       - name: Klang-App
         run: python3 tools/klang.py
       - name: Ins Repository legen, falls geändert
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898332+github-actions[bot]@users.noreply.github.com"
-          git add build klang
+          git add build klang globus/daten.json globus/namen.json daten/atlas/de/globus.yaml
           git diff --cached --quiet || { git commit -m "Einträge aus den YAML-Daten neu erzeugt"; git push; }

@@ -9,6 +9,7 @@
 #   make fantasy-en Fantasy-Ausgabe englisch main-fantasy-en.pdf
 #   make atlas      Atlas von Pentagonien main-atlas.pdf (Reiseführer und Geschichten zu den 60 Kulissen, nur Deutsch)
 #   make atlas-ohne / atlas-geschichten   Atlas ohne Geschichten / nur die Geschichten (main-atlas-ohne.pdf, main-atlas-geschichten.pdf)
+#   make globus     Globus aus den Daten bauen (globus/daten.json, namen.json) und für den Atlas übernehmen
 #   make atlas-karten  die Karten des Atlas neu zeichnen (bilder/atlas/, braucht numpy und Pillow)
 #   make geschichten / en-geschichten   Orakel mit den Geschichten nach jedem Paar und Tripel
 #                   (main-geschichten.pdf, main-en-geschichten.pdf)
@@ -30,7 +31,7 @@ EINTRAEGE = build/de/oberflaeche.tex
 DATEN_EN = $(wildcard daten/en/*.yaml)
 EINTRAEGE_EN = build/en/oberflaeche.tex
 
-.PHONY: all buch en fantasy fantasy-en atlas atlas-ohne atlas-geschichten atlas-karten geschichten en-geschichten druck en-druck umschlag fantasy-druck karten schachtel klang pruefen abgleichen clean
+.PHONY: all buch en fantasy fantasy-en atlas atlas-ohne atlas-geschichten atlas-karten globus geschichten en-geschichten druck en-druck umschlag fantasy-druck karten schachtel klang pruefen abgleichen clean
 
 all: buch en karten schachtel klang
 
@@ -66,6 +67,8 @@ atlas-ohne: $(ATLAS)
 	for i in 1 2 3; do $(XELATEX) -jobname=main-atlas-ohne "\\def\\ohnegeschichten{1}\\input{main-atlas}" >/dev/null || exit 1; done
 atlas-geschichten: $(ATLAS)
 	for i in 1 2 3; do $(XELATEX) -jobname=main-atlas-geschichten "\\def\\nurgeschichten{1}\\input{main-atlas}" >/dev/null || exit 1; done
+globus:
+	python3 tools/globus.py
 atlas-karten:
 	python3 tools/atlas_karten.py
 

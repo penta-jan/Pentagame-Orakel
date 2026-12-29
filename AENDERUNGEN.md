@@ -25,6 +25,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Verhalten und die Form: spitze Dreiecke (II, VI, VII, IX, XI, XII) hoch und spitz, stumpfe (I, III, IV, V, VIII, X) flach und rund.
 - **Globus: Tunnel** (Jan): Der Tunnel zwischen Kupferhütte und Flussschwinde ist jetzt eingezeichnet (vorher eine gewöhnliche Straße);
   im Text von 46 steht, dass er nach Osten führt. Die Serpentinen dort gehören zum Passweg nach Norden, nach Bauplatz.
+- **Atlas: Kautschukmarkt** (Jan): Die letzte Anlegestelle für Kanus liegt oberhalb des Wasserfalls.
 - **Atlas: Steinmeer** (Jan): In Köhlerlichtung treffen sich Großer Strom und Quellenfluss, dort ist der Stein eingestürzt. Höhe und Gefälle
   stehen im Kapitel. Die fünf Drachenvulkane haben Höhen, Tiamat ist mit 16.800 Fuß der höchste Berg des Mondes (vorher Kahlkopf).
   Der Grund von Gehöft liegt hundert Fuß unter dem Stein. Vom Hof bis zum Wall sind es fast fünfzig Meilen, der Segelwagen

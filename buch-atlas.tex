@@ -1,0 +1,112 @@
+% Gerüst des Atlas. Aufruf über main-atlas.tex. Texte: kapitel/atlas/<sprache>/ (von Hand) und build/atlas/<sprache>/ (erzeugt von tools/atlas.py)
+\usepackage{fontspec}
+\usepackage{graphicx}
+\setmainfont{TeX Gyre Pagella}
+\input{tex/sprache-\sprache}
+\newif\ifmitatlas\mitatlastrue\newif\ifmitstory\mitstorytrue
+\ifdefined\ohnegeschichten\mitstoryfalse\fi
+\ifdefined\nurgeschichten\mitatlasfalse\fi
+\usepackage[headsepline]{scrlayer-scrpage}
+\usepackage{xcolor}
+\usepackage{tikz}
+\newfontfamily\cjk{Noto Serif CJK TC}
+\input{tex/kreise}% Farben der Elemente und \initiale
+\usepackage{array,longtable,booktabs,ragged2e,needspace}
+\usepackage[hidelinks]{hyperref}
+
+% ---- Seite und Überschriften, wie in der Fantasy-Ausgabe ----
+\pagestyle{scrheadings}
+\manualmark
+\clearpairofpagestyles
+\ihead{\leftmark}\ohead{\rightbotmark}
+\cfoot*{\pagemark}
+\setkomafont{pageheadfoot}{\small\scshape}
+\setkomafont{pagenumber}{\small}
+\setkomafont{disposition}{\normalfont\bfseries}
+\RedeclareSectionCommand[beforeskip=0pt,afterskip=1.2\baselineskip]{chapter}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{2em}
+\clubpenalty=10000 \widowpenalty=10000
+\BeforeStartingTOC[toc]{\small}
+\setcounter{tocdepth}{\subsectiontocdepth}
+\RedeclareSectionCommand[tocbeforeskip=0.4\baselineskip plus 1pt]{chapter}
+\setcounter{secnumdepth}{\chapternumdepth}
+\raggedbottom
+
+% ---- Kapitel und Einleitungen ----
+\newcommand{\akapitel}[1]{\chapter{#1}\markboth{#1}{}}
+\newcommand{\abschnitt}[1]{\needspace{5\baselineskip}\section{#1}\markright{#1}}
+% \raum{Nordwest}: ein Teilraum innerhalb eines Abschnitts
+\newcommand{\raum}[1]{\par\needspace{3\baselineskip}\medskip\noindent\textbf{#1.}\enspace\ignorespaces}
+\newcommand{\karte}[2]{\begin{figure}[p]\centering
+  \includegraphics[width=\linewidth,height=0.86\textheight,keepaspectratio]{bilder/atlas/karte-#1.jpg}\par\smallskip{\small\itshape #2\par}\end{figure}}
+\newcolumntype{L}{>{\RaggedRight\arraybackslash}X}
+\usepackage{xltabular}
+% Tafel: \tafelanfang \begin{xltabular}{\linewidth}{…} … \end{xltabular}\tafelende (xltabular verträgt keine eigene Umgebung darum herum)
+\newcommand{\tafelanfang}{\par\medskip\begingroup\footnotesize\setlength{\tabcolsep}{0.5em}\renewcommand{\arraystretch}{1.12}\setlength{\LTpre}{0pt}\setlength{\LTpost}{0pt}}
+\newcommand{\tafelende}{\par\endgroup\medskip}
+\newcommand{\tafeltitel}[1]{\par\needspace{8\baselineskip}\medskip\noindent\textbf{\small #1}\par\nopagebreak}
+
+% ---- Kulissen ----
+% \teilraum{Name}{karte}: Gruppe von Kulissen; die Karte (falls genannt) steht auf der Seite davor
+\newcommand{\teilraum}[2]{\clearpage\section{#1}\markright{#1}%
+  \if\relax\detokenize{#2}\relax\else\begingroup\centering\includegraphics[width=\linewidth,height=0.84\textheight,keepaspectratio]{bilder/atlas/karte-#2.jpg}\par\endgroup\fi}
+% \kulisse{Nr}{Name}{Land}{Landschaft}
+\DeclareRobustCommand{\tocnr}[1]{\makebox[1.3em][r]{#1}}
+\newcommand{\kulisse}[4]{\clearpage\hypertarget{ort:#1}{}%
+  \addcontentsline{toc}{subsection}{\texorpdfstring{\tocnr{#1}\enspace}{#1 }#2}\markright{#1\enspace #2}%
+  {\noindent\Large\bfseries #1\enspace·\enspace #2\par}\nopagebreak\smallskip{\noindent\itshape #3, #4\par}\nopagebreak\medskip}
+% Verweis auf eine Kulisse: im Atlas auf den Steckbrief, im reinen Geschichtenband auf die Geschichte
+\newcommand{\zurkulisse}[2]{\ifmitatlas\hyperlink{ort:#1}{#2}\else\hyperlink{geschichte:#1}{#2}\fi}
+\newcommand{\ort}[1]{\zurkulisse{#1}{#1}}
+\newenvironment{steckbrief}{\begingroup\footnotesize\setlength{\tabcolsep}{0.5em}\renewcommand{\arraystretch}{1.12}\setlength{\LTpre}{0pt}\setlength{\LTpost}{0pt}%
+  \longtable{@{}>{\itshape}p{5.2em}>{\RaggedRight\arraybackslash}p{\dimexpr\linewidth-5.2em-1em\relax}@{}}\toprule\endfirsthead\endhead}{\endlongtable\endgroup}
+\newcommand{\zeile}[2]{#1 & #2 \\}
+\newenvironment{wegetafel}{\par\medskip\needspace{6\baselineskip}\begingroup\footnotesize\setlength{\tabcolsep}{0.5em}\renewcommand{\arraystretch}{1.12}\setlength{\LTpre}{0pt}\setlength{\LTpost}{0pt}%
+  \longtable{@{}>{\raggedleft\arraybackslash}p{1.1em}>{\RaggedRight\arraybackslash}p{10.4em}>{\raggedleft\arraybackslash}p{2.8em}>{\RaggedRight\arraybackslash}p{4.9em}>{\RaggedRight\arraybackslash}p{\dimexpr\linewidth-19.2em-4.3em\relax}@{}}%
+  \toprule\multicolumn{2}{@{}l}{\itshape Wege nach} & \itshape Meilen & \itshape Dauer & \itshape womit \\\midrule\endhead\bottomrule\endlastfoot}{\endlongtable\endgroup}
+\newcommand{\weg}[5]{\ort{#1} & #2 & #3 & #4 & #5 \\}
+\newcommand{\reisefuehrer}{\par\bigskip\noindent\ignorespaces}
+% die Geschichte beginnt auf eigener Seite, mit dem Sinn-Satz des Orakels als Motto
+% \geschehen{Nr}{Name}{Motto}; Überschrift und Eintrag im Inhaltsverzeichnis nur im reinen Geschichtenband
+\newcommand{\geschehen}[3]{\clearpage\hypertarget{geschichte:#1}{}%
+  \ifmitatlas\else\addcontentsline{toc}{subsection}{\texorpdfstring{\tocnr{#1}\enspace}{#1 }#2}\markright{#1\enspace #2}{\noindent\Large\bfseries #1\enspace·\enspace #2\par}\nopagebreak\medskip\fi
+  {\raggedleft\small\itshape\parbox{0.68\linewidth}{\raggedleft #3}\par}\vspace{1.2\baselineskip}\noindent\ignorespaces}
+% Empfehlungen für die Weiterreise unter der Geschichte: \weiter{Weg, Meilen, Dauer}{Nr}{Name}{Rundreise, falls es deren nächste Station ist}
+\newenvironment{weiterreise}{\par\bigskip\begingroup\footnotesize\RaggedRight\setlength{\parindent}{0pt}\setlength{\parskip}{0.25\baselineskip}\needspace{4\baselineskip}{\itshape Weiter\par}\nopagebreak}{\par\endgroup}
+\newcommand{\weiter}[4]{{\hangindent=1.2em #1: \zurkulisse{#2}{\textbf{lies #2~#3}}\if\relax\detokenize{#4}\relax\else\ \textit{(#4)}\fi\par}}
+% solange Texte fehlen, steht das klein und grau über dem Steckbrief
+% \nochoffen{Reiseführertext fehlt: 1/0}{Geschichte fehlt: 1/0}
+\newcommand{\nochoffen}[2]{\ifmitstory\def\fehltg{#2}\else\def\fehltg{0}\fi
+  \ifnum#1\fehltg>0 {\noindent\footnotesize\color{black!55}[\ifnum#1=1 Reiseführertext\ifnum\fehltg=1 { und Geschichte}\fi\else Geschichte\fi\ noch offen]\par}\nopagebreak\smallskip\fi}
+\newcommand{\pentagrammimkreis}[2]{\begin{scope}[shift={(#1,0)}, line width=0.25pt+#2*0.55pt]
+  \draw (0,0) circle (#2em);\draw (90:#2em) -- (234:#2em) -- (18:#2em) -- (162:#2em) -- (306:#2em) -- cycle;\end{scope}}
+\newcommand{\schlussstern}{\par\bigskip{\centering\tikz[baseline=-0.5ex, line join=round, x=1em]{%
+  \pentagrammimkreis{-3.15}{0.4}\pentagrammimkreis{-1.75}{0.51}\pentagrammimkreis{0}{0.68}\pentagrammimkreis{1.75}{0.51}\pentagrammimkreis{3.15}{0.4}}\par}}
+
+% ---- Atlas und Geschichten: zusammen oder getrennt (Schalter in main-atlas.tex) ----
+\newcommand{\atlasort}[1]{\ifmitatlas\input{build/atlas/\sprache/ort/#1}\fi}
+\newcommand{\atlasgeschichte}[1]{\ifmitstory\input{build/atlas/\sprache/geschichte/#1}\fi}
+
+\begin{document}
+\frontmatter
+\input{kapitel/atlas/\sprache/titel}
+\mainmatter
+\ifmitatlas
+  \input{kapitel/atlas/\sprache/mond}
+  \input{kapitel/atlas/\sprache/westkueste}
+  \input{build/atlas/\sprache/kulissen-westkueste}
+  \input{kapitel/atlas/\sprache/ostkueste}
+  \input{build/atlas/\sprache/kulissen-ostkueste}
+  \input{kapitel/atlas/\sprache/ozeane}
+  \input{build/atlas/\sprache/kulissen-ozeane}
+  \input{kapitel/atlas/\sprache/steinmeer}
+  \input{build/atlas/\sprache/kulissen-steinmeer}
+\else
+  \renewcommand{\teilraum}[2]{}% nur die Geschichten: ein Kapitel je Großraum, ohne Einleitungen, Karten und Steckbriefe
+  \akapitel{Die Westküste}\input{build/atlas/\sprache/kulissen-westkueste}
+  \akapitel{Die Ostküste}\input{build/atlas/\sprache/kulissen-ostkueste}
+  \akapitel{Die Ozeane}\input{build/atlas/\sprache/kulissen-ozeane}
+  \akapitel{Das Steinmeer}\input{build/atlas/\sprache/kulissen-steinmeer}
+\fi
+\end{document}

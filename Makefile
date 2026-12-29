@@ -7,6 +7,9 @@
 #   make klang      Klang-App neu (de + en)
 #   make fantasy    Fantasy-Ausgabe main-fantasy.pdf
 #   make fantasy-en Fantasy-Ausgabe englisch main-fantasy-en.pdf
+#   make atlas      Atlas von Pentagonien main-atlas.pdf (Reiseführer und Geschichten zu den 60 Kulissen, nur Deutsch)
+#   make atlas-ohne / atlas-geschichten   Atlas ohne Geschichten / nur die Geschichten (main-atlas-ohne.pdf, main-atlas-geschichten.pdf)
+#   make atlas-karten  die Karten des Atlas neu zeichnen (bilder/atlas/, braucht numpy und Pillow)
 #   make geschichten / en-geschichten   Orakel mit den Geschichten nach jedem Paar und Tripel
 #                   (main-geschichten.pdf, main-en-geschichten.pdf)
 #   make druck / en-druck   Druckvorlage des Buchs mit Geschichten: zweiseitig, 8 mm Bindekorrektur,
@@ -27,7 +30,7 @@ EINTRAEGE = build/de/oberflaeche.tex
 DATEN_EN = $(wildcard daten/en/*.yaml)
 EINTRAEGE_EN = build/en/oberflaeche.tex
 
-.PHONY: all buch en fantasy fantasy-en geschichten en-geschichten druck en-druck umschlag fantasy-druck karten schachtel klang pruefen abgleichen clean
+.PHONY: all buch en fantasy fantasy-en atlas atlas-ohne atlas-geschichten atlas-karten geschichten en-geschichten druck en-druck umschlag fantasy-druck karten schachtel klang pruefen abgleichen clean
 
 all: buch en karten schachtel klang
 
@@ -52,6 +55,19 @@ main-fantasy.pdf: main-fantasy.tex buch-fantasy.tex $(wildcard kapitel/fantasy/d
 fantasy-en: main-fantasy-en.pdf
 main-fantasy-en.pdf: main-fantasy-en.tex buch-fantasy.tex $(wildcard kapitel/fantasy/en/*.tex tex/*.tex build/fantasy/en/*.tex build/fantasy/en/held/*.tex) $(FANTASY)
 	$(XELATEX) main-fantasy-en.tex >/dev/null && $(XELATEX) main-fantasy-en.tex >/dev/null
+
+ATLAS = build/atlas/de/kulissen-westkueste.tex
+$(ATLAS): $(DATEN) $(wildcard daten/atlas/de/*.yaml daten/atlas/de/geschichten/*.md) tools/atlas.py tools/reise.py
+	python3 tools/atlas.py
+atlas: main-atlas.pdf
+main-atlas.pdf: main-atlas.tex buch-atlas.tex $(wildcard kapitel/atlas/de/*.tex bilder/atlas/*.jpg) $(ATLAS)
+	for i in 1 2 3; do $(XELATEX) main-atlas.tex >/dev/null || exit 1; done
+atlas-ohne: $(ATLAS)
+	for i in 1 2 3; do $(XELATEX) -jobname=main-atlas-ohne "\\def\\ohnegeschichten{1}\\input{main-atlas}" >/dev/null || exit 1; done
+atlas-geschichten: $(ATLAS)
+	for i in 1 2 3; do $(XELATEX) -jobname=main-atlas-geschichten "\\def\\nurgeschichten{1}\\input{main-atlas}" >/dev/null || exit 1; done
+atlas-karten:
+	python3 tools/atlas_karten.py
 
 buch: main.pdf
 main.pdf: main.tex buch.tex tex/praeambel.tex tex/schema.tex tex/haus.tex tex/rundgang.tex $(wildcard kapitel/de/*.tex) pentpack.sty $(EINTRAEGE)

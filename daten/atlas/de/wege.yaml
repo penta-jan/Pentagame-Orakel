@@ -24,7 +24,7 @@ makro:
 #   weglos       man bahnt sich den Weg selbst
 tempo:
   kultur:     {strasse: [Kutsche oder Pferd, 60], landstrasse: [Kutsche oder Pferd, 50], schotter: [Pferd, 40], pfad: [Pferd, 35]}
-  steppe:     {schotter: [Pferd, 45], pfad: [Pferd, 40], weglos: [Pferd, 32]}
+  steppe:     {segelwagen: [Segelwagen, 45], schotter: [Pferd, 45], pfad: [Pferd, 40], weglos: [Pferd, 32]}
   wald:       {schotter: [Pferd, 38], pfad: [zu Fuß mit Packpferd, 25], weglos: [zu Fuß, 14]}
   urwald:     {schotter: [Pferd, 30], pfad: [zu Fuß, 18], weglos: [zu Fuß, 8]}
   gebirge:    {strasse: [Pferd oder Esel, 25], schotter: [Esel, 20], pfad: [zu Fuß mit Eseln, 15], weglos: [zu Fuß mit Eseln, 10]}
@@ -44,9 +44,9 @@ tempo:
 haefen_zu: {5: [Nordwinter, 5], 6: [Nordwinter, 3], 22: [Nordwinter, 5], 31: [Nordwinter, 2], 35: [Nordsommer, 4]}
 
 wege:
-  1-2: {art: land, km: 2430, abschnitte: [[150, steppe, schotter], [2280, steinmeer, segelwagen]], auf: 0, ab: 200, wind: [[0.92, 1.1, 0.63], [0.79, 1.27, 0.59]]}
-  1-11: {art: land, km: 1550, abschnitte: [[130, steppe, schotter], [1420, steinmeer, segelwagen]], auf: 200, ab: 100, wind: [[0.4, 0.61, 0.49], [0.35, 1.15, 0.91]], notiz: "Zuletzt durch eine schmale Steinbucht im Kahlen Gebirge."}
-  1-46: {art: land, km: 3550, abschnitte: [[150, steppe, schotter], [1970, steinmeer, segelwagen], [980, steppe, weglos], [340, gebirge, pfad], [110, gang, fuss]], auf: 1100, ab: 300, wind: [[0.86, 0.76, 0.59], [1.04, 0.65, 0.56]], notiz: "Über Flussschwinde (42); bei Kupferhütte ein Tunnel unter dem Gebirge hindurch."}
+  1-2: {art: land, km: 2430, abschnitte: [[150, steppe, segelwagen], [2280, steinmeer, segelwagen]], auf: 0, ab: 200, wind: [[0.92, 1.1, 0.63], [0.79, 1.27, 0.59]]}
+  1-11: {art: land, km: 1550, abschnitte: [[130, steppe, segelwagen], [1420, steinmeer, segelwagen]], auf: 200, ab: 100, wind: [[0.4, 0.61, 0.49], [0.35, 1.15, 0.91]], notiz: "Zuletzt durch eine schmale Steinbucht im Kahlen Gebirge."}
+  1-46: {art: land, km: 3550, abschnitte: [[150, steppe, segelwagen], [1970, steinmeer, segelwagen], [980, steppe, weglos], [340, gebirge, pfad], [110, gang, fuss]], auf: 1100, ab: 300, wind: [[0.86, 0.76, 0.59], [1.04, 0.65, 0.56]], notiz: "Über Flussschwinde (42); bei Kupferhütte ein Tunnel unter dem Gebirge hindurch."}
   2-7: {art: land, km: 1190, abschnitte: [[1190, steinmeer, segelwagen]], auf: 100, ab: 100, wind: [[0.44, 0.75, 0.38], [0.82, 0.4, 0.41]], notiz: "An der Ostküste des Steinmeers entlang."}
   2-29: {art: land, km: 1670, abschnitte: [[180, wueste, schotter], [350, wueste, pfad], [240, wueste, weglos], [220, steppe, weglos], [570, steppe, pfad], [110, steppe, schotter]], auf: 2600, ab: 2400, paesse: [[1590, 1600]]}
   2-57: {art: land, km: 1550, abschnitte: [[130, wueste, schotter], [650, steppe, pfad], [100, steppe, weglos], [330, steppe, pfad], [340, kultur, strasse]], auf: 1700, ab: 2300, notiz: "Den Klaren Fluss hinunter, neben der Schlucht."}

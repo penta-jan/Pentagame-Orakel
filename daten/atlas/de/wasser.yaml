@@ -3,7 +3,7 @@
 # m³/s im Jahresmittel, gerundet. Breite und Tiefe sind Faustwerte für einen einzelnen Lauf. Vergleiche mit der Erde aus dem Gedächtnis.
 kulissen:
   1: "Kein Fluss. Brunnen am Kratergrund, Regen im Sommer."
-  2: "Klarer Fluss an der Quelle, 8.800 m³/s, mehr als die Donau. Er steigt am Fuß der Felskante ohne Lärm aus einem riesigen blauen Quelltopf, klar und das ganze Jahr gleich kühl, das Gegenstück zum Wassersturz. Dann läuft er in die Schlucht und ist erst bei 57 schiffbar. Oben auf dem Stein ist es trocken."
+  2: "Klarer Fluss an der Quelle, 8.800 m³/s, mehr als die Donau. Er steigt am Fuß der Felskante ohne Lärm aus einem riesigen blauen Quelltopf, klar und das ganze Jahr gleich kühl, das Gegenstück zu Wassersturz. Dann läuft er in die Schlucht und ist erst bei 57 schiffbar. Oben auf dem Stein ist es trocken."
   3: "Südlicher Westfluss, großer Fluss, 2.100 m³/s, fast wie der Rhein, an der Mündung 1.000 Fuß breit und 18 Fuß tief. Seeschiffe kommen hinein, eine Brücke wäre ein Großbau."
   4: "Moorfluss, 5.200 m³/s, fast wie die Donau: 1.500 Fuß breit, 26 Fuß tief. Im Nordsommer gut doppelt so viel, im Winter unter dem Eis kaum ein Zehntel. Die Brücke ist lang, das Dorf lebt von ihr."
   5: "Kein Fluss. Bäche und Moorwasser, vor der Tür das Meer."
@@ -43,7 +43,7 @@ kulissen:
   39: "Nordfluss, 15.000 m³/s, zweimal die Donau: eine halbe Meile breit, 40 Fuß tief. Im Frühsommer kommt das Hochwasser mit Eis und Holz. Flöße so groß wie ein Dorfplatz sind hier normal."
   40: "Quellenfluss, zwei Quellarme: am Dorf 400 m³/s, größer als die Weser, 15 Meilen weiter der zweite mit 1.200. Mit der Schmelze das Dreifache."
   41: "Trockenfluss, 1.550 m³/s, wie der Po, trotz des Namens das ganze Jahr recht gleichmäßig: 850 Fuß breit, 15 Fuß tief. Die Mühlen stehen am Ufer und auf verankerten Schiffen."
-  42: "Quellenfluss, 5.000 m³/s, zweimal der Rhein. Er kommt durch eine lange Schlucht, stürzt rund 200 Fuß tief in ein Loch unter der Kante des Steinmeers und kommt nicht wieder heraus, erst 400 Meilen weiter in der Köhlerlichtung (15). Mit der Schmelze im Nordsommer das Dreifache. Man kann um das Ende des Flusses herumgehen, eine Brücke braucht niemand."
+  42: "Quellenfluss, 5.000 m³/s, zweimal der Rhein. Er kommt durch eine lange Schlucht, stürzt rund 200 Fuß tief in ein Loch unter der Kante des Steinmeers und kommt nicht wieder heraus, erst 400 Meilen weiter in Köhlerlichtung (15). Mit der Schmelze im Nordsommer das Dreifache. Man kann um das Ende des Flusses herumgehen, eine Brücke braucht niemand."
   43: "Schmelzwasser vom Eis ringsum, das in der Mulde zusammenläuft: im Sommer ein Bach bis zu einem kleinen Fluss (160 m³/s am Muldenrand), im Winter still."
   44: "Trockenfluss in der Lindenschlucht, 1.400 m³/s, etwas weniger als der Po, 800 Fuß breit und 15 Fuß tief, gleichmäßig: gut zum Schiffbau."
   45: "Bergfluss von 200 m³/s, wie die Isar, aus der Wand heraus; reißend zur Schmelze."
@@ -64,10 +64,10 @@ kulissen:
   60: "Klarer Fluss an der Mündung, 15.500 m³/s, ein majestätischer Strom wie der Mississippi, hier in mehreren breiten Armen mit Wiesen, die im Hochwasser untergehen."
 # Wasserfälle: [Fluss, Breitengrad, Längengrad, m³/s, Gefälle in Fuß auf rund zehn Meilen, Text]
 faelle:
-  - [Großer Strom, -32.1, -42.3, 17500, 520, "Großer Strom, südlicher Rand des Steinmeers: Der ganze Strom bricht auf vielen Meilen Breite aus der Felswand und stürzt rund 500 Fuß in die Schlucht. 17.500 m³/s, siebenmal der Niagara. Am östlichen Ende liegt 21 Der Wassersturz, der Südhafen des Steinmeers"]
+  - [Großer Strom, -32.1, -42.3, 17500, 520, "Großer Strom, südlicher Rand des Steinmeers: Der ganze Strom bricht auf vielen Meilen Breite aus der Felswand und stürzt rund 500 Fuß in die Schlucht. 17.500 m³/s, siebenmal der Niagara. Am östlichen Ende liegt 21 Wassersturz, der Südhafen des Steinmeers"]
   - [Großer Strom, -62, -52, 22800, 200, "Großer Strom, in der Schlucht 14 Meilen oberhalb von 19: rund 200 Fuß, 23.000 m³/s, neunmal der Niagara, der wasserreichste Fall des Mondes. Einen Tagesmarsch von 19"]
   - [Großer Strom, 18.6, -19.6, 6850, 150, "Großer Strom, Nordrand des Steinmeers: Der Strom fällt rund 150 Fuß und verschwindet im Stein. 6.900 m³/s, dreimal der Niagara. Hier liegt 8 Der Kautschukmarkt, der Nordhafen"]
-  - [Quellenfluss, 19, -46, 5000, 200, "Quellenfluss, Nordwestrand des Steinmeers: rund 200 Fuß hinab in die Lavaröhre, 5.000 m³/s, zweimal der Niagara. Hier liegt 42 Die Flussschwinde, der Westhafen; unter dem Stein fährt niemand"]
+  - [Quellenfluss, 19, -46, 5000, 200, "Quellenfluss, Nordwestrand des Steinmeers: rund 200 Fuß hinab in die Lavaröhre, 5.000 m³/s, zweimal der Niagara. Hier liegt 42 Flussschwinde, der Westhafen; unter dem Stein fährt niemand"]
   - [Kraterseefluss, -59, 30, 3300, 900, "Kraterseefluss: vier große Fälle hintereinander, zusammen rund 900 Fuß, 3.300 m³/s. Niemand wohnt dort"]
   - [Eisfluss, -66, 88, 2600, 460, "Eisfluss, 80 Meilen oberhalb von 54: zwei Fälle kurz hintereinander, zusammen rund 450 Fuß, 2.600 m³/s, so viel wie der Niagara"]
   - [Nordfluss, 64, -68, 870, 450, "Nordfluss, 14 Meilen oberhalb von 38: rund 450 Fuß, 870 m³/s. Dicht am Weg 38–43"]

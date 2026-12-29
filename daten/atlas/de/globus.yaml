@@ -124,7 +124,7 @@ rundreisen:
   - 11
 orte:
   1:
-    name: Das Gehöft
+    name: Gehöft
     ort:
     - -6.5
     - -5.9
@@ -180,7 +180,7 @@ orte:
       - 7 Wochen
       - 7 Wochen
   2:
-    name: Die Blaue Quelle
+    name: Blaue Quelle
     ort:
     - 47.5
     - -9.1
@@ -190,7 +190,7 @@ orte:
     bild: Die Auslese
     lage: Osthafen des Steinmeers für Segelwagen, an der Quelle des Klaren Flusses; hier beginnt der Weg nach Drudien
     umgebung: Wüste und Steppe, im Westen der schwarze Lavastein, nach Osten die Schlucht
-    wasser: Klarer Fluss an der Quelle, 8.800 m³/s, mehr als die Donau. Er steigt am Fuß der Felskante ohne Lärm aus einem riesigen blauen Quelltopf, klar und das ganze Jahr gleich kühl, das Gegenstück zum Wassersturz. Dann läuft er in die Schlucht und ist erst bei 57 schiffbar. Oben auf dem Stein ist es trocken.
+    wasser: Klarer Fluss an der Quelle, 8.800 m³/s, mehr als die Donau. Er steigt am Fuß der Felskante ohne Lärm aus einem riesigen blauen Quelltopf, klar und das ganze Jahr gleich kühl, das Gegenstück zu Wassersturz. Dann läuft er in die Schlucht und ist erst bei 57 schiffbar. Oben auf dem Stein ist es trocken.
     zone: 9° Süd, heiß und trocken
     planet: 42° hoch am Himmel
     pflanzen: Dornbüsche, wilde Reben mit tiefen Wurzeln
@@ -739,7 +739,7 @@ orte:
       - zu Fuß mit Packpferd
       - Kutsche
   11:
-    name: Das Hirtenlager
+    name: Hirtenlager
     ort:
     - 2.8
     - -38.9
@@ -787,7 +787,7 @@ orte:
       - 7 Tage
       - 8 Tage
   12:
-    name: Der Felsenkeller
+    name: Felsenkeller
     ort:
     - 32.4
     - -38.6
@@ -843,7 +843,7 @@ orte:
       - 2 Wochen
       - 3 Wochen
   13:
-    name: Der Dreschplatz
+    name: Dreschplatz
     ort:
     - 22.2
     - 32.5
@@ -973,7 +973,7 @@ orte:
       - 3 Wochen
       - 3 Wochen
   15:
-    name: Die Köhlerlichtung
+    name: Köhlerlichtung
     ort:
     - -28.4
     - -0.5
@@ -1104,7 +1104,7 @@ orte:
       - 3 Wochen
       - 3 Wochen
   17:
-    name: Die Aschegärten
+    name: Aschegärten
     ort:
     - 23.7
     - 10.9
@@ -1160,7 +1160,7 @@ orte:
       - 8 Wochen
       - 8 Wochen
   18:
-    name: Die Meteoritenschmiede
+    name: Meteoritenschmiede
     ort:
     - 57.2
     - 36.0
@@ -1217,7 +1217,7 @@ orte:
       - 4 Wochen
       - 4 Wochen
   19:
-    name: Das Badehaus
+    name: Badehaus
     ort:
     - -53.9
     - -62.8
@@ -1288,7 +1288,7 @@ orte:
       - Pferd
       - zu Fuß mit Packpferd
   20:
-    name: Der letzte Acker
+    name: Letzter Acker
     ort:
     - -19.2
     - -43.1
@@ -1348,7 +1348,7 @@ orte:
       - 12 Tage
       - 3 Wochen
   21:
-    name: Der Wassersturz
+    name: Wassersturz
     ort:
     - -40.5
     - -32.4
@@ -1407,7 +1407,7 @@ orte:
       - 6 Tage
       - 10 Tage
   22:
-    name: Das Fährhaus
+    name: Fährhaus
     ort:
     - 143.4
     - 72.1
@@ -1485,7 +1485,7 @@ orte:
       - 4 Wochen
       - 4 Wochen
   23:
-    name: Der Steinbruch
+    name: Steinbruch
     ort:
     - 73.9
     - 56.6
@@ -1554,7 +1554,7 @@ orte:
       - Pferd
       - zu Fuß mit Packpferd
   24:
-    name: Die neue Siedlung
+    name: Neue Siedlung
     ort:
     - -145.9
     - 33.3
@@ -1628,7 +1628,7 @@ orte:
       - 3 Wochen
       - 3 Wochen
   25:
-    name: Der Torfstich
+    name: Torfstich
     ort:
     - -100.3
     - -65.2
@@ -1699,7 +1699,7 @@ orte:
       - 6 Tage
       - 7 Tage
   26:
-    name: Das Kräuterhaus
+    name: Kräuterhaus
     ort:
     - -28.3
     - -63.1
@@ -1772,7 +1772,7 @@ orte:
       - 8 Wochen
       - 8 Wochen
   27:
-    name: Die Schutzhütte
+    name: Schutzhütte
     ort:
     - 58.0
     - -50.8
@@ -1835,7 +1835,7 @@ orte:
       - 10 Wochen
       - 10 Wochen
   28:
-    name: Die Sternwarte
+    name: Sternwarte
     ort:
     - -16.4
     - -21.4
@@ -1893,7 +1893,7 @@ orte:
       - 7 Wochen
       - 7 Wochen
   29:
-    name: Die Goldgießerei
+    name: Goldgießerei
     ort:
     - 77.8
     - 3.1
@@ -2160,7 +2160,7 @@ orte:
       - Pferd
       - zu Fuß mit Packpferd
   33:
-    name: Die Töpferei
+    name: Töpferei
     ort:
     - 137.3
     - 47.4
@@ -2234,7 +2234,7 @@ orte:
       - 4 Wochen
       - 3 Wochen
   34:
-    name: Die Reisighütten
+    name: Reisighütten
     ort:
     - 19.7
     - -3.1
@@ -2296,7 +2296,7 @@ orte:
       - 3½ Monate
       - 3½ Monate
   35:
-    name: Die Pfahlbauten
+    name: Pfahlbauten
     ort:
     - -112.1
     - -63.1
@@ -2368,7 +2368,7 @@ orte:
       - wegen Eis geschlossen
       - 5 Wochen
   36:
-    name: Das Wirtshaus
+    name: Wirtshaus
     ort:
     - 85.0
     - 32.8
@@ -2438,7 +2438,7 @@ orte:
       - 8 Wochen
       - 8 Wochen
   37:
-    name: Der Kornspeicher
+    name: Kornspeicher
     ort:
     - -87.4
     - 64.2
@@ -2489,7 +2489,7 @@ orte:
       - Pferd
       - Schlitten
   38:
-    name: Die Härterei
+    name: Härterei
     ort:
     - -71.4
     - 64.2
@@ -2736,7 +2736,7 @@ orte:
       - 3 Wochen
       - 3 Wochen
   42:
-    name: Die Flussschwinde
+    name: Flussschwinde
     ort:
     - -46.6
     - 19.1
@@ -2746,7 +2746,7 @@ orte:
     bild: Der Fall
     lage: Westhafen des Steinmeers für Segelwagen, am Ende des Quellenflusses; hier kreuzen sich die Wege über den Stein
     umgebung: Steppe diesseits der Schlucht, Wald jenseits; im Süden der schwarze Lavastein
-    wasser: Quellenfluss, 5.000 m³/s, zweimal der Rhein. Er kommt durch eine lange Schlucht, stürzt rund 200 Fuß tief in ein Loch unter der Kante des Steinmeers und kommt nicht wieder heraus, erst 400 Meilen weiter in der Köhlerlichtung (15). Mit der Schmelze im Nordsommer das Dreifache. Man kann um das Ende des Flusses herumgehen, eine Brücke braucht niemand.
+    wasser: Quellenfluss, 5.000 m³/s, zweimal der Rhein. Er kommt durch eine lange Schlucht, stürzt rund 200 Fuß tief in ein Loch unter der Kante des Steinmeers und kommt nicht wieder heraus, erst 400 Meilen weiter in Köhlerlichtung (15). Mit der Schmelze im Nordsommer das Dreifache. Man kann um das Ende des Flusses herumgehen, eine Brücke braucht niemand.
     zone: 19° Nord, warm, mit Trockenzeit
     planet: 40° hoch am Himmel
     pflanzen: Lichter Kiefernwald
@@ -2787,7 +2787,7 @@ orte:
       - 9 Tage
       - 9 Tage
   43:
-    name: Die warme Mulde
+    name: Warme Mulde
     ort:
     - -67.8
     - 48.5
@@ -2898,7 +2898,7 @@ orte:
       - Kutsche
       - Pferd
   45:
-    name: Der Bauplatz
+    name: Bauplatz
     ort:
     - -85.2
     - 34.9
@@ -2965,7 +2965,7 @@ orte:
       - 8 Wochen
       - 8 Wochen
   46:
-    name: Die Kupferhütte
+    name: Kupferhütte
     ort:
     - -81.2
     - 13.4
@@ -3029,7 +3029,7 @@ orte:
       - 7 Wochen
       - 7 Wochen
   47:
-    name: Der Wachturm
+    name: Wachturm
     ort:
     - -46.5
     - 1.0
@@ -3093,7 +3093,7 @@ orte:
       - 12 Tage
       - 2 Wochen
   48:
-    name: Das Jagdhaus
+    name: Jagdhaus
     ort:
     - -85.3
     - 7.3
@@ -3356,7 +3356,7 @@ orte:
       - zu Fuß mit Packpferd
       - zu Fuß
   52:
-    name: Die Zollbrücke
+    name: Zollbrücke
     ort:
     - 104.6
     - -54.8
@@ -3408,7 +3408,7 @@ orte:
       - 5 Tage
       - 6 Tage
   53:
-    name: Die Baumschule
+    name: Baumschule
     ort:
     - 85.9
     - -57.9
@@ -3464,7 +3464,7 @@ orte:
       - Pferd
       - zu Fuß mit Packpferd
   54:
-    name: Das Brunnenhaus
+    name: Brunnenhaus
     ort:
     - 81.2
     - -62.4
@@ -3978,7 +3978,7 @@ handel:
   meilen: 1000
   hin: 2 Wochen
   zurueck: 2 Wochen
-  waren: Große Linie. Der Norden und Westien treffen sich auf halbem Weg in der neuen Siedlung.
+  waren: Große Linie. Der Norden und Westien treffen sich auf halbem Weg in Neue Siedlung.
 - von: 14
   nach: 24
   meilen: 500
@@ -5210,7 +5210,7 @@ namen:
   faelle:
   - nr: X1
     name: ''
-    text: 'Großer Strom, südlicher Rand des Steinmeers: Der ganze Strom bricht auf vielen Meilen Breite aus der Felswand und stürzt rund 500 Fuß in die Schlucht. 17.500 m³/s, siebenmal der Niagara. Am östlichen Ende liegt 21 Der Wassersturz, der Südhafen des Steinmeers'
+    text: 'Großer Strom, südlicher Rand des Steinmeers: Der ganze Strom bricht auf vielen Meilen Breite aus der Felswand und stürzt rund 500 Fuß in die Schlucht. 17.500 m³/s, siebenmal der Niagara. Am östlichen Ende liegt 21 Wassersturz, der Südhafen des Steinmeers'
     ort:
     - -42.3
     - -32.1
@@ -5228,7 +5228,7 @@ namen:
     - 18.6
   - nr: X4
     name: ''
-    text: 'Quellenfluss, Nordwestrand des Steinmeers: rund 200 Fuß hinab in die Lavaröhre, 5.000 m³/s, zweimal der Niagara. Hier liegt 42 Die Flussschwinde, der Westhafen; unter dem Stein fährt niemand'
+    text: 'Quellenfluss, Nordwestrand des Steinmeers: rund 200 Fuß hinab in die Lavaröhre, 5.000 m³/s, zweimal der Niagara. Hier liegt 42 Flussschwinde, der Westhafen; unter dem Stein fährt niemand'
     ort:
     - -46.0
     - 19.0

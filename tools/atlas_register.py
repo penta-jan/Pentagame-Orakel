@@ -8,10 +8,6 @@ Darum braucht es zwischen den Läufen kein weiteres Programm, und das Register s
 import re, unicodedata
 
 ENDUNG = {'er': '(?:er|en|em|e|es)', 'es': '(?:es|en|em|e)', 'e': '(?:e|en|er)'}
-ARTIKEL = {'Der': 'der', 'Die': 'die', 'Das': 'das'}
-# Kulissen, deren Name aus Eigenschaftswort und Hauptwort besteht: (Anzeige im Register, Muster)
-ZWEITEILIG = {'Die Blaue Quelle': ('Blaue Quelle, die', 'Blauen? Quelle'), 'Der letzte Acker': ('Acker, der letzte', 'letzten? Ackers?'),
-              'Die neue Siedlung': ('Siedlung, die neue', '[Nn]euen? Siedlung'), 'Die warme Mulde': ('Mulde, die warme', 'warmen? Mulde')}
 # „Der Bauplatz wird bereits bewacht“ in Siedlerhafen ist nicht die Kulisse 45
 NICHT = {(56, 45)}
 # Stellen, die unberührt bleiben: Befehle mit Argumenten, einzelne Befehle, Tabellenköpfe
@@ -40,10 +36,7 @@ class Register:
     def __init__(self, G, R, begriffe):
         self.orte, self.eintraege, self.marken, self.zaehler = {}, [], {}, 0
         for n, o in G['orte'].items():
-            artikel, _, rest = o['name'].partition(' ')
-            if o['name'] in ZWEITEILIG: anzeige, muster = ZWEITEILIG[o['name']]
-            elif artikel in ARTIKEL: anzeige, muster = '%s, %s' % (rest, ARTIKEL[artikel]), re.escape(rest) + '(?:es|s)?'
-            else: anzeige, muster = o['name'], re.escape(o['name']) + 's?'
+            anzeige, muster = o['name'], re.escape(o['name']) + 's?'  # alle Kulissen heißen ohne Artikel
             self.orte[n] = re.compile(r'(?<![\w-])' + muster + r'(?![\w-])')
             self.eintraege.append(dict(id='o%d' % n, gruppe='Namen', anzeige=anzeige, ort=n))
         self.muster, gesehen = [], set()

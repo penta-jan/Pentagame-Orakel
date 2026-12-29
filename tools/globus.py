@@ -6,7 +6,7 @@ globus/daten.json und globus/namen.json ein und übernimmt das Ergebnis nach dat
 
 Ausgangspunkt sind immer die Fassungen in Kilometern in daten/atlas/de/grundlage/ (daten_v27.json, namen_v27.json):
 Lage der Kulissen, Linien der Wege, Steckbriefe, Namen. Steckbriefe und Namen ändert man dort."""
-import json, os, re, subprocess, sys
+import math, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import reise as R
 WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -41,6 +41,22 @@ for i, l in enumerate(D['e']):
         if w['art'] == 'ueberfahrt': n[0], n[1], n[2] = 'Überfahrt', 1, 'Mit dem Segelschiff vom Hafen zur Insel.'
 # Handelsrouten: eigene Ebene, keine Lesewege
 import yaml
+# Tunnel (Gelände „gang“ in wege.yaml): das Stück der gezeichneten Linie, anteilig nach der Länge; derselbe Tunnel nur einmal
+D['tu'] = []
+for k, w in R.WEGE.items():
+    ab = w.get('abschnitte') or []
+    if k not in D['v'] or not any(x[1] == 'gang' for x in ab): continue
+    v = D['v'][k]; L = [0]
+    for p, q in zip(v, v[1:]): L.append(L[-1] + math.dist(p, q))
+    summe = sum(x[0] for x in ab); los = 0
+    for x in ab:
+        u, o = los / summe * L[-1], (los + x[0]) / summe * L[-1]; los += x[0]
+        if x[1] != 'gang': continue
+        def punkt(s):
+            i = max(1, next((j for j, l in enumerate(L) if l >= s - 1e-9), len(L) - 1)); f = (s - L[i - 1]) / ((L[i] - L[i - 1]) or 1)
+            return [round(a + (b - a) * f, 4) for a, b in zip(v[i - 1], v[i])]
+        t = [punkt(u)] + [p for p, l in zip(v, L) if u < l < o] + [punkt(o)]
+        if not any(min(math.dist(t[0], e), math.dist(t[-1], e)) < .003 for g in D['tu'] for e in (g[0], g[-1])): D['tu'].append(t)
 R.WEGE.update(yaml.safe_load(lies('handel.yaml'))['handel']); D['hr'] = {}
 for k, v in D.pop('hv').items():
     a, b = map(int, k.split('-')); w = R.WEGE[k]; D['v']['h' + k] = v

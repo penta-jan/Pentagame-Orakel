@@ -113,8 +113,18 @@ def setze(ort, text):
         if was == 'pass': return fuss(max(p[1] for p in weg(ort, z)[1]['paesse']))
         raise SystemExit(f'Unbekannter Platzhalter: {m.group(0)}')
     t = re.sub(r'\{([^}]+)\}', f, text.strip())
-    t = re.sub(r'(^|[.!?] )([a-zäöü])', lambda m: m.group(1) + m.group(2).upper(), t)  # Satzanfang
+    t = re.sub(r'\b((?:[Ii]n|[Nn]ach|[Ss]eit|[Vv]on) (?:[a-zäöüß]+ ?)(?:zwanzig|dreißig)?)(Tage|Monate)\b(?!n)', r'\1\2n', t)  # in fünf Tagen
+    t = re.sub(r'(^|(?<!\d)[.!?] )([a-zäöü])', lambda m: m.group(1) + m.group(2).upper(), t)  # Satzanfang
     return t, da
+
+def absaetze(ort):
+    """Fertiger Reiseführertext als Liste von Absätzen: Beschreibung, Sehenswert, Baukunst, Verkehrsanbindung.
+    Die Verkehrsanbindung beginnt mit dem ersten Absatz, der eine Entfernung nennt ({meilen …})."""
+    roh = re.split(r'\n\s*\n', O[ort]['text'].strip())
+    a = setze(ort, O[ort]['text'])[0].split('\n\n')
+    k = next(i for i, p in enumerate(roh) if '{meilen' in p)
+    if len(a) != len(roh): raise SystemExit('%d: Absätze gehen beim Einsetzen verloren' % ort)
+    return a[:k] + [t + ': ' + setze(ort, O[ort][s])[0] for t, s in (('Sehenswert', 'sehenswert'), ('Baukunst', 'baukunst')) if O[ort].get(s)] + ['Verkehrsanbindung: ' + a[k]] + a[k + 1:]
 
 nachbarn = lambda n: {int(y) for k in WEGE for x in [k.split('-')] if str(n) in x for y in x if y != str(n)}
 

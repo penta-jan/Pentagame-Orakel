@@ -57,7 +57,7 @@ fantasy-en: main-fantasy-en.pdf
 main-fantasy-en.pdf: main-fantasy-en.tex buch-fantasy.tex $(wildcard kapitel/fantasy/en/*.tex tex/*.tex build/fantasy/en/*.tex build/fantasy/en/held/*.tex) $(FANTASY)
 	$(XELATEX) main-fantasy-en.tex >/dev/null && $(XELATEX) main-fantasy-en.tex >/dev/null
 
-ATLAS = build/atlas/de/kulissen-westkueste.tex
+ATLAS = build/atlas/de/kulissen-westen.tex
 $(ATLAS): $(DATEN) $(wildcard daten/atlas/de/*.yaml daten/atlas/de/geschichten/*.md) tools/atlas.py tools/reise.py
 	python3 tools/atlas.py
 atlas: main-atlas.pdf

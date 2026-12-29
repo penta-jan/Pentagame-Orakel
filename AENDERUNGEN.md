@@ -10,12 +10,30 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 ## 29.12.2026
 
 - **Neues Buch „Atlas von Pentagonien“ angelegt** (Jan; nur Deutsch): `main-atlas.tex` mit `buch-atlas.tex`, Daten in `daten/atlas/de/`,
-  Fließtext in `kapitel/atlas/de/`. Kapitel 1 der Mond als Ganzes, danach Westküste, Ostküste, Ozeane und Steinmeer, jeweils mit einer
+  Fließtext in `kapitel/atlas/de/`. Kapitel 1 der Mond als Ganzes, danach Westliche Hemisphäre, Östliche Hemisphäre, Ozeane und Steinmeer, jeweils mit einer
   Einleitung (Topologie, Klima und Vegetation, Bevölkerung und Wirtschaft) und den Kulissen: Steckbrief wie auf dem Globus, Wege,
   Reiseführertext, Geschichte (mit Initiale, darunter die Empfehlungen für die Weiterreise wie auf dem Globus). 14 der 60 Kulissen sind vollständig, bei den übrigen steht „noch offen“ (`python3 tools/atlas.py stand`).
   Atlas und Geschichten stehen während der Entwicklung zusammen und sind für zwei Bücher vorbereitet (Schalter `\ohnegeschichten`
   und `\nurgeschichten` in `main-atlas.tex`). `daten/atlas/de/` ist ab jetzt die maßgebliche Fassung der Texte.
   Die bestehenden Bücher ändern sich nicht.
+- **Atlas: Reiseführertexte für alle 60 Kulissen** (Jan: erst die Beschreibungen, die Geschichten ruhen vorerst): 46 neue Texte in
+  `daten/atlas/de/reisefuehrer.yaml`. `tools/reise.py` setzt jetzt den Dativ („in fünf Tagen“); Gruppen ohne Karte beginnen nicht mehr
+  mit einer fast leeren Seite.
+- **Atlas: Sehenswürdigkeiten und fünf Universitäten** (Jan): Jede der 31 Städte hat einen Absatz „Sehenswert“ (`sehenswert` in
+  `reisefuehrer.yaml`), dazu in Kapitel 1 „Baukunst und Universitäten“. Regel: Grundriss immer ein Fünfstern; das erste Element des
+  Tripels gibt den Baustoff (Holz; gebrannte Ziegel, Lava; Lehm, Fels; Kupfer, Eisen; Boote, Stelzen, Treibholz), die Wendung das
+  Verhalten und die Form: spitze Dreiecke (II, VI, VII, IX, XI, XII) hoch und spitz, stumpfe (I, III, IV, V, VIII, X) flach und rund.
+- **Atlas: Fünfersystem** (Jan): Jahrfünfte und die Stockwerke von Ziegelstadt sind im Fünfersystem notiert (3443 = 498), also ohne die
+  Ziffern 5 bis 9; alle Angaben in Reiseführer, Kapitel 1 und Geschichte 59 angepasst, `tools/atlas.py` prüft es.
+- **Atlas: Wirtschaft und Verkehr** (Jan): neue Abschnitte in Kapitel 1 nach „Länder und Leute“: Stand der Technik, keine Kohle und kein
+  Erdöl, Eisen selten, dafür Naturalien und Obsidian wertvoll; Segeln, Flussfahrt, Reiten, Segelwagen („Reisen“ heißt jetzt „Verkehr“).
+  Dazu passend Eisen in den Ortstexten 21, 32, 51, 54 durch Bronze oder Metall ersetzt; 17 liefert auch Obsidian.
+- **Atlas: Verkehrsanbindung** (Jan): Der Reiseteil jeder Beschreibung hat diese Überschrift, im Buch und auf dem Globus.
+- **Atlas: Zuordnung** (Jan): Der größte Ort jedes Küstenlandes (6, 9, 35, 31, 60, 50) steht bei seiner Landschaft an erster Stelle,
+  die übrigen Häfen bei den Ozeanen; dort Verweise mit Seitenzahl (`verweise` in `raeume.yaml`).
+- **Atlas: Baukunst** (Jan): 35 Orte, darunter alle Städte, haben einen Absatz über Stadtmauer, Burg oder Palast und Sakralbau, Häfen
+  dazu Leuchtturm oder Mole (`baukunst` in `reisefuehrer.yaml`); in Kapitel 1 die Zählung nach Jahrfünften und eine kleine Stilkunde.
+- **Atlas: „Hafenstadt in Westien“ heißt Westhaven, „Hafenstadt in Drudien“ heißt Drudhaven** (Jan).
 - **Quellen des Globus ins Repository gelegt** (Jan): `globus/` mit Programm, Texturen, Geländemodell und Arbeitsskripten, dazu
   `daten/atlas/de/grundlage/`. `make globus` baut `daten.json` und `namen.json` aus denselben Daten wie der Atlas; geprüft: bitgleich
   mit dem Artefakt vom 29.12.2026.

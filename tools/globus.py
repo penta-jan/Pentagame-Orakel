@@ -61,7 +61,7 @@ for w in D['w']:
     if w.get('j'): w['j'][1] = w['j'][1].replace(', je zwei Erdentage lang', '')
     if w.get('j') and w['j'][0] == 'Das Meer':  # Fuss statt Meter, eine Flut am Tag, Watt
         w['j'][1] = re.sub(r'Ebbe und Flut (\d) m', lambda m: f'einmal am Tag Ebbe und Flut, {round(int(m[1]) / .3048)} Fuß' + (f'; bei Ebbe Watt, bis {WA["watt"][w["n"]]} Meilen breit' if w['n'] in WA['watt'] else ''), w['j'][1])
-    if w['n'] in R.O: w['be'] = R.setze(w['n'], R.O[w['n']]['text'])[0].split('\n\n')
+    if w['n'] in R.O: w['be'] = R.absaetze(w['n'])
 def um(s):
     f2 = lambda m: (lambda v: (f'{v / 1e6:.1f}'.replace('.', ',') + ' Mio.' if v >= 1e6 else z_(int(round(v, 2 - len(str(int(v))))) if v >= 10 else max(1, round(v)))) + ' Quadratmeilen')(float(m.group(1).replace('.', '').replace(',', '.')) * (1e6 if m.group(2) else 1) * G * G)
     s = re.sub(r'([\d.,]*\d)( Mio\.)? km²', f2, s)

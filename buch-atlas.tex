@@ -135,15 +135,17 @@
 \newtcolorbox{sagenrahmen}{enhanced,sharp corners,colback=black!2.5,colframe=black!45,boxrule=0.4pt,
   left=3.2mm,right=3.2mm,top=2.6mm,bottom=2.6mm,before skip=1.4\baselineskip,after skip=\baselineskip,
   before upper={\setlength{\parindent}{1.2em}}}
+% in den Sagen reicht die Initiale über zwei Zeilen (sonst drei, tex/kreise.tex)
+\newcommand{\sageninitiale}{\renewcommand{\initiale}[3]{\lettrine[lines=2,findent=1.5pt,nindent=0pt]{\textcolor{initiale##1}{##2}}{##3}}}
 \newcommand{\sagentitel}[1]{{\centering\normalfont\small\scshape Sage\enspace·\enspace #1\par}\nopagebreak\medskip}
 \ifcase\sagenart\relax
   \newenvironment{sage}[1]{\setbox0\vbox\bgroup}{\egroup}
 \or
-  \newenvironment{sage}[1]{\begin{sagenrahmen}\small\sagentitel{#1}\noindent\ignorespaces}{\end{sagenrahmen}}
+  \newenvironment{sage}[1]{\begin{sagenrahmen}\small\sageninitiale\sagentitel{#1}\noindent\ignorespaces}{\end{sagenrahmen}}
 \or
-  \newenvironment{sage}[1]{\clearpage\null\vspace{0.12\textheight}\sagentitel{#1}\bigskip\noindent\ignorespaces}{\par\schlussstern}
+  \newenvironment{sage}[1]{\clearpage\null\vspace{0.12\textheight}\sageninitiale\sagentitel{#1}\bigskip\noindent\ignorespaces}{\par\schlussstern}
 \or
-  \newenvironment{sage}[1]{\par\bigskip\needspace{8\baselineskip}\sagentitel{#1}\begingroup\sagenschrift\noindent\ignorespaces}{\par\endgroup\bigskip}
+  \newenvironment{sage}[1]{\par\bigskip\needspace{8\baselineskip}\sagentitel{#1}\begingroup\sageninitiale\sagenschrift\noindent\ignorespaces}{\par\endgroup\bigskip}
 \fi
 
 % ---- Atlas und Geschichten: zusammen oder getrennt (Schalter in main-atlas.tex) ----

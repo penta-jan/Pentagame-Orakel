@@ -130,6 +130,7 @@ Waren und Rohstoffe:
   Wolle: Wolle\b
   Ziegel: Ziegel\b
 Bauwerke und Baustile:
+  Älteste Siedlung: vermutlich die älteste Siedlung
   Alter Palast: Alten Palast
   Alter Turm: Alten Turm
   Bienenhaus:
@@ -149,6 +150,7 @@ Bauwerke und Baustile:
   Kammer der falschen Dinge:
   Karawanserei:
   Leuchttürme: Leucht(?:turm|türme)\w*
+  Lange Allee:
   Lindenburg:
   Mastturm:
   Mauer, unvollendete: Es entsteht eine Mauer
@@ -158,10 +160,12 @@ Bauwerke und Baustile:
   Müllerpalast:
   Nest, Theater: liegt das Nest
   Nördlicher Historismus: Nördliche[rn] Historismus|Nördlicher\\newline
+  Obelisk:
   Ostiengotik:
   Paläste: Palast\b(?! der (?:Fünf|Müller))|Paläste|Zollpalast|Hafenschloss
   Palast der Fünf Könige:
   Palast der Müllerkönige:
+  Planstadt:
   Rathäuser: Rathaus
   Sakralbauten, allgemein: Sakralbau @kap
   Schifferhalle:
@@ -169,7 +173,9 @@ Bauwerke und Baustile:
   Speicher, dreihundert: Dreihundert Speicher
   Stadtmauern, allgemein: Stadtmauern? @kap
   Steinmeersachlichkeit:
+  Stadien: Stadion
   Südromanik:
+  Triumphbogen, fünfeckiger: Triumphbogen
   Turm der Jahrgänge:
   Turm der Zugezogenen:
   Universitäten: Universität(?:en)?\b
@@ -178,6 +184,16 @@ Bauwerke und Baustile:
   Weißer Turm: Weiße Turm
   Westienbarock: Westienbarocks?
   Wollhalle:
+Bühne und Sport:
+  Baumstammlauf: treibenden Baumstämmen
+  Fischweitwurf: Fischweitwurf|wirft man Fische
+  Fünfball:
+  Kohlweitwurf: wirft man Kohl
+  Konzerthaus: Konzerthaus(?:es)?
+  Opernhäuser: Opernhaus
+  Schafezählen: Schafezählen|zählt man Schafe
+  Tauziehen:
+  Theater: '(?:Heckentheater|Theater\b|Abschiedstheater|liegt das Nest)'
 Leute, Bräuche und Merkwürdiges:
   Abschied mit Musik: Verabschiedet wird
   Altertümer: Altertümer

@@ -10,7 +10,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 ## 29.12.2026
 
 - **Neues Buch „Atlas von Pentagonien“ angelegt** (Jan; nur Deutsch): `main-atlas.tex` mit `buch-atlas.tex`, Daten in `daten/atlas/de/`,
-  Fließtext in `kapitel/atlas/de/`. Kapitel 1 der Mond als Ganzes, danach Westküste, Ostküste, Ozeane und Steinmeer, jeweils mit einer
+  Fließtext in `kapitel/atlas/de/`. Kapitel 1 der Mond als Ganzes, danach Westliche Hemisphäre, Östliche Hemisphäre, Ozeane und Steinmeer, jeweils mit einer
   Einleitung (Topologie, Klima und Vegetation, Bevölkerung und Wirtschaft) und den Kulissen: Steckbrief wie auf dem Globus, Wege,
   Reiseführertext, Geschichte (mit Initiale, darunter die Empfehlungen für die Weiterreise wie auf dem Globus). 14 der 60 Kulissen sind vollständig, bei den übrigen steht „noch offen“ (`python3 tools/atlas.py stand`).
   Atlas und Geschichten stehen während der Entwicklung zusammen und sind für zwei Bücher vorbereitet (Schalter `\ohnegeschichten`
@@ -23,6 +23,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   `reisefuehrer.yaml`), dazu in Kapitel 1 „Baukunst und Universitäten“. Regel: Grundriss immer ein Fünfstern; das erste Element des
   Tripels gibt den Baustoff (Holz; gebrannte Ziegel, Lava; Lehm, Fels; Kupfer, Eisen; Boote, Stelzen, Treibholz), die Wendung das
   Verhalten und die Form: spitze Dreiecke (II, VI, VII, IX, XI, XII) hoch und spitz, stumpfe (I, III, IV, V, VIII, X) flach und rund.
+- **Atlas: Verkehrsanbindung** (Jan): Der Reiseteil jeder Beschreibung hat diese Überschrift, im Buch und auf dem Globus.
+- **Atlas: Zuordnung** (Jan): Der größte Ort jedes Küstenlandes (6, 9, 35, 31, 60, 50) steht bei seiner Landschaft an erster Stelle,
+  die übrigen Häfen bei den Ozeanen; dort Verweise mit Seitenzahl (`verweise` in `raeume.yaml`).
 - **Atlas: Baukunst** (Jan): 35 Orte, darunter alle Städte, haben einen Absatz über Stadtmauer, Burg oder Palast und Sakralbau, Häfen
   dazu Leuchtturm oder Mole (`baukunst` in `reisefuehrer.yaml`); in Kapitel 1 die Zählung nach Jahrfünften und eine kleine Stilkunde.
 - **Atlas: „Hafenstadt in Westien“ heißt Westhaven, „Hafenstadt in Drudien“ heißt Drudhaven** (Jan).

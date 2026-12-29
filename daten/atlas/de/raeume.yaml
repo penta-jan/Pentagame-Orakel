@@ -1,23 +1,25 @@
 # Aufbau des Atlas: Großräume, Teilräume und Reihenfolge der Kulissen (jede genau einmal), Länder, Karten.
+# Regel (Jan): Der größte Ort jedes Küstenlandes steht bei seiner Landschaft, die übrigen Häfen stehen bei den Ozeanen;
+# verweise: dort genannte Orte, die an anderer Stelle beschrieben sind (erscheinen mit Seitenzahl).
 # Umhängen: Nummer in eine andere Liste setzen und python3 tools/atlas.py laufen lassen.
 raeume:
-  westkueste:
-    titel: Die Westküste
+  westen:
+    titel: Die Westliche Hemisphäre
     teile:
-      - {name: Nordwest, karte: nordwest, orte: [39, 37, 38, 43, 40]}
-      - {name: West, karte: west, orte: [41, 44, 48, 46, 45]}
-      - {name: Südwest, karte: suedwest, orte: [25, 10, 19, 26]}
-  ostkueste:
-    titel: Die Ostküste
+      - {name: Nordwest, karte: nordwest, orte: [6, 39, 37, 38, 43, 40]}
+      - {name: West, karte: west, orte: [9, 41, 44, 48, 46, 45]}
+      - {name: Südwest, karte: suedwest, orte: [35, 25, 10, 19, 26]}
+  osten:
+    titel: Die Östliche Hemisphäre
     teile:
-      - {name: Nordost, karte: nordost, orte: [32, 4, 23]}
-      - {name: Mitte, karte: mitte, orte: [58, 51, 57, 29, 36, 18]}
-      - {name: Südost, karte: suedost, orte: [52, 53, 54, 27]}
+      - {name: Nordost, karte: nordost, orte: [31, 32, 4, 23]}
+      - {name: Mitte, karte: mitte, orte: [60, 58, 51, 57, 29, 36, 18]}
+      - {name: Südost, karte: suedost, orte: [50, 52, 53, 54, 27]}
   ozeane:
     titel: Die Ozeane
     teile:
-      - {name: Häfen im Westen, orte: [5, 6, 9, 3, 16, 35]}
-      - {name: Häfen im Osten, orte: [22, 31, 60, 56, 49, 50]}
+      - {name: Häfen im Westen, orte: [5, 3, 16], verweise: [6, 9, 35]}
+      - {name: Häfen im Osten, orte: [22, 56, 49], verweise: [31, 60, 50]}
       - {name: Inseln, orte: [24, 14, 30, 33, 59, 55]}
   steinmeer:
     titel: Das Steinmeer
@@ -45,12 +47,12 @@ laender:
 karten:
   landseite: {mitte: [0, 0], radius: 90, rund: true, namen: false, schrift: [[gebirge, 38, [95, 60, 30]]], worte: [[Steinmeer, 8, -10]]}
   wasserseite: {mitte: [180, 0], radius: 90, rund: true, namen: false}
-  nordwest: {mitte: [-77, 56], radius: 24.5, hoehe: 0.85, nummern: [39, 37, 38, 43, 40]}
-  west: {mitte: [-88, 14], radius: 27, hoehe: 1.15, nummern: [41, 44, 48, 46, 45]}
-  suedwest: {mitte: [-70, -61], radius: 23, hoehe: 0.8, nummern: [25, 10, 19, 26]}
-  nordost: {mitte: [106, 63], radius: 19, hoehe: 0.85, nummern: [32, 4, 23]}
-  mitte: {mitte: [80, 5], radius: 38, hoehe: 1.3, nummern: [58, 51, 57, 29, 36, 18]}
-  suedost: {mitte: [88, -55], radius: 22, hoehe: 0.75, nummern: [52, 53, 54, 27]}
+  nordwest: {mitte: [-77, 56], radius: 24.5, hoehe: 0.85, nummern: [6, 39, 37, 38, 43, 40]}
+  west: {mitte: [-88, 14], radius: 27, hoehe: 1.15, nummern: [9, 41, 44, 48, 46, 45]}
+  suedwest: {mitte: [-70, -61], radius: 23, hoehe: 0.8, nummern: [35, 25, 10, 19, 26]}
+  nordost: {mitte: [106, 63], radius: 19, hoehe: 0.85, nummern: [31, 32, 4, 23]}
+  mitte: {mitte: [80, 5], radius: 38, hoehe: 1.3, nummern: [60, 58, 51, 57, 29, 36, 18]}
+  suedost: {mitte: [88, -55], radius: 22, hoehe: 0.75, nummern: [50, 52, 53, 54, 27]}
   westozean: {mitte: [-138, 2], radius: 45, hoehe: 1.5, massstab: 500}
   ostozean: {mitte: [138, 2], radius: 45, hoehe: 1.5, massstab: 500}
   steinmeer: {mitte: [2, -4], radius: 52, hoehe: 1.05, massstab: 500, nummern: [8, 42, 47, 21, 2, 7, 13, 20, 11, 12, 15, 28, 1, 34, 17]}

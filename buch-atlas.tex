@@ -54,9 +54,12 @@
   \if\relax\detokenize{#2}\relax\global\gruppenkopftrue\else\begingroup\centering\includegraphics[width=\linewidth,height=0.84\textheight,keepaspectratio]{bilder/atlas/karte-#2.jpg}\par\endgroup\fi}
 % \kulisse{Nr}{Name}{Land, Landschaft}
 \DeclareRobustCommand{\tocnr}[1]{\makebox[1.3em][r]{#1}}
-\newcommand{\kulisse}[3]{\ifgruppenkopf\global\gruppenkopffalse\else\clearpage\fi\hypertarget{ort:#1}{}%
+\newcommand{\kulisse}[3]{\ifgruppenkopf\global\gruppenkopffalse\else\clearpage\fi\hypertarget{ort:#1}{}\label{ort:#1}%
   \addcontentsline{toc}{subsection}{\texorpdfstring{\tocnr{#1}\enspace}{#1 }#2}\markright{#1\enspace #2}%
   {\noindent\Large\bfseries #1\enspace·\enspace #2\par}\nopagebreak\smallskip{\noindent\itshape #3\par}\nopagebreak\medskip}
+% Orte einer Gruppe, die an anderer Stelle beschrieben sind: \verweisort{Nr}{Name}{Land}{Kapitel}
+\newenvironment{anderswo}{\ifmitatlas\else\setbox0\vbox\bgroup\fi\begingroup\small\noindent\itshape An anderer Stelle beschrieben:\par\normalfont\small\smallskip}{\endgroup\ifmitatlas\bigskip\else\egroup\fi}
+\newcommand{\verweisort}[4]{\noindent\hyperlink{ort:#1}{\makebox[1.3em][r]{#1}\enspace #2, #3}\dotfill\ #4, Seite~\ifmitatlas\pageref{ort:#1}\fi\par}
 % Verweis auf eine Kulisse: im Atlas auf den Steckbrief, im reinen Geschichtenband auf die Geschichte
 \newcommand{\zurkulisse}[2]{\ifmitatlas\hyperlink{ort:#1}{#2}\else\hyperlink{geschichte:#1}{#2}\fi}
 \newcommand{\ort}[1]{\zurkulisse{#1}{#1}}
@@ -96,18 +99,18 @@
 \mainmatter
 \ifmitatlas
   \input{kapitel/atlas/\sprache/mond}
-  \input{kapitel/atlas/\sprache/westkueste}
-  \input{build/atlas/\sprache/kulissen-westkueste}
-  \input{kapitel/atlas/\sprache/ostkueste}
-  \input{build/atlas/\sprache/kulissen-ostkueste}
+  \input{kapitel/atlas/\sprache/westen}
+  \input{build/atlas/\sprache/kulissen-westen}
+  \input{kapitel/atlas/\sprache/osten}
+  \input{build/atlas/\sprache/kulissen-osten}
   \input{kapitel/atlas/\sprache/ozeane}
   \input{build/atlas/\sprache/kulissen-ozeane}
   \input{kapitel/atlas/\sprache/steinmeer}
   \input{build/atlas/\sprache/kulissen-steinmeer}
 \else
   \renewcommand{\teilraum}[2]{}% nur die Geschichten: ein Kapitel je Großraum, ohne Einleitungen, Karten und Steckbriefe
-  \akapitel{Die Westküste}\input{build/atlas/\sprache/kulissen-westkueste}
-  \akapitel{Die Ostküste}\input{build/atlas/\sprache/kulissen-ostkueste}
+  \akapitel{Die Westliche Hemisphäre}\input{build/atlas/\sprache/kulissen-westen}
+  \akapitel{Die Östliche Hemisphäre}\input{build/atlas/\sprache/kulissen-osten}
   \akapitel{Die Ozeane}\input{build/atlas/\sprache/kulissen-ozeane}
   \akapitel{Das Steinmeer}\input{build/atlas/\sprache/kulissen-steinmeer}
 \fi

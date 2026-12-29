@@ -17,6 +17,7 @@ DATEN, ZIEL = os.path.join(WURZEL, 'daten', 'atlas', 'de'), os.path.join(WURZEL,
 lade = lambda *p: yaml.safe_load(open(os.path.join(WURZEL, 'daten', *p), encoding='utf-8'))
 G, R, T = lade('atlas', 'de', 'globus.yaml'), lade('atlas', 'de', 'raeume.yaml'), lade('de', 'tripel.yaml')
 ORTE = G['orte']
+STELLE = {n: r['titel'] for r in R['raeume'].values() for t in r['teile'] for n in t['orte']}
 KOPF = '% Erzeugt von tools/atlas.py aus daten/atlas/de – nicht von Hand ändern.\n'
 LAND = {n: l for l, v in R['laender'].items() for n in v['orte']}
 
@@ -84,7 +85,7 @@ def kulisse(n):
     for w in sorted(o['wege'], key=lambda w: w['meilen']):
         z.append('\\weg{%d}{%s}{%s}{%s}{%s}' % (w['ziel'], tex(ORTE[w['ziel']]['name']), '{:,}'.format(w['meilen']).replace(',', '.'), tex(w['dauer']), tex(', '.join(w['mittel']))))
     z.append('\\end{wegetafel}')
-    if n in reise.O: z += ['\\reisefuehrer', re.sub(r'(^|\n\n)(Sehenswert|Baukunst): ', r'\1\\stichwort{\2}', absaetze('\n\n'.join(reise.absaetze(n))))]
+    if n in reise.O: z += ['\\reisefuehrer', re.sub(r'(^|\n\n)(Sehenswert|Baukunst|Verkehrsanbindung): ', r'\1\\stichwort{\2}', absaetze('\n\n'.join(reise.absaetze(n))))]
     z.insert(1, '\\nochoffen{%d}{%d}' % (n not in reise.O, not geschichte(n)))
     return '\n'.join(z) + '\n'
 
@@ -136,6 +137,8 @@ if __name__ == '__main__':
             z = ''
             for t in r['teile']:
                 z += '\\teilraum{%s}{%s}\n' % (tex(t['name']), t.get('karte', ''))
+                if t.get('verweise'):
+                    z += '\\begin{anderswo}\n' + ''.join('\\verweisort{%d}{%s}{%s}{%s}\n' % (n, tex(ORTE[n]['name']), LAND[n], tex(STELLE[n])) for n in t['verweise']) + '\\end{anderswo}\n'
                 for n in t['orte']: z += '\\atlasort{%02d}\n' % n + ('\\atlasgeschichte{%02d}\n' % n if geschichte(n) else '')
             schreibe('kulissen-' + k, z)
         tafeln()

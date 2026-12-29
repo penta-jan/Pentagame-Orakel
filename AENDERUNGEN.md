@@ -25,6 +25,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Verhalten und die Form: spitze Dreiecke (II, VI, VII, IX, XI, XII) hoch und spitz, stumpfe (I, III, IV, V, VIII, X) flach und rund.
 - **Globus: Tunnel** (Jan): Der Tunnel zwischen Kupferhütte und Flussschwinde ist jetzt eingezeichnet (vorher eine gewöhnliche Straße);
   im Text von 46 steht, dass er nach Osten führt. Die Serpentinen dort gehören zum Passweg nach Norden, nach Bauplatz.
+- **Atlas: Großstadt** (Jan): vier Flussarme, zwei Ufer und drei Inseln, also fünf Stadtteile; Vorstädte vor der fünften Mauer.
 - **Atlas: Reihenfolge der Beschreibungen** (Jan): Steckbrief, Beschreibung (mit Sehenswert, Baukunst, Kultur und Sport), Sage,
   Verkehrsanbindung, Wegetafel; auf dem Globus steht die Sage ebenso vor der Verkehrsanbindung. Der Rahmen der Sage darf jetzt über
   die Seite brechen, die Spalten der Wegetafel sind neu verteilt.

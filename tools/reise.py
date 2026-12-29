@@ -118,13 +118,13 @@ def setze(ort, text):
     return t, da
 
 def absaetze(ort):
-    """Fertiger Reiseführertext als Liste von Absätzen: Beschreibung, Sehenswert, Baukunst, Verkehrsanbindung.
+    """Fertiger Reiseführertext als Liste von Absätzen: Beschreibung, Sehenswert, Baukunst, Kultur und Sport, Verkehrsanbindung.
     Die Verkehrsanbindung beginnt mit dem ersten Absatz, der eine Entfernung nennt ({meilen …})."""
     roh = re.split(r'\n\s*\n', O[ort]['text'].strip())
     a = setze(ort, O[ort]['text'])[0].split('\n\n')
     k = next(i for i, p in enumerate(roh) if '{meilen' in p)
     if len(a) != len(roh): raise SystemExit('%d: Absätze gehen beim Einsetzen verloren' % ort)
-    return a[:k] + [t + ': ' + setze(ort, O[ort][s])[0] for t, s in (('Sehenswert', 'sehenswert'), ('Baukunst', 'baukunst')) if O[ort].get(s)] + ['Verkehrsanbindung: ' + a[k]] + a[k + 1:]
+    return a[:k] + [t + ': ' + setze(ort, O[ort][s])[0] for t, s in (('Sehenswert', 'sehenswert'), ('Baukunst', 'baukunst'), ('Kultur und Sport', 'kultur')) if O[ort].get(s)] + ['Verkehrsanbindung: ' + a[k]] + a[k + 1:]
 
 nachbarn = lambda n: {int(y) for k in WEGE for x in [k.split('-')] if str(n) in x for y in x if y != str(n)}
 

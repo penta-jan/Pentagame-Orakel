@@ -23,6 +23,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   `reisefuehrer.yaml`), dazu in Kapitel 1 „Baukunst und Universitäten“. Regel: Grundriss immer ein Fünfstern; das erste Element des
   Tripels gibt den Baustoff (Holz; gebrannte Ziegel, Lava; Lehm, Fels; Kupfer, Eisen; Boote, Stelzen, Treibholz), die Wendung das
   Verhalten und die Form: spitze Dreiecke (II, VI, VII, IX, XI, XII) hoch und spitz, stumpfe (I, III, IV, V, VIII, X) flach und rund.
+- **Atlas: Kultur und Sport** (Jan): Opernhäuser (60, 9), Theater (50), Konzerthaus (44), Stadien und Sportarten (8, 32, 39, 10, 51),
+  Prachtstraße (60), fünfeckiger Triumphbogen (41), Obelisk (7), Planstadt (56), älteste Siedlung (2), alter Grundriss (49);
+  neuer Absatz `kultur` in `reisefuehrer.yaml`, in Kapitel 1 der Abschnitt „Bühne und Sport“.
 - **Atlas: Schalter für die Geschichten** (Jan): `\def\mitgeschichten{1}` in `main-atlas.tex` wie in `main.tex`; auskommentiert entsteht
   der Atlas ohne Geschichten. `make atlas-ohne` und `make atlas-geschichten` gehen weiter wie bisher.
 - **Atlas: Querverweise und Register** (Jan): Namen anderer Orte sind anklickbar (am Bildschirm blau, in der Druckfassung schwarz);

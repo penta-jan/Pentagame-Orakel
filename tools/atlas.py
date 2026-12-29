@@ -87,7 +87,7 @@ def kulisse(n):
     for w in sorted(o['wege'], key=lambda w: w['meilen']):
         z.append('\\weg{%d}{%s}{%s}{%s}{%s}' % (w['ziel'], tex(ORTE[w['ziel']]['name']), '{:,}'.format(w['meilen']).replace(',', '.'), tex(w['dauer']), tex(', '.join(w['mittel']))))
     z.append('\\end{wegetafel}')
-    if n in reise.O: z += ['\\reisefuehrer', REG.text(re.sub(r'(^|\n\n)(Sehenswert|Baukunst|Verkehrsanbindung): ', r'\1\\stichwort{\2}', absaetze('\n\n'.join(reise.absaetze(n)))), n)]
+    if n in reise.O: z += ['\\reisefuehrer', REG.text(re.sub(r'(^|\n\n)(Sehenswert|Baukunst|Kultur und Sport|Verkehrsanbindung): ', r'\1\\stichwort{\2}', absaetze('\n\n'.join(reise.absaetze(n)))), n)]
     z.insert(1, '\\nochoffen{%d}{%d}' % (n not in reise.O, not geschichte(n)))
     return '\n'.join(z) + '\n'
 

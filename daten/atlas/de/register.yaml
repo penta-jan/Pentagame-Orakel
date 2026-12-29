@@ -1,0 +1,211 @@
+# Sachregister des Atlas. Je Gruppe:  Eintrag: Suchmuster (Regex, Groß- und Kleinschreibung zählt); ohne Muster wird der Eintrag selbst gesucht.
+# Hinter „ @“ stehen Kulissen, in denen gesucht wird (kap = nur die Einleitungen), hinter „ !“ solche, in denen nicht gesucht wird.
+# Orte, Länder, Gebirge, Flüsse, Meere und Inseln kommen von selbst ins Namensregister. Muster ohne Treffer meldet tools/atlas.py.
+Speisen und Getränke:
+  Aal am Spieß:
+  Bananen in Teig: kleine Bananen
+  Bier:
+  Bratfisch: '(?:gebratenen? Fisch|isst sie mittags, gebraten)'
+  Brot, neunzig Sorten: neunzig Sorten
+  Buttermilch, gesalzene: gesalzene Buttermilch
+  Dörrfleisch:
+  Eichelknödel:
+  Eier aus der Quelle: Eier, die man an einer Schnur @19
+  Eintopf:
+  Fisch mit breitem Gesicht: Fisch mit sehr breitem Gesicht
+  Fische, mit dem Kopf nach oben gebacken: Fische mit Saugmäulern
+  Fischsuppe:
+  Fladenbrot: Fladen(?:brot)?\b
+  Gerstengrütze:
+  Gerstensuppe mit Moorbeeren: Gerstensuppe gibt es
+  Haferbrei mit Formular: Haferbrei
+  Haferkuchen mit Speck: Haferkuchen
+  Hering:
+  Hirsch in Wacholder:
+  Hirse aus goldenen Schüsseln: Hirse
+  Honig:
+  Kakao: Kakao(?!soße)
+  Kartoffelkuchen mit Äpfeln: Kartoffelkuchen
+  Käse: Käse|Ziegenkäse
+  Knödel, in Moos gekocht: Knödel, die in Moos
+  Krabben in scharfer Kakaosoße: Kakaosoße
+  Krebse, in Lehm gebacken: Krebse, die in Lehm
+  Lamm, bereits gesalzen: Lamm, das
+  Lindenblütentee mit Schnaps: Lindenblütentee
+  Muschelsuppe: Suppe aus Muscheln
+  Neunaugen in Sauerrahm: Neunaugen
+  Pasteten mit unbekannter Füllung: Pastete\w*
+  Pfannkuchen, groß wie Wagenräder: Pfannkuchen
+  Pilze:
+  Räucherfisch: Räucherfisch|Hier wird geräuchert|über Torf geräuchert
+  Reis, auch als Nachtisch: Reis in allen Formen
+  Rosinenbrot:
+  Rüben: '(?<!am )Rüben(?:felder)?'
+  Schnaps aus sieben Hölzern: Fässern aus sieben
+  Suppe, dreimal nachgefüllt: Suppe, die grün ist
+  Suppe, in der alles ist: Suppe, in der alles ist
+  Tee mit Butter und Salz: Tee mit Butter
+  Tomaten, warm von der Pflanze: Tomaten
+  Trank, blauer: '(?:Getränke, die blau|etwas Blaues)'
+  Wein: 'Wein\b(?!stock)'
+Tiere:
+  Baumeister, plattschwänzige: Sippen mit platten Schwänzen
+  Bergziegen: wilden Bergziegen
+  Bienen: Bienen(?:haus)?|Bestäuber
+  Echsen:
+  Enten:
+  Esel: '@kap,2,10,15,19,21,36,40,54'
+  Falken:
+  Fische, die gärtnern: eigene Beete aus Algen
+  Fische, die klettern: klettern Fische
+  Fledermäuse:
+  Frösche, gefrorene: Frösche
+  Nacktes Tier, vornehmes: kleines nacktes Tier
+  Hauer, Tiere mit langen: Tiere mit langen Hauern
+  Häher:
+  Hirsche:
+  Hörnchen, gleitende: Hörnchen
+  Hornplatten, Tier mit: Tier mit Hornplatten
+  Käfer: Käfer
+  Krabben:
+  Lungenfische:
+  Muscheln:
+  Nager, bauende: Kleine Nager|Wühltiere
+  Otter:
+  Panzer aus Glas, Tiere mit: Panzer haben wie Glas
+  Pferde auf Brücken: stehen die Pferde @60
+  Rüsseltiere:
+  Schafe:
+  Schlangen:
+  Schwalben: Schwalbennester
+  Seevögel:
+  Tauben:
+  Töpfervögel: '(?:kugelrunde Nester aus Lehm|Lehmkuppeln)'
+  Wanderfische:
+  Watvögel:
+  Weidetiere, wilde: '(?:wilden Weidetieren|Leitkühe der wilden)'
+  Wildschweine:
+  Winterschläfer: schlafen auch die großen Tiere
+  Ziegen: '(?<!Berg)Ziegen\b'
+Waren und Rohstoffe:
+  Bäume, junge: '(?:jungen Bäumen|anderthalb Millionen Bäume|Obstbäume)'
+  Basalt:
+  Bimsstein:
+  Bronze: Bronze|bronzenen|Bronzereifen
+  Eis, verkauftes: Das Eis sägt man
+  Eisen: Eisen\b(?! und)
+  Eisenholz:
+  Felle: Felle\b
+  Flöße: Flöße\b
+  Gemüse:
+  Gerste: Gerste\b
+  Gold: Gold\b
+  Harz:
+  Heilmoos:
+  Holzkohle:
+  Hörner: '(?:Hörner|Horn\b)'
+  Kautschuk: Kautschuk\b
+  Klingen: Klingen
+  Körbe: '(?:Weidenkörbe|Korb in die Hand)'
+  Kräuter: Kräuter\b
+  Kupfer: Kupfer\b
+  Leder:
+  Mehl: Mehl(?:staub)?\b
+  Meteoriten: '(?:Meteoriten\b|vom Himmel fällt|vom Himmel gefallen)'
+  Nüsse: Nüsse\w*
+  Obsidian:
+  Öl:
+  Panzer: Panzer\b @kap,20
+  Bücher: Zacken liegen Bücher
+  Pfeffer:
+  Reisig: '(?:Reisig\b|Reisigbündel)'
+  Salz: Salz\b
+  Sandstein:
+  Silber: '(?:Silberblech|falsche[mn] Geld)'
+  Stahl:
+  Teer:
+  Ton: Ton\b(?! war) @33
+  Torf: Torf\b
+  Weizen:
+  Wolle: Wolle\b
+  Ziegel: Ziegel\b
+Bauwerke und Baustile:
+  Alter Palast: Alten Palast
+  Alter Turm: Alten Turm
+  Bienenhaus:
+  Blauer Turm: Blaue Turm
+  Brücken: '(?:einzige feste Brücke|letzten Brücke|letzte Brücke|besteht aus einer Brücke|hohe Brücke|großen Brücke|auf der Brücke steht ein Tisch|Brücken, unter denen)'
+  Brückenburg:
+  Burgen: Burg\b|Burgen\b|Schlosskapelle|Seeschloss|Jagdschloss|Seekastell|Kastell
+  Drehhaus:
+  Drudischer Eklektizismus: Drudische[rn] Eklektizismus|Drudischer\\newline
+  Erstes Haus: Das erste Haus der Stadt
+  Fünf Tore (Schleuse): Fünf Tore
+  Fundhaus:
+  Gartenturm:
+  Glockentürme: Glockenturm
+  Halle der Ringe:
+  Insularer Manierismus:
+  Kammer der falschen Dinge:
+  Karawanserei:
+  Leuchttürme: Leucht(?:turm|türme)\w*
+  Lindenburg:
+  Mastturm:
+  Mauer, unvollendete: Es entsteht eine Mauer
+  Molen: Molen?\b
+  Moorburg:
+  Mühlen: Vierhundert Mühlen|dreihundert Mühlräder|gute Mühlen
+  Müllerpalast:
+  Nest, Theater: liegt das Nest
+  Nördlicher Historismus: Nördliche[rn] Historismus|Nördlicher\\newline
+  Ostiengotik:
+  Paläste: Palast\b(?! der (?:Fünf|Müller))|Paläste|Zollpalast|Hafenschloss
+  Palast der Fünf Könige:
+  Palast der Müllerkönige:
+  Rathäuser: Rathaus
+  Sakralbauten, allgemein: Sakralbau @kap
+  Schifferhalle:
+  Schloss der Honigfürsten:
+  Speicher, dreihundert: Dreihundert Speicher
+  Stadtmauern, allgemein: Stadtmauern? @kap
+  Steinmeersachlichkeit:
+  Südromanik:
+  Turm der Jahrgänge:
+  Turm der Zugezogenen:
+  Universitäten: Universität(?:en)?\b
+  Weidenturm:
+  Weinburg:
+  Weißer Turm: Weiße Turm
+  Westienbarock: Westienbarocks?
+  Wollhalle:
+Leute, Bräuche und Merkwürdiges:
+  Abschied mit Musik: Verabschiedet wird
+  Altertümer: Altertümer
+  Auswanderer: '(?:Wer auswandert|Auswander(?:er|n)\b)'
+  Ebbe und Flut: '(?:Die Flut kommt|Ebbe\b)'
+  Flaute: Flaute\b
+  Hafenmeisterin:
+  Handzeichen: (?:Gesprochen wird|Gepredigt wird|sprach) mit den Händen|mit den Händen
+  Heiße Quellen: heiße[nr]? Quellen?|heißes Wasser
+  Jahrfünft: Jahrfünften an
+  Jahrgang, unzuverlässiger: achte auf den Jahrgang
+  Karawanen: Karawanen?\b
+  Köhler: Köhler\b
+  Münzen, falsche: '(?:falschen Münzen|falsche Zoll|Jede Münze)'
+  Neugeborenes Land: Boden, der jünger ist
+  Pfiffe: Pfiffen
+  Piraten:
+  Planet, großer: große Planet\b @kap
+  Quittungen: Quittung\w*|Zollquittung
+  Räuber: Räuber
+  Schlitten: Schlitten\b @kap
+  Segelwagen: Segelwagen @kap,7,8,1
+  Sprachen: '(?:gemeinsame Sprache|jede Sprache|alle Sprachen|Sprachen beider)'
+  Staat, keiner: '(?:keinen Staat|einen Staat haben sie nicht)'
+  Sternkarten: '(?:Sternkarten|Karten vom Himmel)'
+  Stockwerke, versinkende: Gezählt werden die Stockwerke
+  Tauschmarkt: Kiesbank in der Mitte ist Markt
+  Währungen: '(?:Silbergroschen|Golddukaten|Dukaten)'
+  Wegweiser: Wegweiser\w*
+  Wetten: wetten\b|gewettet
+  Zoll: '(?:Verzollt wird|Zöllner\b)'

@@ -4,7 +4,7 @@ name: Einträge erzeugen
 on:
   push:
     branches: [main]
-    paths: ['daten/**', 'tools/buch.py', 'tools/fantasy.py', 'tools/atlas.py', 'tools/globus.py', 'tools/reise.py', 'tools/klang.py']
+    paths: ['daten/**', 'tools/buch.py', 'tools/fantasy.py', 'kapitel/atlas/**', 'tools/atlas.py', 'tools/atlas_register.py', 'tools/globus.py', 'tools/reise.py', 'tools/klang.py']
   workflow_dispatch:
 permissions:
   contents: write

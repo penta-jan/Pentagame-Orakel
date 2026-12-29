@@ -23,6 +23,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   `reisefuehrer.yaml`), dazu in Kapitel 1 „Baukunst und Universitäten“. Regel: Grundriss immer ein Fünfstern; das erste Element des
   Tripels gibt den Baustoff (Holz; gebrannte Ziegel, Lava; Lehm, Fels; Kupfer, Eisen; Boote, Stelzen, Treibholz), die Wendung das
   Verhalten und die Form: spitze Dreiecke (II, VI, VII, IX, XI, XII) hoch und spitz, stumpfe (I, III, IV, V, VIII, X) flach und rund.
+- **Atlas: Wirtschaft und Verkehr** (Jan): neue Abschnitte in Kapitel 1 nach „Länder und Leute“: Stand der Technik, keine Kohle und kein
+  Erdöl, Eisen selten, dafür Naturalien und Obsidian wertvoll; Segeln, Flussfahrt, Reiten, Segelwagen („Reisen“ heißt jetzt „Verkehr“).
+  Dazu passend Eisen in den Ortstexten 21, 32, 51, 54 durch Bronze oder Metall ersetzt; 17 liefert auch Obsidian.
 - **Atlas: Verkehrsanbindung** (Jan): Der Reiseteil jeder Beschreibung hat diese Überschrift, im Buch und auf dem Globus.
 - **Atlas: Zuordnung** (Jan): Der größte Ort jedes Küstenlandes (6, 9, 35, 31, 60, 50) steht bei seiner Landschaft an erster Stelle,
   die übrigen Häfen bei den Ozeanen; dort Verweise mit Seitenzahl (`verweise` in `raeume.yaml`).

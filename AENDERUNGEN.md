@@ -23,6 +23,13 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   `reisefuehrer.yaml`), dazu in Kapitel 1 „Baukunst und Universitäten“. Regel: Grundriss immer ein Fünfstern; das erste Element des
   Tripels gibt den Baustoff (Holz; gebrannte Ziegel, Lava; Lehm, Fels; Kupfer, Eisen; Boote, Stelzen, Treibholz), die Wendung das
   Verhalten und die Form: spitze Dreiecke (II, VI, VII, IX, XI, XII) hoch und spitz, stumpfe (I, III, IV, V, VIII, X) flach und rund.
+- **Atlas: Schalter für die Geschichten** (Jan): `\def\mitgeschichten{1}` in `main-atlas.tex` wie in `main.tex`; auskommentiert entsteht
+  der Atlas ohne Geschichten. `make atlas-ohne` und `make atlas-geschichten` gehen weiter wie bisher.
+- **Atlas: Querverweise und Register** (Jan): Namen anderer Orte sind anklickbar (am Bildschirm blau, in der Druckfassung schwarz);
+  Seitenzahlen in den Wegetafeln, bei den größten Orten und unter „Weiter“; hinten ein Register mit Namen, Speisen, Tieren, Waren,
+  Bauwerken und Bräuchen. Sachbegriffe stehen in `daten/atlas/de/register.yaml`, die Marken setzt `tools/atlas_register.py`, die Seiten
+  holt sich LaTeX selbst (drei Läufe, kein Zwischenprogramm). Die Einleitungen liegen darum fertig in `build/atlas/de/kapitel/`;
+  geändert werden sie weiter in `kapitel/atlas/de/`, danach `python3 tools/atlas.py`.
 - **Atlas: Fünfersystem** (Jan): Jahrfünfte und die Stockwerke von Ziegelstadt sind im Fünfersystem notiert (3443 = 498), also ohne die
   Ziffern 5 bis 9; alle Angaben in Reiseführer, Kapitel 1 und Geschichte 59 angepasst, `tools/atlas.py` prüft es.
 - **Atlas: Wirtschaft und Verkehr** (Jan): neue Abschnitte in Kapitel 1 nach „Länder und Leute“: Stand der Technik, keine Kohle und kein

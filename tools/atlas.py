@@ -11,12 +11,14 @@ import os, re, sys, yaml
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 argv, sys.argv = sys.argv, sys.argv[:1]
 import reise
+from atlas_register import Register
 
 WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATEN, ZIEL = os.path.join(WURZEL, 'daten', 'atlas', 'de'), os.path.join(WURZEL, 'build', 'atlas', 'de')
 lade = lambda *p: yaml.safe_load(open(os.path.join(WURZEL, 'daten', *p), encoding='utf-8'))
 G, R, T = lade('atlas', 'de', 'globus.yaml'), lade('atlas', 'de', 'raeume.yaml'), lade('de', 'tripel.yaml')
 ORTE = G['orte']
+REG = Register(G, R, lade('atlas', 'de', 'register.yaml'))
 STELLE = {n: r['titel'] for r in R['raeume'].values() for t in r['teile'] for n in t['orte']}
 KOPF = '% Erzeugt von tools/atlas.py aus daten/atlas/de – nicht von Hand ändern.\n'
 LAND = {n: l for l, v in R['laender'].items() for n in v['orte']}
@@ -85,12 +87,12 @@ def kulisse(n):
     for w in sorted(o['wege'], key=lambda w: w['meilen']):
         z.append('\\weg{%d}{%s}{%s}{%s}{%s}' % (w['ziel'], tex(ORTE[w['ziel']]['name']), '{:,}'.format(w['meilen']).replace(',', '.'), tex(w['dauer']), tex(', '.join(w['mittel']))))
     z.append('\\end{wegetafel}')
-    if n in reise.O: z += ['\\reisefuehrer', re.sub(r'(^|\n\n)(Sehenswert|Baukunst|Verkehrsanbindung): ', r'\1\\stichwort{\2}', absaetze('\n\n'.join(reise.absaetze(n))))]
+    if n in reise.O: z += ['\\reisefuehrer', REG.text(re.sub(r'(^|\n\n)(Sehenswert|Baukunst|Verkehrsanbindung): ', r'\1\\stichwort{\2}', absaetze('\n\n'.join(reise.absaetze(n)))), n)]
     z.insert(1, '\\nochoffen{%d}{%d}' % (n not in reise.O, not geschichte(n)))
     return '\n'.join(z) + '\n'
 
 def erzaehlung(n):
-    return '\\geschehen{%d}{%s}{%s}\n%s\n\\schlussstern\n%s\n' % (n, tex(ORTE[n]['name']), tex(T[n]['sinn']), initiale(absaetze(geschichte(n)), n), weiter(n))
+    return '\\geschehen{%d}{%s}{%s}\n%s\n\\schlussstern\n%s\n' % (n, tex(ORTE[n]['name']), tex(T[n]['sinn']), REG.text(initiale(absaetze(geschichte(n)), n), n), weiter(n))
 
 def tafel(name, spalten, kopf, zeilen):
     schreibe('tafel-' + name, '\\tafelanfang\n\\begin{xltabular}{\\linewidth}{%s}\n\\toprule %s \\\\\\midrule\\endhead\\bottomrule\\endfoot\n%s\n\\end{xltabular}\n\\tafelende\n' % (spalten, ' & '.join('\\textbf{%s}' % k for k in kopf), '\n'.join(' & '.join(z) + ' \\\\' for z in zeilen)))
@@ -103,13 +105,14 @@ punkt = lambda x: '{:,}'.format(x).replace(',', '.')
 nr = lambda l: ', '.join('\\ort{%d}' % n for n in sorted(l))
 
 def tafeln():
+    name = lambda x: REG.absatz(tex(x), 'kap')
     zahl = lambda n: int(re.search(r'([\d.]+) Leute', ORTE[n]['siedlung']).group(1).replace('.', ''))
     tafel('laender', '@{}lrL@{}', ['Land', 'Mio. Leute', 'Kulissen'], [[l, str(v['mio']).replace('.', ','), nr(v['orte'])] for l, v in R['laender'].items()])
-    tafel('staedte', '@{}rLlr@{}', ['Nr.', 'Ort', 'Land', 'Leute'], [['\\ort{%d}' % n, tex(ORTE[n]['name']), LAND[n], punkt(zahl(n))] for n in sorted(ORTE, key=lambda n: (-zahl(n), n))[:20]])
+    tafel('staedte', '@{}rLlrr@{}', ['Nr.', 'Ort', 'Land', 'Leute', 'Seite'], [['\\ort{%d}' % n, '\\zurkulisse{%d}{%s}' % (n, tex(ORTE[n]['name'])), LAND[n], punkt(zahl(n)), '\\seitevon{%d}' % n] for n in sorted(ORTE, key=lambda n: (-zahl(n), n))[:20]])
     N = G['namen']; fuss = lambda x: int(re.search(r'rund ([\d.]+) Fuß', x['text']).group(1).replace('.', '')) if 'Fuß' in x['text'] else 0
     ohne = lambda x: re.sub(r';? ?rund [\d.]+ Fuß', '', x['text'])
-    tafel('gipfel', '@{}lrL@{}', ['Gipfel', 'Fuß', 'Lage'], [[tex(x['name']), punkt(fuss(x)), tex(ohne(x))] for x in sorted(N['gipfel'], key=lambda x: -fuss(x))])
-    tafel('vulkane', '@{}lrL@{}', ['Vulkan', 'Fuß', 'Zustand und Lage'], [[tex(x['name']), punkt(fuss(x)) if fuss(x) else '–', tex(ohne(x))] for x in sorted(N['vulkane'], key=lambda x: -fuss(x)) if x['name']])
+    tafel('gipfel', '@{}lrL@{}', ['Gipfel', 'Fuß', 'Lage'], [[name(x['name']), punkt(fuss(x)), tex(ohne(x))] for x in sorted(N['gipfel'], key=lambda x: -fuss(x))])
+    tafel('vulkane', '@{}lrL@{}', ['Vulkan', 'Fuß', 'Zustand und Lage'], [[name(x['name']), punkt(fuss(x)) if fuss(x) else '–', tex(ohne(x))] for x in sorted(N['vulkane'], key=lambda x: -fuss(x)) if x['name']])
     def quadrat(x):
         m = re.search(r'([\d.,]+)( Mio\.)? Quadratmeilen', x['text']); return int(float(m.group(1).replace(',', '.')) * 1e6) if m.group(2) else int(m.group(1).replace('.', ''))
     def flaechen(l):
@@ -118,8 +121,8 @@ def tafeln():
             if x['name'] and 'Quadratmeilen' in x['text']:
                 a, m = s.get(x['name'], (0, 0)); s[x['name']] = (a + quadrat(x), m + 1)
         return sorted(s.items(), key=lambda t: -t[1][0])
-    tafel('meere', '@{}Lr@{}', ['Meer', 'Quadratmeilen'], [[tex(a), punkt(b[0])] for a, b in flaechen(N['meere'])])
-    tafel('inseln', '@{}Lrr@{}', ['Insel oder Gruppe', 'Inseln', 'Quadratmeilen'], [[tex(a), str(b[1]), punkt(b[0])] for a, b in flaechen(N['inseln'])])
+    tafel('meere', '@{}Lr@{}', ['Meer', 'Quadratmeilen'], [[name(a), punkt(b[0])] for a, b in flaechen(N['meere'])])
+    tafel('inseln', '@{}Lrr@{}', ['Insel oder Gruppe', 'Inseln', 'Quadratmeilen'], [[name(a), str(b[1]), punkt(b[0])] for a, b in flaechen(N['inseln'])])
     faelle = [re.match(r'([^,:]+)', x['text']).group(1) + '|' + x['text'] for x in N['faelle']]
     tafel('handel', '@{}rrrL@{}', ['Strecke', 'Meilen', 'Dauer', 'Waren'], [['\\ort{%d}–\\ort{%d}' % (h['von'], h['nach']), punkt(h['meilen']), tex(h['hin']), tex(h['waren'])] for h in G['handel']])
 
@@ -133,11 +136,15 @@ if __name__ == '__main__':
     offen = [n for n in sorted(alle) if not (n in reise.O and geschichte(n))]
     print('fertig: %d von 60, offen: %s' % (60 - len(offen), ' '.join(map(str, offen))))
     if argv[1:] != ['stand']:
+        # Einleitungen aus kapitel/atlas/de/ mit Links und Registermarken
+        def kapitel(name): schreibe('kapitel/' + name, REG.text(open(os.path.join(WURZEL, 'kapitel', 'atlas', 'de', name + '.tex'), encoding='utf-8').read(), 'kap'))
+        tafeln(); kapitel('mond')
         # je Kulisse zwei Dateien, damit Atlas und Geschichten sich trennen lassen (Schalter in main-atlas.tex)
-        for n in alle:
-            schreibe('ort/%02d' % n, kulisse(n))
-            if geschichte(n): schreibe('geschichte/%02d' % n, erzaehlung(n))
         for k, r in R['raeume'].items():
+            kapitel(k)
+            for n in [n for t in r['teile'] for n in t['orte']]:
+                schreibe('ort/%02d' % n, kulisse(n))
+                if geschichte(n): schreibe('geschichte/%02d' % n, erzaehlung(n))
             z = ''
             for t in r['teile']:
                 z += '\\teilraum{%s}{%s}\n' % (tex(t['name']), t.get('karte', ''))
@@ -145,4 +152,5 @@ if __name__ == '__main__':
                     z += '\\begin{anderswo}\n' + ''.join('\\verweisort{%d}{%s}{%s}{%s}\n' % (n, tex(ORTE[n]['name']), LAND[n], tex(STELLE[n])) for n in t['verweise']) + '\\end{anderswo}\n'
                 for n in t['orte']: z += '\\atlasort{%02d}\n' % n + ('\\atlasgeschichte{%02d}\n' % n if geschichte(n) else '')
             schreibe('kulissen-' + k, z)
-        tafeln()
+        schreibe('register', REG.zeilen())
+        if REG.ohne_treffer(): print('register.yaml, ohne Treffer: ' + '; '.join(REG.ohne_treffer()))

@@ -3,9 +3,11 @@
 \usepackage{graphicx}
 \setmainfont{TeX Gyre Pagella}
 \input{tex/sprache-\sprache}
-\newif\ifmitatlas\mitatlastrue\newif\ifmitstory\mitstorytrue
+% \mitgeschichten in main-atlas.tex schaltet die Geschichten ein; \ohnegeschichten und \nurgeschichten kommen vom Makefile und gehen vor
+\newif\ifmitatlas\mitatlastrue\newif\ifmitstory\mitstoryfalse
+\ifdefined\mitgeschichten\mitstorytrue\fi
 \ifdefined\ohnegeschichten\mitstoryfalse\fi
-\ifdefined\nurgeschichten\mitatlasfalse\fi
+\ifdefined\nurgeschichten\mitatlasfalse\mitstorytrue\fi
 \usepackage[headsepline]{scrlayer-scrpage}
 \usepackage{xcolor}
 \usepackage{tikz}
@@ -61,25 +63,30 @@
 \newenvironment{anderswo}{\ifmitatlas\else\setbox0\vbox\bgroup\fi\begingroup\small\noindent\itshape An anderer Stelle beschrieben:\par\normalfont\small\smallskip}{\endgroup\ifmitatlas\bigskip\else\egroup\fi}
 \newcommand{\verweisort}[4]{\noindent\hyperlink{ort:#1}{\makebox[1.3em][r]{#1}\enspace #2, #3}\dotfill\ #4, Seite~\ifmitatlas\pageref{ort:#1}\fi\par}
 % Verweis auf eine Kulisse: im Atlas auf den Steckbrief, im reinen Geschichtenband auf die Geschichte
-\newcommand{\zurkulisse}[2]{\ifmitatlas\hyperlink{ort:#1}{#2}\else\hyperlink{geschichte:#1}{#2}\fi}
+% (ohne Link, wenn es dort keine Geschichte gibt); am Bildschirm farbig, im Druck schwarz
+\ifdefined\druck\colorlet{verweis}{black}\else\definecolor{verweis}{RGB}{28,72,108}\fi
+\newcommand{\zurkulisse}[2]{\ifmitatlas\hyperlink{ort:#1}{\textcolor{verweis}{#2}}\else\IfFileExists{build/atlas/\sprache/geschichte/\zweistellig{#1}.tex}{\hyperlink{geschichte:#1}{\textcolor{verweis}{#2}}}{#2}\fi}
+\newcommand{\zweistellig}[1]{\ifnum#1<10 0\fi\number#1}
+% \seitevon{Nr}: Seite der Beschreibung, im reinen Geschichtenband die der Geschichte (falls es sie gibt)
+\newcommand{\seitevon}[1]{\ifmitatlas\pageref{ort:#1}\else\IfFileExists{build/atlas/\sprache/geschichte/\zweistellig{#1}.tex}{\pageref{geschichte:#1}}{}\fi}
 \newcommand{\ort}[1]{\zurkulisse{#1}{#1}}
 \newenvironment{steckbrief}{\begingroup\footnotesize\setlength{\tabcolsep}{0.5em}\renewcommand{\arraystretch}{1.12}\setlength{\LTpre}{0pt}\setlength{\LTpost}{0pt}%
   \longtable{@{}>{\itshape}p{5.2em}>{\RaggedRight\arraybackslash}p{\dimexpr\linewidth-5.2em-1em\relax}@{}}\toprule\endfirsthead\endhead}{\endlongtable\endgroup}
 \newcommand{\zeile}[2]{#1 & #2 \\}
 \newenvironment{wegetafel}{\par\medskip\needspace{6\baselineskip}\begingroup\footnotesize\setlength{\tabcolsep}{0.5em}\renewcommand{\arraystretch}{1.12}\setlength{\LTpre}{0pt}\setlength{\LTpost}{0pt}%
-  \longtable{@{}>{\raggedleft\arraybackslash}p{1.1em}>{\RaggedRight\arraybackslash}p{10.4em}>{\raggedleft\arraybackslash}p{2.8em}>{\RaggedRight\arraybackslash}p{4.9em}>{\RaggedRight\arraybackslash}p{\dimexpr\linewidth-19.2em-4.3em\relax}@{}}%
-  \toprule\multicolumn{2}{@{}l}{\itshape Wege nach} & \itshape Meilen & \itshape Dauer & \itshape womit \\\midrule\endhead\bottomrule\endlastfoot}{\endlongtable\endgroup}
-\newcommand{\weg}[5]{\ort{#1} & #2 & #3 & #4 & #5 \\}
+  \longtable{@{}>{\raggedleft\arraybackslash}p{1.1em}>{\RaggedRight\arraybackslash}p{10.4em}>{\raggedleft\arraybackslash}p{2.8em}>{\RaggedRight\arraybackslash}p{4.9em}>{\RaggedRight\arraybackslash}p{\dimexpr\linewidth-21.6em-5.3em\relax}>{\raggedleft\arraybackslash}p{2.4em}@{}}%
+  \toprule\multicolumn{2}{@{}l}{\itshape Wege nach} & \itshape Meilen & \itshape Dauer & \itshape womit & \itshape Seite \\\midrule\endhead\bottomrule\endlastfoot}{\endlongtable\endgroup}
+\newcommand{\weg}[5]{\ort{#1} & \zurkulisse{#1}{#2} & #3 & #4 & #5 & \seitevon{#1} \\}
 \newcommand{\stichwort}[1]{\par\medskip\noindent\textbf{#1.}\enspace\ignorespaces}
 \newcommand{\reisefuehrer}{\par\bigskip\noindent\ignorespaces}
 % die Geschichte beginnt auf eigener Seite, mit dem Sinn-Satz des Orakels als Motto
 % \geschehen{Nr}{Name}{Motto}; Überschrift und Eintrag im Inhaltsverzeichnis nur im reinen Geschichtenband
-\newcommand{\geschehen}[3]{\clearpage\hypertarget{geschichte:#1}{}%
+\newcommand{\geschehen}[3]{\clearpage\hypertarget{geschichte:#1}{}\label{geschichte:#1}%
   \ifmitatlas\else\addcontentsline{toc}{subsection}{\texorpdfstring{\tocnr{#1}\enspace}{#1 }#2}\markright{#1\enspace #2}{\noindent\Large\bfseries #1\enspace·\enspace #2\par}\nopagebreak\medskip\fi
   {\raggedleft\small\itshape\parbox{0.68\linewidth}{\raggedleft #3}\par}\vspace{1.2\baselineskip}\noindent\ignorespaces}
 % Empfehlungen für die Weiterreise unter der Geschichte: \weiter{Weg, Meilen, Dauer}{Nr}{Name}{Rundreise, falls es deren nächste Station ist}
 \newenvironment{weiterreise}{\par\bigskip\begingroup\footnotesize\RaggedRight\setlength{\parindent}{0pt}\setlength{\parskip}{0.25\baselineskip}\needspace{4\baselineskip}{\itshape Weiter\par}\nopagebreak}{\par\endgroup}
-\newcommand{\weiter}[4]{{\hangindent=1.2em #1: \zurkulisse{#2}{\textbf{lies #2~#3}}\if\relax\detokenize{#4}\relax\else\ \textit{(#4)}\fi\par}}
+\newcommand{\weiter}[4]{{\hangindent=1.2em #1: \zurkulisse{#2}{\textbf{lies #2~#3}}\ifmitatlas, Seite~\seitevon{#2}\fi\if\relax\detokenize{#4}\relax\else\ \textit{(#4)}\fi\par}}
 % solange Texte fehlen, steht das klein und grau über dem Steckbrief
 % \nochoffen{Reiseführertext fehlt: 1/0}{Geschichte fehlt: 1/0}
 \newcommand{\nochoffen}[2]{\ifmitstory\def\fehltg{#2}\else\def\fehltg{0}\fi
@@ -88,6 +95,39 @@
   \draw (0,0) circle (#2em);\draw (90:#2em) -- (234:#2em) -- (18:#2em) -- (162:#2em) -- (306:#2em) -- cycle;\end{scope}}
 \newcommand{\schlussstern}{\par\bigskip{\centering\tikz[baseline=-0.5ex, line join=round, x=1em]{%
   \pentagrammimkreis{-3.15}{0.4}\pentagrammimkreis{-1.75}{0.51}\pentagrammimkreis{0}{0.68}\pentagrammimkreis{1.75}{0.51}\pentagrammimkreis{3.15}{0.4}}\par}}
+
+% ---- Register: Marken und Einträge setzt tools/atlas_register.py, die Seiten kommen aus der .aux-Datei ----
+\usepackage{multicol}
+\makeatletter
+\newcommand{\reg}[1]{\leavevmode\protected@write\@auxout{}{\string\regseite{#1}{\thepage}}}
+\newcommand{\regseite}[2]{\global\@namedef{regseite@#1}{#2}}
+\makeatother
+\newcommand{\reggruppe}[1]{\par\needspace{4\baselineskip}\addvspace{\baselineskip}\noindent\textbf{\small #1}\par\nopagebreak\smallskip}
+\newcommand{\regbuchstabe}[1]{\par\needspace{3\baselineskip}\addvspace{0.5\baselineskip}\noindent\textbf{#1}\par\nopagebreak}
+\ExplSyntaxOn
+\seq_new:N \l_atlas_seiten_seq
+\tl_new:N \l_atlas_haupt_tl
+\tl_new:N \l_atlas_ausgabe_tl
+% \regeintrag{Anzeige}{Nummer der Kulisse oder leer}{Marken}: Hauptstelle fett, die übrigen Seiten sortiert und ohne Doppelte;
+% Marken aus abgeschalteten Teilen (Geschichten) haben keine Seite und fallen weg, ein Eintrag ganz ohne Seite auch
+\cs_generate_variant:Nn \seq_put_right:Nn { Ne }
+\NewDocumentCommand \regeintrag { m m m } {
+  \seq_clear:N \l_atlas_seiten_seq
+  \tl_clear:N \l_atlas_haupt_tl
+  \tl_if_blank:nF {#2} { \tl_set:Ne \l_atlas_haupt_tl { \getpagerefnumber{ort:#2} } }
+  \clist_map_inline:nn {#3} { \cs_if_exist:cT { regseite@##1 } { \seq_put_right:Ne \l_atlas_seiten_seq { \use:c { regseite@##1 } } } }
+  \seq_remove_duplicates:N \l_atlas_seiten_seq
+  \seq_remove_all:Ne \l_atlas_seiten_seq { \l_atlas_haupt_tl }
+  \seq_sort:Nn \l_atlas_seiten_seq { \int_compare:nNnTF {##1} > {##2} { \sort_return_swapped: } { \sort_return_same: } }
+  \tl_set:Ne \l_atlas_ausgabe_tl { \seq_map_function:NN \l_atlas_seiten_seq \atlas_seite:n }
+  \bool_lazy_and:nnF { \seq_if_empty_p:N \l_atlas_seiten_seq } { \tl_if_empty_p:N \l_atlas_haupt_tl } {
+    \par\noindent\hangindent=1.2em\relax #1
+    \tl_if_empty:NF \l_atlas_haupt_tl { ,~\hyperlink{ort:#2}{\textbf{\l_atlas_haupt_tl}} }
+    \l_atlas_ausgabe_tl \par }
+}
+\cs_new:Nn \atlas_seite:n { ,~\exp_not:N \hyperlink{page.#1}{#1} }
+\cs_generate_variant:Nn \seq_remove_all:Nn { Ne }
+\ExplSyntaxOff
 
 % ---- Atlas und Geschichten: zusammen oder getrennt (Schalter in main-atlas.tex) ----
 \newcommand{\atlasort}[1]{\ifmitatlas\input{build/atlas/\sprache/ort/#1}\fi}
@@ -98,15 +138,20 @@
 \input{kapitel/atlas/\sprache/titel}
 \mainmatter
 \ifmitatlas
-  \input{kapitel/atlas/\sprache/mond}
-  \input{kapitel/atlas/\sprache/westen}
+  \input{build/atlas/\sprache/kapitel/mond}
+  \input{build/atlas/\sprache/kapitel/westen}
   \input{build/atlas/\sprache/kulissen-westen}
-  \input{kapitel/atlas/\sprache/osten}
+  \input{build/atlas/\sprache/kapitel/osten}
   \input{build/atlas/\sprache/kulissen-osten}
-  \input{kapitel/atlas/\sprache/ozeane}
+  \input{build/atlas/\sprache/kapitel/ozeane}
   \input{build/atlas/\sprache/kulissen-ozeane}
-  \input{kapitel/atlas/\sprache/steinmeer}
+  \input{build/atlas/\sprache/kapitel/steinmeer}
   \input{build/atlas/\sprache/kulissen-steinmeer}
+  \cleardoublepage\addchap{Register}\markboth{Register}{}
+  \begin{multicols}{2}\footnotesize\RaggedRight\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
+  Fett steht die Seite, auf der ein Ort beschrieben wird.\par
+  \input{build/atlas/\sprache/register}
+  \end{multicols}
 \else
   \renewcommand{\teilraum}[2]{}% nur die Geschichten: ein Kapitel je Großraum, ohne Einleitungen, Karten und Steckbriefe
   \akapitel{Die Westliche Hemisphäre}\input{build/atlas/\sprache/kulissen-westen}

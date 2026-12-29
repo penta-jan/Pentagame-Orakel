@@ -1,8 +1,8 @@
 % Atlas von Pentagonien: der Mond, seine Großräume und die sechzig Kulissen mit Steckbrief, Reiseführer und Geschichte
 % Erst die Einträge aus den Daten erzeugen:  python3 tools/atlas.py   (oder make atlas)
 % Mit XeLaTeX kompilieren:  xelatex main-atlas.tex
-% Atlas und Geschichten stehen vorerst zusammen in einem Buch; später werden es zwei (wie Orakel und Fantasy-Ausgabe). Getrennt geht schon jetzt:
-%   nur der Atlas:        xelatex -jobname=main-atlas-ohne "\def\ohnegeschichten{1}\input{main-atlas}"     (make atlas-ohne)
+% Wegen der Seitenzahlen im Register und in den Verweisen dreimal kompilieren (make atlas macht das von selbst).
+% Atlas und Geschichten stehen vorerst zusammen in einem Buch; später werden es zwei (wie Orakel und Fantasy-Ausgabe).
 %   nur die Geschichten:  xelatex -jobname=main-atlas-geschichten "\def\nurgeschichten{1}\input{main-atlas}"   (make atlas-geschichten)
 % Druckfassung zweiseitig: xelatex "\def\druck{1}\input{main-atlas}"
 \ifdefined\druck
@@ -10,5 +10,8 @@
 \else
   \documentclass[11pt,paper=a5,DIV=12,headings=small,twoside=false]{scrbook}
 \fi
+% Mit den Geschichten (nach der Beschreibung der Kulisse, wie die Geschichten der Fantasy-Ausgabe in main.tex):
+% ausschalten: nächste Zeile auskommentieren; oder  make atlas-ohne  (schreibt main-atlas-ohne.pdf, ohne diese Datei zu ändern)
+\def\mitgeschichten{1}
 \newcommand{\sprache}{de}
 \input{buch-atlas}

@@ -4,7 +4,7 @@ name: Einträge erzeugen
 on:
   push:
     branches: [main]
-    paths: ['daten/**', 'tools/buch.py', 'tools/fantasy.py', 'tools/klang.py']
+    paths: ['daten/**', 'tools/buch.py', 'tools/fantasy.py', 'tools/atlas.py', 'tools/reise.py', 'tools/klang.py']
   workflow_dispatch:
 permissions:
   contents: write
@@ -18,9 +18,11 @@ jobs:
           python-version: '3.12'
       - run: pip install pyyaml
       - name: Einträge für alle Sprachen
-        run: for s in daten/*/; do [ "$(basename "$s")" = fantasy ] || python3 tools/buch.py "$(basename "$s")"; done
+        run: for s in daten/*/; do case "$(basename "$s")" in fantasy|atlas) continue;; esac; python3 tools/buch.py "$(basename "$s")"; done
       - name: Fantasy-Ausgabe
         run: python3 tools/fantasy.py
+      - name: Atlas
+        run: python3 tools/atlas.py
       - name: Klang-App
         run: python3 tools/klang.py
       - name: Ins Repository legen, falls geändert

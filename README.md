@@ -16,6 +16,10 @@ Das Buch besteht aus drei Teilen: Gerüst, Daten und Fließtext.
 | `daten/de/*.yaml` | **die Einträge**: Elemente, Richtungen, Paare, Wendungen, Tripel und die Texte der Oberfläche |
 | `kapitel/de/*.tex` | **der Fließtext**: Einführung, Kapitel-Einleitungen, Nachwort, Quellen |
 | `build/de/*.tex` | aus den YAML-Daten erzeugt (`tools/buch.py`), nicht von Hand ändern; liegt im Repository, damit Overleaf kompiliert |
+| `main-atlas.tex`, `buch-atlas.tex` | **Atlas von Pentagonien** (in Arbeit, nur Deutsch): Reiseführer und Geschichten zu den 60 Kulissen; `make atlas`. Später zwei Bücher; getrennt geht schon jetzt: `make atlas-ohne` (nur Atlas), `make atlas-geschichten` (nur Geschichten) |
+| `kapitel/atlas/de/*.tex` | Atlas, Fließtext: der Mond und die Einleitungen zu den vier Großräumen |
+| `daten/atlas/de/` | Atlas, Daten (**hier liegt die maßgebliche Fassung** aller Reiseführertexte und Geschichten, seit 29.12.2026): `raeume.yaml` (Aufbau, Reihenfolge, Länder, Karten), `reisefuehrer.yaml` (Texte mit Platzhaltern), `geschichten/<Nr>.md`, `wege.yaml`, `handel.yaml`, `markt.yaml`, `wasser.yaml`; `globus.yaml` kommt aus dem Artefakt „Globus von Pentagonien“ (`tools/atlas_globus.py`), nicht von Hand ändern |
+| `build/atlas/de/*.tex`, `bilder/atlas/` | Atlas, erzeugt: je Kulisse `ort/<Nr>.tex` und `geschichte/<Nr>.tex`, dazu Tafeln (`tools/atlas.py`, rechnet mit `tools/reise.py`), Karten (`tools/atlas_karten.py`) |
 | `anhang.tex` | Anhang „Starke und schwache Siege“ (zurzeit nicht eingebunden) |
 | `maximen_261126.txt` | Arbeitsliste der Sprüche |
 | `cards.tex` / `cards.pdf` | 60 Tripel-Karten, 39 × 60 mm, 3 Bögen A4 quer mit Schnittmarken (erzeugt) |

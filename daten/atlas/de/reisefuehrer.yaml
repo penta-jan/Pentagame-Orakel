@@ -1,0 +1,171 @@
+# Ortsbeschreibungen vor den Szenen. Entfernungen, Zeiten und Höhen stehen als Platzhalter darin
+# und kommen aus wege.yaml. Ausgabe: python3 tools/reise.py 46
+# Im Szenentext selbst stehen Zeiten fest; bei einer Änderung des Maßstabs nachsehen unter „szene“.
+
+46:
+  name: Die Kupferhütte
+  hoehe_m: 1200
+  szene: ["Zehn Tage bis zur nächsten Quelle (zweimal) = {tage 48}"]
+  text: |
+    Die Kupferhütte liegt in Westien, am Fuß der Westerberge, auf einer steinigen Stufe {hoehe} Fuß über dem Meer. Im Norden und Osten steigt das Gebirge an, erst mit gelben Grashängen, dann mit Bergweiden, auf denen niemand Vieh hält. Nach Süden fällt das Land ab und wird langsam grüner. Im Westen steht, ein paar Tagesreisen entfernt, ein Vulkan. Er gilt als erloschen. In der Hütte ist man anderer Meinung.
+
+    Der nächste Nachbar ist das Jagdhaus am Trockenfluss, {meilen 48} Meilen im Südwesten. Auf den ersten {meilen 48 geroell} gibt es nur Geröll und Wildwechsel. Man geht zu Fuß, führt die Esel und bahnt sich den Weg selbst. Dann kommt ein Pfad durch dürren Wald, und erst das letzte Stück ist eine gute Straße zwischen Feldern, auf der auch Kutschen fahren. Dort ist man dann am Fluss. Man rechnet {tage 48}.
+
+    Nach Norden sind es {meilen 45} Meilen bis zum Bauplatz. Über den Pass, {pass 45} Fuß hoch, geht es zu Fuß mit Eseln. In der Steppe dahinter kommt man zu Pferd schnell voran, und im Wald vor dem Ziel verliert man die gewonnene Zeit wieder, weil der Pfad so schlecht ausgeschildert ist. Das alles dauert {dauer 45}.
+
+    Eine Besonderheit der Gegend ist der Tunnel. Er beginnt gleich neben der Hütte und führt {meilen 1 gang} Meilen weit unter den Westerbergen hindurch. Gebaut hat ihn niemand. Vor langer Zeit ist Lava hindurchgeflossen, und als sie fort war, blieb die Röhre stehen. Man geht {dauer 1 gang} mit Lampen, dann noch ein Stück durchs Gebirge, und danach reitet man durch eine Steppe, in der es keinen Weg gibt, bis zur Flussschwinde an der Küste des Steinmeers. Das ist eine Ebene aus schwarzem Lavastein, glatt wie ein Tisch und so weit, dass man vom anderen Ufer nur gehört hat. Dort steigt man auf Segelwagen um. Zum Wachturm fährt man die Küste entlang nach Süden, alles in allem sind es {meilen 47} Meilen und {dauer 47}. Zum Gehöft, einer Oase mitten auf dem Stein, sind es {meilen 1} Meilen, und man braucht {dauer 1}.
+
+47:
+  name: Der Wachturm
+  hoehe_m: 1400
+  text: |
+    Der Wachturm steht genau am Äquator auf dem letzten Hügel der Westlichen Steppe. Vor ihm im Osten liegt das Steinmeer, eine Ebene aus schwarzem Lavastein, glatt wie ein Tisch und so weit, dass man vom anderen Ufer nur gehört hat. Darauf wächst kein Halm. Hinter dem Turm steigt das Land zu den Westerbergen an, die jung und zackig sind, und einer von ihnen raucht. Im Winter hat es zweiunddreißig Grad, im Sommer achtunddreißig, und wenn es einmal regnet, wird es ins Wachbuch eingetragen.
+
+    Unter dem Turm liegt ein Hafen für Segelwagen. Schneller reist man an Land nirgends, denn der Stein ist hart und eben, und bei gutem Wind sind hundert Meilen am Tag keine Kunst. Im Nordwinter kommt der Wind aus Norden, im Nordsommer aus Süden, und dazwischen liegen ein paar Wochen Flaute, in denen man besser zu Hause bleibt. Die kürzeste Fahrt geht nach Südosten zur Sternwarte, einer Oase mitten auf dem Stein, {meilen 28} Meilen weit. Dafür braucht man {dauer 28}, in der Flaute {flaute 28}. Zur Kupferhütte fährt man an der Küste entlang nach Norden bis zur Flussschwinde. Danach reitet man durch eine Steppe ohne Weg, führt die Esel ein Stück durchs Gebirge und geht zuletzt mit Lampen durch einen Tunnel, den die Lava zurückgelassen hat, {meilen 46 gang} Meilen weit. Zusammen sind es {meilen 46} Meilen und {dauer 46}.
+
+    Bis zur Flussschwinde allein sind es {meilen 42} Meilen und {dauer 42}. Dort stürzt ein ganzer Fluss in ein Loch unter dem Stein, und man kann um sein Ende herumgehen, was man wenigstens einmal im Leben getan haben sollte. Das Jagdhaus am Trockenfluss liegt hinter den Westerbergen, {meilen 48} Meilen im Westen. Man führt die Esel über den Pass, {pass 48} Fuß hoch, und das dauert länger, als es von unten aussieht, denn einen Weg gibt es im oberen Teil nicht. Dahinter reitet man lange durch die Steppe bergab, und zuletzt kommt eine gute Straße zwischen Feldern, auf der auch Kutschen fahren. Dafür rechnet man {dauer 48}.
+
+28:
+  name: Die Sternwarte
+  hoehe_m: 800
+  text: |
+    Die Sternwarte steht auf einem Tafelberg mitten im Steinmeer. Als die Lava kam, floss sie um ihn herum und blieb dreihundert Fuß unter der Kante stehen. Seither ist er eine Insel. Oben ist er flach und so groß, dass man zwei bis drei Tage von einem Rand zum anderen reitet. Der Boden besteht aus rissigem Lehm, hart wie gebrannt, und nach dem Regen blüht darauf die ganze Savanne. Hinter dem Rand kommt in jeder Richtung nur noch schwarzer Stein. Die Winter sind warm und trocken, die Sommer wärmer und feucht. Wer nachts ein Licht sieht, hat es selbst angezündet.
+
+    Wer herkommt, kommt mit dem Segelwagen. Unter den Rampen lässt man ihn stehen und reitet auf Schotter noch einen oder zwei Tage, bis über dem Gras die Kuppel auftaucht. Am nächsten liegt der Wachturm an der Westküste, {meilen 47} Meilen im Nordwesten. Im Nordwinter hat man den Wind gegen sich und braucht {nord 47}, im Nordsommer nur {sued 47}.
+
+    Zum Kräuterhaus sind es {meilen 26} Meilen. Man segelt {meilen 26 steinmeer} Meilen nach Süden bis zum Wassersturz, wo das Steinmeer aufhört und der Große Strom aus der Felswand bricht. Die meisten bleiben dort länger als geplant. Danach reitet man durch ein Stück Steppe, und dann beginnt der Wald, in dem man dem Pfad nicht immer trauen sollte. Er führt über einen Pass, {pass 26} Fuß hoch, bis unter die Gletscher. Das Ganze dauert {dauer 26}, und den größten Teil davon geht man zwischen Bäumen.
+
+    Die längste Reise geht zur Goldgießerei, {meilen 29} Meilen weit. {meilen 29 steinmeer} davon fährt man mit dem Segelwagen, quer über den Stein bis zur Blauen Quelle, wo Wein wächst und man alles trinken kann, was man auf dem Tafelberg vermisst hat. Danach geht man zu Fuß mit Eseln durch die Wüste, in der es streckenweise keinen Weg gibt, und reitet zuletzt durch Steppe. Man rechnet {dauer 29}, in der Flaute {flaute 29}.
+
+55:
+  name: Neustadt
+  hoehe_m: 0
+  text: |
+    Neustadt ist die älteste Stadt auf den Südostinseln. Sie liegt an der Meerenge zwischen zwei von ihnen, und wer mit dem Schiff von Südostien nach Westien will, kommt hier vorbei und hält auch an, denn das Anlegen kostet nichts. Das Trinkwasser ist umsonst, und baden kann man auch. Überall zwischen den Häusern kommen heiße Quellen aus dem Boden, gluckern Tag und Nacht und riechen nach Ei. Am Ufer haben sie weiße Stufen aus Kalk gebaut, eine über der anderen. Die Häuser sind aus Holz und sehen aus, als wären sie gerade fertig geworden. Die Haustüren dagegen sind uralt. Dahinter liegen Rübenfelder, dann kommt der Wald, in dem es auch bei schönem Wetter tropft, und über dem Wald steht der Berg. Meistens raucht er nur. Die Winter sind mild, die Sommer frisch, der Nebel hält sich an keine Jahreszeit. Den großen Planeten sieht man von hier aus nie, und wer davon erzählt, gilt als Angeber.
+
+    Über Land kommt man nirgendwohin, nur mit dem Schiff. Die Ebbe ist kräftig, das Wasser fällt um dreizehn Fuß, und wer den Anker zu nah am Ufer wirft, sitzt am Nachmittag auf Schnecken. Am nächsten liegt Auswandererhafen auf dem Festland, {meilen 50} Meilen im Südwesten. Die Überfahrt dauert {dauer 50}. In dieselbe Richtung geht es zur Zollbrücke, {meilen 52} Meilen weit, zuletzt durch die Mündung des Eisflusses hinein. Dafür braucht man {dauer 52}.
+
+    Nach Siedlerhafen fährt man {meilen 56} Meilen nach Nordwesten, der Wärme entgegen. Das dauert {dauer 56}. Zurück kommt der Wind meist von vorn, dann werden {rueck 56} daraus.
+
+    Zwei Reisen führen über den offenen Ozean, und beide sollte man sich gut überlegen. Nach Osten sind es {meilen 14} Meilen bis Speicherstadt auf der Schlangeninsel und {dauer 14} ohne Land. Nach Norden sind es {meilen 33} Meilen bis zur Töpferei auf Janistan. Dafür rechnet man {dauer 33}, und der Zwieback wird erfahrungsgemäß nach drei Wochen knapp.
+
+22:
+  name: Das Fährhaus
+  hoehe_m: 0
+  text: |
+    Das Fährhaus steht in Nordostien an der Mündung des Kalten Flusses, und weiter nördlich hat sich noch niemand ein Haus gebaut, der es nicht bereut hätte. Das Land ist flach, voller kleiner Seen und mit Nadelwald bewachsen. An einigen Stellen kommt heißes Wasser aus dem Boden, und dort bleiben sogar die Farne den ganzen Winter grün. Im Sommer geht die Sonne wochenlang nicht unter, und man vergisst zu schlafen. Im Winter geht sie wochenlang nicht auf, und man vergisst aufzustehen. Es wird aber nicht so kalt, wie man denkt, meistens nur ein paar Grad unter null. Den großen Planeten sieht man hier nie.
+
+    Der Hafen ist der letzte vor dem Eis und fünf Monate im Jahr geschlossen. Wer sich verrechnet hat, bleibt bis zum Frühjahr. In der offenen Zeit fahren von hier die großen Schiffe, {meilen 49} Meilen über den Östlichen Ozean zur Hafenstadt in Drudien und ebenso weit über den Westlichen zur Hafenstadt in Westien. In beiden Fällen ist man {dauer 3} unterwegs. Näher liegt die neue Siedlung auf der Schlangeninsel, {meilen 24} Meilen im Osten. Dorthin sind es {dauer 24}.
+
+    Der Kalte Fluss führt nach Westen zum Steinbruch, {meilen 23} Meilen weit. Im Sommer rudert man {sued 23} gegen die Strömung an. Im Winter ist der Fluss gefroren, man nimmt den Schlitten und braucht nur {nord 23}. Es ist die einzige Jahreszeit, in der man es hier eilig haben kann.
+
+    Zu Lande sind es {dauer 31} bis Lagunenstadt im Südwesten, {meilen 31} Meilen, am Anfang und am Ende mit guten Straßen, in der Mitte mit einem Pfad, auf dem man das Packpferd führt. Der Weg zum Kornspeicher ist länger, {meilen 37} Meilen nach Nordosten. Man reitet durch endlosen Wald und fährt dazwischen {meilen 37 eis} Meilen mit dem Schlitten über Eis, das auch im Sommer nicht taut. Dafür rechnet man {dauer 37}.
+
+57:
+  name: Silberfurt
+  hoehe_m: 700
+  text: |
+    Silberfurt liegt in Drudien auf beiden Ufern des Klaren Flusses, und bis man vom einen zum anderen kommt, vergeht ein halber Tag. Der Fluss tritt hier aus seiner Schlucht, hat auf einmal Platz und verteilt sich auf ein Kiesbett, das mehrere Meilen breit ist. Eine Brücke gibt es nicht. Durch die meisten Arme kann man waten, über den tiefsten setzt eine Fähre. Am Westufer kommen die Packtiere vom Steinmeer an, mit Waren, für die es hier noch gar keine Namen gibt. Am Ostufer liegen die Kähne, denn von hier an ist der Fluss schiffbar. Auf einer Kiesbank in der Mitte ist Markt. Man nimmt dort jedes Geld und traut keinem. In den flachen Armen stehen Schwärme von Fischen, die wie Spiegel blitzen, wenn sie wenden. Man isst sie mittags, gebraten, und wer etwas kaufen will, sollte bis dahin warten. Ringsum liegen Felder, so weit man sieht. Wind gibt es wenig, Regen auch, und in der Trockenzeit bekommt man von beidem gar nichts. Im Norden beginnt das Sonnengebirge. Der große Planet steht dicht über dem Horizont, als wäre er dort liegen geblieben.
+
+    Flussab nimmt man das Boot. Nach Wollmarkt sind es {meilen 51} Meilen und {dauer 51}, nach Klärteiche {meilen 58} Meilen und {dauer 58}. Zurück rudert man gegen den Strom, das dauert von Wollmarkt {rueck 51} und von Klärteiche {rueck 58}.
+
+    Die beste Straße führt im Nordosten nach Siedlerhafen an der Küste. Es sind {meilen 56} Meilen, fast alle zwischen Feldern, die Kutsche braucht {dauer 56}, und man kann unterwegs in richtigen Betten schlafen.
+
+    Nach Norden muss man über das Sonnengebirge. Zur Goldgießerei sind es {meilen 29} Meilen und ein Pass von {pass 29} Fuß. Man reitet meistens, nur im Wald führt man das Packpferd, und kommt nach {dauer 29} an. Flussauf, im Nordwesten, kommt man zum Steinmeer. Der Fluss lässt sich dort nicht befahren, also reitet man oben an der Schlucht entlang, {meilen 2} Meilen weit, und jeden Tag wird es wärmer und trockener. Nach {dauer 2} steht man vor der Blauen Quelle, aus der das alles kommt.
+
+51:
+  name: Wollmarkt
+  hoehe_m: 600
+  text: |
+    Wollmarkt ist eine kleine Stadt in Drudien, mit einer großen Brücke über den Klaren Fluss. An den Ufern liegen Felder, darüber steigen runde alte Berge auf, und auf ihren Hängen weiden so viele Schafe, dass man sie von weitem für Schnee hält. Es ist kühl, trocken und windig, auch im Sommer kommt man selten ins Schwitzen. Darum kauft hier jeder eine Decke, der nur auf der Durchreise ist. Der große Planet liegt genau auf dem Horizont. Die Leute behaupten, er stehe auf ihrem Berg.
+
+    Das meiste kommt und geht auf dem Fluss. Nach Norden sind es {meilen 58} Meilen bis Klärteiche, flussab braucht man {dauer 58}. Flussauf, im Westen, liegt Silberfurt, {meilen 57} Meilen weit. Gegen den Strom braucht man {dauer 57}, von dort hierher nur {rueck 57}, und deshalb ist der Fisch, den man hier bekommt, geräuchert.
+
+    Zur Hafenstadt an der Küste sind es {meilen 49} Meilen nach Südosten. Die Straße fängt gut an und hört gut auf. Dazwischen liegt der Urwald, da gibt es nur einen Pfad, und man geht zu Fuß. Man rechnet {dauer 49}.
+
+    Die weiteste Reise geht nach Norden zum Wirtshaus an der Weggabelung, {meilen 36} Meilen. Man hat dabei beinahe alles, was es an Gelände gibt: Felder, Steppe, Berge, Wald, noch mehr Wald und zuletzt ein Stück Urwald. Das Pferd kann man reiten, führen oder verkaufen. Nach {dauer 36} ist man da und bestellt sich etwas.
+
+58:
+  name: Klärteiche
+  hoehe_m: 200
+  text: |
+    Klärteiche ist eine große Stadt in Drudien und die lauteste von allen. Sie liegt an der letzten Brücke über den Klaren Fluss, zwischen flachen Tafelbergen, und das Land ringsum besteht fast ganz aus Feldern. Was darauf wächst, wird hier gemahlen, und was in den Bergen geschoren wird, wird hier gewalkt und gefärbt. Dafür drehen sich dreihundert Mühlräder, Tag und Nacht. Das Wasser kommt aus dem Fluss, aber nicht von hier, wo er breit und voller Boote ist. Ein Graben holt es weit oberhalb ab und führt es viele Meilen am Hang entlang bis über die Stadt. Dort läuft es durch sieben Teiche, die übereinanderliegen wie die Stufen einer Treppe, dann in die Brunnen und dann auf die Räder. In den Gassen verständigt man sich durch Schreien. Oben an den Teichen spricht man unwillkürlich leiser. Es ist kühl, aber nie kalt. Der große Planet liegt genau auf dem Horizont.
+
+    Unterhalb der Brücke gibt es keine mehr, deshalb kommt alles, was über den Fluss will, hier vorbei. Flussab sind es {meilen 60} Meilen bis zur Großstadt an der Mündung, im Nordosten. Das Boot braucht {dauer 60}, zurück {rueck 60}.
+
+    Flussauf fährt nur, wer muss. Nach Wollmarkt im Süden sind es {meilen 51} Meilen, und man rudert {dauer 51}. Bis Silberfurt, noch weiter oben, sind es {meilen 57} Meilen und {dauer 57}. Die Ruderer singen dabei, aber mehr aus Trotz.
+
+    Mit den größeren Schiffen kommt man von hier den Fluss hinunter und gleich weiter aufs offene Meer. Nach Ziegelstadt auf der Großen Ziegeninsel sind es {meilen 59} Meilen nach Osten. Man ist {dauer 59} unterwegs, auf dem Rückweg meistens etwas länger.
+
+43:
+  name: Die warme Mulde
+  hoehe_m: 1800
+  text: |
+    Die warme Mulde liegt mitten in den Nordbergen, und wer sie nicht sucht, läuft daran vorbei, denn ringsum ist nur Eis. Man geht auf einen weißen Rand zu, schaut hinunter und sieht zwölf Häuser, ein paar Ziegen und Leute in Hemdsärmeln. Der Boden besteht aus grobem Sand und schwarzem Lavagestein, darauf wachsen harzige Sträucher, die in der Sonne duften. Im Winter hat es am Tag dreizehn Grad, im Sommer vierunddreißig. Schuld ist wahrscheinlich der Vulkan, der zwei Tagesreisen weiter nördlich raucht. In der Nacht fällt die kalte Luft vom Eis herunter, dann zieht man alles an, was man hat, und rückt ans Feuer, das in der Mitte brennt. Es regnet so gut wie nie. Das braucht es auch nicht, denn im Sommer läuft das Schmelzwasser von allen Seiten herein, und der Bach wird für ein paar Wochen zu einem Fluss. Wer dann am falschen Ufer wohnt, bekommt lange keinen Besuch. Der große Planet steht niedrig im Osten, über dem Eis.
+
+    Der nächste Nachbar ist Hirtendorf, {meilen 40} Meilen im Osten. Man führt die Esel über einen Pass, {pass 40} Fuß hoch, und geht dann lange auf einem Pfad durch den Wald, der an den Kreuzungen keine Schilder hat, dafür mehr Kreuzungen als nötig. Zuletzt kommt eine Landstraße. Man rechnet {dauer 40}.
+
+    Zur Härterei im Norden sind es {meilen 38} Meilen und {dauer 38}. Der Pass ist {pass 38} Fuß hoch, dahinter fährt man {meilen 38 eis} Meilen mit dem Schlitten über das Eis, und dann hat man auf einmal einen Bach neben sich. Das ist der Nordfluss. Man reitet mit ihm bergab und kann zusehen, wie er größer wird. Am letzten Tag vor dem Ziel stürzt er über eine Felswand, viereinhalbhundert Fuß tief, und man versteht sein eigenes Wort nicht mehr. In der Gegenrichtung braucht man {rueck 38}.
+
+    Zum Bauplatz geht es nach Südwesten, {meilen 45} Meilen an den Nordbergen entlang. Zwei Pässe liegen am Weg, dazwischen und danach kommt Wald, in dem man das Packpferd führt und meistens allein ist. Das dauert {dauer 45}.
+
+    Die weiteste Reise führt zu den Reisighütten, einer Oase im Steinmeer, {meilen 34} Meilen im Südosten. Erst geht man mit Eseln durchs Gebirge und dann lange durch Wälder, zuletzt ohne Pfad. Auf einmal steht man vor einer Bucht aus schwarzem Stein. An ihrem Rand geht man entlang nach Süden, bis nach Kautschukmarkt, und dann ist man schon mehr als zwei Monate zu Fuß gegangen. Dort steigt man in den Segelwagen, und die {meilen 34 steinmeer} Meilen über den Stein vergehen in zwei Wochen. Zusammen sind es {dauer 34}.
+
+21:
+  name: Der Wassersturz
+  hoehe_m: 700
+  text: |
+    Am Wassersturz hört das Steinmeer auf, und zwar plötzlich. Eben fährt man noch über glatten schwarzen Stein, dann kommt eine Mauer mit eisernen Ringen, an der die Segelwagen festgemacht werden, und dahinter geht es tausend Fuß senkrecht hinunter. Auf halber Höhe bricht der Große Strom aus der Wand. Er ist fünfhundert Meilen weit unter dem Stein geflossen, und hier stürzt er auf einer Breite von mehreren Meilen ins Freie und in die Große Schlucht. Das hört man einen Tag, bevor man ankommt. Vormittags steht ein Regenbogen davor, manchmal auch zwei. Es gibt keinen größeren Anblick auf dem ganzen Mond, und viele kommen nur seinetwegen und sagen hinterher, sie hätten geschäftlich zu tun gehabt.
+
+    Oben an der Kante liegen der Hafen, die Lagerhäuser und die Karawanserei, ein großer Hof mit Torbogen, Feuerstellen und Platz für dreihundert Leute, die sich nicht kennen. Von dort führt die Straße in vierzig Kehren die Felswand hinunter, immer neben dem Wasser her. Sie ist so breit wie zwei beladene Esel, die sich gut verstehen. Unten sind die Ställe. Alles, was mit den Segelwagen kommt, wird hier auf Lasttiere umgeladen, und alles aus dem Süden wird heraufgetragen, auch das Trinkwasser, denn oben gibt es keinen Tropfen. Am Fuß der Wand wachsen im Sprühregen Farne und Salat. Oben wachsen nur Dornkugeln, die der Wind vor sich her treibt, bis sie über die Kante rollen. Im Winter hat es sieben Grad, im Sommer einundvierzig. Der große Planet steht hoch im Nordosten. Gesprochen wird mit den Händen, weil das Wasser immer lauter ist.
+
+    Dies ist der Südhafen des Steinmeers. Zur Köhlerlichtung, einer Oase im Norden, sind es {meilen 15} Meilen. Man fährt genau über dem Strom, von dem man aber nichts mehr sieht. Im Nordsommer kommt der Wind von hinten, und man braucht {sued 15}. Im Nordwinter muss man kreuzen, dann dauert es {nord 15}. Wer in den Wochen dazwischen kommt, findet den Hof voll und den Hafen auch, denn dann ist Flaute.
+
+    Alle anderen Wege beginnen mit den Kehren. Unten teilen sie sich. Nach Südosten reitet man durch die Steppe und führt dann die Esel lange durchs Gebirge, nördlich an den Gletschern vorbei. Der letzte Pass ist {pass 20} Fuß hoch, und dahinter liegt der letzte Acker. Bis dorthin sind es {meilen 20} Meilen und {dauer 20}.
+
+    Nach Süden geht es zum Badehaus, {meilen 19} Meilen weit. Die Schlucht hat man dabei meistens in der Nähe und manchmal näher, als einem lieb ist. Befahren kann man den Strom darin nicht, erst am Badehaus wird er wieder friedlich. Man führt das Packpferd fast den ganzen Weg durch Wald und rechnet {dauer 19}. Auf derselben Straße beginnt auch die Reise zum Kräuterhaus. Nach zwei Dritteln biegt man nach Osten ab, und kurz vor dem Ziel kommt noch ein Pass von {pass 26} Fuß. Das sind {meilen 26} Meilen und {dauer 26}.
+
+30:
+  name: Palmenhafen
+  hoehe_m: 0
+  text: |
+    Palmenhafen liegt am inneren Ufer der Großen Ringinsel, und wer das erste Mal hinkommt, hält es für ein Versehen. Draußen ist das Meer kalt und grau, und der Nebel hört nicht auf. Dann fährt man durch eine Lücke im Ring, und auf einmal ist das Wasser warm wie in der Badewanne, denn unter der Lagune glüht noch ein alter Vulkan. Es gibt einen weißen Strand, Palmen, Musik an jeder Ecke und Getränke, die blau sind. Man sollte nicht zu genau hinsehen. Echt sind die Musik, die Butter und die zottigen Kühe, die über der Stadt im nassen Gras stehen. Altertümer kaufe man lieber woanders. Hinter dem Strand steigt der Wald an, kühl und voller Moos. Im Winter hat es drei Grad, im Sommer dreiundzwanzig. Den großen Planeten sieht man nie, man kann ihn aber als Anhänger kaufen.
+
+    Man kommt nur mit dem Schiff hierher. Am nächsten liegen die Pfahlbauten an der Mündung des Großen Stroms, {meilen 35} Meilen im Südosten. Die Überfahrt dauert {dauer 35}. Man kann auch gleich in den Strom hineinfahren, bis zum Torfstich sind es {meilen 25} Meilen und {dauer 25}. Von dort kommen die Leute, die einmal im Leben warme Füße haben wollen.
+
+    Zur Hafenstadt in Westien fährt man {meilen 3} Meilen nach Nordosten und {dauer 3}. Auf dieser Strecke werden die meisten Briefe geschrieben, in denen steht, dass man das Geld auf See verloren hat.
+
+    Zwei Reisen gehen über den offenen Ozean, beide {meilen 59} Meilen weit. Nach Norden kommt man zur neuen Siedlung auf der Schlangeninsel und braucht {dauer 24}. Nach Westen liegt Ziegelstadt auf der Großen Ziegeninsel, dorthin sind es {dauer 59}. Unterwegs kann es vorkommen, dass man Leuten begegnet, die man aus Palmenhafen kennt. Sie sind dann im Dienst.
+
+14:
+  name: Speicherstadt
+  hoehe_m: 0
+  text: |
+    Speicherstadt liegt genau am Äquator, im Süden der Schlangeninsel, und fast alles, was von der einen Hälfte des Mondes in die andere will, liegt hier erst einmal herum. Dreihundert Speicher stehen am Hafen, sieben Stockwerke hoch und schmal wie Bücher. Dahinter kommen Heuwiesen, dann der Urwald, dann die Berge, und über die Berge geht niemand. Es ist das ganze Jahr warm und feucht, das Wasser steigt und fällt um dreiundzwanzig Fuß, und bei Ebbe liegen die Schiffe schief im Schlick, was nur die Fremden beunruhigt. Am Strand schleppen Krabben trockenes Gras die Dünen hinauf und stapeln es über der Flutlinie. Man isst sie in scharfer Kakaosoße. An den Kais hört man alle Sprachen, die es gibt, und wer keine davon kann, zeigt auf den Ballen und hebt die Finger. Den großen Planeten sieht man nie. Vor Piraten wird gewarnt, aber nicht sehr.
+
+    Nach Westien fährt man nach Osten, und fast immer hat man den Wind dabei von vorn. Bis Deichstadt sind es {meilen 9} Meilen und {dauer 9}, zurück nur {rueck 9}. Wer den Trockenfluss gleich weiter hinaufwill, bleibt an Bord bis Mühlenstadt, {meilen 41} Meilen und {dauer 41}. Nach Holzhafen im Südosten sind es {meilen 16} Meilen. Dafür braucht man {dauer 16}, für den Rückweg {rueck 16}.
+
+    Die beiden weiten Reisen gehen über den offenen Ozean nach Westen. Neustadt liegt im Südwesten, {meilen 55} Meilen entfernt. Man rechnet {dauer 55} und sollte dort Rüben essen. Zur Töpferei auf Janistan sind es {meilen 33} Meilen nach Nordwesten, das dauert {dauer 33}. In beiden Fällen empfiehlt es sich, eine Liste seiner Sachen mitzunehmen, am besten in doppelter Ausfertigung.
+
+36:
+  name: Das Wirtshaus
+  text: |
+    Das Wirtshaus steht mitten in Ostien, wo fünf Straßen zusammenkommen, und ringsum ist Wald, viele Tagereisen weit in jede Richtung. Es sind Eichen, sehr alt, mit zähem Gestrüpp dazwischen, und die Berge darunter sind so rund und abgenutzt, dass man oft erst oben merkt, dass man auf einem steht. Unterhalb fließt der Ostfluss vorbei, klar und schnell, mit einem Steg darüber. Das Haus hat fünf Türen. Die Schilder darüber sind verschieden, das Bier ist überall dasselbe. Man isst Eichelknödel, die eine Woche lang im Fluss gelegen haben, weil sie sonst bitter sind. Hier erfährt man alles, was auf dem Mond geschehen ist, allerdings in fünf Fassungen. Die Winter sind mild, die Sommer heiß und trocken. In der Dämmerung kommen Tiere mit langen Hauern aus dem Unterholz und wetzen sie an den Wurzeln, das klingt wie in einer Schmiede. Der große Planet steht dicht über dem Horizont, aber vor lauter Bäumen sieht man ihn nur vom Dach.
+
+    Den Wegweisern sollte man nicht blind vertrauen. Man frage lieber den Wirt. Der kürzeste Weg führt nach Westen zur Meteoritenschmiede, {meilen 18} Meilen weit. Man führt das Packpferd durch Wald und über zwei Pässe, der höhere ist {pass 18} Fuß hoch, dann kommt Steppe, und am Ende steht man zwischen Feldern. Das dauert {dauer 18}.
+
+    Nach Norden sind es {meilen 32} Meilen bis Fischerdorf am großen See. Auf diesem Weg sieht man fast nichts als Bäume, und wer Bäume mag, hat {dauer 32} lang seine Freude daran. Erst kurz vor dem Ziel gibt es eine richtige Straße.
+
+    Zwei Straßen gehen nach Süden. Die eine führt zur Goldgießerei, {meilen 29} Meilen weit, über drei Pässe und durch ein Stück Wald, in dem sie einfach aufhört. Man geht dann in derselben Richtung weiter, bis sie wieder anfängt. Dafür braucht man {dauer 29}. Die andere ist die längste von allen. Bis Wollmarkt sind es {meilen 51} Meilen, durch Wald, Urwald, wieder Wald und zuletzt durch Felder, und man rechnet {dauer 51}. Es empfiehlt sich, vorher noch etwas zu bestellen.
+
+    Die fünfte Straße geht nach Südwesten, durch Berge und Wald und lange durch die Steppe bis zum Steinhafen. Dort steigt man in den Segelwagen und fährt {meilen 34 steinmeer} Meilen über den schwarzen Stein zu den Reisighütten. Zusammen sind es {meilen 34} Meilen und {dauer 34}.
+
+59:
+  name: Ziegelstadt
+  hoehe_m: 0
+  text: |
+    Ziegelstadt steht vor der Westspitze der Großen Ziegeninsel im Meer, auf einem Watt aus rotem Lehm. Alle Schiffe, die von Drudien aus weiter wollen als bis zum Horizont, machen hier Halt. Die Häuser sind aus hellen Ziegeln, hoch und schmal, und jedes hat fünf Stockwerke. Mehr werden es nie, obwohl an allen gebaut wird, denn der Boden ist weich, und was oben dazukommt, versinkt unten. Gezählt werden die Stockwerke von Anfang an. Wer ein Zimmer im 3534. Stock bekommt, braucht also nicht zu erschrecken, es liegt eine Treppe hoch. Statt der Straßen gibt es Kanäle. Einmal am Tag steigt das Wasser um dreiundzwanzig Fuß, dann fährt der Markt durch die Stadt, einige Hundert Boote, und man kauft vom Fenster aus. Man sollte einen Korb und eine lange Schnur dabeihaben. Zu empfehlen sind die Krebse, die in Lehm gebacken werden, man bekommt einen Ziegel dazu, um sie aufzuschlagen. Bei Ebbe wird in den Kanälen und draußen im Roten Watt Lehm gestochen. Dann könnte man fünfundzwanzig Meilen weit auf dem Meeresboden spazieren gehen, aber man sollte es nicht. In der Ferne liegen elf Halligen, flache grüne Inseln mit je einem Haus auf einem Hügel. Drüben auf dem festen Land rauchen die Ziegelöfen und dahinter ein Vulkan, das Ziegenhorn. Dann kommt gleich der Urwald, und wenn es regnet, was oft geschieht, werden alle Bäche rot. Im Winter hat es siebzehn Grad, im Sommer vierundzwanzig. Den großen Planeten sieht man nie. Eine Uhr braucht man auch nicht, man fragt, wie das Wasser steht.
+
+    Nach Drudien geht es nach Westen. Zur Großstadt sind es {meilen 60} Meilen. Die Überfahrt dauert im Nordwinter {nord 60}, im Nordsommer {sued 60}. Wer gleich in den Klaren Fluss hinein und weiter nach Klärteiche will, fährt {meilen 58} Meilen und {dauer 58}. Zur Hafenstadt an der Küste im Südwesten sind es {meilen 49} Meilen und {dauer 49}.
+
+    Nach Osten kommt lange nichts. Zwei Reisen führen über den ganzen Ozean, und auf beiden wird die Verpflegung mit der Zeit eintönig. Zur neuen Siedlung im Norden der Schlangeninsel sind es {meilen 24} Meilen nach Nordosten und {dauer 24}. Palmenhafen liegt im Südosten, {meilen 30} Meilen weit. Dafür braucht man {dauer 30}, und wer zurückkommt, bringt meistens etwas mit, was er für alt hält.

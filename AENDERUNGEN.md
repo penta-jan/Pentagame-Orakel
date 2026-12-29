@@ -7,6 +7,16 @@ PR #125; Umschlag auf Wunsch der Druckerei mit 18 mm Rücken, `make umschlag RUE
 Hier steht jede Änderung danach, damit man sie in den gedruckten Exemplaren nachschlagen kann.
 Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 
+## 29.12.2026
+
+- **Neues Buch „Atlas von Pentagonien“ angelegt** (Jan; nur Deutsch): `main-atlas.tex` mit `buch-atlas.tex`, Daten in `daten/atlas/de/`,
+  Fließtext in `kapitel/atlas/de/`. Kapitel 1 der Mond als Ganzes, danach Westküste, Ostküste, Ozeane und Steinmeer, jeweils mit einer
+  Einleitung (Topologie, Klima und Vegetation, Bevölkerung und Wirtschaft) und den Kulissen: Steckbrief wie auf dem Globus, Wege,
+  Reiseführertext, Geschichte (mit Initiale, darunter die Empfehlungen für die Weiterreise wie auf dem Globus). 14 der 60 Kulissen sind vollständig, bei den übrigen steht „noch offen“ (`python3 tools/atlas.py stand`).
+  Atlas und Geschichten stehen während der Entwicklung zusammen und sind für zwei Bücher vorbereitet (Schalter `\ohnegeschichten`
+  und `\nurgeschichten` in `main-atlas.tex`). `daten/atlas/de/` ist ab jetzt die maßgebliche Fassung der Texte.
+  Die bestehenden Bücher ändern sich nicht.
+
 ## 24.12.2026
 
 - **Nach der gedruckten Vorabfassung** (Jan; PR #204, de und en):

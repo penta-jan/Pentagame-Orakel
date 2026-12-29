@@ -1125,7 +1125,6 @@ orte:
       meilen: 1000
       dauer: 3 Wochen
       mittel:
-      - Pferd
       - Segelwagen
       jahreszeiten:
       - 3 Wochen
@@ -1136,9 +1135,9 @@ orte:
       meilen: 600
       dauer: 4 Wochen
       mittel:
-      - Pferd
       - Segelwagen
       - zu Fuß mit Eseln
+      - Pferd
       jahreszeiten:
       - 4 Wochen
       - 4 Wochen
@@ -1148,8 +1147,8 @@ orte:
       meilen: 1500
       dauer: 7 Wochen
       mittel:
-      - Pferd
       - Segelwagen
+      - Pferd
       - zu Fuß mit Packpferd
       jahreszeiten:
       - 7 Wochen
@@ -1338,7 +1337,6 @@ orte:
       dauer: 3 Wochen
       mittel:
       - Segelwagen
-      - Pferd
       jahreszeiten:
       - 4 Wochen
       - 12 Tage
@@ -2255,9 +2253,9 @@ orte:
       meilen: 1100
       dauer: 10 Wochen
       mittel:
-      - Pferd
       - Segelwagen
       - zu Fuß mit Eseln
+      - Pferd
       - zu Fuß
       - Esel
       jahreszeiten:
@@ -2269,8 +2267,8 @@ orte:
       meilen: 950
       dauer: 7 Wochen
       mittel:
-      - Pferd
       - Segelwagen
+      - Pferd
       - zu Fuß mit Packpferd
       - zu Fuß mit Eseln
       jahreszeiten:
@@ -2282,8 +2280,8 @@ orte:
       meilen: 1600
       dauer: 3½ Monate
       mittel:
-      - Pferd
       - Segelwagen
+      - Pferd
       - zu Fuß
       - zu Fuß mit Packpferd
       - zu Fuß mit Eseln

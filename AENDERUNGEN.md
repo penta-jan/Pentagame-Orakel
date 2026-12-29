@@ -25,6 +25,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Verhalten und die Form: spitze Dreiecke (II, VI, VII, IX, XI, XII) hoch und spitz, stumpfe (I, III, IV, V, VIII, X) flach und rund.
 - **Globus: Tunnel** (Jan): Der Tunnel zwischen Kupferhütte und Flussschwinde ist jetzt eingezeichnet (vorher eine gewöhnliche Straße);
   im Text von 46 steht, dass er nach Osten führt. Die Serpentinen dort gehören zum Passweg nach Norden, nach Bauplatz.
+- **Atlas: Reihenfolge der Beschreibungen** (Jan): Steckbrief, Beschreibung (mit Sehenswert, Baukunst, Kultur und Sport), Sage,
+  Verkehrsanbindung, Wegetafel; auf dem Globus steht die Sage ebenso vor der Verkehrsanbindung. Der Rahmen der Sage darf jetzt über
+  die Seite brechen, die Spalten der Wegetafel sind neu verteilt.
 - **Atlas: Namen ohne Artikel** (Jan): Alle Kulissen heißen wie Orte, die nach dem Haus benannt sind: Kupferhütte, Jagdhaus, Letzter
   Acker (vorher Die Kupferhütte …). Im Text „nach Kupferhütte“, „in Badehaus“; mit Artikel nur noch, wo das Gebäude selbst gemeint
   ist. Gilt für Reiseführer, Sagen, Kapitel, Register, Tafeln, Wegenotizen und Globus.

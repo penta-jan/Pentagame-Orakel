@@ -73,9 +73,9 @@
 \newenvironment{steckbrief}{\begingroup\footnotesize\setlength{\tabcolsep}{0.5em}\renewcommand{\arraystretch}{1.12}\setlength{\LTpre}{0pt}\setlength{\LTpost}{0pt}%
   \longtable{@{}>{\itshape}p{5.2em}>{\RaggedRight\arraybackslash}p{\dimexpr\linewidth-5.2em-1em\relax}@{}}\toprule\endfirsthead\endhead}{\endlongtable\endgroup}
 \newcommand{\zeile}[2]{#1 & #2 \\}
-\newenvironment{wegetafel}{\par\medskip\needspace{6\baselineskip}\begingroup\footnotesize\setlength{\tabcolsep}{0.5em}\renewcommand{\arraystretch}{1.12}\setlength{\LTpre}{0pt}\setlength{\LTpost}{0pt}%
-  \longtable{@{}>{\raggedleft\arraybackslash}p{1.1em}>{\RaggedRight\arraybackslash}p{10.4em}>{\raggedleft\arraybackslash}p{2.8em}>{\RaggedRight\arraybackslash}p{4.9em}>{\RaggedRight\arraybackslash}p{\dimexpr\linewidth-21.6em-5.3em\relax}>{\raggedleft\arraybackslash}p{2.4em}@{}}%
-  \toprule\multicolumn{2}{@{}l}{\itshape Wege nach} & \itshape Meilen & \itshape Dauer & \itshape womit & \itshape Seite \\\midrule\endhead\bottomrule\endlastfoot}{\endlongtable\endgroup}
+\newenvironment{wegetafel}{\par\medskip\needspace{7\baselineskip}\begingroup\footnotesize\setlength{\tabcolsep}{0.5em}\renewcommand{\arraystretch}{1.12}\setlength{\LTpre}{0pt}\setlength{\LTpost}{0pt}%
+  \longtable{@{}>{\raggedleft\arraybackslash}p{1.1em}>{\RaggedRight\arraybackslash}p{9em}>{\raggedleft\arraybackslash}p{2.8em}>{\RaggedRight\arraybackslash}p{5.1em}>{\RaggedRight\arraybackslash}p{\dimexpr\linewidth-20.4em-5.05em\relax}>{\raggedleft\arraybackslash}p{2.4em}@{}}%
+  \toprule\multicolumn{2}{@{}l}{\itshape Wege nach} & \itshape Meilen & \itshape Dauer & \itshape womit & \itshape Seite \\\midrule\endfirsthead\endhead\bottomrule\endlastfoot}{\endlongtable\endgroup}
 \newcommand{\weg}[5]{\ort{#1} & \zurkulisse{#1}{#2} & #3 & #4 & #5 & \seitevon{#1} \\}
 \newcommand{\stichwort}[1]{\par\medskip\noindent\textbf{#1.}\enspace\ignorespaces}
 \newcommand{\reisefuehrer}{\par\bigskip\noindent\ignorespaces}
@@ -132,8 +132,8 @@
 % ---- Ursprungssagen: \begin{sage}{Titel} … \end{sage}, Gestalt nach \sagenart (main-atlas.tex) ----
 \usepackage[most]{tcolorbox}
 \newfontfamily\sagenschrift{TeX Gyre Chorus}[Scale=1.12]
-\newtcolorbox{sagenrahmen}{enhanced,sharp corners,colback=black!2.5,colframe=black!45,boxrule=0.4pt,
-  left=3.2mm,right=3.2mm,top=2.6mm,bottom=2.6mm,before skip=1.4\baselineskip,after skip=\baselineskip,
+\newtcolorbox{sagenrahmen}{enhanced,breakable,sharp corners,colback=black!2.5,colframe=black!45,boxrule=0.4pt,
+  left=3.2mm,right=3.2mm,top=2.6mm,bottom=2.6mm,before skip=\baselineskip,after skip=0.8\baselineskip,
   before upper={\setlength{\parindent}{1.2em}}}
 % in den Sagen reicht die Initiale über zwei Zeilen (sonst drei, tex/kreise.tex)
 \newcommand{\sageninitiale}{\renewcommand{\initiale}[3]{\lettrine[lines=2,findent=1.5pt,nindent=0pt]{\textcolor{initiale##1}{##2}}{##3}}}

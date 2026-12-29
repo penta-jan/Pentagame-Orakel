@@ -84,14 +84,20 @@ def kulisse(n):
         if titel is None: titel, v = v
         if k == 'bild': v = '%s (%s)' % (v, o['klima'])
         z.append('\\zeile{%s}{%s}' % (tex(titel), tex(v[0].upper() + v[1:])))
-    z += ['\\end{steckbrief}', '\\begin{wegetafel}']
+    z.append('\\end{steckbrief}')
+    # Reihenfolge (Jan, 29.12.): Beschreibung, Sage, Verkehrsanbindung, Wegetafel
+    ab = reise.absaetze(n) if n in reise.O else []
+    v = next((i for i, a in enumerate(ab) if a.startswith('Verkehrsanbindung: ')), len(ab))
+    satz = lambda l: REG.text(re.sub(r'(^|\n\n)(Sehenswert|Baukunst|Kultur und Sport|Verkehrsanbindung): ', r'\1\\stichwort{\2}', absaetze('\n\n'.join(l))), n)
+    if ab[:v]: z += ['\\reisefuehrer', satz(ab[:v])]
+    if n in SAGEN:  # Ursprungssage, abgesetzt zwischen Beschreibung und Verkehrsanbindung (Gestalt: \sagenart in main-atlas.tex)
+        t = SAGEN[n]['thema']
+        z.append('\\begin{sage}{%s}\n%s\n\\end{sage}' % (tex(t[0].upper() + t[1:]), REG.text(initiale(absaetze(SAGEN[n]['text']), n), n)))
+    if ab[v:]: z.append(satz(ab[v:]))
+    z.append('\\begin{wegetafel}')
     for w in sorted(o['wege'], key=lambda w: w['meilen']):
         z.append('\\weg{%d}{%s}{%s}{%s}{%s}' % (w['ziel'], tex(ORTE[w['ziel']]['name']), '{:,}'.format(w['meilen']).replace(',', '.'), tex(w['dauer']), tex(', '.join(w['mittel']))))
     z.append('\\end{wegetafel}')
-    if n in reise.O: z += ['\\reisefuehrer', REG.text(re.sub(r'(^|\n\n)(Sehenswert|Baukunst|Kultur und Sport|Verkehrsanbindung): ', r'\1\\stichwort{\2}', absaetze('\n\n'.join(reise.absaetze(n)))), n)]
-    if n in SAGEN:  # Ursprungssage, abgesetzt am Ende der Beschreibung (Gestalt: \sagenart in main-atlas.tex)
-        t = SAGEN[n]['thema']
-        z.append('\\begin{sage}{%s}\n%s\n\\end{sage}' % (tex(t[0].upper() + t[1:]), REG.text(initiale(absaetze(SAGEN[n]['text']), n), n)))
     z.insert(1, '\\nochoffen{%d}{%d}' % (n not in reise.O, not geschichte(n)))
     return '\n'.join(z) + '\n'
 

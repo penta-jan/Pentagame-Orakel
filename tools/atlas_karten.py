@@ -1,4 +1,4 @@
-"""Karten des Atlas: bilder/atlas/karte-*.jpg aus der Textur des Globus (bilder/atlas/globus-vegetation.jpg)
+"""Karten des Atlas: bilder/atlas/karte-*.jpg aus der Textur des Globus (globus/vegetation.jpg)
 und den Orten, Wegen und Namen in daten/atlas/de/globus.yaml. Flächentreue Azimutalprojektion, Norden oben.
 
     python3 tools/atlas_karten.py [name …]      braucht numpy und Pillow; die fertigen Karten liegen im Repository
@@ -27,7 +27,7 @@ def vek(lo, la):
 def karte(name, k):
     clon, clat, ber = k['mitte'][0], k['mitte'][1], math.radians(k['radius'])
     W, H = N, int(N * k.get('hoehe', 1.0))
-    T = np.asarray(Image.open(os.path.join(BILD, 'globus-vegetation.jpg')).convert('RGB'))
+    T = np.asarray(Image.open(os.path.join(WURZEL, 'globus', 'vegetation.jpg')).convert('RGB'))
     TH, TW = T.shape[:2]
     c = vek(clon, clat); o = math.radians(clon); e = np.array([-math.sin(o), math.cos(o), 0]); n = np.cross(c, e)
     s = 2 * math.sin(ber / 2)                               # halbe Kartenbreite in der Projektion

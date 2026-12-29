@@ -1,0 +1,73 @@
+import json,math,ctypes,numpy as np,collections,re
+from scipy.spatial import cKDTree
+from scipy.ndimage import map_coordinates
+Z=dict(np.load('netz.npz'));lauf=json.load(open('lauf.json'));L=ctypes.CDLL('./ero.so');c_=lambda a:a.ctypes.data_as(ctypes.c_void_p)
+S,nb,dd,h,oz,A,P,fi,T,J,reg60=[Z[k] for k in('S','nb','dd','h','oz','A','P','fi','T','J','reg60')];n,K=nb.shape;tr=cKDTree(S)
+D=json.load(open('basis.json'));TO=json.load(open('/tmp/touren.json'));art=[w['a'] for w in D['w']]
+deg=lambda a,b:np.degrees(np.arccos(np.clip(a@b,-1,1)))
+N=collections.defaultdict(list)
+for a,b in TO['E']:N[a].append(b);N[b].append(a)
+P=np.load('opt1.npz')['P'].copy()
+for i in range(60):
+    if art[i]=='Gebirge':
+        d=deg(S,P[i]);an=np.delete(P,i,0);o=np.where((d<3.2)&(h>.1)&~oz)[0];o=o[np.argsort(h[o]+.03*d[o])]
+        for q in o[:4000]:
+            if deg(an,S[q]).min()>4.8:P[i]=S[q];break
+import pickle;KO=pickle.load(open('optw1.pkl','rb'))
+rng=np.random.default_rng(5);G=rng.normal(size=(64,64,64)).astype('f4')
+def fbm(f0,ok,o0=0):
+    q=np.zeros(n,'f4');a=1;s=0
+    for o in range(ok):q+=a*map_coordinates(G,[(S[:,i]*f0*2**o+i*31.7+(o+o0)*17.3)%64 for i in range(3)],order=1,mode='grid-wrap');s+=a;a*=.5
+    return q/s
+sl=np.zeros(n);
+for k in range(K):sl=np.maximum(sl,np.abs(h-h[nb[:,k]])/dd[:,k])
+sl/=np.quantile(sl[~oz],.9);nah=np.degrees(cKDTree(S[oz]).query(S)[0]);vom=np.degrees(cKDTree(S[~oz]).query(S)[0]);see=(fi-h>.006)&~oz
+stem=np.concatenate(list(lauf.values()));ds=np.degrees(cKDTree(S[stem]).query(S)[0]);bach=np.zeros(n);bach[(A>300)&~oz]=1
+KE=[i for i in range(60) if art[i]=='Kessel'];dk=np.min([deg(S,P[i]) for i in KE],0)
+land=(np.exp(.7*fbm(9,3))*(1+2.2*np.clip(sl,0,2.5)+2.5*np.clip(h-.45,0,1.2))*np.where((ds>.35)&(ds<1.3),.6,1)+np.where(oz,400,0)+see*30+(dk<3)*25+(ds<=.3)*2).astype('f4')
+meer=(np.exp(.30*fbm(2.2,2,4))*(1+1.6*np.clip(1-vom/1.8,0,1))+np.where(oz,0,400)+2*(np.abs(S[:,2])>.95)).astype('f4')
+bis=(np.where(oz,meer,np.where(ds<.4,3,land*4))).astype('f4');tun=np.exp(1.5*fbm(5,2,9)).astype('f4')
+ix=lambda i:int(tr.query(P[i-1])[1])
+def weg(c,a,b):
+    o=np.zeros(30000,np.int32);m=L.weg(n,K,c_(nb),c_(dd),c_(c),a,b,c_(o),30000);return o[:m][::-1]
+def glatt(w,a,b,r,schritt):
+    v=S[w].copy();v[0]=P[a-1];v[-1]=P[b-1]
+    for _ in range(r):v[1:-1]=(v[:-2]+2*v[1:-1]+v[2:])/4
+    l=np.r_[0,np.cumsum(np.linalg.norm(np.diff(v,axis=0),axis=1))];m=max(3,int(math.degrees(l[-1])/schritt)+1);q=np.linspace(0,l[-1],m);v=np.stack([np.interp(q,l,v[:,i]) for i in range(3)],1);return v/np.linalg.norm(v,axis=1)[:,None],math.degrees(l[-1])
+wv={};lg={};fehl=[]
+def tu(a,b,s):
+    art2={art[a-1],art[b-1]}
+    if s:c,ar=meer,'see'
+    elif 'Kessel' in art2:q=a if art[a-1]=='Kessel' else b;c,ar=np.exp(1.1*fbm(3.2,2,9+7*KE.index(q-1))).astype('f4'),'tunnel'
+    elif 'Vulkaninsel' in art2:c,ar=bis,'boot'
+    else:c,ar=land,'land'
+    c=c.copy();e_=3.2 if ar=='tunnel' else 1.7 if ar!='see' else 1.5
+    for q in range(60):
+        if q+1 not in(a,b):c[tr.query_ball_point(P[q],math.radians(e_))]+=30
+    if ar in('land','boot'):
+        k_=KO.get((a,b));k_=KO[(b,a)] if k_ is None else k_;c=c+np.where(np.degrees(cKDTree(k_).query(S,distance_upper_bound=.3)[0])>1.2,60,0)*(np.minimum(deg(S,P[a-1]),deg(S,P[b-1]))>4.5).astype('f4')
+    c=np.ascontiguousarray(c,np.float32);w=weg(c,ix(a),ix(b));v,l=glatt(w,a,b,{'tunnel':60,'see':150,'boot':25}.get(ar,6),.8 if ar!='see' else 1.3);j=tr.query(v)[1];o=oz[j]
+    if ar=='see' and (~o)[3:-3].sum()>0:fehl.append((a,b,'Land auf Seeweg',int((~o)[3:-3].sum())))
+    if ar=='land' and o.sum()>1:fehl.append((a,b,'Wasser auf Landweg',int(o.sum()),len(o)))
+    wv[f'{a}-{b}']=[[round(float(x),3) for x in q] for q in v];lg[a,b]=(ar,l)
+for a,b in TO['E']:tu(a,b,0)
+for a,b in TO['S']:tu(a,b,1)
+print('Auffaellig',fehl);print({k:(round(np.mean([l for a,l in lg.values() if a==k]),1),round(max(l for a,l in lg.values() if a==k),1)) for k in('land','boot','see','tunnel')});print('laengste Land',sorted(((round(l),k) for k,(a,l) in lg.items() if a=='land'),reverse=True)[:8])
+# Zonen
+src=open('/tmp/k/zonen.py').read();s=P[:,2];lat=np.degrees(np.arcsin(s));Tn=T-10*(s**2-1/3);half=J/2*(.35+1.3*np.abs(s))
+exec(src[src.index('def koe'):src.index('import collections')]);Nn=reg60
+def zone(i):
+    k=koe(Tn[i],half[i],Nn[i]);return 'Vulkanwüste, vom Boden erwärmt' if abs(lat[i])>50 and k in('heiße Wüste','Dornsavanne') else k
+Kz=[zone(i) for i in range(60)];GR=[('heiße Wüste','Dornsavanne','Vulkanwüste, vom Boden erwärmt'),('Savanne','lichter Trockenwald','Steppe','kalte Wüste'),('tropischer Regenwald','warmer Feuchtwald'),('Laubwald, Wiesen','Nebelwald, kühler Regenwald','kalter Mischwald'),('Taiga','Tundra','Eis')]
+sub=np.degrees(np.arcsin(P[:,0]));alt=[w['q'] for w in D['w']]
+for i,w in enumerate(D['w']):
+    w['p']=[round(float(x),4) for x in P[i]];w['q']=[j for j,x in enumerate(GR) if Kz[i] in x][0];b=round(abs(lat[i]));w['z']=('am Äquator' if b<=3 else f"{b}° {'Nord' if lat[i]>0 else 'Süd'}")+', '+Kz[i]
+    f=lambda x:f'{round(x)}°'.replace('-','−').replace('−0°','0°');w['c']=f"Winter {f(Tn[i]-half[i])}, Sommer {f(Tn[i]+half[i])}"+(' (mit Polarnacht und Mitternachtssonne)' if abs(lat[i])>65 else '')
+    H_=round(sub[i]);w['h']=('fast senkrecht über dir' if H_>70 else f'{H_}° hoch am Himmel' if H_>13 else 'dicht über dem Horizont' if H_>2 else 'genau auf dem Horizont' if H_>-3 else 'knapp unter dem Horizont, nur sein Schein ist zu sehen' if H_>-13 else 'nie zu sehen')
+print('Zone gewechselt',[(i+1,alt[i],w['q'],w['z']) for i,w in enumerate(D['w']) if w['q']!=alt[i]]);print('Polar',[i+1 for i in range(60) if abs(lat[i])>65],'aequator',[i+1 for i in range(60) if abs(lat[i])<=3],'Planet unsichtbar',[i+1 for i in range(60) if sub[i]<-13]);print(collections.Counter(Kz))
+GE={'Wetterwand':[47,46,45,43,40,42],'Kahles Gebirge':[20,21,26,27,12,11],'Sonnengebirge':[2,29,36,18,13,7],'Das Kesselland':[1,15,17,28,34,8]}
+for g in D['g']:
+    if g[0] in GE:v=P[[x-1 for x in GE[g[0]]]].sum(0);g[1]=[round(float(x),4) for x in v/np.linalg.norm(v)]
+for f in D['f']:w=lauf[f[0]];f[1]=[round(float(x),4) for x in S[w[int(len(w)*.6)]]]
+D['v']=wv;D['s']=[list(e) for e in json.load(open('leise.json'))];D['t']=[['Große Reise',TO['gross']],['Landreise',TO['land']]];json.dump(D,open('neu.json','w'),ensure_ascii=False,separators=(',',':'))
+Z['P']=P;np.savez('netz.npz',**Z);json.dump(lauf,open('lauf.json','w'))

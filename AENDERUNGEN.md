@@ -23,6 +23,11 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   `reisefuehrer.yaml`), dazu in Kapitel 1 „Baukunst und Universitäten“. Regel: Grundriss immer ein Fünfstern; das erste Element des
   Tripels gibt den Baustoff (Holz; gebrannte Ziegel, Lava; Lehm, Fels; Kupfer, Eisen; Boote, Stelzen, Treibholz), die Wendung das
   Verhalten und die Form: spitze Dreiecke (II, VI, VII, IX, XI, XII) hoch und spitz, stumpfe (I, III, IV, V, VIII, X) flach und rund.
+- **Globus: Tunnel** (Jan): Der Tunnel zwischen Kupferhütte und Flussschwinde ist jetzt eingezeichnet (vorher eine gewöhnliche Straße);
+  im Text von 46 steht, dass er nach Osten führt. Die Serpentinen dort gehören zum Passweg nach Norden, nach Bauplatz.
+- **Atlas: Namen ohne Artikel** (Jan): Alle Kulissen heißen wie Orte, die nach dem Haus benannt sind: Kupferhütte, Jagdhaus, Letzter
+  Acker (vorher Die Kupferhütte …). Im Text „nach Kupferhütte“, „in Badehaus“; mit Artikel nur noch, wo das Gebäude selbst gemeint
+  ist. Gilt für Reiseführer, Sagen, Kapitel, Register, Tafeln, Wegenotizen und Globus.
 - **Atlas: Ursprungssagen** (Jan): zu jeder der 60 Kulissen eine, zwei Absätze, im Rahmen am Ende der Beschreibung und auf dem Globus
   (`daten/atlas/de/sagen.yaml`); angelehnt an die Geschichten mit derselben Nummer in der Fantasy-Ausgabe. Gestalt: `\sagenart` in
   `main-atlas.tex` (Rahmen, eigene Seite, eigene Schrift, ohne). Die vierzehn langen Geschichten sind jetzt ausgeschaltet

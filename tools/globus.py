@@ -51,7 +51,7 @@ for (a, b), tx in SB.items():
     km, t, T = R.stromab(a, b); D['e'][a - 1].append([b, tx, 1, R.rund(km / R.M['meile_km']), zeit(t), [], ['Boot', 'Segelwagen']])
     k = f'{min(a, b)}-{max(a, b)}'; D['n'][k][2] = f'Von {a} nach {b} geht es auch mit dem Boot, den Fluss hinab bis vor den Wasserfall, dann mit dem Segelwagen: {z_(R.rund(km / R.M["meile_km"]))} Meilen, {zeit(t)}. Zurück geht das nicht, die Strömung ist zu stark.'
 import yaml, math
-WA = yaml.safe_load(lies('wasser.yaml')); MK = yaml.safe_load(lies('markt.yaml'))
+WA = yaml.safe_load(lies('wasser.yaml')); MK = yaml.safe_load(lies('markt.yaml')); SG = yaml.safe_load(lies('sagen.yaml')) or {}
 N['X'] = [[[round(math.cos(math.radians(b)) * math.cos(math.radians(l)), 4), round(math.cos(math.radians(b)) * math.sin(math.radians(l)), 4), round(math.sin(math.radians(b)), 4)], t, ''] for _, b, l, _, _, t in WA['faelle']]
 for w in D['w']:
     w['wa'] = WA['kulissen'][w['n']]
@@ -62,6 +62,7 @@ for w in D['w']:
     if w.get('j') and w['j'][0] == 'Das Meer':  # Fuss statt Meter, eine Flut am Tag, Watt
         w['j'][1] = re.sub(r'Ebbe und Flut (\d) m', lambda m: f'einmal am Tag Ebbe und Flut, {round(int(m[1]) / .3048)} Fuß' + (f'; bei Ebbe Watt, bis {WA["watt"][w["n"]]} Meilen breit' if w['n'] in WA['watt'] else ''), w['j'][1])
     if w['n'] in R.O: w['be'] = R.absaetze(w['n'])
+    if w['n'] in SG: w['sg'] = [SG[w['n']]['thema'][0].upper() + SG[w['n']]['thema'][1:]] + SG[w['n']]['text'].strip().split('\n\n')  # Ursprungssage: Titel, Absätze
 def um(s):
     f2 = lambda m: (lambda v: (f'{v / 1e6:.1f}'.replace('.', ',') + ' Mio.' if v >= 1e6 else z_(int(round(v, 2 - len(str(int(v))))) if v >= 10 else max(1, round(v)))) + ' Quadratmeilen')(float(m.group(1).replace('.', '').replace(',', '.')) * (1e6 if m.group(2) else 1) * G * G)
     s = re.sub(r'([\d.,]*\d)( Mio\.)? km²', f2, s)

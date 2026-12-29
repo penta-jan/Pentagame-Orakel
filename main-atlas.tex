@@ -10,8 +10,9 @@
 \else
   \documentclass[11pt,paper=a5,DIV=12,headings=small,twoside=false]{scrbook}
 \fi
-% Mit den Geschichten (nach der Beschreibung der Kulisse, wie die Geschichten der Fantasy-Ausgabe in main.tex):
-% ausschalten: nächste Zeile auskommentieren; oder  make atlas-ohne  (schreibt main-atlas-ohne.pdf, ohne diese Datei zu ändern)
-\def\mitgeschichten{1}
+% Mit den vierzehn langen Geschichten von den Fünf (nach der Beschreibung der Kulisse): nächste Zeile einkommentieren
+% \def\mitgeschichten{1}
+% Gestalt der Ursprungssagen (daten/atlas/de/sagen.yaml): 1 Rahmen, 2 eigene Seite mit Initiale, 3 eigene Schrift, 0 ohne Sagen
+\ifdefined\sagenart\else\def\sagenart{1}\fi
 \newcommand{\sprache}{de}
 \input{buch-atlas}

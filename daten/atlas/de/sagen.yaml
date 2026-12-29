@@ -1,0 +1,364 @@
+# Ursprungssagen zu den Kulissen, je zwei Absätze. Die Anfänge wechseln (auch die Initialen), der Schluss führt in die Gegenwart.
+# Streichen: den Eintrag löschen oder auskommentieren, danach python3 tools/atlas.py. Die Motive lehnen sich an die Geschichte
+# mit derselben Nummer in der Fantasy-Ausgabe an (daten/fantasy/de/kapitel.yaml); das wird im Buch nicht gesagt.
+
+1:
+  thema: der Kessel
+  text: |
+    Eine Bäuerin, so erzählt man sich am Gehöft, träumte einmal von einem Haus, in dem alle Platz hätten. Am Morgen kam die Lava. Von allen Seiten liefen die Leute in den alten Krater, und als der Letzte drinnen war, zog man die Tore zu. Es waren vierzig, und keiner kannte den anderen. Die Bäuerin hängte einen Kessel auf, und weil niemand genug für eine Suppe hatte, warf jeder hinein, was er in der Tasche trug.
+
+    Wer aus einem Topf isst, ist verwandt, sagte sie, und dabei blieb es. Der Kessel hängt noch immer über demselben Feuer und war seitdem nie leer. Jeden Gast fragt man, wie es draußen ist. Damals wollte man nämlich wissen, ob man die Tore wieder aufmachen kann.
+2:
+  thema: das stille Wasser
+  text: |
+    Als es am Rand der Wüste noch keinen Fluss gab, suchte eine Winzerin einen für ihre Reben. Es kamen mehrere, aber alle waren trüb, und sie schickte einen nach dem anderen fort. Der letzte fragte, was er tun müsse. Er solle wiederkommen, sagte sie, wenn man bis auf seinen Grund sehen könne.
+
+    Da ging er unter den Stein und ließ dort alles zurück, was er mit sich trug. Das dauerte sehr lange. Als er wieder ans Licht kam, war er klar und blau, aber die Winzerin lebte nicht mehr. Seither hält er an dieser Stelle still, bevor er weiterläuft. Zur Lese gießt man ihm den ersten Becher hinein, und es muss vom besten sein.
+3:
+  thema: das Nest
+  text: |
+    In Westhaven fand einmal ein Kind einen jungen Raben, der aus der Hecke gefallen war, und zog ihn groß. Der Rabe wollte nicht fort. Da trug ihn das Kind aufs Feld und warf ihn in den Wind. Am selben Abend kam ein Gewitter, und das Kind fand nicht mehr heim. Es rollte sich in einer Mulde zusammen. Als man es am Morgen suchte, saßen tausend Vögel darüber, Flügel an Flügel, und darunter war es trocken.
+
+    In dieser Mulde steht heute das Nest, und wenn es während der Vorstellung regnet, zieht man von allen Seiten ein Dach zu. Auf die Bühne dürfen nur Kinder. Wer sechzehn ist, muss hinaus. So hat man es ja auch mit dem Raben gemacht.
+4:
+  thema: die Brücke
+  text: |
+    Bevor es die Brücke gab, wohnte eine Böttcherin am einen Ufer und ihr Liebster am anderen. Sie band ihre Fässer aneinander, legte Bretter darüber und ging hinüber. Das war die erste Brücke. Sie hielt einen Sommer lang. Dann kam ein trockenes Jahr, das Holz schrumpfte, die Reifen rutschten ab, und als die Böttcherin eben in der Mitte war, fiel hinter ihr alles auseinander.
+
+    Sie blieb auf der anderen Seite, und es soll eine glückliche Ehe geworden sein. Aber sie bestand darauf, dass man nie wieder wartet, bis etwas auseinanderfällt. Deshalb erneuert man die Brücke jedes Jahr zu einem Zehntel. Angefangen wird immer auf der Seite, von der die Böttcherin kam. Welche das war, wissen beide Ufer genau.
+5:
+  thema: die Burg aus Eis
+  text: |
+    Die ersten Leute, heißt es in Winterhafen, kamen zu spät im Jahr an. Sie schlugen Holz und machten Feuer, doch es qualmte nur, denn das Holz war grün. Eine alte Frau sagte, es werde schon brennen, im nächsten Winter. Da schnitten sie Blöcke aus dem Eis, bauten sich ein Haus daraus und setzten sich dicht nebeneinander. Damit die Finger nicht steif wurden, schnitzten sie das grüne Holz.
+
+    Im Frühjahr waren alle noch da, und jeder hatte vierzig Löffel. Zum Andenken baut man in Winterhafen jedes Jahr eine Burg aus Eis, und Feuer darf darin keines brennen. Geschnitzt wird auch noch. Das Holz aber lässt man seither ein Jahr liegen.
+6:
+  thema: die Weidenrute
+  text: |
+    Früher fraß der Nordfluss jede Nacht ein Stück Land. Eine Frau, die nur noch eine Handbreit davon besaß, setzte sich an den Rand und begann, Weidenruten in den Schlamm zu stecken. Am Abend kam der Fluss und fragte, was das werde. Sie hatte beide Hände voll. »Halt mal«, sagte sie und gab ihm eine Rute.
+
+    Er hielt sie. Sie gab ihm die nächste, und als er merkte, was geschah, hatte er das ganze Ufer in den Händen und konnte nicht mehr loslassen. So steht es noch. In Weidenhafen drückt man seither jedem Fremden eine Weidenrute in die Hand und lässt ihn flechten. Es könnte ja wieder der Fluss sein.
+7:
+  thema: die fünf Risse
+  text: |
+    Vor langer Zeit, als das Land noch flüssig war, stritten fünf Drachen darum. Keiner gab nach. Jeder krallte sich fest und zog, und sie merkten nicht, dass der Boden unter ihnen kälter wurde. Als sie endlich aufhören wollten, war er hart, und sie steckten darin fest.
+
+    Die fünf Vulkane im Steinmeer sind ihre Rücken, und die Risse haben ihre Krallen gezogen. Zwei der Drachen sind tot, drei schlafen nur. Darum machen alle Wege einen Bogen um die Risse. Wer in der Nähe rastet, spricht leise, und wer schnarcht, muss auf dem Wagen schlafen.
+8:
+  thema: der erste Ball
+  text: |
+    Fünf Dörfer rodeten einst zusammen eine Lichtung, dort, wo heute Kautschukmarkt liegt. In der Mitte blieb ein Baumstumpf, der sich nicht bewegen ließ. Man bohrte Löcher hinein, füllte sie mit Glut und wartete. Am dritten Tag lief schwarzer Saft heraus, wurde in der Asche rund und fest und sprang davon.
+
+    Alle fünf Dörfer rannten hinterher, denn jedes war sicher, dass die Lichtung nun dem gehöre, der das Ding nach Hause bringt. Das gelang keinem, und so geht es noch immer. Man nennt es Fünfball. Wo der Stumpf stand, ist heute die Mitte des Stadions. Am Beginn jedes Spiels legt man dort eine Handvoll Asche hin.
+9:
+  thema: die Fünf Tore
+  text: |
+    Jeden Tag bauten die Leute von Deichstadt an ihrem Deich, und jede Nacht trug das Meer ihn wieder fort. Schließlich ging der Baumeister bei Ebbe hinaus und stellte es zur Rede. Das Meer sagte, es wolle nicht viel, nur eine Tür, durch die es hineinkönne, wenn sie einmal offen stehe. Der Baumeister versprach es.
+
+    Er baute ihm nicht nur eine Tür, sondern fünf, und zwar hintereinander, und richtete es so ein, dass immer mindestens eine geschlossen ist. Das Meer kommt seither zweimal am Tag nachsehen, einmal beim Steigen und einmal beim Fallen. Wenn bei Sturm im Turm die Glocke läutet, sagt man in Deichstadt, das Meer habe geklopft.
+10:
+  thema: das Schiff in der Mitte
+  text: |
+    Noch bevor es Brückenstadt gab, lebten auf beiden Ufern Leute, die einander nur vom Winken kannten. Eines Tages warf mitten im Strom ein Schiff Anker, weil der Kapitän sich nicht entscheiden konnte, auf welcher Seite er anlegen sollte. Beide Ufer wollten ihn haben. Sie warfen ihm Taue zu und zogen, die einen hierhin, die anderen dorthin, einen ganzen Sommer lang. Das Schiff rührte sich nicht.
+
+    Als der Winter kam, waren die Taue so straff, dass man darauf gehen konnte. Das war die erste Brücke von Brückenstadt. Wo das Schiff lag, steht heute der mittlere Pfeiler, und sein Anker ist der Zapfen, auf dem sich das Drehhaus dreht. Zum Andenken ziehen die Ufer noch immer einmal im Jahr am Tau.
+11:
+  thema: die Zeichen im Baum
+  text: |
+    Zwei Brüder stritten einst um die Weide, auf der heute das Hirtenlager steht. Jeder schnitt sein Zeichen in den Baum an der Grenze, der eine auf der Nordseite und der andere auf der Südseite. Die Mutter sagte, sie sollten in zwanzig Jahren wiederkommen und nachsehen, wessen Zeichen geblieben sei.
+
+    Als sie wiederkamen, war die Rinde über beide gewachsen, und es war nichts mehr zu lesen. Da stellten sie ihre Zelte zusammen, ein halbes Jahr auf der einen Seite des Baumes und ein halbes auf der anderen. So macht man es noch. Zweimal im Jahr zieht das ganze Lager um eine Meile um, und der Baum steht genau in der Mitte.
+12:
+  thema: der Einsame Reiter
+  text: |
+    Es geht die Sage, dass einmal ein Bote mit einem Brief durch die Steppe kam. Überall bot man ihm Suppe und ein Bett an, und überall rief er vom Pferd herunter, er habe keine Zeit. Im Felsenkeller trat ihm eine alte Frau in den Weg. Wer nicht absteige, sagte sie, der bleibe eben sitzen.
+
+    Er ritt noch bis zum Abend. Dann wurde das Pferd langsamer und stand, und beide verwandelten sich in Stein. Der Berg, der dort allein über der Steppe steht, heißt noch immer der Einsame Reiter. Den Brief hat er vorher noch fallen lassen, und man hebt ihn im Felsenkeller für ihn auf. Auf dem Umschlag steht: Eilt nicht.
+13:
+  thema: der Dreschflegel
+  text: |
+    Ein Riese, so heißt es am Dreschplatz, hatte im Tal Korn gesät und konnte es nicht erwarten. Jeden Tag fragte er die Bauern, ob es reif sei, und jeden Tag sagten sie Nein. Am Ende nahm er seinen Flegel und drosch trotzdem. Es kam nichts heraus als grüner Brei. Da wurde er so wütend, dass er weiterschlug, drei Tage und drei Nächte, bis der Boden glatt war wie ein Teller.
+
+    Auf diesem Boden drischt man bis heute, aber erst, wenn drei alte Bauern nacheinander genickt haben. Den Flegel warf der Riese hinter sich. Er liegt im Sonnengebirge, ist zehntausend Fuß hoch und heißt auch so.
+14:
+  thema: die Krabbe
+  text: |
+    Damals, als in Speicherstadt noch kein einziges Haus stand, lagen die Leute den ganzen Sommer am Strand, denn es wuchs ihnen alles in den Mund. Nur eine Krabbe schleppte von früh bis spät trockenes Gras die Düne hinauf und legte es auf einen Haufen. Man lachte sehr über sie. Dann kam eine Flut, wie es noch keine gegeben hatte, und nahm alles mit, was am Strand lag, bis auf die Leute, die auf dem Haufen saßen.
+
+    Auf dieser Düne baute man den ersten Speicher. Es wurden dreihundert daraus, und über der Tür des ältesten ist eine Krabbe eingemeißelt. Gegessen wird sie trotzdem. Aber man nimmt, aus Dankbarkeit, nur die allerbeste Soße.
+15:
+  thema: der Rauch
+  text: |
+    Gerade hatte ein Köhler seinen Meiler angezündet, da kam die Lava. Die anderen riefen ihm zu, er solle laufen. Er sagte, ein Meiler dürfe keine Stunde allein bleiben, und legte noch eine Sode auf. Die Lava kam näher und sah den Rauch. Sie dachte, hier sei schon jemand von ihr, und floss auf beiden Seiten vorbei.
+
+    So blieb mitten im Stein eine Spalte übrig, und unten ist es grün. Die Meiler hat man seither nie mehr ausgehen lassen. Es müssen immer wenigstens fünf sein, damit man den Rauch von weitem sieht. Nachts sitzt an jedem einer und horcht, und zwar auf beides, auf das Holz und auf den Stein.
+16:
+  thema: der letzte Baum
+  text: |
+    Sein Leben lang wollte ein Holzfäller in Holzhafen den dicksten Baum schlagen. Er schliff schon das Beil, da warf ein Sturm den zweitdicksten um. Seine Mutter setzte sich auf den Stumpf und fing an, die Ringe zu zählen. Als der Holzfäller am Abend kam, zeigte sie ihm ihr eigenes Leben. Es war eine Hand breit. Er fragte nach seinem, und sie legte zwei Finger auf den Rand.
+
+    Da hängte er das Beil an den dicksten Baum und ging nach Hause. Seitdem hat in Holzhafen niemand mehr einen Baum gefällt. Auf der Scheibe des umgestürzten tanzt man, und das Beil hängt auch noch dort. Man sieht aber nur den Stiel. Den Rest hat der Baum behalten.
+17:
+  thema: der Aschenberg
+  text: |
+    Riesen frieren leicht, und eine Riesin, die am Rand des Steinmeers wohnte, fror immer. Sie heizte Sommer und Winter, und die Asche kippte sie hinter das Haus. Der Haufen wurde so hoch, dass die Wolken daran hängen blieben. Einmal bat ein Gärtner sie um eine Schürze voll. Er solle nehmen, was er wolle, sagte die Riesin, nur säen dürfe er erst, wenn die Asche einmal nass geworden sei.
+
+    Er wartete drei Jahre auf den Regen. Dann wuchs ihm der Kohl bis über den Hut. Der Berg über den Gärten ist dieser Aschenhaufen. Bei jeder Ernte lässt man den größten Kopf stehen und deckt ihn abends zu, falls die Riesin wiederkommt und friert.
+18:
+  thema: die Funken
+  text: |
+    Woher die Sterne kommen, weiß man in der Meteoritenschmiede genau. Der erste Schmied hatte sein Feuer nämlich mitten im Dorf. Die Funken flogen bis zu den Scheunen, und ein Ritter kam und verbot es ihm. Da stellte der Schmied den Amboss auf den Rand der Steinwüste und schlug von nun an schräg nach oben. Die Funken flogen so weit, dass sie nicht mehr herunterkamen. Das sind die Sterne.
+
+    Manchmal löst sich doch einer und fällt zurück. Er gehört dann der Schmiede, denn von dort ist er ja gekommen. Deshalb sitzt man nachts auf dem Dach und passt auf, und jede Klinge trägt den Namen der Nacht, in der sie zurückgegeben wurde.
+19:
+  thema: die Suppe
+  text: |
+    Zwei Riesen, erzählt man im Badehaus, kochten in der Schlucht einmal eine Suppe. Er heizte, und sie rührte. Er heizte aber zu stark, die Suppe lief über, und das heiße Wasser versickerte überall im Boden. Sie schimpfte und hängte den Kessel ein Glied höher. Da wurde die Suppe kalt, und er schimpfte. So ging es hin und her, bis sie so müde waren, dass sie sich hineinsetzten.
+
+    Darüber vergaßen sie den Streit und die Suppe auch. Ihr Kessel ist Becken eins, und an den fünf Ketten hängt man ihn noch immer höher oder tiefer. Der Ofen steht im Süden und raucht. Zum Frühstück gibt es Eier aus der Quelle, denn die waren schon drin.
+20:
+  thema: die Rüstung
+  text: |
+    Hinaus ans Ende der Welt wollte einst ein Ritter reiten. Als der Weg aufhörte, traf er dort einen Bauern, der mit den Händen grub, denn er hatte keinen Pflug. Der Ritter war müde und seine Rüstung schwer. Sie schmiedeten eine Pflugschar daraus, zogen selbst an, und im Herbst gab es ein Brot. Der Bauer brach es genau in der Mitte.
+
+    Mit diesem Pflug pflügt man noch heute, und nach der Ernte backt man ein einziges Brot, von dem auch jeder Gast ein Stück bekommt. Helm und Handschuhe blieben übrig. Der Ritter steckte sie auf eine Stange, gegen die Krähen. Mit der Zeit ist ein Berg daraus geworden. Er heißt die Vogelscheuche, und Krähen hat dort oben tatsächlich noch niemand gesehen.
+21:
+  thema: die stumme Glocke
+  text: |
+    Kaum waren die ersten fünf Karawanen am Wassersturz zusammengetroffen, stritten sie sich über alles, vor allem aber darüber, wie spät es war. Jede hatte ihre eigene Zeit. Endlich baute man gemeinsam einen Turm, jede Karawane stellte einen Balken, und ein Schmied zog glühende Reifen darum, damit er hielt. Dann läutete man, und niemand hörte etwas, weil das Wasser lauter war.
+
+    Jede Karawane war sicher, die anderen hätten schlecht gebaut, und sie packten den Turm, um ihn umzuwerfen. Da spürten sie es alle zugleich in den Händen. So kam die erste gemeinsame Stunde an den Wassersturz. Man legt noch immer die Hand an den Reifen, und danach nickt man einander zu.
+22:
+  thema: die Leuchtkäfer
+  text: |
+    Der erste Fährmann, so geht die Sage, fürchtete sich vor der Dunkelheit. In der längsten Nacht machte er ein Feuer, das man bis zu den Sternen sah. Da klopfte die Nacht bei ihm an und sagte, sie habe nur diesen einen Abend für sich allein, und ob er nicht so freundlich sein könne. Er schämte sich und trat das Feuer aus. Die Funken aber liefen ihm davon in den Wald.
+
+    Dort sind sie noch. In der längsten Nacht löscht man am Fährhaus alle Lampen und geht zu der warmen Quelle hinaus. Wenn es ganz dunkel ist, kommen sie aus dem Moos, zu Tausenden. Hat jemand ein Licht dabei, bleiben sie weg.
+23:
+  thema: die zwölf Säulen
+  text: |
+    Im Steinbruch gab es vor vielen Jahren zwölf Steinmetze, die als Einzige wussten, wie man den Fels zum Springen bringt. Sie wollten es keinem verraten. Damit niemand zuhörte, stellten sie sich im Kreis auf, steckten die Köpfe zusammen und flüsterten, und weil es viel zu besprechen gab, standen sie dort Tage und Wochen. Darüber wurden sie selbst zu Stein.
+
+    Der Kranz aus Säulen, die sich oben beinahe berühren, sind diese zwölf. Das Geheimnis kam trotzdem heraus. Auf einem der Köpfe hatte ein Vogel gesessen, und von den Vögeln haben es die Leute. Wer sich auf die Bank in der Mitte setzt und lange genug still ist, hört, dass immer noch geflüstert wird.
+24:
+  thema: die Schlangenhaut
+  text: |
+    In grauer Vorzeit, so sagt man in der neuen Siedlung, schwamm eine Schlange quer durch den Ozean, von einem Land zum anderen, und wurde in der Mitte müde. Sie legte sich hin, nur für einen Augenblick, und die Schiffe fuhren um sie herum. Seither schläft sie, und man nennt sie die Schlangeninsel. Das Gebirge ist ihr Rücken, und der Berg im Norden, der raucht, ist ihr Kopf.
+
+    Von Zeit zu Zeit häutet sie sich im Schlaf. Dann liegt eine neue Haut im Meer, schwarz und zerknittert, und wenn sie kalt ist, kann man darauf wohnen. Auf der jüngsten steht die Siedlung. Manche meinen, sie habe deshalb noch keinen Namen. Man wolle erst abwarten, ob das schon die letzte war.
+25:
+  thema: der Mann mit dem Hut
+  text: |
+    Eines Sommers wurde am Torfstich das Wasser in den Brunnen braun, und die Kinder bekamen Fieber. Ein Mann nahm den Spaten und sagte, weiter unten sei es klar. Er grub durch den Torf und den Lehm und die rote Schicht, und am zehnten Tag zog man den ersten Eimer herauf. Das Wasser war kalt und rein, und das Fieber verschwand. Der Mann rief von unten, er wolle nur noch schnell nachsehen, wie es weitergehe.
+
+    Man hat ihn erst viel später gefunden, ganz woanders, mitten im Moor. Er hatte seinen Hut auf und sah zufrieden aus. Jetzt liegt er unter dem Sakralbau. Wer an der Universität ganz unten angekommen ist, trinkt einen Becher aus seinem Brunnen. Doktor wird aber nur, wer danach wieder heraufkommt.
+26:
+  thema: die grüne Suppe
+  text: |
+    Mit einem dicken Buch unter dem Arm zog einst eine Heilerin in den Wald, um einen Garten anzulegen. Sie pflanzte, was im Buch stand, und riss aus, was nicht darin stand. Das warf sie hinter das Haus. Im Garten wuchs wenig. Auf dem Haufen aber traf sie jeden Morgen Tiere, die eines am Bein verletzt, die anderen mit Husten, und sie suchten sich etwas heraus und gingen gesund wieder fort.
+
+    Da machte sie es umgekehrt. Das Buch gibt es noch, es liegt unter dem kürzeren Tischbein. Der Haufen ist der Garten geworden. Und die grüne Suppe, die jeder Gast bekommt, kocht man bis heute aus dem, was anderswo Unkraut heißt.
+27:
+  thema: der Grantler
+  text: |
+    Tief unter dem Schnee, mitten im Kahlen Gebirge, schlief ein Riese. Zwei Wanderer verirrten sich zu ihm, und es war so kalt, dass sie nicht mehr weiterkonnten. Der eine schlug mit Stahl und Stein Funken, immer lauter und immer mehr. Der andere fing einen davon auf und blies ihn an, ganz leise. Von dem Atem wurde es warm. Von dem Lärm wurde der Riese wach.
+
+    Er drehte sich um, und dabei schmolz das Eis, und die Mulde entstand, in der die Hütte steht. Wieder eingeschlafen ist er nicht. Man nennt ihn den Grantler, denn er raucht und brummt und wirft manchmal etwas. Deshalb wohnen in der Hütte immer zwei, einer, der sich entschuldigt, und einer, der aufpasst, dass niemand Feuer schlägt.
+28:
+  thema: die zwei Sterne
+  text: |
+    Oben auf dem Berg, auf dem heute die Sternwarte steht, wohnten einmal zwei Brüder. Als die Lava stieg, bauten sie rings um den Rand einen Wall, und weil sie Tag und Nacht nachlegen mussten, teilten sie sich die Arbeit. Der eine wachte bei Sonne, der andere bei Dunkelheit. So konnte die Lava keinen von beiden im Schlaf überraschen. Dreihundert Fuß unter der Kante gab sie auf.
+
+    Die Brüder behielten die Einteilung bei, auch als es nichts mehr zu bewachen gab, und sahen einander nur noch morgens und abends in der Tür. Jetzt stehen sie am Himmel, endlich beide zugleich. In der Sternwarte wohnen seither immer zwei, und einer davon schläft.
+29:
+  thema: der Goldzahn
+  text: |
+    Lachen musste er über alles, der Riese im Sonnengebirge, bis er sich an einem Berg einen Zahn ausbiss. Er kam zum Schmied und wollte einen aus Gold. Der Schmied setzte den Tiegel aufs Feuer, und der sprang. Der zweite sprang auch. Da sah er einem Vogel zu, der sein Nest aus Lehm baute und es wochenlang in der Sonne trocknen ließ, und machte es ihm nach.
+
+    Der dritte Tiegel hielt, und der Riese lachte so, dass man es bis ans Meer hörte. Dann legte er sich hin und wurde selbst zum Berg. Seinen Zahn sieht man bei Abendsonne ganz oben glänzen. Der Bach läuft ihm aus dem Mund, und was die Leute darin finden, ist das, was sich mit den Jahren abreibt.
+30:
+  thema: der Ring
+  text: |
+    Noch ehe es die Große Ringinsel gab, erlitt an dieser Stelle ein Schmied Schiffbruch und rettete sich auf eine Sandbank, mit nichts als einem Kessel voll Glut. Da kamen die zottigen Kühe aus dem Meer, denn damals lebten sie noch dort, und auch sie froren. Sie legten sich im Kreis um ihn herum, dicht an dicht, mit dem Rücken zum Wind. In der Mitte stand der Kessel.
+
+    Es wurde so gemütlich, dass keiner mehr aufstehen wollte. Auf den Rücken der Kühe wuchs Gras, und dann Wald. Das ist die Insel. Der Kessel ist im Wasser versunken, aber er glüht noch, darum ist die Lagune warm. Und wo eine Kuh doch einmal aufgestanden ist, fahren heute die Schiffe hinein.
+31:
+  thema: der Rahmen
+  text: |
+    Bevor noch Lagunenstadt gegründet wurde, bat eine Gärtnerin ohne Land den Moorfluss um etwas Boden. Der Fluss war geizig. Sie dürfe so viel behalten, sagte er, wie in einen Rahmen passe, den sie allein tragen könne. Sie flocht sich einen aus Schilf, nicht größer als ein Bett, und legte ihn ins flache Wasser. Der Fluss füllte ihn mit Schlamm, wie es ausgemacht war.
+
+    Am nächsten Tag kam sie mit dem nächsten Rahmen. Von einem einzigen hatte sie ja nichts gesagt. So entstanden Hunderte von Inseln, und noch immer kommen welche dazu. Wer in Lagunenstadt heiratet, bekommt zur Hochzeit einen Rahmen aus Schilf. Das erste Beet legt das Paar gemeinsam an, und der Fluss ist eingeladen.
+32:
+  thema: der Fischweitwurf
+  text: |
+    Es war ein Hungerwinter, und die Leute am anderen Ufer von Fischerdorf hatten nichts mehr zu essen. Der Fluss war zugefroren, nur in der Mitte blieb eine Rinne offen, hundert Fuß breit. Für ein Boot war zu viel Eis da und für einen Schlitten zu wenig.
+
+    Da stellte sich eine Netzmacherin an den Rand und warf einen Hering hinüber. Am Abend warf das ganze Dorf, und so ging es bis zum Frühjahr. Daran erinnert im Herbst der Fischweitwurf. Und darum zählt bis heute nur ein Fisch, der danach noch als Fisch zu erkennen ist.
+33:
+  thema: das Blau
+  text: |
+    Hundert Schüsseln wollte ein junger Töpfer für seine Hochzeit brennen, und zwar bis zum Abend. Er schob sie nass in den Ofen, und alle sprangen. Er machte hundert neue, und auch die sprangen. Da nahm ihm seine Braut den Ofenschlüssel weg und sagte, er bekomme ihn, wenn der Ton trocken sei. Es war Nebelzeit, und das dauerte drei Wochen.
+
+    Der Töpfer saß am Strand und hatte zum ersten Mal in seinem Leben nichts zu tun. So sah er, welche Farbe das Meer hat, wenn der Nebel aufreißt. Das wurde das Blau von Janistan. Jeder Lehrling muss seither drei Wochen am Strand sitzen und aufs Wasser schauen, bevor er an den Ofen darf. Es gilt als der schwerste Teil der Lehre.
+34:
+  thema: der Besen
+  text: |
+    Auf den Hügeln der Reisighütten wohnte, lange bevor es dort Hütten gab, eine alte Frau, die sehr auf Sauberkeit hielt. Als die Lava kam, stand sie mit dem Besen vor der Tür. Hier werde nicht hereingetropft, sagte sie und fegte. Die Lava wich nach links aus und dann nach rechts, und die Frau fegte hinterher, von einem Hügel zum nächsten, bis der Besen verbrannt war.
+
+    Ein paar Hügel hat sie geschafft. Auf ihnen steht das Dorf, und dazwischen liegt der schwarze Stein. Der Besen soll wieder ausgeschlagen haben, davon kommt das viele Gestrüpp. Gefegt wird bis heute jeden Tag, auch der Stein. Sonst glaubt er womöglich, er könne nun doch herein.
+35:
+  thema: das schiefe Rathaus
+  text: |
+    Fünf Familien gründeten einst die Pfahlbauten, und jede schlug einen Pfahl in den Schlamm, alle gleich hoch über dem Wasser. Vier schlugen ihren bei Ebbe ein. Die fünfte kam zu spät und schlug ihn bei Flut ein. Als das Wasser fiel, sah man es. Die vier verlangten, dass der fünfte Pfahl gekürzt werde. Die fünfte verlangte, dass man die anderen vier verlängere.
+
+    Man einigte sich darauf, sofort das Rathaus daraufzusetzen, damit keiner mehr drankonnte. Seitdem ist es schief. Im Ratssaal sitzt die fünfte Familie immer noch oben und die anderen unten, und jeder Beschluss beginnt damit, dass man die Tintenfässer festhält.
+36:
+  thema: das Dach für eine Nacht
+  text: |
+    Mitten im Wald brach einer Bäuerin die Achse, mit zwölf Fässern Bier auf dem Wagen. Sie hängte ihre Plane zwischen fünf Eichen, nur für eine Nacht. Am Abend kam von Norden ein Fremder und fragte, ob er sich unterstellen dürfe. Dann kam einer von Süden, und bis Mitternacht kam aus jeder Richtung einer. Jeder machte sich einen Eingang, und zwar da, wo er gerade stand.
+
+    Am Morgen regnete es noch. Man stellte ein paar Bretter auf, und es war alles nur ein Behelf. Daraus ist das Haus mit den fünf Türen geworden. Über dem Schanktisch hängt die gebrochene Achse, und wer nach einem Zimmer fragt, bekommt es immer nur für eine Nacht.
+37:
+  thema: der Häher
+  text: |
+    Nach drei nassen Sommern, erzählen die Alten am Kornspeicher, war im ganzen Tal kein Saatkorn mehr. Eine Müllerin ging in den Wald und fand unter der Rinde einer alten Fichte eine Handvoll Körner, dann noch eine und noch eine. Ein Häher hatte sie versteckt. Er saß darüber und schimpfte. Sie versprach ihm, dass er alles zurückbekomme, und nahm die Hälfte.
+
+    Im Herbst brachte sie ihm das Doppelte und baute einen Speicher, wie sie es bei ihm gesehen hatte, hoch über dem Boden. Unter dem Dach ist noch immer eine Luke für ihn offen. Und bevor die Alten entscheiden, ob es ein schlechtes Jahr ist, gehen sie in den Wald. Man sagt, sie zählten Zapfen. In Wahrheit fragen sie den Häher.
+38:
+  thema: das Bad
+  text: |
+    Bei jedem Hieb verbog sich das Schwert eines Ritters, und so brachte er es in die Härterei. Die Schmiedin legte es ins Feuer und warf es dann in den Fluss, und das tat sie den ganzen Tag. Der Ritter sprang jedes Mal hinterher, weil er glaubte, sie wolle es loswerden. Danach war ihm so kalt, dass er sich in die heiße Quelle setzte. Dann flog das Schwert wieder ins Wasser.
+
+    Am Abend war das Schwert hart und der Ritter auch. Er soll nie wieder gefroren und nie wieder gejammert haben. Seither badet man in der Härterei nach dieser Methode, erst heiß und dann kalt. Zwölfmal, sagt man, müsse es sein. Die meisten Gäste sind nach dem ersten Mal hart genug.
+39:
+  thema: der Rat auf dem Floß
+  text: |
+    Ein sterbender Pilger hinterließ den Leuten von Flößerdorf ein Kästchen, das ans Meer sollte. Die einen wollten es behalten, die anderen aufmachen, und die Alten stritten darüber drei Tage lang auf einem Floß am Kai, weil dort die Sonne schien. Eine Fährfrau hörte zu. In der dritten Nacht band sie das Floß los.
+
+    Als die Alten es merkten, waren sie schon weit unterhalb der Brücke, und aussteigen konnte keiner. Kurz vor der Mündung waren sie sich einig. Sie setzten das Kästchen in ein Boot aus Binsen und gaben es dem Meer mit. Das war die erste Ratssitzung von Flößerdorf. Was in dem Kästchen war, hat in der Aufregung niemand gefragt.
+40:
+  thema: der letzte Pfiff
+  text: |
+    Warum die Gänge unter der Weide nach unten hin immer wärmer werden, wollte in Hirtendorf einmal ein Hirte wissen. Er stieg hinein, und damit man oben wusste, wo er war, pfiff er alle hundert Schritte. Am ersten Abend hörte man ihn unter dem Dorf und am zweiten unter dem Berg. Die Leute pfiffen zurück, jede Familie auf ihre Weise, damit er sich auskannte.
+
+    Am dritten Abend pfiff er noch einmal, ganz leise, und es klang, als sei er angekommen. Seitdem hat in Hirtendorf jede Familie ihren eigenen Pfiff. Seinen kennt jedes Kind, aber keiner benutzt ihn. An windstillen Abenden, wenn man das Ohr ins Gras legt, soll man ihn noch hören.
+41:
+  thema: der Name des Flusses
+  text: |
+    Am Fluss, dort, wo heute Mühlenstadt steht, baute die erste Müllerin ein Rad, das zu schwer war. Der Fluss lief daran vorbei, und es rührte sich nicht. Da baute sie einen Damm und staute ihn drei Tage und drei Nächte lang. Am Abend des dritten Tages kam ein Kartenzeichner vorbei, sah ein leeres Bett voller Kiesel, schrieb »Trockenfluss« in sein Buch und ging weiter.
+
+    Am vierten Morgen zog die Müllerin das Schütz, das Rad drehte sich, und das war die erste Mühle von Mühlenstadt. Der Kartenzeichner war da schon über den Berg. Man hat ihm noch nachgerufen. An der Universität sammelt man das Wasser bis heute über Nacht, und wenn es am Morgen losläuft, ruft jemand: »Er ist nicht trocken!«
+42:
+  thema: der Stamm, der entwischt
+  text: |
+    Der Quellenfluss, sagt man in Hirtendorf, lief früher bis ans Meer. Als die Lava kam, stand er vor einer Wand aus Feuer und begann zu steigen. Eine Holzfällerin ging zu ihm hinunter und bot ihm einen Handel an. Sie werde ihm ein Loch in den Fels schlagen, und er solle dafür das Tal verschonen. Er wolle aber noch etwas dazu, sagte der Fluss, jedes Jahr einen Baum, und zwar einen schönen.
+
+    Sie schlug sieben Tage lang, und am achten war der Fluss verschwunden. So entstand die Flussschwinde. Die Leute im Lager holen seither alle Stämme aus dem Wasser, bis auf einen. Fremden sagen sie, er sei ihnen entwischt.
+43:
+  thema: das Feuer der zwölf Häuser
+  text: |
+    Zwölf Familien mussten einst im Eis überwintern, hoch in den Nordbergen. Jede hatte ein eigenes Feuer, aber alle qualmten nur, und jede Nacht froren sie ein wenig mehr. Ein Kind lief von einem Haus zum anderen, um sich zu wärmen. In der kältesten Nacht hatte es genug davon. Es nahm überall einen Scheit weg und legte die zwölf in der Mitte zusammen.
+
+    Das Feuer brannte so hell, dass die Leute herauskamen und nicht mehr hineingingen. Das Eis wich zurück, erst bis zu den Häusern und dann bis an den Rand. So liegt die Mulde noch heute. Das Feuer hütet jede Nacht ein anderes Haus, und in jedem steht ein Topf Glut bereit, falls es doch einmal ausgeht.
+44:
+  thema: das erste Boot
+  text: |
+    In der Schlucht von Werftstadt stand vor Zeiten eine alte Linde, die innen hohl war, und in ihr brütete eine Ente. In einer Sturmnacht fiel die Linde in den Fluss. Am Morgen sah ein Zimmermann, wie der halbe Stamm vorbeitrieb, und darin saß die Ente mit elf Küken und sah sehr zufrieden aus. Er lief am Ufer nebenher bis zum Abend und überlegte.
+
+    Im Herbst hatte er auch so eins. Das war das erste Boot von Werftstadt. Linden, in denen Enten brüten, darf man bis heute nicht fällen. Und wenn im Frühjahr die Küken aus dem Stamm springen, steht die halbe Stadt dabei und klatscht. Die Zunftmeister ziehen dazu den Hut.
+45:
+  thema: das Kind im Wald
+  text: |
+    Der Großvater des Großvaters, so erzählt man am Bauplatz, verlor sein Kind im Wald. Er rief drei Tage lang. Dann fing er an, von seiner Tür aus eine Mauer zu bauen, damit es irgendwann darauf stößt und nur noch an ihr entlanggehen muss. Er setzte jeden Tag eine Lage. Als er einmal zwei schaffen wollte, war am Morgen alles eingestürzt, und er fing wieder von vorn an.
+
+    Nach einem Jahr kam das Kind nach Hause, eine Hand an den Steinen. Der Mann wollte aufhören. Aber es sei nicht allein gewesen da draußen, sagte das Kind. Darum baut man weiter, jeden Tag eine Lage. Am Ende der Mauer hängt abends eine Laterne, und auf dem langen Tisch steht immer ein Teller mehr.
+46:
+  thema: der Schläfer
+  text: |
+    Vor vielen Jahren hatte ein Schmied vom Krieg genug. Er schmolz seine Rüstung ein und die der anderen auch, legte sich neben das Feuer und sagte, man solle ihn wecken, wenn Frieden sei. Er war sehr groß, und er schlief sehr lange, und Steine und Gras deckten ihn zu.
+
+    Der Berg im Westen, den man den Schläfer nennt, ist dieser Schmied. Gelehrte sagen, er sei erloschen. In der Kupferhütte ist man anderer Meinung. Deshalb macht man dort aus dem Kupfer nur Kessel und Nägel und keine Schwerter. Und wer abends den Hammer hinlegt, der legt ihn leise hin. Mehrmals hat man schon beraten, ob man ihn wecken soll. Bis jetzt war es noch jedes Mal zu früh.
+47:
+  thema: die Ablösung
+  text: |
+    Auf den letzten Hügel vor dem Steinmeer stellte ein Graf einen Ritter und befahl ihm, achtzugeben, bis die Ablösung komme. Der Ritter riss alles Gebüsch aus, damit er weit sehen konnte, und wartete. Der Graf starb, und sein Sohn wusste nichts davon. Als dem Ritter die Beine schwer wurden, trat er einen Schritt zurück, lehnte sich an die Berge und zündete sich eine Pfeife an.
+
+    So sitzt er noch. Es ist der Berg hinter dem Turm, und er heißt der Raucher. Wer im Wachturm Dienst hat, steigt jeden Abend auf das Dach und meldet ihm, dass nichts war. An manchen Tagen steigt danach ein Ring auf. Das heißt dann wohl, dass er es gehört hat.
+48:
+  thema: die zwei Hirsche
+  text: |
+    Beide waren sie verliebt, die zwei Jäger, und zwar in dieselbe Köchin. Beim Herbstfest stritten sie, wer zuerst mit ihr tanzen dürfe. Sie maßen sich im Armdrücken, im Steinstoßen und im Trinken, und als es Morgen wurde, senkten sie die Köpfe und gingen aufeinander los. Da waren es schon Hirsche. Man hatte es nur nicht gleich gemerkt.
+
+    Die Köchin hatte inzwischen mit dem Gärtner getanzt, der danebenstand und aß. Von diesen beiden stammt das halbe Dorf ab. Die Hirsche hat man über der Tür in Stein gehauen. Und jeden Herbst, wenn es in den Hügeln kracht, stellt im Jagdhaus jemand das Essen auf den Tisch und sagt: »Es hat noch nie geholfen.«
+49:
+  thema: der schlafende Winter
+  text: |
+    Eines Abends klopfte in Drudhaven der Winter an ein Gartentor. Er war weit gelaufen und todmüde. Die Gärtnerin hatte gerade Zwiebeln gesetzt. Sie zeigte ihm das Beet und sagte, da unten sei es dunkel und ruhig, und da schlafe alles sehr gut. Er legte sich dazu. Sie deckte ihn mit Erde zu, klopfte sie fest und vergaß ihn mit Absicht.
+
+    Dort liegt er noch, irgendwo unter der Altstadt, und darum blüht es in Drudhaven das ganze Jahr. Das Summen kommt auch daher. Die Bienen haben es damals übernommen, ihn in den Schlaf zu singen, und man stört sie dabei nicht. Graben sollte man in den alten Straßen lieber auch nicht zu tief.
+50:
+  thema: der Stock im Sand
+  text: |
+    Niemand wollte in Auswandererhafen bleiben, auch die Erste nicht, die dort ankam. Das Hochwasser hatte ihr Haus genommen, und sie war neun Tage auf einem Weidenstamm den Fluss hinuntergetrieben. Am Strand steckte sie ihren Stock in den Sand, hängte ihr Tuch daran und wartete auf ein Schiff. Als es kam, hatte der Stock Blätter. Sie ließ es fahren, nur dieses eine, um zu sehen, was daraus wird.
+
+    Beim nächsten Schiff war es schon ein Baum, und es saßen Leute darunter, die ebenfalls warteten. Um diesen Baum herum wuchs später die Stadt. Auf seinen Wurzeln steht der Leuchtturm. Wer auswandert, bricht sich vorher einen Zweig ab und steckt ihn dort, wo er ankommt, in die Erde. Nur zum Warten.
+51:
+  thema: das Schafezählen
+  text: |
+    Von jeder Herde verlangte ein König einst den zehnten Teil. Er schickte einen Beamten, und der befahl dem ältesten Hirten, seine Schafe zu zählen. Der Hirte ließ sie durch das Tor laufen, eines nach dem anderen, und zählte laut und gleichmäßig. Bei hundertzwanzig schlief der Beamte ein. Als er aufwachte, musste man von vorn anfangen.
+
+    Er blieb drei Monate. Dann schrieb er dem König, die Zahl sei nicht zu ermitteln. Seither ist in Wollmarkt nie wieder ein Zehnter bezahlt worden. Jedes Jahr zählt man im Wettkampf, wer am längsten durchhält. In der ersten Reihe steht ein leerer Stuhl mit einem Kissen. Der ist für den König, falls er selbst einmal nachsehen will.
+52:
+  thema: die erste Münze
+  text: |
+    Zwischen den beiden Seen gab es früher nur eine Furt, und niemand hatte das Geld für eine Brücke. Da kam ein vornehmer Reisender, der nicht nass werden wollte, legte ein großes Goldstück auf den Tisch und bestellte eine. Die Leute bauten zwei Jahre. Er ging hinüber, dankte und wurde nie wieder gesehen. Als man das Goldstück wechseln wollte, war es aus Messing.
+
+    Die Brücke stand aber nun einmal da, und sie musste bezahlt werden. Man stellte den Tisch darauf und verlangte fortan von jedem etwas. Außerdem prüft man seither jede Münze. Der Strich in der Mitte des schwarzen Fußbodens stammt von jenem Goldstück. Die Schulden sind noch nicht ganz abbezahlt.
+53:
+  thema: der Handel mit dem Frost
+  text: |
+    Jedes Frühjahr, so heißt es, holte sich der Frost alle Blüten im Tal. Eine Gärtnerin wartete eine Nacht lang auf ihn und schlug ihm einen Handel vor. Von je hundert Bäumchen dürfe er neunzig haben, ohne dass sie ein Wort sage. Die übrigen zehn müsse er für immer in Ruhe lassen. Der Frost rechnete nach, fand, dass er dabei sehr gut wegkomme, und schlug ein.
+
+    Im nächsten Jahr pflanzte sie zehntausend. So hält man es noch. Neunzig von hundert erfrieren, und die anderen wachsen überall auf dem Mond, wo es ihnen gefällt. Die Frösche haben damals gleich mitverhandelt. Sie darf er ganz haben, aber er muss sie im Frühjahr zurückgeben.
+54:
+  thema: die gekämmte Kapelle
+  text: |
+    Verhext habe sie die Scheune, sagten die Leute von einer Kräuterfrau. Am Abend zogen die Leute mit Fackeln los. Sie floh in die Schlucht und in die Kapelle im Burghof und schloss die Tür hinter sich. Als die Leute kamen, war da keine Tür mehr. In einer einzigen Stunde war das Moos darübergewachsen, über die Tür, über das Dach und über die Wände, und die Fackeln gingen in dem feuchten Hauch aus.
+
+    Am Morgen stellte sich heraus, dass es eine umgefallene Laterne gewesen war. Man wollte sich entschuldigen, fand aber den Eingang nicht. Deshalb kämmt man die Kapelle einmal im Jahr. Das Moos legt man auf Wunden. Es heilt alle, die kleinen in einer Woche. Bei den anderen dauert es länger.
+55:
+  thema: der Türklopfer
+  text: |
+    Zu Besuch kommen wollte früher einmal der Berg von Neustadt. Er stieg in die Stadt hinunter und klopfte an, und weil niemand aufmachte, ging er durch die Wand. Es blieb kein Haus stehen. Beim nächsten Mal machte eine Frau die Tür weit auf und bot ihm eine Rübe an. Der Berg war gerührt. Er verbrannte zwar auch ihr Haus, denn anders kann er es nicht, aber die Tür ließ er stehen.
+
+    Der Berg heißt seither der Türklopfer. Man hört ihn, bevor er kommt. Dann hängen alle in Neustadt ihre Haustüren aus, tragen sie zum Hafen und nehmen sie mit aufs Schiff. Wenn sie zurückkommen, setzen sie zuerst die Tür wieder auf und bauen dann das Haus daran.
+56:
+  thema: die dritte Furche
+  text: |
+    Um ein Stück Land, so heißt es, bat die erste Siedlerin den Wald. Der Wald sagte, sie könne haben, was sie an einem einzigen Tag mit dem Pflug umziehe. Sie nahm den Ochsen und zog zuerst eine schnurgerade Furche nach Osten und dann eine nach Süden. Bei der dritten ging die Sonne unter. Der Wald sagte, die gelte nicht. Die Siedlerin sagte, es sei noch hell gewesen.
+
+    Darüber ist man sich bis heute nicht einig. Zwei Straßen sind fertig, die dritte steckt man jedes Frühjahr neu ab, und im Herbst ist sie wieder zugewachsen. An jedem Jahrestag stellt sich die ganze Stadt bei Sonnenuntergang an den Waldrand und ruft, dass man noch sehr gut sehen könne.
+57:
+  thema: der Silberwagen
+  text: |
+    Man erzählt sich in Silberfurt, dass ein Ritter mit einem Wagen voll Silber durch die Furt wollte. Mitten im Fluss schlief er ein, und der Wagen kippte um. Als er aufwachte, war das Silber fort, und um ihn herum blitzten die Fische. Sie hatten es gefressen. Er schwor, nicht vom Fleck zu gehen, bis er alles wiederhabe, setzte sich auf die Kiesbank, fing einen, schnitt ihn auf und fand nichts. Da briet er ihn.
+
+    Das war der erste Bratfisch von Silberfurt. Er roch so gut, dass von beiden Ufern Leute kamen, und jeder brachte etwas zum Tauschen mit. So entstand der Markt. Bis heute isst man dort mittags Fisch, und jeder schaut vorher kurz hinein.
+58:
+  thema: die sieben Teiche
+  text: |
+    Sieben Söhne hatte eine Müllerin, und die stritten den ganzen Tag. Sie schrien so laut, dass der Bach sich trübte und das Mehl grau wurde. Da grub sie am Hang sieben Teiche übereinander und setzte an jeden einen Sohn. Sie sollten wieder herunterkommen, sagte sie, wenn man in allen sieben bis auf den Grund sehen könne. Wer rief, der musste von vorn anfangen.
+
+    Am zwölften Tag war das Wasser klar, und keinem fiel mehr ein, worum es gegangen war. Unten in der Stadt wird noch immer geschrien. Aber wenn das Wasser einmal braun aus den Brunnen kommt, halten alle Mühlräder an, und die ganze Stadt geht hinauf, setzt sich an die Teiche und ist still, bis man den Grund sieht.
+59:
+  thema: die elf Halligen
+  text: |
+    Wessen Haus schaut am längsten aus dem Wasser? Darum wetteten im Roten Watt einst zwölf Baumeister. Elf schütteten sich im Watt einen Hügel auf, setzten ein Haus darauf und legten die Hände in den Schoß. Der zwölfte hatte sich beim Hügel verspätet. Er mauerte einfach auf dem Schlamm, und als sein Haus sank, setzte er oben ein Stockwerk darauf. Dann noch eins.
+
+    Die elf Hügel sind die Halligen, und auf jedem steht noch das eine Haus. Um das zwölfte ist Ziegelstadt gewachsen. Die Wette läuft. Darum zählt man dort alle Stockwerke von Anfang an, auch die unter Wasser, und darum hört man auf den Halligen jeden Abend jemanden rufen, ob sie jetzt endlich fertig seien.
+60:
+  thema: die Wiesen des Flusses
+  text: |
+    Jeden Winter kam der Klare Fluss mit weißen Pferden angeritten und ließ sie am Ufer weiden. Ein Bürgermeister wollte dort Häuser bauen und zog einen Damm. Der Fluss riss ihn ein. Der Bürgermeister zog einen höheren, und der Fluss riss auch den ein. Beim dritten Mal setzte sich eine alte Frau auf den Damm und fragte den Fluss, was er eigentlich wolle. Er wolle nichts, sagte er. Aber die Pferde müssten doch fressen.
+
+    Da baute man den Damm ab. Als das Wasser fiel, war das Gras so hoch wie nie, und ein paar der Pferde waren dageblieben. Die Wiesen gehören seither dem Fluss, und niemand hat mehr darauf gebaut. Wenn er im Nordwinter kommt, stellt man die Pferde auf die Brücken und macht ihm Platz.

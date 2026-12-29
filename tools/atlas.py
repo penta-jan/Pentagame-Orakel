@@ -18,6 +18,7 @@ DATEN, ZIEL = os.path.join(WURZEL, 'daten', 'atlas', 'de'), os.path.join(WURZEL,
 lade = lambda *p: yaml.safe_load(open(os.path.join(WURZEL, 'daten', *p), encoding='utf-8'))
 G, R, T = lade('atlas', 'de', 'globus.yaml'), lade('atlas', 'de', 'raeume.yaml'), lade('de', 'tripel.yaml')
 ORTE = G['orte']
+SAGEN = lade('atlas', 'de', 'sagen.yaml') or {}
 REG = Register(G, R, lade('atlas', 'de', 'register.yaml'))
 STELLE = {n: r['titel'] for r in R['raeume'].values() for t in r['teile'] for n in t['orte']}
 KOPF = '% Erzeugt von tools/atlas.py aus daten/atlas/de – nicht von Hand ändern.\n'
@@ -88,6 +89,9 @@ def kulisse(n):
         z.append('\\weg{%d}{%s}{%s}{%s}{%s}' % (w['ziel'], tex(ORTE[w['ziel']]['name']), '{:,}'.format(w['meilen']).replace(',', '.'), tex(w['dauer']), tex(', '.join(w['mittel']))))
     z.append('\\end{wegetafel}')
     if n in reise.O: z += ['\\reisefuehrer', REG.text(re.sub(r'(^|\n\n)(Sehenswert|Baukunst|Kultur und Sport|Verkehrsanbindung): ', r'\1\\stichwort{\2}', absaetze('\n\n'.join(reise.absaetze(n)))), n)]
+    if n in SAGEN:  # Ursprungssage, abgesetzt am Ende der Beschreibung (Gestalt: \sagenart in main-atlas.tex)
+        t = SAGEN[n]['thema']
+        z.append('\\begin{sage}{%s}\n%s\n\\end{sage}' % (tex(t[0].upper() + t[1:]), REG.text(initiale(absaetze(SAGEN[n]['text']), n), n)))
     z.insert(1, '\\nochoffen{%d}{%d}' % (n not in reise.O, not geschichte(n)))
     return '\n'.join(z) + '\n'
 

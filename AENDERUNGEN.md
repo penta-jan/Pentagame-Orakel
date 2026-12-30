@@ -18,7 +18,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Die bestehenden Bücher ändern sich nicht.
 - **Atlas: Sprichwörter über Ost und West** (Jan) im Abschnitt „Himmel“, weil es im Osten nachts nie ganz dunkel wird.
 - **Atlas: Himmel in jeder Weltgegend** (Jan): Sonnenuntergang und Vollplanet auf dem Steinmeer, dazu Osten, Westen, Ozeane und Polargegenden;
-  je ein Absatz „Himmel“ in den Kapiteln 2 bis 5, einer über die Pole in Kapitel 1.
+  je ein Absatz „Himmel“ in den Kapiteln 2 bis 5, einer über die Pole in Kapitel 1. Nachgebessert: Zwielicht (Sonne und Vollplanet gleich hell, zwei Schatten),
+  das Steinmeer als Spiegel nach dem Regen, der spiegelglatte Ozean nur als seltene Ausnahme.
+  Globus: Schalter „Zwielicht“ zeigt die Zone, in der der Planet knapp über dem Horizont steht.
 - **Atlas: Aussehen des großen Planeten** (Jan): ein Gasriese mit Streifen in fünf Farben und vielen Wirbeln; in Großstadt schaut man besser nicht hin.
 - **Atlas und Globus: Inseln** (Jan): Schlangeninsel → Drachenrücken, Südostinseln → Frostinseln (Nördliche und Südliche Frostinsel), Große Ringinsel →
   Pentanesien, Kleine Ringinsel → Urlaubsinsel, Nordinseln → Streuselinseln. Dazu Natternkopf → Drachenkopf, Schlangenwald → Drachenwald; die Sage von

@@ -20,7 +20,12 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Ort heißt (Große Sternwarte, Jagdhaus, vier Wirtshäuser, die sich für das erste halten, Reste der ersten Härterei).
 - **Atlas: Sakralbauten** (Jan): neue Stelle in Kapitel 1 über verschiedene Religionen, Pilger, Orden und Klöster; zwei freche Stellen
   gestrichen. Zehn große Sakralbauten haben Reliquien oder Bräuche bekommen, Orden gibt es in Sternwarte, Gehöft und Kräuterhaus.
-- **Atlas: Finsternisse** (Jan): neuer Absatz in Kapitel 1; zweimal im Jahr drei Wochen lang täglich, im Steinmeer am Mittag.
+- **Atlas: der große Planet steht über der Ostküste** (Jan; vorher über der Mitte des Steinmeers), fast senkrecht über Großstadt. Drudien hat
+  helle Nächte, Westien dunkle, auf dem Steinmeer steht er niedrig im Osten. Neu: Phasen im Lauf eines Tages, Polarlichter, Abendstern mit
+  Fünfstern alle acht Jahre. Geändert: Abschnitt „Himmel“, Klima, Steckbriefe aller Orte, 36 Ortstexte.
+- **Atlas: Abschnitt „Kulte und Kalender“** (Jan): Finsternisse (zweimal im Jahr drei Wochen, zugleich mit der Flaute), Durchgang, Großes
+  Jahr, Tafel der Feste und Wallfahrten, Rat zur Unterkunft. Drei Gebirgswege sind Pilgerwege: 12–54, 26–27 und die Wege um 43.
+- **Atlas: Gaben an den Strom** (Jan): Flussschwinde, Köhlerlichtung und Wassersturz hängen als Pilgerorte zusammen.
 - **Atlas: Reiseführertexte für alle 60 Kulissen** (Jan: erst die Beschreibungen, die Geschichten ruhen vorerst): 46 neue Texte in
   `daten/atlas/de/reisefuehrer.yaml`. `tools/reise.py` setzt jetzt den Dativ („in fünf Tagen“); Gruppen ohne Karte beginnen nicht mehr
   mit einer fast leeren Seite.

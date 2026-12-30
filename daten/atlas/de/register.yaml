@@ -197,11 +197,14 @@ Bühne und Sport:
   Theater: '(?:Heckentheater|Theater\b|Abschiedstheater|liegt das Nest)'
 Leute, Bräuche und Merkwürdiges:
   Abschied mit Musik: Verabschiedet wird
+  Abendstern: '(?:Abendstern|Morgenstern)s?\b'
   Altertümer: Altertümer
   Auswanderer: '(?:Wer auswandert|Auswander(?:er|n)\b)'
+  Durchgang: Das ist der Durchgang @kap
   Ebbe und Flut: '(?:Die Flut kommt|Ebbe\b)'
   Finsternisse: Finsternis(?:se)?\b
   Flaute: Flaute\b
+  Großes Jahr: Große Jahr\b
   Hafenmeisterin:
   Handzeichen: (?:Gesprochen wird|Gepredigt wird|sprach) mit den Händen|mit den Händen
   Heiße Quellen: heiße[nr]? Quellen?|heißes Wasser
@@ -213,7 +216,8 @@ Leute, Bräuche und Merkwürdiges:
   Neugeborenes Land: Boden, der jünger ist
   Orden und Klöster: Orden\b|Ordensgründers|Klöster\b|Kloster\b|gehört zu einer Gemeinschaft
   Pfiffe: Pfiffen|wird gepfiffen
-  Pilger: Pilger\b
+  Pilger: Pilgern?\b
+  Polarlichter: Kronen aus Licht @kap
   Piraten:
   Planet, großer: große Planet\b @kap
   Religionen: Religionen\b

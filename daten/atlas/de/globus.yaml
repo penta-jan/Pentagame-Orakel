@@ -136,7 +136,7 @@ orte:
     umgebung: alter Krater, ringsum ein Wall; innen Savanne
     wasser: Kein Fluss. Brunnen am Kratergrund, Regen im Sommer.
     zone: 6° Süd, heiß und trocken
-    planet: fast senkrecht über dir
+    planet: nur vom östlichen Kraterwall aus zu sehen, und nur der Rand
     pflanzen: Schirmbäume, hohes Gras
     tiere: Herden großer Grasfresser. Bodenbrüter bauen gemeinsam Lehmkuppeln, in denen viele Familien brüten.
     art: Oase
@@ -190,7 +190,7 @@ orte:
     umgebung: Wüste und Steppe, im Westen der schwarze Lavastein, nach Osten die Schlucht
     wasser: Klarer Fluss an der Quelle, 8.800 m³/s, mehr als die Donau. Er steigt am Fuß der Felskante ohne Lärm aus einem riesigen blauen Quelltopf, klar und das ganze Jahr gleich kühl, das Gegenstück zu Wassersturz. Dann läuft er in die Schlucht und ist erst bei 57 schiffbar. Oben auf dem Stein ist es trocken.
     zone: 9° Süd, heiß und trocken
-    planet: 42° hoch am Himmel
+    planet: 47° hoch im Osten
     pflanzen: Dornbüsche, wilde Reben mit tiefen Wurzeln
     tiere: Kletternde Huftiere fressen nur ganz reife Früchte und verbreiten so die besten Sorten. Echsen lecken nachts Tau.
     art: Steinküste
@@ -325,7 +325,7 @@ orte:
     umgebung: etwas Kulturland, sonst Nadelwald
     wasser: 'Moorfluss, 5.200 m³/s, fast wie die Donau: 1.500 Fuß breit, 26 Fuß tief. Im Nordsommer gut doppelt so viel, im Winter unter dem Eis kaum ein Zehntel. Die Brücke ist lang, das Dorf lebt von ihr.'
     zone: 64° Nord, kalt
-    planet: genau auf dem Horizont
+    planet: 26° hoch im Süden
     pflanzen: Moorwald, Weiden, dicke Moospolster
     tiere: Otterartige, deren Fell im Wasser aufquillt und dicht wird. Trocken gefallen frieren sie.
     art: Flusstal
@@ -377,7 +377,7 @@ orte:
     umgebung: etwas Kulturland, sonst Nadelwald und Tundra
     wasser: Kein Fluss. Bäche und Moorwasser, vor der Tür das Meer.
     zone: 75° Nord, kühl
-    planet: nie zu sehen
+    planet: nie zu sehen; manchmal ein Schein im Nordwesten
     pflanzen: Erlenbruch, sehr langsam wachsende Nadelbäume
     tiere: 'Winterschläfer: Die größten Tiere ruhen sieben Monate. Käferlarven, die zehn Jahre im Holz reifen.'
     art: Küste
@@ -529,7 +529,7 @@ orte:
     umgebung: fast nur Kulturland; ursprünglich Savanne und Laubwald; ein See in der Nähe
     wasser: Großer See. Der Oasenfluss bringt 2.000 m³/s, knapp ein Rhein, und fließt unter dem Steinmeer weiter; ein sichtbarer Abfluss fehlt.
     zone: 16° Nord, warm, mit Trockenzeit
-    planet: 46° hoch am Himmel
+    planet: 40° hoch im Osten
     pflanzen: Kiefern in Felsspalten, Trockenrasen
     tiere: Vögel, die Bruthöhlen in den weichen Fels meißeln; später ziehen Fledermäuse und Schlangen ein.
     art: Gebirge
@@ -580,7 +580,7 @@ orte:
     umgebung: Sümpfe und Savanne, dahinter das Steinmeer
     wasser: Großer Strom, 6.900 m³/s, größer als die Donau. Er kommt aus den Sümpfen, fällt in einer kurzen Schlucht rund 150 Fuß und verschwindet unter dem Steinmeer, dreimal der Niagara. Ringsum flaches, langsames Sumpfwasser meilenweit, auf dem man mit dem Kanu fährt; in der Schlucht fährt niemand. Man kann um das Ende des Flusses herumgehen.
     zone: 17° Nord, warm, mit Trockenzeit
-    planet: 64° hoch am Himmel
+    planet: nie zu sehen
     pflanzen: Kräuterwiesen, Obstgehölze
     tiere: Breitschnäuzige Herdentiere brechen den Boden um, Vogelschwärme folgen ihnen und säen dabei aus.
     art: Flussebene
@@ -696,7 +696,7 @@ orte:
     umgebung: viel Kulturland, dazu Nadelwald; ein See in der Nähe
     wasser: 'Großer Strom, 27.000 m³/s, zehnmal der Rhein: zwei Drittel Meile breit, 50 Fuß tief. Beherrscht alles; man hört ihn, bevor man die Stadt sieht. Die Brücke ist das größte Bauwerk weit und breit, im Winter mit Eisgang.'
     zone: 60° Süd, kalt
-    planet: dicht über dem Horizont
+    planet: nie zu sehen
     pflanzen: Flechten, Zwergsträucher, Krüppelkiefern
     tiere: Fische mit Saugmaul stehen in reißenden Bächen und drehen sich mit jeder Strömung. Greifvögel mit schweren Knochen.
     art: Flusstal
@@ -748,7 +748,7 @@ orte:
     umgebung: Bergweide und Grassteppe zwischen dem großen Kratersee und einer Bucht des Steinmeers
     wasser: Kratersee, zur Hälfte unter Eis. Ein paar Gletscherbäche (zusammen gut 100 m³/s) laufen hinein.
     zone: 39° Süd, warm, mit Trockenzeit
-    planet: 51° hoch am Himmel
+    planet: zur Hälfte über dem Horizont, im Osten
     pflanzen: Polsterpflanzen, vereinzelt uralte Bäume
     tiere: Langlebige Tiere mit Hornplatten, an deren Narben man ihr Alter abliest. Nager unter der Rinde.
     art: Gebirge
@@ -795,7 +795,7 @@ orte:
     umgebung: Steinwüste
     wasser: Junger Gebirgsfluss, 160 m³/s wie der Neckar, nur zur Schmelze reißend, im Winter fast trocken.
     zone: 39° Süd, heiß und trocken
-    planet: 41° hoch am Himmel
+    planet: 25° hoch im Osten
     pflanzen: Sukkulenten mit dicker Rinde
     tiere: Höhlentiere mit großen Vorräten; eines verschließt tagsüber mit seinem gepanzerten Rücken den Eingang.
     art: Gebirge
@@ -851,7 +851,7 @@ orte:
     umgebung: Kulturland und Grassteppe zwischen Steinmeer und Laubwald
     wasser: Kein Fluss am Ort, nur Bäche aus dem Wald. Der Oasenfluss ist gut zwei Wochen entfernt; auf dem Weg nach 18 geht man durch eine Furt.
     zone: 32° Nord, warm, mit Trockenzeit
-    planet: 51° hoch am Himmel
+    planet: 19° hoch im Osten
     pflanzen: Wildgetreide, Steppengras
     tiere: Körnerfresser ziehen mit der Reife vom Ufer in die Felder hinauf. Falken folgen ihnen.
     art: Steinküste
@@ -981,7 +981,7 @@ orte:
     umgebung: lange grüne Schlucht mitten im schwarzen Lavastein; unten Buschwald und der Große Strom
     wasser: 'Großer Strom, 12.000 m³/s, fast zweimal die Donau. Am nördlichen Ende der Spalte kommen er und der Quellenfluss aus dem Fels und vereinigen sich, am südlichen verschwindet das Wasser wieder: tief, kühl, schnell, 2.000 Fuß breit. Das Lauteste am Ort.'
     zone: am Äquator, warm, mit Trockenzeit
-    planet: 62° hoch am Himmel
+    planet: nie zu sehen
     pflanzen: Dichter Buschwald, viele Pilze
     tiere: Insektenstaaten halten Komposthaufen auf genauer Temperatur; Echsen legen heimlich ihre Eier hinein.
     art: Oase
@@ -1112,7 +1112,7 @@ orte:
     umgebung: erloschener Vulkan mitten im schwarzen Lavastein; an den Hängen Savanne, oben Asche
     wasser: Kein Fluss. Regenwasser, das sich am Berg staut, in Rinnen und Zisternen.
     zone: 11° Nord, heiß und trocken
-    planet: 64° hoch am Himmel
+    planet: 23° hoch im Osten
     pflanzen: Savanne, die regelmäßig brennt; Keimung nach dem Feuer
     tiere: Käfer riechen Rauch über weite Strecken und legen ihre Eier in warmes Holz. Vögel jagen vor der Flammenfront.
     art: Oase
@@ -1167,7 +1167,7 @@ orte:
     umgebung: etwas Kulturland, sonst Steinwüste
     wasser: Nebenfluss des Oasenflusses, 260 m³/s, etwas mehr als der Main, zur Schmelze doppelt, im Winter ein Bach unter Eis.
     zone: 36° Nord, heiß und trocken
-    planet: 26° hoch am Himmel
+    planet: 43° hoch im Südosten
     pflanzen: Eisenharte Dornbäume
     tiere: Huftiere mit federnden Stirnplatten; ihre Kämpfe hört man meilenweit. Spechte hämmern im selben Takt.
     art: Gebirge
@@ -1224,7 +1224,7 @@ orte:
     umgebung: viel Kulturland, dazu Laubwald
     wasser: 'Großer Strom, 23.000 m³/s, achtmal der Rhein: eine halbe Meile breit, 50 Fuß tief, eiskalt neben den heißen Quellen. 14 Meilen flussauf in der Schlucht der größte Wasserfall des Mondes; bei Nordwind hört man ihn. Hinüber nur mit der Fähre.'
     zone: 63° Süd, kühl
-    planet: 16° hoch am Himmel
+    planet: nie zu sehen
     pflanzen: Farne in den Schluchten, Hartlaub auf den Graten
     tiere: An heißen Quellen baden im Winter viele Arten zugleich, jede in genau ihrem Abstand.
     art: Flusstal
@@ -1295,7 +1295,7 @@ orte:
     umgebung: Steinwüste und Bergweide
     wasser: Kein Fluss. Ein Schmelzbach (bis 50 m³/s im Sommer), der in der Salzwüste verschwindet.
     zone: 43° Süd, heiß und trocken
-    planet: 44° hoch am Himmel
+    planet: nie zu sehen
     pflanzen: Fast nur Salzkräuter und Krustenflechten
     tiere: 'Verwerter: Fast jedes Tier wohnt im Panzer, Bau oder Knochen eines anderen.'
     art: Gebirge
@@ -1354,7 +1354,7 @@ orte:
     umgebung: Steppe und nackter Stein; im Norden der schwarze Lavastein, im Westen die Große Schlucht
     wasser: Großer Strom, 17.500 m³/s, wie der Mississippi. Er kommt unter dem Steinmeer hervor und stürzt auf mehreren Meilen Breite rund 500 Fuß tief in die Große Schlucht, siebenmal der Niagara. Man hört ihn schon einen Tag vorher, bei Südwind sieht man die Wolke meilenweit draußen auf dem Stein. Die Felswand ist tausend Fuß hoch, das Wasser kommt auf halber Höhe heraus. Oben an der Kante gibt es keinen Tropfen; Esel tragen das Trinkwasser die Serpentinen herauf. Befahren lässt sich der Strom weder unter dem Stein noch in der Schlucht.
     zone: 32° Süd, heiß und trocken
-    planet: 40° hoch am Himmel
+    planet: nie zu sehen
     pflanzen: Dornkugeln, die der Wind rollt
     tiere: 'Wachgemeinschaften aus drei Arten: eine sieht, eine hört, eine riecht.'
     art: Steinküste
@@ -1413,7 +1413,7 @@ orte:
     umgebung: etwas Kulturland, sonst Nadelwald und Marsch
     wasser: 'Kalter Fluss an der Mündung, 35.000 m³/s, der wasserreichste Strom des Mondes: drei Viertel Meile breit, 60 Fuß tief. Im Nordsommer fast das Dreifache, mit Eisschollen; im Winter ein Zehntel unter dickem Eis.'
     zone: 72° Nord, kühl
-    planet: nie zu sehen
+    planet: 11° hoch im Südwesten
     pflanzen: Farnwald, wintergrün
     tiere: In der längsten Nacht sammelt sich alles an den warmen Quellen. Leuchtkäfer schlüpfen genau dann.
     art: Küste
@@ -1491,7 +1491,7 @@ orte:
     umgebung: viel Kulturland, dazu Nadelwald; ein See in der Nähe
     wasser: Moorfluss am Oberlauf, 2.100 m³/s im Mittel, so viel wie der Rhein. Die Furt geht nur im Herbst bei Niedrigwasser (200 m³/s, ein breites, flaches Kiesbett); im Winter geht man übers Eis, im Sommer braucht man das Boot.
     zone: 57° Nord, kalt
-    planet: dicht über dem Horizont
+    planet: 32° hoch im Süden
     pflanzen: Moose, Algenmatten
     tiere: Vögel lassen hartschalige Beute auf heiße Steine fallen und dann ins kalte Wasser, bis sie springt.
     art: Flusstal
@@ -1634,7 +1634,7 @@ orte:
     umgebung: Nadelwald
     wasser: 'Großer Strom, 31.000 m³/s, wie der Jangtse: drei Viertel Meile breit, 55 Fuß tief, langsam, zwischen Mooren. Die letzte Brücke muss eine Schiffbrücke oder ein Riesenbau sein.'
     zone: 65° Süd, kalt
-    planet: knapp unter dem Horizont, nur sein Schein ist zu sehen
+    planet: nie zu sehen
     pflanzen: Heide, Quellmoore
     tiere: Grabtiere mit Schaufelpfoten legen Wasserlöcher frei. In der Tiefe leben blinde, helle Krebse.
     art: Flusstal
@@ -1705,7 +1705,7 @@ orte:
     umgebung: Nadelwald
     wasser: 'Gletscherfluss, 700 m³/s, beinahe die Elbe: 550 Fuß breit, milchig grau vom Gletscher. Hinter dem Haus stürzt er in Stufen gut 500 Fuß hinab. Im Südsommer das Dreifache, im Winter ein stiller Eisfall.'
     zone: 63° Süd, kühl
-    planet: 23° hoch am Himmel
+    planet: nie zu sehen
     pflanzen: Würzkräuter, Polsterstauden
     tiere: Kleine Pflanzenfresser wählen Kräuter nach ihrem Befinden und behandeln Wunden mit Harz.
     art: Gebirge
@@ -1778,7 +1778,7 @@ orte:
     umgebung: Grassteppe und Lavagestein
     wasser: Kein Fluss. Ein Schmelzbach vom Eis, im Spätsommer versiegt er.
     zone: 51° Süd, heiß und trocken
-    planet: 20° hoch am Himmel
+    planet: 32° hoch im Nordosten
     pflanzen: Trockene Büschelgräser, leicht brennbar
     tiere: Käfer, die zwei Stoffe mischen und heiß verspritzen. Fast alles Leben ist nachts unterwegs.
     art: Gebirge
@@ -1841,7 +1841,7 @@ orte:
     umgebung: Tafelberg hoch über dem schwarzen Lavastein; oben blühende Savanne
     wasser: Kein Fluss. Regenwasser in Tümpeln und Krügen, sonst nichts.
     zone: 21° Süd, warm, mit Trockenzeit
-    planet: 63° hoch am Himmel
+    planet: nie zu sehen
     pflanzen: Blütenreiche Steppe, Sonnenwender
     tiere: Echsen und Insekten drehen sich mit der Sonne; Elterntiere rücken die Jungen in den wärmsten Fleck.
     art: Oase
@@ -1899,7 +1899,7 @@ orte:
     umgebung: Grassteppe
     wasser: Kein großer Fluss, ein Bergfluss von 50 m³/s, zweimal die Spree.
     zone: am Äquator, heiß und trocken
-    planet: dicht über dem Horizont
+    planet: 77° hoch im Osten
     pflanzen: Harte Gräser, Aloen
     tiere: Töpfervögel brennen ihre Lehmnester in der Sonne hart und nutzen sie über Generationen.
     art: Gebirge
@@ -2031,7 +2031,7 @@ orte:
     umgebung: fast nur Kulturland; ursprünglich kühler Regenwald und Nadelwald
     wasser: Sumpf mit hundert Wasserläufen, langsam und braun. Die Mündung des Moorflusses (8.000 m³/s, wie die Wolga) liegt 30 Meilen weiter, sein Hochwasser reicht im Sommer bis zu den Gärten.
     zone: 62° Nord, kühl
-    planet: nie zu sehen
+    planet: 22° hoch im Südwesten
     pflanzen: Kräuterreiche Sümpfe mit Inseln
     tiere: Fische, die Algengärten anlegen und jäten. Vögel mit schwimmenden Nestern, am Schilf vertäut.
     art: Küste
@@ -2098,7 +2098,7 @@ orte:
     umgebung: viel Kulturland, dazu Nadelwald und kühler Regenwald; ein See in der Nähe
     wasser: 'Moorfluss, 7.000 m³/s, größer als die Donau: 1.800 Fuß breit, 30 Fuß tief, kurz vorher noch ein großer See. Drei Monate Eis.'
     zone: 66° Nord, kalt
-    planet: knapp unter dem Horizont, nur sein Schein ist zu sehen
+    planet: 22° hoch im Südwesten
     pflanzen: Seggen, Moos
     tiere: Watvögel sieben mit Lamellenschnäbeln den Schlamm; jede Art hat ihre eigene Maschenweite.
     art: Flusstal
@@ -2166,7 +2166,7 @@ orte:
     umgebung: etwas Kulturland, sonst kühler Regenwald und Lavagestein
     wasser: Bäche (bis 50 m³/s) und Priele; Ebbe und Flut machen mehr aus als der Fluss.
     zone: 47° Nord, kühl
-    planet: nie zu sehen
+    planet: 27° hoch im Südwesten
     pflanzen: Salzwiesen, Queller
     tiere: Krabben formen bei Ebbe Kugeln aus Schlick, die trocknen müssen, bevor die Flut kommt; darin liegen die Eier.
     art: Insel
@@ -2240,7 +2240,7 @@ orte:
     umgebung: grüne Hügel wie Inseln im schwarzen Lavastein; darauf Gestrüpp
     wasser: Kein Fluss. Rinnsale nach dem Regen, dazwischen gegrabene Löcher.
     zone: 3° Süd, warm, mit Trockenzeit
-    planet: 70° hoch am Himmel
+    planet: 20° hoch im Osten
     pflanzen: Verfilztes Gestrüpp
     tiere: Nager türmen Reisighaufen auf, haushoch und jahrhundertealt, mit Dutzenden Untermietern.
     art: Oase
@@ -2302,7 +2302,7 @@ orte:
     umgebung: etwas Kulturland, sonst Nadelwald und Laubwald
     wasser: 'Mündungsgebiet: der Nesterfluss vor der Tür (3.900 m³/s) und 30 Meilen weiter der Große Strom (32.000 m³/s). Zusammen ein Delta wie am Jangtse; süßes Wasser bis weit ins Meer, Schlamm, wandernde Inseln.'
     zone: 63° Süd, kühl
-    planet: knapp unter dem Horizont, nur sein Schein ist zu sehen
+    planet: nie zu sehen
     pflanzen: 'Sehr üppig: Sumpfwald auf Stelzwurzeln'
     tiere: Kletternde Fische, Baumotter. Ganze Tiergemeinden leben an einem einzigen Stamm, jede in ihrer Höhe.
     art: Küste
@@ -2374,7 +2374,7 @@ orte:
     umgebung: Laubwald
     wasser: Ostfluss am Oberlauf, 200 m³/s wie der Main, klar und schnell, das ganze Jahr Wasser. Ein Steg genügt.
     zone: 33° Nord, warm, mit Trockenzeit
-    planet: dicht über dem Horizont
+    planet: 57° hoch im Süden
     pflanzen: Zähes Buschland
     tiere: Hauerträger schärfen ihre Zähne an Wurzeln und Steinen. Rabenartige benutzen Dornen als Werkzeug.
     art: Gebirge
@@ -2444,7 +2444,7 @@ orte:
     umgebung: Nadelwald; ein See in der Nähe
     wasser: 'Nordfluss, 2.300 m³/s, ein Rhein: 1.000 Fuß breit, 18 Fuß tief. Im Nordsommer dreimal so viel, im Winter fast nichts unter dem Eis. Lange Brücke auf hohen Pfeilern.'
     zone: 64° Nord, kalt
-    planet: genau auf dem Horizont
+    planet: nie zu sehen
     pflanzen: Nadelwald mit seltenen Samenjahren
     tiere: Häher verstecken im Herbst Tausende Samen; was sie vergessen, ist der Wald von morgen.
     art: Flusstal
@@ -2495,7 +2495,7 @@ orte:
     umgebung: Nadelwald
     wasser: Nordfluss am Oberlauf, 950 m³/s, wie die Elbe, im Sommer dreimal so viel. Die Furt geht nur im Herbst (90 m³/s, knietief und eiskalt), sonst Boot oder Eis. 14 Meilen flussauf stürzt er 450 Fuß ab, weiter oben noch einmal tausend.
     zone: 64° Nord, kalt
-    planet: dicht über dem Horizont
+    planet: nie zu sehen
     pflanzen: Algen, Moos, kaum Bäume
     tiere: Seetiere, die zwischen heißem Quellgrund und Eiswasser pendeln und davon einen glasharten Panzer bekommen.
     art: Flusstal
@@ -2564,7 +2564,7 @@ orte:
     umgebung: viel Kulturland, dazu Nadelwald
     wasser: 'Nordfluss, 15.000 m³/s, zweimal die Donau: eine halbe Meile breit, 40 Fuß tief. Im Frühsommer kommt das Hochwasser mit Eis und Holz. Flöße so groß wie ein Dorfplatz sind hier normal.'
     zone: 61° Nord, kalt
-    planet: knapp unter dem Horizont, nur sein Schein ist zu sehen
+    planet: nie zu sehen
     pflanzen: Bergwiesen, Flussmoose
     tiere: Wanderfische ziehen vom Hochland bis ins Tiefland; von ihnen lebt der ganze Flusslauf.
     art: Flusstal
@@ -2636,7 +2636,7 @@ orte:
     umgebung: viel Kulturland, dazu Grassteppe
     wasser: 'Quellenfluss, zwei Quellarme: am Dorf 400 m³/s, größer als die Weser, 15 Meilen weiter der zweite mit 1.200. Mit der Schmelze das Dreifache.'
     zone: 47° Nord, warm, mit Trockenzeit
-    planet: 28° hoch am Himmel
+    planet: nie zu sehen
     pflanzen: Karges Gras oben, feuchtes Grün in den Schluchten
     tiere: Koloniegräber ohne Augen und Fell; je tiefer die Kammer, desto wärmer und desto ranghöher ihr Bewohner.
     art: Gebirge
@@ -2690,7 +2690,7 @@ orte:
     umgebung: fast nur Kulturland; ursprünglich Laubwald und Trockenwald und Busch
     wasser: 'Trockenfluss, 1.550 m³/s, wie der Po, trotz des Namens das ganze Jahr recht gleichmäßig: 850 Fuß breit, 15 Fuß tief. Die Mühlen stehen am Ufer und auf verankerten Schiffen.'
     zone: am Äquator, kühl
-    planet: knapp unter dem Horizont, nur sein Schein ist zu sehen
+    planet: nie zu sehen
     pflanzen: Grasland an Quellhorizonten
     tiere: Käfer fangen auf den Tafelbergen Nebel mit dem Rücken. Bergziegen kommen täglich zur selben Stunde ans Wasser.
     art: Flusstal
@@ -2742,7 +2742,7 @@ orte:
     umgebung: Steppe diesseits der Schlucht, Wald jenseits; im Süden der schwarze Lavastein
     wasser: Quellenfluss, 5.000 m³/s, zweimal der Rhein. Er kommt durch eine lange Schlucht, stürzt rund 200 Fuß tief in ein Loch unter der Kante des Steinmeers und kommt nicht wieder heraus, erst 400 Meilen weiter in Köhlerlichtung (15). Mit der Schmelze im Nordsommer das Dreifache. Man kann um das Ende des Flusses herumgehen, eine Brücke braucht niemand.
     zone: 19° Nord, warm, mit Trockenzeit
-    planet: 40° hoch am Himmel
+    planet: nie zu sehen
     pflanzen: Lichter Kiefernwald
     tiere: Gleithörnchen, die nur von sterbenden, hohen Bäumen starten. Spechte zeigen an, welcher als Nächster fällt.
     art: Steinküste
@@ -2793,7 +2793,7 @@ orte:
     umgebung: Steinwüste und Lavagestein
     wasser: 'Schmelzwasser vom Eis ringsum, das in der Mulde zusammenläuft: im Sommer ein Bach bis zu einem kleinen Fluss (160 m³/s am Muldenrand), im Winter still.'
     zone: 49° Nord, heiß und trocken
-    planet: 15° hoch am Himmel
+    planet: nie zu sehen
     pflanzen: Harzige Sträucher
     tiere: 'Frühaufsteher: Vögel spalten Zweige nach Larven, solange der Tau kühlt. Um neun ist alles still.'
     art: Gebirge
@@ -2853,7 +2853,7 @@ orte:
     umgebung: fast nur Kulturland; ursprünglich Laubwald
     wasser: 'Trockenfluss in der Lindenschlucht, 1.400 m³/s, etwas weniger als der Po, 800 Fuß breit und 15 Fuß tief, gleichmäßig: gut zum Schiffbau.'
     zone: 7° Nord, kühl
-    planet: knapp unter dem Horizont, nur sein Schein ist zu sehen
+    planet: nie zu sehen
     pflanzen: Schluchtwald, Linden
     tiere: Höhlenbrüter; die Küken springen am ersten Tag aus dem Stamm direkt in den Bach. Wasserläufer, handgroß.
     art: Flusstal
@@ -2904,7 +2904,7 @@ orte:
     umgebung: etwas Kulturland, sonst Laubwald
     wasser: Bergfluss von 200 m³/s, wie die Isar, aus der Wand heraus; reißend zur Schmelze.
     zone: 35° Nord, warm, mit Trockenzeit
-    planet: dicht über dem Horizont
+    planet: nie zu sehen
     pflanzen: Buschwald auf Grus
     tiere: Wespen und Schwalben bauen in dünnen Schichten; jede muss trocknen, bevor die nächste kommt.
     art: Gebirge
@@ -2971,7 +2971,7 @@ orte:
     umgebung: Grassteppe und Bergweide
     wasser: Kein Fluss. Ein Bach in der Schlucht, im Sommer trocken; die nächste sichere Quelle ist zehn Tage entfernt.
     zone: 13° Nord, heiß und trocken
-    planet: dicht über dem Horizont
+    planet: nie zu sehen
     pflanzen: Fast kahl; Pflanzen, die Metall speichern
     tiere: Tiere graben nach Salz und Erz. Ihre festen Pfade sind die einzigen Wege im Land.
     art: Gebirge
@@ -3035,7 +3035,7 @@ orte:
     umgebung: Steinwüste und Steppe, davor der schwarze Lavastein
     wasser: Kein Fluss, kein Bach. Brunnen.
     zone: am Äquator, heiß und trocken
-    planet: 43° hoch am Himmel
+    planet: nie zu sehen
     pflanzen: Kahl, vereinzelt Flechten
     tiere: Kleine Raubtiere in Gruppen mit ständig besetztem Wachposten. Abgelöst wird nach der Schattenlänge.
     art: Steinküste
@@ -3099,7 +3099,7 @@ orte:
     umgebung: viel Kulturland, dazu Trockenwald und Busch
     wasser: Trockenfluss am Oberlauf, 860 m³/s, wie die Elbe, gleichmäßig. Die Furt ist eine breite Kiesschwelle (1.500 Fuß, hüfttief), nur in der Trockenzeit und mit Vorsicht. 30 Meilen flussauf stürzt er 540 Fuß aus den Bergen.
     zone: 7° Nord, warm, mit Trockenzeit
-    planet: dicht über dem Horizont
+    planet: nie zu sehen
     pflanzen: Raues Gras, einzelne Büsche
     tiere: Hirschartige kämpfen im Herbst bis zur Erschöpfung; die Klügeren sparen sich für das Frühjahr auf.
     art: Flusstal
@@ -3161,7 +3161,7 @@ orte:
     umgebung: fast nur Kulturland; ursprünglich Tropenwald und kühler Regenwald
     wasser: Südlicher Küstenfluss an der Mündung, 2.500 m³/s, ein Rhein. Große Schiffe laufen ein.
     zone: 31° Süd, warm und feucht
-    planet: nie zu sehen
+    planet: 53° hoch im Nordwesten
     pflanzen: Sehr üppige Blumenwiesen, Obst
     tiere: Bestäuber in allen Größen, vom Käfer bis zum Vogel. Die Herden werfen genau zur Blüte.
     art: Küste
@@ -3240,7 +3240,7 @@ orte:
     umgebung: fast nur Kulturland; ursprünglich kühler Regenwald
     wasser: Mündung des Eisflusses in der Nähe, 7.300 m³/s, größer als die Donau; daher das Treibholz am Strand.
     zone: 52° Süd, kühl
-    planet: nie zu sehen
+    planet: 33° hoch im Nordwesten
     pflanzen: Üppiger Auwald, Treibholz schlägt Wurzeln
     tiere: Mit jedem Hochwasser kommen neue Arten auf Treibholz an. Frösche mit zwei Heimatufern.
     art: Küste
@@ -3308,7 +3308,7 @@ orte:
     umgebung: fast nur Kulturland; ursprünglich Laubwald
     wasser: 'Klarer Fluss, 14.000 m³/s, zweimal die Donau: eine halbe Meile breit, 40 Fuß tief, klar bis zum Grund, das ganze Jahr fast gleich. Die Brücke ist der Stolz der Stadt.'
     zone: 20° Süd, kühl
-    planet: genau auf dem Horizont
+    planet: 70° hoch im Norden
     pflanzen: Bergweiden, Zwergwald
     tiere: Wolltiere, die sich ohne Schur kaum bewegen könnten; Vögel erledigen das und polstern damit ihre Nester.
     art: Flusstal
@@ -3362,7 +3362,7 @@ orte:
     umgebung: etwas Kulturland, sonst Nadelwald; ein See in der Nähe
     wasser: 'Eisfluss, 6.900 m³/s, wie die Donau: 1.800 Fuß breit, 30 Fuß tief, zwischen zwei Seen ruhig. Im Südsommer gut das Doppelte.'
     zone: 55° Süd, kalt
-    planet: knapp unter dem Horizont, nur sein Schein ist zu sehen
+    planet: 34° hoch im Norden
     pflanzen: Tundra, Moos
     tiere: Tiere wechseln das Fell mit dem Schnee. Leittiere prüfen das Eis mit den Hufen, bevor die Herde folgt.
     art: Flusstal
@@ -3414,7 +3414,7 @@ orte:
     umgebung: fast nur Kulturland; ursprünglich Laubwald und Nadelwald
     wasser: 'Eisfluss, 5.800 m³/s, fast die Donau: 1.600 Fuß breit, 28 Fuß tief. Im Südsommer fast das Dreifache, im Winter ein Zehntel unter Eis.'
     zone: 58° Süd, kalt
-    planet: genau auf dem Horizont
+    planet: 32° hoch im Norden
     pflanzen: Krüppelbirken, späte Blüte
     tiere: Große Würfe, von denen wenige überleben. Frösche, die im Winter durchfrieren und im Frühjahr auftauen.
     art: Flusstal
@@ -3470,7 +3470,7 @@ orte:
     umgebung: etwas Kulturland, sonst Nadelwald; ein See in der Nähe
     wasser: Eisfluss in der Moosschlucht, 3.500 m³/s, mehr als der Rhein, im Südsommer das Dreifache. Die Furt geht nur im Herbst bei Niedrigwasser (300 m³/s), im Winter übers Eis. Flussauf zwei große Fälle, 80 und 87 Meilen entfernt.
     zone: 62° Süd, kühl
-    planet: dicht über dem Horizont
+    planet: 27° hoch im Norden
     pflanzen: Moosige Schluchten, darüber Trockenhänge
     tiere: Gepanzerte Langsamtiere an tiefen Quellen; Fressfeinde warten meist vergebens.
     art: Flusstal
@@ -3535,7 +3535,7 @@ orte:
     umgebung: etwas Kulturland, sonst kühler Regenwald und Lavagestein
     wasser: Bäche und heiße Quellen, kein Fluss.
     zone: 41° Süd, kühl
-    planet: nie zu sehen
+    planet: 32° hoch im Nordwesten
     pflanzen: Pilze, nach Regen rasch Gras
     tiere: 'Salamander, Schnecken, Würmer: ein stilles Land. Sie bereiten den Boden für alle anderen.'
     art: Insel
@@ -3609,7 +3609,7 @@ orte:
     umgebung: viel Kulturland, dazu Tropenwald
     wasser: Nördlicher Küstenfluss an der Mündung, 1.500 m³/s, wie der Po, 800 Fuß breit.
     zone: 11° Süd, warm und feucht
-    planet: knapp unter dem Horizont, nur sein Schein ist zu sehen
+    planet: 74° hoch im Nordwesten
     pflanzen: Schnell wucherndes Röhricht
     tiere: Weidegänger halten Lichtungen offen, sonst wäre in zwei Jahren alles zu. Wildschweine an den heißen Quellen.
     art: Küste
@@ -3685,7 +3685,7 @@ orte:
     umgebung: fast nur Kulturland, so weit man sieht; an den Ufern Silberbüsche
     wasser: Klarer Fluss, 13.000 m³/s, zweimal die Donau, im Nordwinter etwas mehr, sonst fast immer gleich. In der Schlucht eng und tief; an der Furt teilt er sich über ein meilenbreites Kiesbett in viele Arme. Die flachen kann man durchwaten, über den Hauptarm setzt ein Boot.
     zone: 24° Süd, warm, mit Trockenzeit
-    planet: dicht über dem Horizont
+    planet: 62° hoch im Nordosten
     pflanzen: Silberblättrige Sträucher
     tiere: Fischschwärme wie Spiegel. Vögel, deren Gefieder erst nach der dritten Mauser glänzt.
     art: Flusstal
@@ -3744,7 +3744,7 @@ orte:
     umgebung: fast nur Kulturland; ursprünglich Laubwald
     wasser: 'Klarer Fluss, 14.800 m³/s, gut zweimal die Donau: eine halbe Meile breit, 40 Fuß tief. Die Klärteiche speist nicht er selbst, sondern ein Graben von weit oberhalb. In den Seitenschluchten klare Bäche.'
     zone: 9° Süd, kühl
-    planet: genau auf dem Horizont
+    planet: fast senkrecht am Himmel
     pflanzen: Schluchtfarne an klaren Bächen
     tiere: Muscheln, die über hundert Jahre alt werden und das Wasser filtern. Krebse nur dort, wo es klar ist.
     art: Flusstal
@@ -3796,7 +3796,7 @@ orte:
     umgebung: etwas Kulturland, sonst Tropenwald und Lavagestein
     wasser: Kurze Urwaldflüsse, der größte 70 m³/s, nach jedem Regen lehmrot. Ringsum das Rote Watt, bei Ebbe bis 25 Meilen breit, mit Prielen und einer tiefen Rinne für die großen Schiffe.
     zone: 4° Nord, warm und feucht
-    planet: nie zu sehen
+    planet: 38° hoch im Westen
     pflanzen: Schlingpflanzen, Ufergehölze; auf den Halligen Salzwiesen
     tiere: Vögel graben zu Tausenden Brutröhren in die Lehmwände; andere fressen Lehm gegen giftige Samen.
     art: Insel
@@ -3870,7 +3870,7 @@ orte:
     umgebung: fast nur Kulturland; ursprünglich Laubwald
     wasser: Klarer Fluss an der Mündung, 15.500 m³/s, ein majestätischer Strom wie der Mississippi, hier in vier breiten Armen mit Wiesen, die im Hochwasser untergehen.
     zone: 6° Süd, kühl
-    planet: knapp unter dem Horizont, nur sein Schein ist zu sehen
+    planet: fast senkrecht am Himmel
     pflanzen: Überschwemmungswiesen, kurz und üppig grün
     tiere: Lungenfische warten im Schlamm auf die nächste Flut. Herden folgen dem zurückweichenden Wasser.
     art: Küste

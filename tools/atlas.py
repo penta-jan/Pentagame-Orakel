@@ -139,7 +139,7 @@ def tafeln():
 if __name__ == '__main__':
     alle = [n for r in R['raeume'].values() for t in r['teile'] for n in t['orte']]
     if sorted(alle) != list(range(1, 61)): raise SystemExit('raeume.yaml: jede Kulisse muss genau einmal vorkommen (doppelt oder fehlend: %s)' % sorted(set(n for n in range(1, 61) if alle.count(n) != 1)))
-    # Jahrfünfte und die Stockwerke von Ziegelstadt sind im Fünfersystem notiert: keine Ziffern 5 bis 9
+    # Jahrfünfte und die Stockwerke von Ziegelhausen sind im Fünfersystem notiert: keine Ziffern 5 bis 9
     texte = ' '.join(str(v) for o in reise.O.values() for v in o.values()) + open(os.path.join(WURZEL, 'kapitel', 'atlas', 'de', 'mond.tex'), encoding='utf-8').read() + geschichte(59)
     falsch = [a for l in re.findall(r'(\d+)\. (?:bis zum (\d+)\. )?(?:Jahrfünft|Stock)|Stock (\d+)', texte) for a in l if re.search('[5-9]', a)]
     if falsch: raise SystemExit('Jahrfünft oder Stockwerk mit Ziffer 5 bis 9 (Fünfersystem): %s' % ', '.join(falsch))

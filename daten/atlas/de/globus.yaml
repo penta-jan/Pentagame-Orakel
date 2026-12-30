@@ -4102,7 +4102,7 @@ namen:
     - 66.0
     - 1.1
   - nr: G9
-    name: Steppenberge
+    name: Namenlose Einöde
     text: eigener Höhenzug; rund 190 Meilen lang
     ort:
     - 40.6
@@ -4206,7 +4206,7 @@ namen:
     - -1.4
   - nr: P7
     name: Einsamer Reiter
-    text: höchster Gipfel der Steppenberge; einsam, nahe 12; rund 10.600 Fuß
+    text: höchster Gipfel der Namenlosen Einöde; einsam, nahe 12; rund 10.600 Fuß
     ort:
     - 41.0
     - -26.2
@@ -4555,7 +4555,7 @@ namen:
     - 30.8
     - -42.7
   - nr: F30
-    name: Kraterseefluss
+    name: Lethe
     text: verschwindet unter dem Eis; durch die Schlucht C5; rund 450 Meilen
     ort:
     - 32.7
@@ -5075,7 +5075,7 @@ namen:
     - -29.2
     - -66.0
   - nr: W20
-    name: Kraterseewald
+    name: Wald des Vergessens
     text: Nadelwald; 43.000 Quadratmeilen, 47° Süd
     ort:
     - 26.4
@@ -5166,7 +5166,7 @@ namen:
     - 56.2
     - 19.9
   - nr: T4
-    name: Drudische Steppe
+    name: Namenlose Einöde
     text: Steppe; 120.000 Quadratmeilen, 17° Süd
     ort:
     - 56.7
@@ -5190,25 +5190,25 @@ namen:
     - -56.7
     - 17.0
   - nr: T9
-    name: Steppe der Langeweile
+    name: Langweilige Steppe
     text: Steppe; mit 46; 56.000 Quadratmeilen, 9° Nord
     ort:
     - -69.0
     - 2.3
   - nr: T10
-    name: Steppe der Langeweile
+    name: Langweilige Steppe
     text: Steppe; mit 47; 46.000 Quadratmeilen, 7° Süd
     ort:
     - -61.2
     - -6.2
   - nr: T11
-    name: Steppe der Langeweile
+    name: Langweilige Steppe
     text: Steppe; 110.000 Quadratmeilen, 24° Süd
     ort:
     - -56.0
     - -19.3
   - nr: T12
-    name: Steppe der Langeweile
+    name: Langweilige Steppe
     text: Steppe; 52.000 Quadratmeilen, 14° Süd
     ort:
     - -80.7
@@ -5240,7 +5240,7 @@ namen:
     - 19.0
   - nr: X5
     name: ''
-    text: 'Kraterseefluss: vier große Fälle hintereinander, zusammen rund 900 Fuß, 3.300 m³/s. Niemand wohnt dort'
+    text: 'Lethe: vier große Fälle hintereinander, zusammen rund 900 Fuß, 3.300 m³/s. Niemand wohnt dort'
     ort:
     - 30.0
     - -59.0

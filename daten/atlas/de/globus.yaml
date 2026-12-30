@@ -585,6 +585,9 @@ orte:
     tiere: Breitschnäuzige Herdentiere brechen den Boden um, Vogelschwärme folgen ihnen und säen dabei aus.
     art: Flussebene
     klima: Wind – Feuchte – Hitze
+    jahreslauf:
+    - Der Fluss
+    - Hochwasser im Nordsommer, im Nordwinter nur ein Zwanzigstel davon
     land: flache Vulkanhügel, weite Ebene; tiefe, durchwurzelte Braunerde
     wetter: Winter 18°, Sommer 31°, 1.350 mm Regen im Jahr
     wege:
@@ -986,6 +989,9 @@ orte:
     tiere: Insektenstaaten halten Komposthaufen auf genauer Temperatur; Echsen legen heimlich ihre Eier hinein.
     art: Oase
     klima: Hitze – Feuchte – Wind
+    jahreslauf:
+    - Der Fluss
+    - Hochwasser im Nordsommer, im Nordwinter nur ein Zwanzigstel davon
     land: tiefe Spalte zwischen steilen Wänden; vulkanische Asche, fruchtbar
     wetter: Winter 24°, Sommer 31°, 1.150 mm Regen im Jahr
     wege:
@@ -1359,6 +1365,9 @@ orte:
     tiere: 'Wachgemeinschaften aus drei Arten: eine sieht, eine hört, eine riecht.'
     art: Steinküste
     klima: Hitze – Trockenheit – Wind
+    jahreslauf:
+    - Der Fluss
+    - Hochwasser im Nordsommer, im Nordwinter ein Sechstel davon
     land: tausend Fuß hohe Felswand zwischen Steinmeer und Schlucht; erstarrte Lava, Erzkrusten
     wetter: Winter 7°, Sommer 41°, 250 mm Regen im Jahr
     wege:
@@ -2747,6 +2756,9 @@ orte:
     tiere: Gleithörnchen, die nur von sterbenden, hohen Bäumen starten. Spechte zeigen an, welcher als Nächster fällt.
     art: Steinküste
     klima: Trockenheit – Feuchte – Wind
+    jahreslauf:
+    - Der Fluss
+    - Hochwasser im Nordsommer, im Nordwinter kaum ein Zehntel davon
     land: Felskante zwischen Schlucht und Steinmeer; Löss auf Fels
     wetter: Winter 5°, Sommer 25°, 800 mm Regen im Jahr
     wege:

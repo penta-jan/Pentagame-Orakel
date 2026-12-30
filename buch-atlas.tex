@@ -37,9 +37,9 @@
 
 % ---- Kapitel und Einleitungen ----
 \newcommand{\akapitel}[1]{\chapter{#1}\markboth{#1}{}}
-\newcommand{\abschnitt}[1]{\needspace{5\baselineskip}\section{#1}\markright{#1}}
+\newcommand{\abschnitt}[1]{\Needspace{5\baselineskip}\section{#1}\markright{#1}}
 % \raum{Nordwest}: ein Teilraum innerhalb eines Abschnitts
-\newcommand{\raum}[1]{\par\needspace{3\baselineskip}\medskip\noindent\textbf{#1.}\enspace\ignorespaces}
+\newcommand{\raum}[1]{\par\Needspace{3\baselineskip}\medskip\noindent\textbf{#1.}\enspace\ignorespaces}
 \newcommand{\karte}[2]{\begin{figure}[p]\centering
   \includegraphics[width=\linewidth,height=0.86\textheight,keepaspectratio]{bilder/atlas/karte-#1.jpg}\par\smallskip{\small\itshape #2\par}\end{figure}}
 \newcolumntype{L}{>{\RaggedRight\arraybackslash}X}
@@ -47,7 +47,7 @@
 % Tafel: \tafelanfang \begin{xltabular}{\linewidth}{…} … \end{xltabular}\tafelende (xltabular verträgt keine eigene Umgebung darum herum)
 \newcommand{\tafelanfang}{\par\medskip\begingroup\footnotesize\setlength{\tabcolsep}{0.5em}\renewcommand{\arraystretch}{1.12}\setlength{\LTpre}{0pt}\setlength{\LTpost}{0pt}}
 \newcommand{\tafelende}{\par\endgroup\medskip}
-\newcommand{\tafeltitel}[1]{\par\needspace{8\baselineskip}\medskip\noindent\textbf{\small #1}\par\nopagebreak}
+\newcommand{\tafeltitel}[1]{\par\Needspace{8\baselineskip}\medskip\noindent\textbf{\small #1}\par\nopagebreak}
 
 % ---- Kulissen ----
 \newif\ifgruppenkopf% ohne Karte steht die Überschrift der Gruppe über der ersten Kulisse statt allein auf einer Seite
@@ -73,7 +73,7 @@
 \newenvironment{steckbrief}{\begingroup\footnotesize\setlength{\tabcolsep}{0.5em}\renewcommand{\arraystretch}{1.12}\setlength{\LTpre}{0pt}\setlength{\LTpost}{0pt}%
   \longtable{@{}>{\itshape}p{5.2em}>{\RaggedRight\arraybackslash}p{\dimexpr\linewidth-5.2em-1em\relax}@{}}\toprule\endfirsthead\endhead}{\endlongtable\endgroup}
 \newcommand{\zeile}[2]{#1 & #2 \\}
-\newenvironment{wegetafel}{\par\medskip\needspace{7\baselineskip}\begingroup\footnotesize\setlength{\tabcolsep}{0.5em}\renewcommand{\arraystretch}{1.12}\setlength{\LTpre}{0pt}\setlength{\LTpost}{0pt}%
+\newenvironment{wegetafel}{\par\medskip\Needspace{7\baselineskip}\begingroup\footnotesize\setlength{\tabcolsep}{0.5em}\renewcommand{\arraystretch}{1.12}\setlength{\LTpre}{0pt}\setlength{\LTpost}{0pt}%
   \longtable{@{}>{\raggedleft\arraybackslash}p{1.1em}>{\RaggedRight\arraybackslash}p{9em}>{\raggedleft\arraybackslash}p{2.8em}>{\RaggedRight\arraybackslash}p{5.1em}>{\RaggedRight\arraybackslash}p{\dimexpr\linewidth-20.4em-5.05em\relax}>{\raggedleft\arraybackslash}p{2.4em}@{}}%
   \toprule\multicolumn{2}{@{}l}{\itshape Wege nach} & \itshape Meilen & \itshape Dauer & \itshape womit & \itshape Seite \\\midrule\endfirsthead\endhead\bottomrule\endlastfoot}{\endlongtable\endgroup}
 \newcommand{\weg}[5]{\ort{#1} & \zurkulisse{#1}{#2} & #3 & #4 & #5 & \seitevon{#1} \\}
@@ -85,7 +85,7 @@
   \ifmitatlas\else\addcontentsline{toc}{subsection}{\texorpdfstring{\tocnr{#1}\enspace}{#1 }#2}\markright{#1\enspace #2}{\noindent\Large\bfseries #1\enspace·\enspace #2\par}\nopagebreak\medskip\fi
   {\raggedleft\small\itshape\parbox{0.68\linewidth}{\raggedleft #3}\par}\vspace{1.2\baselineskip}\noindent\ignorespaces}
 % Empfehlungen für die Weiterreise unter der Geschichte: \weiter{Weg, Meilen, Dauer}{Nr}{Name}{Rundreise, falls es deren nächste Station ist}
-\newenvironment{weiterreise}{\par\bigskip\begingroup\footnotesize\RaggedRight\setlength{\parindent}{0pt}\setlength{\parskip}{0.25\baselineskip}\needspace{4\baselineskip}{\itshape Weiter\par}\nopagebreak}{\par\endgroup}
+\newenvironment{weiterreise}{\par\bigskip\begingroup\footnotesize\RaggedRight\setlength{\parindent}{0pt}\setlength{\parskip}{0.25\baselineskip}\Needspace{4\baselineskip}{\itshape Weiter\par}\nopagebreak}{\par\endgroup}
 \newcommand{\weiter}[4]{{\hangindent=1.2em #1: \zurkulisse{#2}{\textbf{lies #2~#3}}\ifmitatlas, Seite~\seitevon{#2}\fi\if\relax\detokenize{#4}\relax\else\ \textit{(#4)}\fi\par}}
 % solange Texte fehlen, steht das klein und grau über dem Steckbrief
 % \nochoffen{Reiseführertext fehlt: 1/0}{Geschichte fehlt: 1/0}
@@ -102,8 +102,8 @@
 \newcommand{\reg}[1]{\leavevmode\protected@write\@auxout{}{\string\regseite{#1}{\thepage}}}
 \newcommand{\regseite}[2]{\global\@namedef{regseite@#1}{#2}}
 \makeatother
-\newcommand{\reggruppe}[1]{\par\needspace{4\baselineskip}\addvspace{\baselineskip}\noindent\textbf{\small #1}\par\nopagebreak\smallskip}
-\newcommand{\regbuchstabe}[1]{\par\needspace{3\baselineskip}\addvspace{0.5\baselineskip}\noindent\textbf{#1}\par\nopagebreak}
+\newcommand{\reggruppe}[1]{\par\Needspace{4\baselineskip}\addvspace{\baselineskip}\noindent\textbf{\small #1}\par\nopagebreak\smallskip}
+\newcommand{\regbuchstabe}[1]{\par\Needspace{3\baselineskip}\addvspace{0.5\baselineskip}\noindent\textbf{#1}\par\nopagebreak}
 \ExplSyntaxOn
 \seq_new:N \l_atlas_seiten_seq
 \tl_new:N \l_atlas_haupt_tl
@@ -145,7 +145,7 @@
 \or
   \newenvironment{sage}[1]{\clearpage\null\vspace{0.12\textheight}\sageninitiale\sagentitel{#1}\bigskip\noindent\ignorespaces}{\par\schlussstern}
 \or
-  \newenvironment{sage}[1]{\par\bigskip\needspace{8\baselineskip}\sagentitel{#1}\begingroup\sageninitiale\sagenschrift\noindent\ignorespaces}{\par\endgroup\bigskip}
+  \newenvironment{sage}[1]{\par\bigskip\Needspace{8\baselineskip}\sagentitel{#1}\begingroup\sageninitiale\sagenschrift\noindent\ignorespaces}{\par\endgroup\bigskip}
 \fi
 
 % ---- Atlas und Geschichten: zusammen oder getrennt (Schalter in main-atlas.tex) ----

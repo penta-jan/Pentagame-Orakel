@@ -3966,7 +3966,7 @@ handel:
   meilen: 500
   hin: 9 Tage
   zurueck: 8 Tage
-  waren: Getreide, Schnaps und Gäste zur Ringinsel, Butter, Käse und dieselben Gäste zurück, nur ohne Geld.
+  waren: Getreide, Schnaps und Gäste nach Pentanesien, Butter, Käse und dieselben Gäste zurück, nur ohne Geld.
 - von: 22
   nach: 33
   meilen: 550
@@ -3990,7 +3990,7 @@ handel:
   meilen: 500
   hin: 3 Wochen
   zurueck: 10 Tage
-  waren: Um die Schlangeninsel herum. Über die Berge geht niemand, also fährt man.
+  waren: Um den Drachenrücken herum. Über die Berge geht niemand, also fährt man.
 - von: 33
   nach: 59
   meilen: 700
@@ -4044,7 +4044,7 @@ handel:
   meilen: 1400
   hin: 4 Wochen
   zurueck: 4 Wochen
-  waren: Aus dem Norden zur Schlangeninsel. Fisch, Salz und Töpferware gegen Salzfleisch und alles, was in den Lagerhäusern liegt.
+  waren: Aus dem Norden zum Drachenrücken. Fisch, Salz und Töpferware gegen Salzfleisch und alles, was in den Lagerhäusern liegt.
 - von: 24
   nach: 59
   meilen: 1300
@@ -4284,7 +4284,7 @@ namen:
     - -159.4
     - 2.2
   - nr: V7
-    name: Natternkopf
+    name: Drachenkopf
     text: tätig; bei 24, 34° Nord; rund 3.900 Fuß
     ort:
     - -148.1
@@ -4822,13 +4822,13 @@ namen:
     - 3.1
   inseln:
   - nr: I1
-    name: Nordinseln
+    name: Streuselinseln
     text: unbewohnt; 880 Quadratmeilen, 63° Nord
     ort:
     - -175.7
     - 63.4
   - nr: I2
-    name: Nordinseln
+    name: Streuselinseln
     text: unbewohnt; 490 Quadratmeilen, 62° Nord
     ort:
     - -166.8
@@ -4852,13 +4852,13 @@ namen:
     - 171.5
     - 27.8
   - nr: I6
-    name: Kleine Ringinsel
+    name: Urlaubsinsel
     text: unbewohnt; 5.900 Quadratmeilen, 21° Nord
     ort:
     - -177.6
     - 21.1
   - nr: I7
-    name: Schlangeninsel
+    name: Drachenrücken
     text: mit 14 und 24; 58.000 Quadratmeilen, 18° Nord
     ort:
     - -149.7
@@ -4906,25 +4906,25 @@ namen:
     - -178.9
     - -23.2
   - nr: I15
-    name: Große Ringinsel
-    text: mit 30; 20.000 Quadratmeilen, 48° Süd
+    name: Pentanesien
+    text: mit 30; zwei Inseln um die Lagune; 20.000 Quadratmeilen, 48° Süd
     ort:
     - -161.2
     - -52.0
   - nr: I16
-    name: Südostinseln
+    name: Frostinseln
     text: unbewohnt; 1.200 Quadratmeilen, 51° Süd
     ort:
     - 144.1
     - -49.7
   - nr: I17
-    name: Südostinseln
+    name: Südliche Frostinsel
     text: unbewohnt; 12.000 Quadratmeilen, 51° Süd
     ort:
     - 134.3
     - -48.2
   - nr: I18
-    name: Südostinseln
+    name: Nördliche Frostinsel
     text: mit 55; 19.000 Quadratmeilen, 34° Süd
     ort:
     - 144.1
@@ -4937,7 +4937,7 @@ namen:
     - -21.5
   - nr: I20
     name: ''
-    text: im Großen Kratersee, nahe 11; unbewohnt; 2.500 Quadratmeilen, 50° Süd
+    text: im Meer des Vergessens, nahe 11; unbewohnt; 2.500 Quadratmeilen, 50° Süd
     ort:
     - 6.0
     - -49.5
@@ -5099,7 +5099,7 @@ namen:
     - -73.2
     - 27.7
   - nr: W31
-    name: Schlangenwald
+    name: Drachenwald
     text: Tropenwald und kühler Regenwald; mit 14 und 24; 53.000 Quadratmeilen, 17° Nord
     ort:
     - -157.2

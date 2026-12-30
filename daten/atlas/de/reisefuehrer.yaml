@@ -141,7 +141,7 @@
 
     Der nächste Nachbar ist Hirtendorf, {meilen 40} Meilen im Osten. Man führt die Esel über einen Pass, {pass 40} Fuß hoch, und geht dann lange auf einem Pfad durch den Wald, der an den Kreuzungen keine Schilder hat, dafür mehr Kreuzungen als nötig. Zuletzt kommt eine Landstraße. Man rechnet {dauer 40}.
 
-    Nach Härterei im Norden sind es {meilen 38} Meilen und {dauer 38}. Der Pass ist {pass 38} Fuß hoch, dahinter fährt man {meilen 38 eis} Meilen mit dem Schlitten über das Eis, und dann hat man auf einmal einen Bach neben sich. Das ist der Nordfluss. Man reitet mit ihm bergab und kann zusehen, wie er größer wird. Am letzten Tag vor dem Ziel stürzt er über eine Felswand, viereinhalbhundert Fuß tief, und man versteht sein eigenes Wort nicht mehr. In der Gegenrichtung braucht man {rueck 38}.
+    Nach Härterei im Norden sind es {meilen 38} Meilen und {dauer 38}. Der Pass ist {pass 38} Fuß hoch, dahinter fährt man {meilen 38 eis} Meilen mit dem Schlitten über das Eis, und dann hat man auf einmal einen Bach neben sich. Das ist der Nordfluss. Man reitet mit ihm bergab und kann zusehen, wie er größer wird. Am letzten Tag vor dem Ziel stürzt er über eine Felswand, viereinhalbhundert Fuß tief, und man versteht sein eigenes Wort nicht mehr. In der Gegenrichtung braucht man {rueck 38}. Im Winter und im Frühling liegt der Schnee zu hoch für die Esel, und das sagen sie einem auch.
 
     Nach Bauplatz geht es nach Südwesten, {meilen 45} Meilen an den Nordbergen entlang. Zwei Pässe liegen am Weg, dazwischen und danach kommt Wald, in dem man das Packpferd führt und meistens allein ist. Das dauert {dauer 45}.
 
@@ -270,7 +270,7 @@
 
     Nach Nordwesten führt ein Weg bis ans Eismeer. Winterhafen ist {meilen 5} Meilen entfernt. Man reitet durch Wald, Tundra und Sumpf und dann noch einmal durch alle drei, zuletzt auf Dämmen. Das dauert {dauer 5}, dann riecht es nach Tang.
 
-    Die übrigen Wege gehen über die Nordberge. Nach Warme Mulde im Süden sind es {meilen 43} Meilen und {dauer 43}, mit einem Pass von {pass 43} Fuß und einem Stück Gletscher dahinter, über das man den Schlitten nimmt. Nach Hirtendorf im Südosten sind es {meilen 40} Meilen. Man führt die Esel über drei Pässe, der höchste liegt {pass 40} Fuß hoch, und nach {dauer 40} steht man auf einmal in der Sonne.
+    Die übrigen Wege gehen über die Nordberge. Nach Warme Mulde im Süden sind es {meilen 43} Meilen und {dauer 43}, mit einem Pass von {pass 43} Fuß und einem Stück Gletscher dahinter, über das man den Schlitten nimmt. Nach Hirtendorf im Südosten sind es {meilen 40} Meilen. Man führt die Esel über drei Pässe, der höchste liegt {pass 40} Fuß hoch, und nach {dauer 40} steht man auf einmal in der Sonne. Beide Wege schneien zu, der nach Hirtendorf für vier Monate, der nach Warme Mulde für sechs. Nur zur längsten Nacht wird er gespurt, und wer danach zurückwill, beeilt sich.
 
 40:
   name: Hirtendorf
@@ -285,7 +285,7 @@
 
     Nach Südosten geht es über die Wetterwand nach Kautschukmarkt, {meilen 8} Meilen. Die erste Hälfte steigt man mit Eseln durch die Berge, die zweite sitzt man im Kanu, denn hinter dem Gebirge liegt der größte Sumpf des Mondes. Nach {dauer 8} hat man beides satt.
 
-    Warme Mulde liegt {meilen 43} Meilen im Westen, mitten im Eis, und ist trotzdem der nächste Nachbar. Man geht durch Wald, führt das Packpferd und überquert einen Pass, {pass 43} Fuß hoch. Das dauert {dauer 43}. Nach Härterei jenseits der Berge braucht man {dauer 38}, für {meilen 38} Meilen und drei Pässe, von denen immer mindestens einer zugeschneit ist.
+    Warme Mulde liegt {meilen 43} Meilen im Westen, mitten im Eis, und ist trotzdem der nächste Nachbar. Man geht durch Wald, führt das Packpferd und überquert einen Pass, {pass 43} Fuß hoch. Das dauert {dauer 43}. Nach Härterei jenseits der Berge braucht man {dauer 38}, für {meilen 38} Meilen und drei Pässe, von denen im Frühling immer mindestens einer zugeschneit ist.
 
 41:
   name: Mühlenstadt
@@ -412,7 +412,7 @@
 
     Erreichbar ist das Haus von überall schlecht. Der nächste Ort ist Torfstich im Südwesten, {meilen 25} Meilen durch Nadelwald, für die man {dauer 25} braucht. Nach Wassersturz im Norden sind es {meilen 21} Meilen. Es geht über einen Pass von {pass 21} Fuß, dann wochenlang auf einem Waldpfad, der streckenweise verschwindet, und am Ende die Kehren hinauf. Dafür rechnet man {dauer 21}. Wer oben gleich weiterfährt, kommt mit dem Segelwagen nach Sternwarte. Das sind dann {meilen 28} Meilen und {dauer 28}.
 
-    Nach Osten kommt man nur über das Eis. Nach Baumschule nimmt man den Schlitten, der oben am Waldrand wartet, und fährt fünfhundertfünfzig Meilen über Gletscher, auf denen nichts zu sehen ist als die eigene Spur. Alles zusammen sind es {meilen 53} Meilen und {dauer 53}. Nach Schutzhütte, noch weiter östlich, geht es über den zugefrorenen Teil des Großen Kratersees und über einen Pass von {pass 27} Fuß, {meilen 27} Meilen weit. Man ist {dauer 27} unterwegs und sollte vorher noch einmal Suppe nehmen. Gebahnt hat diesen Weg allein das Teefass.
+    Nach Osten kommt man nur über das Eis. Nach Baumschule nimmt man den Schlitten, der oben am Waldrand wartet, und fährt fünfhundertfünfzig Meilen über Gletscher, auf denen nichts zu sehen ist als die eigene Spur. Alles zusammen sind es {meilen 53} Meilen und {dauer 53}. Nach Schutzhütte, noch weiter östlich, geht es über den zugefrorenen Teil des Großen Kratersees und über einen Pass von {pass 27} Fuß, {meilen 27} Meilen weit. Man ist {dauer 27} unterwegs und sollte vorher noch einmal Suppe nehmen. Gebahnt hat diesen Weg allein das Teefass. Einen Monat lang, kurz bevor es taut, ist der Schnee stärker.
 
 # ---- Ostküste (29.12.2026) ----
 32:
@@ -917,7 +917,7 @@
 
     Nach Schutzhütte im Kahlen Gebirge fährt man über Blaue Quelle, {meilen 27} Meilen nach Südosten. Nach dem Stein kommen Wüste, Steppe und Wald, zum Teil ohne Weg, und dann drei Pässe, der höchste {pass 27} Fuß. Man ist {dauer 27} unterwegs. Das Reisig auf dem Esel zündet man unterwegs besser nicht an, denn dort wird es erwartet.
 
-    Die weiteste Reise geht nach Nordwesten, nach Warme Mulde. Sie führt über Kautschukmarkt, dann am Rand einer Steinbucht entlang und monatelang auf Waldpfaden in die Nordberge, {meilen 43} Meilen, und dauert {dauer 43}. Warum es diesen Weg gibt, weiß niemand mehr. Aber beide Enden halten ihn sauber.
+    Die weiteste Reise geht nach Nordwesten, nach Warme Mulde. Sie führt über Kautschukmarkt, dann am Rand einer Steinbucht entlang und monatelang auf Waldpfaden in die Nordberge, {meilen 43} Meilen, und dauert {dauer 43}. Warum es diesen Weg gibt, weiß niemand mehr. Aber beide Enden halten ihn sauber. Nur gegen den Schnee kommen sie vier Monate im Jahr nicht an.
 
 17:
   name: Aschegärten

@@ -15,7 +15,9 @@ Der drehbare Globus mit den sechzig Kulissen, Wegen, Handelsrouten, Klimazonen u
 | `daten.json`, `namen.json` | erzeugt von `tools/globus.py`, nicht von Hand ändern |
 | `vegetation.jpg`, `zonen.jpg`, `karte.jpg`, `barrieren.jpg` | Texturen (4096 × 2048, Länge −180° bis 180°); `vegetation.jpg` ist auch die Vorlage der Atlaskarten |
 | `g_*.png` | Ebenen der Namen (Länder, Wälder, Steppen, Gebirge, Küsten, Meere) |
+| `jahr/` | Monatskarten: `t_*.jpg` Temperatur, `s_*.png` Schnee und Packeis |
 | `gelaende/` | Geländemodell: `gelaende.py` lädt es und stellt die Arbeitsdateien wieder her |
+| `gelaende/jahreszeiten.py` | rechnet Temperatur, Schnee und Packeis je Monat (`bilder`) und den Schnee auf den Pässen (`paesse`) |
 | `gelaende/skripte/` | Arbeitsskripte, mit denen Gelände, Klima, Flüsse, Vegetation, Steinmeer, Watt und Einwohnerzahlen entstanden sind |
 
 Die Arbeitsskripte sind als Beleg abgelegt, nicht als fertiges Programm: Sie bauen aufeinander auf, enthalten feste Pfade (`/tmp/g`) und

@@ -4102,8 +4102,8 @@ namen:
     - 66.0
     - 1.1
   - nr: G9
-    name: Namenlose Einöde
-    text: eigener Höhenzug; rund 190 Meilen lang
+    name: ''
+    text: eigener Höhenzug in der Namenlosen Einöde; rund 190 Meilen lang
     ort:
     - 40.6
     - -25.9
@@ -5160,7 +5160,7 @@ namen:
     - 58.7
     - 31.6
   - nr: T2
-    name: Große Wüste
+    name: Sandwüste
     text: Sandwüste; mit 7 und 29; 190.000 Quadratmeilen, 10° Nord
     ort:
     - 56.2
@@ -5172,7 +5172,7 @@ namen:
     - 56.7
     - -18.1
   - nr: T5
-    name: Südliche Steppe
+    name: Namenlose Einöde
     text: Steppe; Rest am Rand des Steinmeers, 23° Süd
     ort:
     - 33.8

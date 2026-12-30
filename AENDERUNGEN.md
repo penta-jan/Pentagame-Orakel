@@ -16,6 +16,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Atlas und Geschichten stehen während der Entwicklung zusammen und sind für zwei Bücher vorbereitet (Schalter `\ohnegeschichten`
   und `\nurgeschichten` in `main-atlas.tex`). `daten/atlas/de/` ist ab jetzt die maßgebliche Fassung der Texte.
   Die bestehenden Bücher ändern sich nicht.
+- **Atlas: Sprichwörter über Ost und West** (Jan) im Abschnitt „Himmel“, weil es im Osten nachts nie ganz dunkel wird.
 - **Atlas und Globus: Inseln** (Jan): Schlangeninsel → Drachenrücken, Südostinseln → Frostinseln (Nördliche und Südliche Frostinsel), Große Ringinsel →
   Pentanesien, Kleine Ringinsel → Urlaubsinsel, Nordinseln → Streuselinseln. Dazu Natternkopf → Drachenkopf, Schlangenwald → Drachenwald; die Sage von
   Neue Siedlung erzählt jetzt von einem Drachen.

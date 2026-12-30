@@ -693,11 +693,11 @@ orte:
     - -60.0
     schauplatz: Strombrück am Riesenstrom, Felder am Wasser, dahinter der Wald
     siedlung: Kleinstadt, rund 15.000 Leute
-    handel: Liefert Getreide, Brückenzoll. Braucht Holz, Tuch.
+    handel: Liefert Getreide, Liegeplätze. Braucht Holz, Tuch.
     bild: Der Anker
-    lage: Brücke am Mittellauf (Großer Strom)
+    lage: Stadt auf Inseln im Mittellauf (Großer Strom)
     umgebung: viel Kulturland, dazu Nadelwald; ein See in der Nähe
-    wasser: 'Großer Strom, 27.000 m³/s, zehnmal der Rhein: zwei Drittel Meile breit, 50 Fuß tief. Beherrscht alles; man hört ihn, bevor man die Stadt sieht. Die Brücke ist das größte Bauwerk weit und breit, im Winter mit Eisgang.'
+    wasser: 'Großer Strom, 27.000 m³/s, zehnmal der Rhein: mit den Inseln eine gute Meile breit, 40 Fuß tief. Beherrscht alles; man hört ihn, bevor man die Stadt sieht. Die Stadt liegt auf Inseln mitten darin; im Südfrühling Eisgang.'
     zone: 60° Süd, kalt
     planet: nie zu sehen
     pflanzen: Flechten, Zwergsträucher, Krüppelkiefern
@@ -1635,13 +1635,13 @@ orte:
     ort:
     - -100.3
     - -65.2
-    schauplatz: Torfstecherort in der Heide, bei der letzten Brücke
+    schauplatz: Torfstecherort in der Heide, bei der Schiffbrücke
     siedlung: Kleinstadt, rund 8.000 Leute
     handel: Liefert Torf; Umschlag vom Flussboot aufs Meer. Braucht Getreide, Holz.
     bild: Der Schacht
     lage: Brücke am Unterlauf (Großer Strom)
     umgebung: Nadelwald
-    wasser: 'Großer Strom, 31.000 m³/s, wie der Jangtse: drei Viertel Meile breit, 55 Fuß tief, langsam, zwischen Mooren. Die letzte Brücke muss eine Schiffbrücke oder ein Riesenbau sein.'
+    wasser: 'Großer Strom, 31.000 m³/s, wie der Jangtse: eine Meile breit, 40 Fuß tief, langsam, zwischen Mooren. Die einzige Brücke ist eine Schiffbrücke.'
     zone: 65° Süd, kalt
     planet: nie zu sehen
     pflanzen: Heide, Quellmoore
@@ -4803,7 +4803,7 @@ namen:
     - -152.0
     - -45.0
   - nr: M10
-    name: Bucht von Südwestien
+    name: Bucht von Stromland
     text: Bucht oder Meerenge; 4.900 Quadratmeilen, 53° Süd
     ort:
     - -130.7
@@ -5045,19 +5045,19 @@ namen:
     - -85.1
     - -29.7
   - nr: W15
-    name: Südwestwald
+    name: Stromwald
     text: kühler Regenwald; 40.000 Quadratmeilen, 54° Süd
     ort:
     - -113.4
     - -53.8
   - nr: W16
-    name: Südwestwald
+    name: Stromwald
     text: Nadelwald; mit 10, 25 und 35; 67.000 Quadratmeilen, 66° Süd
     ort:
     - -77.8
     - -66.7
   - nr: W17
-    name: Südwestwald
+    name: Stromwald
     text: Laubwald; mit 19; 39.000 Quadratmeilen, 59° Süd
     ort:
     - -57.1

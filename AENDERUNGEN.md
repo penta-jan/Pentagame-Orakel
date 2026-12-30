@@ -16,6 +16,11 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Atlas und Geschichten stehen während der Entwicklung zusammen und sind für zwei Bücher vorbereitet (Schalter `\ohnegeschichten`
   und `\nurgeschichten` in `main-atlas.tex`). `daten/atlas/de/` ist ab jetzt die maßgebliche Fassung der Texte.
   Die bestehenden Bücher ändern sich nicht.
+- **Atlas: Sehenswert bei allen Orten** (Jan): Auch die 29 kleinen Kulissen haben jetzt einen Absatz „Sehenswert“, meist über das, wonach der
+  Ort heißt (Große Sternwarte, Jagdhaus, vier Wirtshäuser, die sich für das erste halten, Reste der ersten Härterei).
+- **Atlas: Sakralbauten** (Jan): neue Stelle in Kapitel 1 über verschiedene Religionen, Pilger, Orden und Klöster; zwei freche Stellen
+  gestrichen. Zehn große Sakralbauten haben Reliquien oder Bräuche bekommen, Orden gibt es in Sternwarte, Gehöft und Kräuterhaus.
+- **Atlas: Finsternisse** (Jan): neuer Absatz in Kapitel 1; zweimal im Jahr drei Wochen lang täglich, im Steinmeer am Mittag.
 - **Atlas: Reiseführertexte für alle 60 Kulissen** (Jan: erst die Beschreibungen, die Geschichten ruhen vorerst): 46 neue Texte in
   `daten/atlas/de/reisefuehrer.yaml`. `tools/reise.py` setzt jetzt den Dativ („in fünf Tagen“); Gruppen ohne Karte beginnen nicht mehr
   mit einer fast leeren Seite.

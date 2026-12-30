@@ -145,6 +145,7 @@ Bauwerke und Baustile:
   Fundhaus:
   Gartenturm:
   Glockentürme: Glockenturm
+  Große Sternwarte:
   Halle der Ringe:
   Insularer Manierismus:
   Kammer der falschen Dinge:
@@ -199,6 +200,7 @@ Leute, Bräuche und Merkwürdiges:
   Altertümer: Altertümer
   Auswanderer: '(?:Wer auswandert|Auswander(?:er|n)\b)'
   Ebbe und Flut: '(?:Die Flut kommt|Ebbe\b)'
+  Finsternisse: Finsternis(?:se)?\b
   Flaute: Flaute\b
   Hafenmeisterin:
   Handzeichen: (?:Gesprochen wird|Gepredigt wird|sprach) mit den Händen|mit den Händen
@@ -209,9 +211,12 @@ Leute, Bräuche und Merkwürdiges:
   Köhler: Köhler\b
   Münzen, falsche: '(?:falschen Münzen|falsche Zoll|Jede Münze)'
   Neugeborenes Land: Boden, der jünger ist
-  Pfiffe: Pfiffen
+  Orden und Klöster: Orden\b|Ordensgründers|Klöster\b|Kloster\b|gehört zu einer Gemeinschaft
+  Pfiffe: Pfiffen|wird gepfiffen
+  Pilger: Pilger\b
   Piraten:
   Planet, großer: große Planet\b @kap
+  Religionen: Religionen\b
   Quittungen: Quittung\w*|Zollquittung
   Räuber: Räuber
   Schlitten: Schlitten\b @kap

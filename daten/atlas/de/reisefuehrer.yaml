@@ -5,6 +5,9 @@
 
 46:
   name: Kupferhütte
+  sehenswert: |
+    Die alte Hütte, nach der der Ort heißt, steht am oberen Ende der Straße. Sie hat fünf Öfen in einem Ring, und vier davon sind kalt. Im fünften brennt seit der Gründung dasselbe Feuer, und zwar ein kleines, damit der Berg nichts merkt. Geschmolzen wird inzwischen nebenan. Das Dach der alten Hütte ist aus dem ersten Kupfer, das man hier gewonnen hat, heute so grün, dass man es von weitem für eine Wiese hält.
+
   hoehe_m: 1200
   szene: ["Zehn Tage bis zur nächsten Quelle (zweimal) = {tage 48}"]
   text: |
@@ -18,6 +21,9 @@
 
 47:
   name: Wachturm
+  sehenswert: |
+    Der Turm hat sechzig Stufen und oben fünf Fenster, und an jedem steht ein Stuhl. Vier schauen auf das Steinmeer, einer auf den Berg. Die Wachbücher füllen das ganze Erdgeschoss. Auf den meisten Seiten steht »nichts«, in sehr verschiedenen Handschriften, und wer Zeit hat, liest daraus, wie es dem Schreiber ging. Rot eingetragen sind nur der Regen und die Finsternisse.
+
   hoehe_m: 1400
   text: |
     Wachturm liegt genau am Äquator auf dem letzten Hügel der Westlichen Steppe. Vor ihm im Osten liegt das Steinmeer, eine Ebene aus schwarzem Lavastein, glatt wie ein Tisch und so weit, dass man vom anderen Ufer nur gehört hat. Darauf wächst kein Halm. Hinter dem Turm steigt das Land zu den Westerbergen an, die jung und zackig sind, und einer von ihnen raucht. Im Winter hat es zweiunddreißig Grad, im Sommer achtunddreißig, und wenn es einmal regnet, wird es ins Wachbuch eingetragen.
@@ -28,6 +34,11 @@
 
 28:
   name: Sternwarte
+  sehenswert: |
+    Die Große Sternwarte ist ein Hof voller Treppen, Bogen und Mauern, die alle in eine andere Richtung zeigen. Jede Mauer gehört zu einem Stern. Man stellt sich auf die richtige Stufe, wartet, bis er hinter der Kante verschwindet, und schreibt es auf. Daneben liegt die Alte Sternwarte, ein Kreis aus Steinen, von dem niemand mehr weiß, wie man ihn benutzt hat. Er stimmt aber noch.
+
+    Beide gehören einem Orden, der auf dem ganzen Mond Mitglieder hat. Zwei davon tun hier drei Jahre lang Dienst, dann kommt die Ablösung. Zur Finsternis kommen alle, die können. Dann stehen drei Wochen lang fünfhundert Zelte auf dem Berg, und jeden Tag kurz vor Mittag wird es dunkel. Wenn die Sterne herauskommen, sagt keiner ein Wort.
+
   hoehe_m: 800
   text: |
     Sternwarte liegt auf einem Tafelberg mitten im Steinmeer. Als die Lava kam, floss sie um ihn herum und blieb dreihundert Fuß unter der Kante stehen. Seither ist er eine Insel. Oben ist er flach und so groß, dass man zwei bis drei Tage von einem Rand zum anderen reitet. Der Boden besteht aus rissigem Lehm, hart wie gebrannt, und nach dem Regen blüht darauf die ganze Savanne. Hinter dem Rand kommt in jeder Richtung nur noch schwarzer Stein. Die Winter sind warm und trocken, die Sommer wärmer und feucht. Wer nachts ein Licht sieht, hat es selbst angezündet.
@@ -56,6 +67,9 @@
 
 22:
   name: Fährhaus
+  sehenswert: |
+    Das erste Fährhaus steht unter Wasser. Der Fluss hat sich ein neues Bett gesucht, und bei Ebbe schaut noch der Schornstein heraus. Das zweite hat das Eis mitgenommen. Das dritte steht auf Kufen, und jeden Herbst ziehen es alle dreißig Leute ein Stück den Hang hinauf. Neben der Tür hängt die Glocke, mit der man den Fährmann ruft. Sie ist sehr laut, denn der erste wohnte am anderen Ufer.
+
   hoehe_m: 0
   text: |
     Fährhaus liegt in Nordostien an der Mündung des Kalten Flusses, und weiter nördlich hat sich noch niemand ein Haus gebaut, der es nicht bereut hätte. Das Land ist flach, voller kleiner Seen und mit Nadelwald bewachsen. An einigen Stellen kommt heißes Wasser aus dem Boden, und dort bleiben sogar die Farne den ganzen Winter grün. Im Sommer geht die Sonne wochenlang nicht unter, und man vergisst zu schlafen. Im Winter geht sie wochenlang nicht auf, und man vergisst aufzustehen. Es wird aber nicht so kalt, wie man denkt, meistens nur ein paar Grad unter null. Den großen Planeten sieht man hier nie.
@@ -118,6 +132,9 @@
 
 43:
   name: Warme Mulde
+  sehenswert: |
+    Die Feuerstelle ist ein Ring aus zwölf schwarzen Steinen, für jedes Haus einer, und alle sind so glatt gesessen, dass Fremde abrutschen. Einen eigenen Sakralbau hat der Ort nicht. Abends spricht der, der das Feuer hütet, ein paar Worte hinein, jedes Haus in seinem eigenen Glauben, und die anderen hören zu. Es sind zwölf Häuser und, je nachdem wie man zählt, vier oder fünf Religionen. Gestritten wird darüber nur am Tag.
+
   hoehe_m: 1800
   text: |
     Warme Mulde liegt mitten in den Nordbergen, und wer es nicht sucht, läuft daran vorbei, denn ringsum ist nur Eis. Man geht auf einen weißen Rand zu, schaut hinunter und sieht zwölf Häuser, ein paar Ziegen und Leute in Hemdsärmeln. Der Boden besteht aus grobem Sand und schwarzem Lavagestein, darauf wachsen harzige Sträucher, die in der Sonne duften. Im Winter hat es am Tag dreizehn Grad, im Sommer vierunddreißig. Schuld ist wahrscheinlich der Vulkan, der zwei Tagesreisen weiter nördlich raucht. In der Nacht fällt die kalte Luft vom Eis herunter, dann zieht man alles an, was man hat, und rückt ans Feuer, das in der Mitte brennt. Es regnet so gut wie nie. Das braucht es auch nicht, denn im Sommer läuft das Schmelzwasser von allen Seiten herein, und der Bach wird für ein paar Wochen zu einem Fluss. Wer dann am falschen Ufer wohnt, bekommt lange keinen Besuch. Der große Planet steht niedrig im Osten, über dem Eis.
@@ -170,7 +187,7 @@
   sehenswert: |
     Einer der dreihundert Speicher ist eine Universität, und zwar der höchste. Er ist aus dunkelroten, gebrannten Ziegeln, hat den Grundriss eines Sterns und läuft oben in fünf Spitzen aus, die man für Kamine hält. Aufbewahrt wird darin, was Leute gedacht, gesungen und behauptet haben. In jedem Zacken liegen Bücher bis unter das Dach, dazwischen hängen Masken, Fahnen, Hüte und eine Sammlung von neunhundert Arten, Guten Tag zu sagen. Man studiert hier die Menschen. Im Sommer wird gesammelt, im Winter wird geprüft, ob es stimmt. Dann lodert in jeder Zacke ein Streit, und wer nichts beizutragen hat, legt wenigstens Holz nach.
   baukunst: |
-    Speicherstadt hat eine Mauer zum Meer und keine zum Land, denn von den Bergen ist noch nie jemand gekommen. Im Seekastell saß früher die Hafenwache. Heute kann man dort Dinge abgeben, die zu wertvoll sind, um sie zu behalten. Der Sakralbau ist hoher Insularer Manierismus aus dem 314. Jahrfünft, aus roten Ziegeln, mit sieben Stockwerken und einer Winde am Giebel. Von außen ist er von einem Speicher nicht zu unterscheiden, und es kommt vor, dass jemand Pfeffer anliefert. Am Ende der Großen Mole steht der Leuchtturm. Sein Feuer brennt in drei Farben, für Kaufleute, für Fischer und für schwarze Segel.
+    Speicherstadt hat eine Mauer zum Meer und keine zum Land, denn von den Bergen ist noch nie jemand gekommen. Im Seekastell saß früher die Hafenwache. Heute kann man dort Dinge abgeben, die zu wertvoll sind, um sie zu behalten. Der Sakralbau ist hoher Insularer Manierismus aus dem 314. Jahrfünft, aus roten Ziegeln, mit sieben Stockwerken und einer Winde am Giebel. Von außen ist er von einem Speicher nicht zu unterscheiden, und es kommt vor, dass jemand Pfeffer anliefert. Drinnen stehen Heiligtümer aus allen Ländern, die jemand als Fracht aufgegeben und nie abgeholt hat. Jedes hat sein eigenes Licht, und gebetet wird der Reihe nach. Am Ende der Großen Mole steht der Leuchtturm. Sein Feuer brennt in drei Farben, für Kaufleute, für Fischer und für schwarze Segel.
   text: |
     Speicherstadt liegt genau am Äquator, im Süden der Schlangeninsel, und fast alles, was von der einen Hälfte des Mondes in die andere will, liegt hier erst einmal herum. Dreihundert Speicher stehen am Hafen, sieben Stockwerke hoch und schmal wie Bücher. Dahinter kommen Heuwiesen, dann der Urwald, dann die Berge, und über die Berge geht niemand. Es ist das ganze Jahr warm und feucht, das Wasser steigt und fällt um dreiundzwanzig Fuß, und bei Ebbe liegen die Schiffe schief im Schlick, was nur die Fremden beunruhigt. Auslaufen kann man einmal am Tag, und dann wollen es alle. Am Strand schleppen Krabben trockenes Gras die Dünen hinauf und stapeln es über der Flutlinie. Man isst sie in scharfer Kakaosoße. An den Kais hört man alle Sprachen, die es gibt, und wer keine davon kann, zeigt auf den Ballen und hebt die Finger. Den großen Planeten sieht man nie. Vor Piraten wird gewarnt, aber nicht sehr.
 
@@ -180,6 +197,9 @@
 
 36:
   name: Wirtshaus
+  sehenswert: |
+    Neben dem Alten Wirtshaus mit den fünf Türen gibt es inzwischen das Echte Wirtshaus, das Erste Wirtshaus und das Wirtshaus zur Achse. Jedes ist das ursprüngliche, und in jedem hängt eine gebrochene Achse über dem Schanktisch. Ein Wagner hat sie einmal alle untersucht. Sie stammten von vier verschiedenen Wagen, sagte er, und bekam danach in keinem der Häuser mehr ein Bier.
+
   text: |
     Wirtshaus liegt mitten in Ostien, wo fünf Straßen zusammenkommen, und ringsum ist Wald, viele Tagereisen weit in jede Richtung. Es sind Eichen, sehr alt, mit zähem Gestrüpp dazwischen, und die Berge darunter sind so rund und abgenutzt, dass man oft erst oben merkt, dass man auf einem steht. Unterhalb fließt der Ostfluss vorbei, klar und schnell, mit einem Steg darüber. Das Wirtshaus selbst hat fünf Türen. Die Schilder darüber sind verschieden, das Bier ist überall dasselbe. Man isst Eichelknödel, die eine Woche lang im Fluss gelegen haben, weil sie sonst bitter sind. Hier erfährt man alles, was auf dem Mond geschehen ist, allerdings in fünf Fassungen. Die Winter sind mild, die Sommer heiß und trocken. In der Dämmerung kommen Tiere mit langen Hauern aus dem Unterholz und wetzen sie an den Wurzeln, das klingt wie in einer Schmiede. Der große Planet steht dicht über dem Horizont, aber vor lauter Bäumen sieht man ihn nur vom Dach.
 
@@ -226,6 +246,9 @@
 
 37:
   name: Kornspeicher
+  sehenswert: |
+    Drinnen riecht es nach Brot, das noch keines ist. Der Speicher hat fünf Böden, und in einen Balken sind die Jahre eingekerbt, in denen man ihn geöffnet hat. Ganz oben liegt ein Sack mit dem Saatkorn aus dem ersten Jahr. Jedes Frühjahr nimmt man eine Handvoll heraus und sät sie aus, und jeden Herbst legt man eine Handvoll zurück. So ist es immer das älteste Korn des Mondes und immer frisch.
+
   hoehe_m: 103
   text: |
     Der Kornspeicher ist das größte Gebäude im ganzen Nordwesten, und das Dorf daneben, das nach ihm heißt, fällt einem erst beim zweiten Hinsehen auf. Er steht auf steinernen Pfeilern an der Brücke über den Nordfluss, damit weder das Hochwasser noch die Mäuse hineinkommen. Gefüllt wird er mit Gerste von den wenigen Feldern am Fluss und mit allem, was in guten Jahren übrig bleibt. In schlechten steht er offen. Wann ein schlechtes Jahr ist, entscheidet nicht der Preis, sondern ein Ausschuss alter Leute, der dafür in den Wald geht und nachsieht, wie viele Zapfen an den Bäumen hängen. Dort verstecken auch die Häher ihre Samen, zu Tausenden, und finden nur die Hälfte wieder. Es regnet oft, der Sommer ist kühl, und der große Planet liegt auf dem Horizont wie ein Laib Brot auf dem Brett. Man isst Gerstengrütze. Es gibt auch Gerstenbrot, Gerstensuppe und ein Getränk, das hier Kaffee genannt wird.
@@ -236,6 +259,9 @@
 
 38:
   name: Härterei
+  sehenswert: |
+    Von der ersten Härterei sind die Becken geblieben, zwölf Stück, am Ufer in den Fels gehauen, abwechselnd für heißes und für kaltes Wasser. Heute badet darin, wer sich nicht gleich in den Fluss traut. In der neuen hängt eine ganze Wand voll zersprungener Klingen, und unter jeder steht ein Name. Die meisten sind von Lehrlingen. In der obersten Reihe hängen die der Meister.
+
   hoehe_m: 266
   text: |
     Härterei liegt am Oberlauf des Nordflusses in einem Wald, der so dicht ist, dass man es erst hört und dann sieht. Auf dem einen Ufer glühen die Essen, auf dem anderen stapelt sich das Holz, und dazwischen fließt das kälteste Wasser, in das man je eine Hand gesteckt hat. Darin wird der Stahl gehärtet. Es zischt den ganzen Tag, und über dem Dorf steht eine weiße Wolke, nach der sich die Schlittenfahrer richten. Mitten im Flussbett kommen heiße Quellen heraus. An ihnen leben Tiere, die zwischen heiß und eiskalt hin und her schwimmen und davon einen Panzer haben wie Glas. Man serviert sie mit einem Hammer. Gebadet wird nach derselben Methode, erst in der Quelle und dann im Fluss, und wer danach noch sprechen kann, darf sich zu den Einheimischen setzen. Vierzehn Meilen oberhalb stürzt der Fluss vierhundertfünfzig Fuß tief hinab. Durch die Furt kommt man nur im Herbst, sonst nimmt man das Boot oder geht übers Eis.
@@ -248,6 +274,9 @@
 
 40:
   name: Hirtendorf
+  sehenswert: |
+    Der Sakralbau steht auf dem höchsten der Tafelberge und hat weder Dach noch Tür, nur eine Mauer gegen den Wind. Der Gottesdienst wird gepfiffen. Wer nicht hinaufkommt, pfeift von seiner Weide aus mit. Die Gemeinde gilt als streng, und ein falscher Ton ist meilenweit zu hören. Aufbewahrt wird dort ein Hirtenstab, den man am Eingang eines der Gänge gefunden hat. Am Schluss lässt man immer eine Pause, so lang wie ein einzelner Pfiff.
+
   hoehe_m: 1036
   text: |
     Hirtendorf liegt auf der warmen Seite der Nordberge, {hoehe} Fuß über dem Meer, wo der Bergpfad aufhört und das Gras anfängt. Ringsum stehen Tafelberge, oben karg und windig, und dazwischen Schluchten, in denen es feucht ist und grün. Die Schafe sind immer dort, wo die Hirten gerade nicht sind. Man verständigt sich mit Pfiffen von Berg zu Berg, und weil jede Familie ihre eigenen hat, weiß das ganze Dorf am Abend, was es wo zu essen gibt. Meistens gibt es Käse, in der Pfanne gebraten, bis er quietscht. Unter den Weiden wohnt ein kleines nacktes Tier in Gängen, die niemand je ganz abgegangen ist. Je tiefer die Kammer liegt, desto wärmer ist sie, und desto vornehmer ist, wer darin schläft. Am Dorf entspringt der Quellenfluss, aus gleich zwei Armen. Wer das Wasser hier trinkt, trinkt es fünfhundert Meilen, bevor es unter dem Steinmeer verschwindet. Der große Planet steht als breite Scheibe im Südosten über der Steppe.
@@ -290,9 +319,12 @@
 
 48:
   name: Jagdhaus
+  sehenswert: |
+    Das Jagdhaus selbst kann man besichtigen, nur nicht im Herbst. Im großen Saal hängen vierhundert Geweihe, und unter jedem steht, wer den Hirsch erlegt hat. Unter manchen stehen zwei Namen. Das Bett des Erbauers ist noch gemacht. In der Küche hängt ein Bild der Köchin. Sie schaut am Betrachter vorbei zu dem Gärtner auf dem Bild daneben, und der isst.
+
   hoehe_m: 319
   baukunst: |
-    Der alte Kern ist ein Jagdschloss im frühen Westienbarock, 303. Jahrfünft, mit hundert Zimmern und nur einem Ofen. Der Erbauer kam wie gesagt nur im Herbst. An der Fassade kämpfen zwei steinerne Hirsche, und beide sehen aus, als wären sie lieber woanders. Von der Mauer um den Park steht noch die Hälfte. Die andere steckt in den Häusern des Dorfes, wo man über manchem Herd ein Stück Geweih aus Sandstein findet. Die Schlosskapelle benutzt man als Räucherkammer. Der Weihrauch, sagen die Leute, sei früher auch nicht anders gewesen.
+    Der alte Kern ist ein Jagdschloss im frühen Westienbarock, 303. Jahrfünft, mit hundert Zimmern und nur einem Ofen. Der Erbauer kam wie gesagt nur im Herbst. An der Fassade kämpfen zwei steinerne Hirsche, und beide sehen aus, als wären sie lieber woanders. Von der Mauer um den Park steht noch die Hälfte. Die andere steckt in den Häusern des Dorfes, wo man über manchem Herd ein Stück Geweih aus Sandstein findet. Die Schlosskapelle benutzt man als Räucherkammer. An Festtagen hängt man die Schinken ab und feiert darin, und keiner kommt zu spät.
   text: |
     Das Jagdhaus gehörte einmal jemandem, der nur im Herbst kam. Inzwischen stehen die Häuser von dreitausend Leuten darum herum, und der ganze Ort heißt so. Die Geweihe hängen noch. Es liegt am Oberlauf des Trockenflusses, wo die Felder Westiens aufhören und der dürre Wald beginnt, und lebt von Leder, Fellen und Wild. Im Herbst kämpfen in den Hügeln die Hirsche. Man hört sie nachts bis in die Schlafkammern. Die Kenner setzen übrigens nicht auf den stärksten, sondern auf den, der danebensteht und frisst, denn der ist im Frühjahr noch am Leben. Vor dem Haus liegt die Furt, eine Kiesschwelle, tausendfünfhundert Fuß breit. In der Trockenzeit reicht einem das Wasser bis zur Hüfte, in der übrigen Zeit wartet man auf die Trockenzeit. Dreißig Meilen flussauf stürzt der Fluss aus den Bergen. Empfohlen wird Hirsch in Wacholder, und wer drei Tage bleibt, kennt alle anderen Zubereitungen auch.
 
@@ -302,6 +334,9 @@
 
 45:
   name: Bauplatz
+  sehenswert: |
+    Am alten Ende der Mauer steht das Haus, mit dem alles anfing. Es hat drei Wände, die vierte ist die Mauer. Ein Stück weiter liegt die Stelle, an der sie einmal eingestürzt ist. Man hat sie nicht ausgebessert, sondern ein Geländer darum gebaut und eine Bank davorgestellt. Jeder Lehrling wird am ersten Tag dorthin geführt und soll eine Stunde lang hinschauen.
+
   hoehe_m: 827
   text: |
     In Bauplatz wird gebaut, und zwar schon ziemlich lange. Es entsteht eine Mauer. Sie zieht sich am Fuß einer hohen Felswand durch den Buschwald, ist an manchen Stellen dreißig Fuß hoch und an anderen erst eine Schnur, und auf die Frage, wozu sie dient, bekommt man eine Antwort, die mit dem Großvater anfängt. Man sollte sich dafür hinsetzen. Sicher ist, dass nirgends so gute Maurer und Zimmerleute ausgebildet werden, und wer etwas gelernt hat, geht damit fort und baut anderswo ein Haus. Das Dorf selbst besteht aus Gerüsten, zwischen denen man wohnt. An der Wand kleben Schwalbennester, Schicht auf Schicht, denn auch die Vögel lassen jede Lage erst trocknen. Gegessen wird an einem langen Tisch, immer mittags und immer Eintopf. Im Winter ist es mild, im Sommer heiß, und zur Schneeschmelze kommt der Bach aus der Wand herausgeschossen. Der große Planet steht dicht über dem Horizont, ungefähr da, wo die Mauer einmal hinkommen soll.
@@ -334,7 +369,7 @@
   sehenswert: |
     Auf dem mittleren Pfeiler sitzt das Drehhaus, ein flaches, rundes Gasthaus aus Holz mit fünf Stuben. Es ruht auf einem einzigen Zapfen aus Eisen, der mehr wert ist als das ganze Haus, und unten hängt ein Ruder im Strom. Ändert sich die Strömung, dreht sich das Haus mit. Wer mit Blick auf die Berge einschläft, kann mit Blick auf die Stadt aufwachen. Zweimal im Jahr, bei Hochwasser, macht es eine ganze Runde, und dann ist es ausgebucht. Die Wirtin findet ihre Speisekammer blind, weil sie weiß, dass nur alles andere sich bewegt.
   baukunst: |
-    An jedem Ende der Brücke steht eine Burg, und beide beanspruchen die Mitte. Die Grenze ist ein Strich auf dem Pflaster, den in jeder Nacht jemand ein Stück verschiebt. Eine Stadtmauer brauchte man daneben nicht. Der Sakralbau steht auf Pfeiler dreißig, ist reine Südromanik aus dem 144. Jahrfünft und so schwer, dass man sagt, er halte die Brücke unten. Seine Mauern sind neun Fuß dick, die Fenster klein wie Handteller. Man heiratet hier gern, denn wenn das Eis kommt, wackelt alles, und wer dann noch Ja sagt, meint es ernst.
+    An jedem Ende der Brücke steht eine Burg, und beide beanspruchen die Mitte. Die Grenze ist ein Strich auf dem Pflaster, den in jeder Nacht jemand ein Stück verschiebt. Eine Stadtmauer brauchte man daneben nicht. Der Sakralbau steht auf Pfeiler dreißig, ist reine Südromanik aus dem 144. Jahrfünft und so schwer, dass man sagt, er halte die Brücke unten. Seine Mauern sind neun Fuß dick, die Fenster klein wie Handteller. Hinter einer davon wird der Schuh des Ordensgründers aufbewahrt, der als Erster zu Fuß über das Eis kam. Der andere blieb stecken. Man heiratet hier gern, denn wenn das Eis kommt, wackelt alles, und wer dann noch Ja sagt, meint es ernst.
   kultur: |
     Einmal im Jahr ist Tauziehen, Ufer gegen Ufer, mit einem Tau über die ganze Brücke. Wer gewinnt, darf die Grenze um einen Schritt verschieben. Seit man mitschreibt, ist sie vier Schritte gewandert, zwei hin und zwei zurück.
   text: |
@@ -362,6 +397,9 @@
 
 26:
   name: Kräuterhaus
+  sehenswert: |
+    Das Kräuterhaus war früher ein Kloster, und ein wenig ist es das noch. Man steht vor der Sonne auf, redet bis zum Frühstück nicht und spricht beim Wenden der Bündel immer denselben Satz. Das Buch der Gründerin ist das Heiligtum des Hauses. Es liegt unter dem kürzeren Tischbein, und Pilger dürfen sich bücken und es ansehen. Wer bleiben will, muss ein Jahr lang nur riechen.
+
   hoehe_m: 367
   text: |
     Kräuterhaus liegt am Waldrand, wo der Gletscherfluss aus dem Kahlen Gebirge kommt. Hinter dem Haus fällt er in Stufen fünfhundert Fuß tief, milchig grau und mit großem Lärm. Im Winter friert er mitten im Fallen ein, und dann ist es so still, dass die Leute sich beim Reden anschauen. Vierzig wohnen hier. Sie sammeln, trocknen und mischen, was an den Hängen wächst, und unter dem Dach hängen so viele Bündel, dass Große gebückt gehen. Gegen fast alles gibt es etwas. Das meiste schmeckt so, dass man lieber wieder gesund wird. Woher sie wissen, was hilft, ist kein Geheimnis: Sie haben den Tieren zugesehen. In diesem Wald gibt es kleine Pflanzenfresser, die sich ihre Kräuter nach dem Befinden aussuchen und Wunden mit Harz verkleben. Gäste bekommen eine Suppe, die grün ist und dreimal nachgefüllt wird. Im Sommer ist es angenehm warm, der große Planet steht im Norden über den Bäumen, und die Gletscher sind so nah, dass man sie knacken hört.
@@ -377,7 +415,7 @@
   sehenswert: |
     Im Fundhaus liegt alles, was je mit den Netzen heraufkam und kein Fisch war. Es ist ein flacher, runder Bau aus Lehm mit fünf Kammern: eine für Holz, eine für Metall, eine für Schuhe, eine für Flaschenpost und eine für das, wofür es kein Wort gibt. In der Mitte steht eine Goldwaage. Wer beweisen kann, dass ihm etwas gehört, nimmt es mit, und alle anderen dürfen raten. In der fünften Kammer sitzen an Regentagen immer ein paar Leute und raten. Es sind viele Regentage.
   baukunst: |
-    Die Stadtmauer hat ein eigenes Dach, damit die Wachen nicht nass werden, und weil das so praktisch war, hat man Läden hineingebaut. Vom Seeschloss auf der Insel im Eis weiß man, dass es prächtig ist. Es ist nur seit drei Generationen keiner mehr hingekommen. Der Sakralbau ist frühe Ostiengotik aus dem 203. Jahrfünft, mit steilen Dächern, an denen der Regen in fünfzig Wasserspeier läuft. Jeder hat das Gesicht eines anderen Fisches. Bei Wolkenbruch spielen sie zusammen eine Art Musik, und die Leute stellen sich mit Schirmen davor und hören zu.
+    Die Stadtmauer hat ein eigenes Dach, damit die Wachen nicht nass werden, und weil das so praktisch war, hat man Läden hineingebaut. Vom Seeschloss auf der Insel im Eis weiß man, dass es prächtig ist. Es ist nur seit drei Generationen keiner mehr hingekommen. Der Sakralbau ist frühe Ostiengotik aus dem 203. Jahrfünft, mit steilen Dächern, an denen der Regen in fünfzig Wasserspeier läuft. Jeder hat das Gesicht eines anderen Fisches. Bei Wolkenbruch spielen sie zusammen eine Art Musik, und die Leute stellen sich mit Schirmen davor und hören zu. Drinnen geht es ernster zu, die Gemeinde gilt als streng. An Festtagen wird gefastet, und das heißt hier: kein Fisch.
   kultur: |
     Im Herbst ist im Stadion am Fluss der große Fischweitwurf. Geworfen wird ein Hering, aus dem Stand und mit einer Hand, und gewertet wird nur, was danach noch als Fisch zu erkennen ist. Den Rekord hält eine Netzmacherin mit hundertvierzig Fuß. Bei Rückenwind, sagt man in Lagunenstadt. Dort wirft man Kohl.
   text: |
@@ -389,6 +427,9 @@
 
 4:
   name: Brückendorf
+  sehenswert: |
+    In der Mitte der Brücke steht eine Kapelle, gerade groß genug für zwei. An der Stelle soll die Böttcherin gestanden haben, als hinter ihr alles auseinanderfiel. Die Kapelle ist das Einzige, was man nie erneuert. Sind die Balken unter ihr an der Reihe, hängt man sie an Seile und lässt sie danach wieder herunter. Drinnen liegt ein Fassreifen. Wer heiraten will, fasst ihn zu zweit an und zieht, und wenn er hält, ist der Rest Formsache.
+
   hoehe_m: 76
   text: |
     Brückendorf besteht aus einer Brücke und tausend Leuten, die auf sie aufpassen. Sie ist aus Holz, fünfzehnhundert Fuß lang, und wird jedes Jahr zu einem Zehntel erneuert, so dass immer irgendwo gehämmert wird und niemand sagen kann, wie alt sie ist. Auf der einen Seite wächst Gerste bis ans Moor, auf der anderen das Moor bis an die Gerste. Dazwischen fließt der Moorfluss, dunkel wie Tee. Im Herbst kommt der Reif. Dann sind Brücke, Schilf und Bärte weiß, und die Pelzjäger ziehen los, denn die Otter tragen jetzt ihr dickes Fell. Es quillt im Wasser auf und hält jede Kälte ab. Sie frieren nur, wenn man sie auf dem Trockenen erwischt, und den Leuten im Dorf geht es ähnlich. Darum wird viel gebadet, meistens in sehr heißem Wasser. Zur Gerstensuppe gibt es Moorbeeren. Der Sommer hat neun Grad, und der große Planet liegt auf dem Horizont und sieht nicht wärmer aus.
@@ -399,6 +440,9 @@
 
 23:
   name: Steinbruch
+  sehenswert: |
+    Der Steinbruch ist so tief geworden, dass man eine halbe Stunde braucht, um hinunterzusteigen. Auf halber Höhe stehen die Werkstücke, die niemand abgeholt hat: eine Treppe ohne Haus, ein Löwe ohne Kopf und das Denkmal eines Fürsten, der zuletzt doch anders aussah. Ganz unten liegt ein Teich, warm und schwarz. Die Steinmetze baden darin nach der Arbeit und sagen, das sei der Berg, nur umgekehrt.
+
   hoehe_m: 49
   baukunst: |
     Die Dorfkirche, falls es eine ist, hat niemand gebaut. Beim Abbau blieb ein Kranz aus Basaltsäulen stehen, die sich nach oben neigen und sich beinahe berühren, und irgendwann hat jemand eine Bank hineingestellt. Gelehrte führen sie als Urform der Ostiengotik und datieren sie ins minus dritte Jahrfünft. Die Steinmetze sagen, sie seien es nicht gewesen. Eine Mauer um den Ort gibt es auch, und zwar eine erstaunlich gute. Es handelt sich um eine Bestellung, die nie abgeholt wurde.
@@ -411,6 +455,9 @@
 
 29:
   name: Goldgießerei
+  sehenswert: |
+    Die Goldgießerei ist die kleinste Werkstatt am Ort, ein Raum mit drei Hockern. Zusehen darf man, atmen nur vorsichtig, denn ein Hauch genügt, und das Blattgold ist fort. Der Sakralbau daneben ist ganz aus Lehm, und es gibt darin kein einziges Stück Gold. Was man jeden Tag in der Hand habe, sagt die Gemeinde, brauche man nicht auch noch anzubeten. In einer Nische steht ein gesprungener Tiegel. Es soll der zweite sein.
+
   hoehe_m: 791
   text: |
     Goldgießerei sieht nicht nach Gold aus. Der Ort liegt in Ostien am Fuß des Sonnengebirges, wo ein Bergfluss aus dem Tal kommt und die Grassteppe beginnt, und besteht aus niedrigen Häusern in der Farbe des Bodens. Der ist hart und rissig wie ein alter Teller. Das Gold wäscht man aus dem Fluss, schmilzt es in Tiegeln, die nicht größer sind als eine Faust, und gießt daraus Ringe, Ketten und Dukaten. Drei Leute können das wirklich gut. Die übrigen fünfhundert holen Holzkohle. Abgeschlossen wird nichts, denn weglaufen kann man nur in die Steppe, und dort hat Gold noch keinem etwas genützt. Es ist heiß und bleibt heiß, auch nachts, und ein Glas Wasser gilt als das passende Geschenk. An den Hauswänden kleben kugelrunde Nester aus Lehm. Die Vögel, die sie bauen, lassen sie in der Sonne brennen und vererben sie weiter, und man sagt, daher hätten die Leute das Handwerk. Gegessen wird Hirse aus goldenen Schüsseln. Ton war gerade keiner da.
@@ -421,6 +468,9 @@
 
 18:
   name: Meteoritenschmiede
+  sehenswert: |
+    Von der ersten Schmiede am Rand der Steinwüste stehen noch ein Dach und ein Amboss, der schräg nach oben zeigt. Im Sakralbau liegt der größte Stein, der je gefallen ist, so hoch wie ein Pferd, und man hat das Haus um ihn herum gebaut. Die Gemeinde glaubt fest daran, dass er eines Nachts wieder abgeholt wird, und zwar bald. Sie lässt deshalb das Dach offen und schläft in Reisekleidung. Geschmiedet wird aus diesem Stein nichts. Gefragt wird danach jede Woche.
+
   hoehe_m: 1276
   text: |
     Meteoritenschmiede lebt von dem, was vom Himmel fällt. Der Ort liegt in Transwüstien, {hoehe} Fuß hoch, am Rand einer Steinwüste, in der jeder dunkle Brocken auffällt. Bei Tag sucht man sie ab, und bei Nacht sitzt man auf dem Dach und merkt sich, wohin etwas gefallen ist. Aus dem Eisen werden Klingen, schwarz mit hellen Streifen, und jede bekommt den Namen der Nacht, aus der sie stammt. Sie sind teuer. Warten muss man auch, denn der Himmel nimmt keine Bestellungen an. Ringsum stehen Dornbäume mit eisenhartem Holz, und in den Hügeln stoßen Tiere mit federnden Stirnen zusammen, dass man es meilenweit hört. Nach einer Woche weiß man nicht mehr, was Hammer ist und was Hornvieh. Der Fluss führt zur Schneeschmelze viel Wasser und im Winter kaum noch welches. Im Sommer sind es achtunddreißig Grad im Schatten, und neben der Esse gibt es keinen. Man trinkt gesalzene Buttermilch. Der große Planet steht im Südwesten, und auf einen Meteoriten von dort hoffen hier alle.
@@ -445,6 +495,9 @@
 
 53:
   name: Baumschule
+  sehenswert: |
+    Die Schule, nach der der Ort heißt, ist ein Haus mit acht Bänken. Auf sieben sitzen die Lehrlinge, auf der vordersten steht ein Bäumchen im Kübel, denn um das gehe es schließlich. Dahinter liegt der Garten der Neunzig. Für jeden Jahrgang steht dort ein Pfahl mit den Namen der Sorten, die den ersten Winter nicht überstanden haben. Zur Blüte geht das ganze Dorf zuerst dorthin.
+
   hoehe_m: 82
   text: |
     In Baumschule stehen anderthalb Millionen Bäume, und die meisten reichen einem bis zum Knie. Der Ort liegt am Mittellauf des Eisflusses, bei einer Brücke, zwischen Birken und Kartoffelfeldern, und hat sich darauf verlegt, Apfel, Birne und Kirsche an Kälte zu gewöhnen. Von hundert Sämlingen erfrieren im ersten Winter neunzig. Die übrigen werden verkauft und wachsen überall. Bei den Kartoffeln geht es ähnlich zu. Auch die Frösche halten sich an die Regel: Im Winter frieren sie durch, hart wie Kiesel, und im Frühjahr tauen sie auf und machen weiter, wo sie aufgehört haben. Die Kinder legen sie so lange in eine Kiste, damit keiner darauf tritt. Die Blüte kommt spät, im Südsommer, und dauert neun Tage. Dann ist kein Zimmer zu bekommen. Es gibt Kartoffelkuchen mit Äpfeln, und zwar zum Mittag- und zum Abendessen. Der große Planet liegt auf dem Horizont hinter den Baumreihen und sieht aus wie ein sehr alter Apfel.
@@ -457,6 +510,9 @@
 
 54:
   name: Brunnenhaus
+  sehenswert: |
+    Im Brunnenschacht führt eine Wendeltreppe hinunter bis ans Wasser, dreihundert Stufen. Unten ist eine Nische mit allem, was man wieder herausgeholt hat, Ringe, Krüge, ein Helm und dreimal derselbe Hut. Im Frühjahr kommen Pilger. Sie steigen schweigend hinab, trinken einen Becher und steigen schweigend wieder hinauf. Das Zweite, sagen sie, falle leichter.
+
   hoehe_m: 166
   baukunst: |
     Das Haus war einmal eine Burg, und den Brunnen hat man für den Fall einer Belagerung gegraben. Das Tor ist mit Bronze beschlagen und voller Brandflecken von Pfeilen, die nichts ausgerichtet haben. Drinnen fehlte es an nichts, und nach einem halben Jahr baten die Belagerer höflich um Wasser. Sie bekamen welches. Seither wird es verkauft. Eine kleine Kapelle im Hof, Südromanik aus dem 142. Jahrfünft, ist bis zum Dach bemoost und wird einmal im Jahr gekämmt.
@@ -471,6 +527,9 @@
 
 27:
   name: Schutzhütte
+  sehenswert: |
+    An der Wand hängen die Feuerstähle, die man beim Eintreten abgeben muss. Nur die Hälfte wird wieder abgeholt. Im Hüttenbuch entschuldigt sich jeder Gast mit einem Satz beim Grantler, und inzwischen sind es neun Bände. Hinter dem Haus liegen vier schwarze Ecksteine. Das ist die erste Schutzhütte. Dort hatte jemand geraucht.
+
   hoehe_m: 2150
   text: |
     Schutzhütte besteht aus einem einzigen Haus in einer Mulde voller Gras, {hoehe} Fuß hoch im Kahlen Gebirge. Rundherum liegt Eis, aber die Mulde ist warm und trocken, im Sommer sogar heiß, und das liegt am Grantler. So heißt der Vulkan im Nordwesten. Er raucht, brummt und lässt gelegentlich etwas fallen, und die beiden Leute, die das Haus bewirtschaften, sprechen von ihm wie von einem schwierigen Nachbarn. Offenes Feuer ist verboten. Das Gras brennt schon, wenn man es streng ansieht, und selbst ein Käfer kann gefährlich werden, denn die hiesigen mischen zwei Säfte im Hinterleib und schießen heißen Dampf. Gekocht wird im Keller, auf einer Steinplatte, unter der es ohnehin glüht. Es gibt Fladen und Dörrfleisch und Dörrfleisch mit Fladen. Tagsüber schläft hier fast alles, was lebt, und nachts hört man es dann durch das Gras laufen. Zwölf Betten sind vorhanden. Bezahlt wird mit Brennholz, was man nicht versteht, bis man den Winter erlebt hat.
@@ -484,6 +543,9 @@
 # ---- Ozeane: Häfen und Inseln (29.12.2026) ----
 5:
   name: Winterhafen
+  sehenswert: |
+    Der eigentliche Winterhafen ist ein Becken zwischen zwei Felsen, in dem das Eis die Schiffe nicht zerdrückt. Drei liegen seit Jahren dort. Die Besatzungen sind inzwischen verheiratet. Im Löffelhaus daneben hängen die Löffel, vierzigtausend Stück, nach Wintern geordnet. Die aus den langen Wintern sind die schöneren.
+
   hoehe_m: 24
   baukunst: |
     Für eine Stadtmauer ist der Boden zu hart und der Feind zu faul. Im Winter baut man sich dafür eine Burg aus Eis, jedes Jahr nach einem neuen Plan, mit Rittersaal und Zugbrücke, und im Mai fährt sie aufs Meer hinaus. Der kleine Sakralbau ist aus Fichtenholz und Nördlicher Historismus wider Willen. Man hat im 210. Jahrfünft damit begonnen, und seitdem trocknet das Holz. Die Mole wird jeden Frühling neu gesetzt, weil das Eis die alte mitnimmt. Der Leuchtturm am Hafen brennt gerade dann, wenn kein Schiff kommt, den ganzen dunklen Winter über, für die Leute.
@@ -502,7 +564,7 @@
   sehenswert: |
     Der Weidenturm ist gewachsen. Fünf Weiden hat man im Kreis gepflanzt, die Stämme gegeneinandergeneigt und die Äste verflochten, immer eine Handbreit im Jahr, und inzwischen reicht er höher als die Masten. Keine der fünf könnte allein stehen. Innen führt eine Leiter aus lebendigen Zweigen hinauf, und im Frühjahr muss man sich durch das junge Laub schieben. Stirbt einmal ein Baum ab, halten ihn die vier anderen so lange fest, bis ein neuer nachgewachsen ist.
   baukunst: |
-    Um Weidenhafen läuft eine Stadtmauer aus geflochtener Weide, mit Lehm bestrichen. Sie hat dreimal einer Belagerung standgehalten, weil die Belagerer nicht aufhören konnten, daran weiterzuflechten. Das Hafenschloss gibt vor, tausend Jahre alt zu sein, und ist Nördlicher Historismus aus dem 342. Jahrfünft. Die Risse sind aufgemalt. Auch der Sakralbau ahmt etwas Älteres nach, man weiß nur nicht mehr, was. Zwei Molen aus Reisigbündeln schützen die Einfahrt. Auf der südlichen steht der Leuchtturm, ein Korb auf einem hohen Mast, in dem nachts ein Feuer brennt, und alle paar Wochen flicht man einen neuen Korb.
+    Um Weidenhafen läuft eine Stadtmauer aus geflochtener Weide, mit Lehm bestrichen. Sie hat dreimal einer Belagerung standgehalten, weil die Belagerer nicht aufhören konnten, daran weiterzuflechten. Das Hafenschloss gibt vor, tausend Jahre alt zu sein, und ist Nördlicher Historismus aus dem 342. Jahrfünft. Die Risse sind aufgemalt. Auch der Sakralbau ahmt etwas Älteres nach, man weiß nur nicht mehr, was. Wer ausläuft, macht einen Knoten in die Weidenzweige vor der Tür, und wer heimkommt, löst ihn wieder. Einige Knoten sind sehr alt. Zwei Molen aus Reisigbündeln schützen die Einfahrt. Auf der südlichen steht der Leuchtturm, ein Korb auf einem hohen Mast, in dem nachts ein Feuer brennt, und alle paar Wochen flicht man einen neuen Korb.
   text: |
     Wer in Weidenhafen ankommt, sucht zuerst das Meer. Zu sehen ist nämlich nur der Nordfluss, eine halbe Meile breit und im Sommer noch viel breiter, denn dann steht das Wasser in den Auen und die Enten schwimmen zwischen den Bäumen. Das Meer kommt danach irgendwann. Der Hafen liegt am Rand davon, auf Pfosten, und zu ihm gehört eine Stadt aus Weiden. Zäune, Wiegen, Reusen und Stühle sind geflochten, einige Häuser auch. Selbst das Ufer hat man mit lebenden Ruten zusammengenäht, und seither bleibt es, wo es ist. Unter der Erde beschneiden Wühltiere die Wurzeln und machen sie damit nur dichter, weshalb man sie füttert statt jagt. Jeder Gast bekommt einen Korb in die Hand gedrückt und soll weiterflechten. Man hört erst auf, wenn man etwas anderes gefragt wird, und gefragt wird selten. Zu essen gibt es Neunaugen in Sauerrahm. Der große Planet ist von hier nicht zu sehen, und niemand vermisst ihn.
 
@@ -518,7 +580,7 @@
   sehenswert: |
     Im Deich sitzen die Fünf Tore, eine Schleuse aus schwarzem Eichenholz in Form eines Sterns, mit einem steilen Holzturm in der Mitte. In jeder Zacke ist ein Tor, und jedes lässt sich erst schließen, wenn das vorige zu ist. Bei Sturmflut stehen fünf Leute an den Kurbeln, und der Fünfte wartet auf den Vierten und der Vierte auf den Dritten. Oben im Turm hängt eine Glocke, die das Wasser selbst läutet, sobald es zu hoch steht.
   baukunst: |
-    Eine Stadtmauer hat es hier nie gegeben, denn der Deich hält auch Leute ab. Die Burg steht hinter ihm auf einem künstlichen Hügel, damit wenigstens der Graf trockene Füße behielt. Heute lagert dort der Lehm für den Notfall. Der Sakralbau ist mittlerer Westienbarock aus dem 344. Jahrfünft, sehr geschwungen, mit einem Kupferdach und einem Taufbecken, das mit dem Meeresspiegel steigt und fällt. Bis zum tiefen Wasser führt eine Mole, sieben Meilen lang, mit Bänken alle halbe Stunde. Am Ende steht der Leuchtturm. Der Wärter kommt einmal in der Woche zum Einkaufen und kennt jede Bank.
+    Eine Stadtmauer hat es hier nie gegeben, denn der Deich hält auch Leute ab. Die Burg steht hinter ihm auf einem künstlichen Hügel, damit wenigstens der Graf trockene Füße behielt. Heute lagert dort der Lehm für den Notfall. Der Sakralbau ist mittlerer Westienbarock aus dem 344. Jahrfünft, sehr geschwungen, mit einem Kupferdach und einem Taufbecken, das mit dem Meeresspiegel steigt und fällt. In einer Seitenkapelle sind die Überreste des ersten Deichs ausgestellt, drei Schaufeln Lehm. Bis zum tiefen Wasser führt eine Mole, sieben Meilen lang, mit Bänken alle halbe Stunde. Am Ende steht der Leuchtturm. Der Wärter kommt einmal in der Woche zum Einkaufen und kennt jede Bank.
   kultur: |
     Deichstadt hat das zweite große Opernhaus und hält es für das erste. Auf dem Spielplan stehen vor allem Sturmfluten, und die Bühne lässt sich zu diesem Zweck unter Wasser setzen. In den vorderen Reihen wird Ölzeug ausgegeben. Von der Oper in Großstadt sagt man hier, sie sei ein wenig trocken.
   text: |
@@ -536,7 +598,7 @@
   sehenswert: |
     Mitten in der Stadt liegt das Nest, ein rundes, niedriges Theater, das ganz aus Hecken geflochten ist. Fünf Eingänge führen hinein, dazwischen sitzt man in Mulden aus Weide und Moos. Gespielt wird unter freiem Himmel. Fängt es an zu regnen, und es fängt meistens an, ziehen die Zuschauer von fünf Seiten ein Dach aus alten Segeln zu, und die Vorstellung geht im Halbdunkel weiter. Auf der Bühne stehen nur Kinder. Wer sechzehn ist, muss ins Publikum und beim Dach helfen.
   baukunst: |
-    Von der Stadtmauer sieht man nichts, denn sie ist zugewachsen. Man vermutet sie in der dicksten Hecke. Auch die Burg fand man erst vor drei Generationen wieder, beim Kirschenpflücken, mitsamt einem Burgvogt, der sich über den Besuch freute. Der Sakralbau ist sehr später Westienbarock aus dem 402. Jahrfünft, außen rosa, innen mit gemalten Vögeln und unter dem Dach mit echten. Zwei Molen umfassen die Flussmündung wie zwei Arme. Auf ihren Enden stehen ein großer und ein kleiner Leuchtturm, die von den Seeleuten Mutter und Kind genannt werden. Der kleine ist der ältere.
+    Von der Stadtmauer sieht man nichts, denn sie ist zugewachsen. Man vermutet sie in der dicksten Hecke. Auch die Burg fand man erst vor drei Generationen wieder, beim Kirschenpflücken, mitsamt einem Burgvogt, der sich über den Besuch freute. Der Sakralbau ist sehr später Westienbarock aus dem 402. Jahrfünft, außen rosa, innen mit gemalten Vögeln und unter dem Dach mit echten. Gepredigt wird darin kaum, es wird gesungen, und an hohen Festtagen muss man seinen Platz vorbestellen. Zwei Molen umfassen die Flussmündung wie zwei Arme. Auf ihren Enden stehen ein großer und ein kleiner Leuchtturm, die von den Seeleuten Mutter und Kind genannt werden. Der kleine ist der ältere.
   text: |
     Westhaven versteckt sich hinter Hecken. Wer von See kommt, sieht zuerst nur Grün, dann einen Kirschbaum, dann einen Mast, und erst wenn man in den Südlichen Westfluss eingefahren ist, stehen auf einmal fünfzigtausend Leute am Ufer und rufen Preise. Jeder Acker und jeder Garten ist hier von einer Hecke umgeben, zwölf Fuß hoch und so dicht, dass die Vögel darin ganze Städte haben. Zieht ein Gewitter auf, rücken die Altvögel zusammen und breiten die Flügel aus, bis über der Kolonie ein Dach liegt. Die Leute machen es auf dem Markt genauso, allerdings mit Segeltuch. Es regnet oft und warm, und alles wächst. Verkauft werden Obst, Vieh und Getreide, gekauft wird Wein. Die Spezialität ist eine Pastete, in der sich je nach Jahreszeit etwas anderes befindet, und man erfährt es erst beim Essen. Der große Planet bleibt unsichtbar. Dafür sieht man an klaren Abenden sehr weit draußen die Dorcas-Inseln, oder man bildet es sich ein.
 
@@ -598,7 +660,7 @@
   sehenswert: |
     Den Turm der Zugezogenen sieht man von jedem Stadtteil aus, und fertig ist er nie. Er hat fünf Seiten, und jede gehört Leuten aus einer anderen Gegend, die mit ihrem eigenen Baustoff mauern, zimmern oder hämmern: Lehm, Holz, Kupfer, gebrannte Ziegel und auf der Flussseite ein Stapel Boote. Zieht eine Seite an den anderen vorbei, legen diese sofort nach. Auf diese Weise ist er der höchste Turm des Mondes geworden, und von oben sieht man, dass sein Grundriss ein ziemlich gerader Stern ist, was unten jeden wundert.
   baukunst: |
-    Fünf Stadtmauern hat Großstadt gebaut, jede weiter draußen als die vorige, und aus jeder ist die Stadt wieder herausgewachsen. Auf der innersten sitzt man heute beim Frühstück, die äußerste hat noch Wächter, die jeden grüßen. Vor den Toren gehen die Vorstädte weiter, bis sie irgendwann Dörfer heißen. Eine sechste Mauer ist nicht vorgesehen, die Hand ist voll. Im Alten Palast gibt es fünfhundert Zimmer, und bei jeder Führung hat jemand anders darin gewohnt. Der größte Sakralbau der Stadt ist ein Hauptwerk des Drudischen Eklektizismus, mit gotischen Fenstern, barocken Türmen und einem Dach, das eigentlich für ein anderes Gebäude bestimmt war. Er stammt aus dem 433. Jahrfünft oder aus allen davor. Zwei Leuchttürme bewachen die Einfahrt, einer auf jeder Mole, und blinken aus Eitelkeit nie gleichzeitig. Vom Hafen zum Alten Palast führt die Lange Allee, achtzig Schritte breit und mit fünf Reihen Linden. Abends geht man dort auf und ab und grüßt. Wer es eilig hat, nimmt eine Nebenstraße.
+    Fünf Stadtmauern hat Großstadt gebaut, jede weiter draußen als die vorige, und aus jeder ist die Stadt wieder herausgewachsen. Auf der innersten sitzt man heute beim Frühstück, die äußerste hat noch Wächter, die jeden grüßen. Vor den Toren gehen die Vorstädte weiter, bis sie irgendwann Dörfer heißen. Eine sechste Mauer ist nicht vorgesehen, die Hand ist voll. Im Alten Palast gibt es fünfhundert Zimmer, und bei jeder Führung hat jemand anders darin gewohnt. Der größte Sakralbau der Stadt ist ein Hauptwerk des Drudischen Eklektizismus, mit gotischen Fenstern, barocken Türmen und einem Dach, das eigentlich für ein anderes Gebäude bestimmt war. Er stammt aus dem 433. Jahrfünft oder aus allen davor. Im Chor steht ein Stück von dem Zaun, den die Stadt vor ihrer ersten Mauer hatte. Zwei Leuchttürme bewachen die Einfahrt, einer auf jeder Mole, und blinken aus Eitelkeit nie gleichzeitig. Vom Hafen zum Alten Palast führt die Lange Allee, achtzig Schritte breit und mit fünf Reihen Linden. Abends geht man dort auf und ab und grüßt. Wer es eilig hat, nimmt eine Nebenstraße.
   kultur: |
     Das Opernhaus hat fünf Ränge und gilt als das schönste des Mondes, jedenfalls in Großstadt. Gesungen wird in allen Sprachen, manchmal innerhalb desselben Stücks. Am vornehmsten sitzt man im dritten Rang. Am besten hört man im fünften, und dort kostet es am wenigsten.
   text: |
@@ -678,7 +740,7 @@
   sehenswert: |
     Der Blaue Turm besteht aus Krügen. Jeder Lehrling stellt seinen ersten gelungenen dazu, und mit Lehm verbunden und noch einmal gebrannt ist daraus ein spitzer Turm mit fünf Kanten geworden, höher als die Brennöfen. Er steht am Rand der Salzwiesen, und von See aus hält man ihn für ein Stück Himmel. Die Krüge haben ihre Öffnung nach außen. Bei Nordwind summt er, bei Sturm singt er, und die Fischer erkennen an der Tonlage, ob sie besser zu Hause bleiben. Nach unten hin sind die Krüge schief. Man hat eben dazugelernt.
   baukunst: |
-    Eine Stadtmauer hat Töpferei aus Versehen bekommen. Es sind die Scherben, die man hinter die Häuser wirft, inzwischen zwanzig Fuß hoch und bei Mondschein sehr schön. Die Burg der Salzherren steht auf einem Hügel im Watt und ist zweimal am Tag nicht zu erreichen, nämlich wenn die Flut da ist und wenn der Burgherr schläft. Der Sakralbau ist außen und innen mit blauen Kacheln verkleidet, spätester Nördlicher Historismus aus dem 421. Jahrfünft. Die Bilder darauf erzählen eine lange Geschichte. Beim Einbau sind sie durcheinandergeraten, und man findet sie so eigentlich besser. Auf der Mole steht ein Leuchtturm aus Ton, der innen glasiert ist und deshalb doppelt so weit strahlt.
+    Eine Stadtmauer hat Töpferei aus Versehen bekommen. Es sind die Scherben, die man hinter die Häuser wirft, inzwischen zwanzig Fuß hoch und bei Mondschein sehr schön. Die Burg der Salzherren steht auf einem Hügel im Watt und ist zweimal am Tag nicht zu erreichen, nämlich wenn die Flut da ist und wenn der Burgherr schläft. Der Sakralbau ist außen und innen mit blauen Kacheln verkleidet, spätester Nördlicher Historismus aus dem 421. Jahrfünft. Die Bilder darauf erzählen eine lange Geschichte. Beim Einbau sind sie durcheinandergeraten, und man findet sie so eigentlich besser. Die Gemeinde ist sehr aufgeklärt. Wer wissen will, was davon wahr ist, bekommt einen Tee und drei Meinungen. Auf der Mole steht ein Leuchtturm aus Ton, der innen glasiert ist und deshalb doppelt so weit strahlt.
   text: |
     Töpferei liegt auf der größten Insel von Janistan, zwischen Salzwiesen und einem Vulkan, und eigentlich sind es sechzig Töpfereien und fünftausend Leute. Der Ton liegt vor der Tür. Bei Ebbe geht man mit dem Schlitten hinaus und sticht ihn, dann wird er geknetet, gedreht, gebrannt und mit einer Glasur überzogen, deren Blau es sonst nirgends gibt. Wie es gemacht wird, erzählt man gern, und jeder erzählt etwas anderes. Auch die Krabben formen am Strand Kugeln aus Schlick, eine wie die andere, und legen ihre Eier hinein. Sie müssen trocken sein, bevor die Flut kommt. Für die Lehrlinge gilt dasselbe. Was beim Brennen springt, wirft man hinter das Haus, und weil das schon lange so geht, besteht ein Teil der Insel inzwischen aus Scherben. Es ist kühl und nebelig, im Winter friert es. Aus den Salzwiesen kommt das Salz, ohne das im Norden kein Fisch geräuchert würde. Man isst Lamm, das schon gesalzen zur Welt kommt, von einem Teller, den man behalten darf.
 
@@ -707,6 +769,9 @@
 
 42:
   name: Flussschwinde
+  sehenswert: |
+    Auf einer Felsnase über dem Loch steht ein Sakralbau, in dem man still betet, weil es anders nicht geht. Pilger kommen von weit her und werfen hinein, was sie loswerden wollen. Meistens ist es ein Stück Holz, in das sie einen Namen geschnitzt haben, manchmal ein Brief. Dann schaut man eine Weile hinterher. Wer es sich anders überlegt, muss nach Köhlerlichtung fahren und dort nachfragen.
+
   hoehe_m: 712
   text: |
     In Flussschwinde fließt ein ganzer Fluss in ein Loch. Der Quellenfluss kommt durch eine lange Schlucht herunter, stürzt zweihundert Fuß tief unter die Kante des Steinmeers und ist weg. Es dröhnt, der Boden zittert ein wenig, und sonst passiert nichts. Vierhundert Meilen weiter kommt er wieder heraus, aber das muss man erst einmal wissen. Kurz vor dem Loch spannt sich eine Kette über das Wasser. An ihr sammeln sich die Baumstämme, die oben in den Bergen geschlagen wurden und allein hergeschwommen sind, und die Leute vom Lager holen sie mit langen Haken heraus. Sie gehen dabei auf den Stämmen spazieren, als wäre es Pflaster. Ein Stamm im Jahr entwischt, und dann wird gewettet, ob ihn unten jemand findet. In den Kiefern gleiten nachts kleine Hörnchen von Baum zu Baum, immer vom ältesten aus. Zu essen gibt es Pfannkuchen mit Speck, so groß wie Wagenräder. Man bekommt einen, auch wenn man zu zweit ist.
@@ -721,7 +786,7 @@
   sehenswert: |
     Der Turm der Jahrgänge ist aus Weinstockholz und Balken gebaut, schmal und spitz, und jedes Stockwerk ist ein Jahr. Auf fünf Fässern steht das nächste und immer so weiter. In guten Jahren sind die Räume hoch und haben ein Fenster, in schlechten muss man sich bücken. Der Kellermeister führt die Gäste von unten nach oben und lässt sie in jedem Stock probieren, und er sagt vorher nie, wie das Jahr war. Man soll selbst urteilen. Das Geländer hat man nachträglich angebracht.
   baukunst: |
-    Blaue Quelle ist vermutlich die älteste Siedlung des Mondes. Die Gassen sind eng und verwinkelt, und manche enden in einem Weinkeller. Es gibt einen Stadtplan, er hilft aber nur, wenn man schon weiß, wo man ist. Unter der Felskante klebt die Weinburg an der Wand, so schmal, dass die Zimmer hintereinanderliegen und jeder durch jedes hindurchmuss. Die Stadtmauer umschließt nicht die Häuser, sondern die Weinberge. Man wusste, was man zu verlieren hatte. Der Sakralbau liegt am Ufer der Quelle und ist das älteste bekannte Beispiel der Steinmeersachlichkeit, laut Inschrift aus dem 111. Jahrfünft, laut Kellermeister eher ein guter 113er. Er besteht aus fünf Säulen ohne Dach. Betrachten soll man ihn im Wasser, denn dort hat er eines.
+    Blaue Quelle ist vermutlich die älteste Siedlung des Mondes. Die Gassen sind eng und verwinkelt, und manche enden in einem Weinkeller. Es gibt einen Stadtplan, er hilft aber nur, wenn man schon weiß, wo man ist. Unter der Felskante klebt die Weinburg an der Wand, so schmal, dass die Zimmer hintereinanderliegen und jeder durch jedes hindurchmuss. Die Stadtmauer umschließt nicht die Häuser, sondern die Weinberge. Man wusste, was man zu verlieren hatte. Der Sakralbau liegt am Ufer der Quelle und ist das älteste bekannte Beispiel der Steinmeersachlichkeit, laut Inschrift aus dem 111. Jahrfünft, laut Kellermeister eher ein guter 113er. Er besteht aus fünf Säulen ohne Dach. Betrachten soll man ihn im Wasser, denn dort hat er eines. Pilger bringen von der Mündung bei Großstadt einen Krug Wasser mit und gießen ihn hier in die Quelle, damit sie nicht ausgeht.
   text: |
     Blaue Quelle ist der stillste Ort am ganzen Steinmeer. Am Fuß der schwarzen Felskante liegt ein runder Teich, groß wie ein Marktplatz und so blau, dass man an Farbe denkt. Es bewegt sich nichts. Erst wenn man sieht, dass am anderen Ende ein Fluss herausläuft, breiter als manche Stadt, begreift man, was da von unten heraufkommt. Das ist der Klare Fluss. Er hat unter dem Stein den halben Mond durchquert und ist dabei sauber geworden. Oben auf der Kante liegt der Osthafen, unten an den Hängen wächst Wein, in Mauern gesetzt und mit Wurzeln, die bis zum Wasser reichen. Gelesen wird erst, wenn die wilden Bergziegen über die Mauer klettern, denn die fressen nur ganz reife Trauben. Das kostet einen Teil der Ernte und lohnt sich trotzdem. Ringsum ist Wüste, im Sommer achtunddreißig Grad. Man trinkt den Wein kalt, denn die Flaschen hängen an Schnüren im Teich, und zieht dabei gelegentlich die eines anderen herauf. Dazu gibt es Rosinenbrot.
 
@@ -737,7 +802,7 @@
   sehenswert: |
     Den Mastturm sehen die Segelwagen aus zwei Tagen Entfernung. Unten ist er ein Stern aus Sandstein, der aus einem einzigen Block gehauen wurde, und wer eine Fuge findet, bekommt ein Bier. Oben ragen fünf Schiffsmasten auf, zu einer Spitze zusammengebunden, und in der Spitze hängt eine Platte aus poliertem Kupfer. Tags fängt sie die Sonne ein, nachts ein Feuer. Lehrlinge dürfen hinauf, sobald sie einen Stein so glatt geschliffen haben, dass sich die Hafenmeisterin darin erkennt. Sie ist kurzsichtig.
   baukunst: |
-    Die Stadtmauer von Steinhafen gilt als die beste des Mondes. Sie besteht aus so genau gehauenen Blöcken, dass kein Haar in die Fugen passt, und angegriffen wurde sie nie, vermutlich deshalb. Der Palast der Hafenmeister daneben hat glatte Wände, gerade Treppen und keinen einzigen Schnörkel. So sieht die Steinmeersachlichkeit aus, ein Stil, der alles weglässt, was der Wind sonst abreißt. Der Sakralbau aus dem 323. Jahrfünft ist ein leerer Raum mit einem Loch im Dach, durch das man den Planeten sieht. Draußen läuft eine Mole weit auf den schwarzen Stein hinaus. Fremde suchen dort immer das Wasser. Auf dem Hafenplatz steht ein Obelisk aus einem einzigen Stück Basalt. Am Tag wandert sein Schatten über das Pflaster und zeigt die Stunde. In hellen Nächten wirft er noch einen zweiten, vom großen Planeten, und der bewegt sich nie.
+    Die Stadtmauer von Steinhafen gilt als die beste des Mondes. Sie besteht aus so genau gehauenen Blöcken, dass kein Haar in die Fugen passt, und angegriffen wurde sie nie, vermutlich deshalb. Der Palast der Hafenmeister daneben hat glatte Wände, gerade Treppen und keinen einzigen Schnörkel. So sieht die Steinmeersachlichkeit aus, ein Stil, der alles weglässt, was der Wind sonst abreißt. Der Sakralbau aus dem 323. Jahrfünft ist ein leerer Raum mit einem Loch im Dach, durch das man den Planeten sieht. Zur Finsternis kommen Pilger von beiden Küsten, und dann ist im ganzen Hafen kein Bett zu bekommen. Draußen läuft eine Mole weit auf den schwarzen Stein hinaus. Fremde suchen dort immer das Wasser. Auf dem Hafenplatz steht ein Obelisk aus einem einzigen Stück Basalt. Am Tag wandert sein Schatten über das Pflaster und zeigt die Stunde. In hellen Nächten wirft er noch einen zweiten, vom großen Planeten, und der bewegt sich nie.
   text: |
     Steinhafen liegt an zwei Ufern, einem nassen und einem trockenen. Auf der einen Seite ist der See, in den der Oasenfluss mündet und aus dem nichts wieder herausläuft, auf der anderen beginnt das Steinmeer. Der Hafen ist der größte am ganzen Rand, mit Kaimauern, Kränen und einer Hafenmeisterin, vor der auch Kapitäne den Hut abnehmen. Hier werden die Segelwagen gebaut. Man hobelt, spannt und schmiert, und wenn ein neuer fertig ist, schiebt ihn die halbe Stadt über die Kante, und die andere Hälfte sagt, wie man es besser macht. Der Rest der Leute haut Stein. Die Häuser sind aus gelbem Sandstein, aus einem Stück und für die Ewigkeit gedacht, und in den weichen Fels dahinter meißeln Vögel ihre Höhlen, in die später Fledermäuse einziehen und zuletzt Schlangen. Man klopft an, bevor man hineinfasst. Gegessen wird Fisch aus dem See mit Brot, das so hart ist, dass man es im Notfall unter ein Rad legen kann. Der Planet steht hoch im Südwesten über den Masten.
 
@@ -747,6 +812,9 @@
 
 13:
   name: Dreschplatz
+  sehenswert: |
+    Der Dreschplatz selbst ist ein Kreis von hundert Schritten, und die Ochsen haben eine Rinne in den Stein getreten, die einem bis zum Knöchel reicht. Am Rand stehen drei Sessel für die drei Alten, die vor der Ernte nicken müssen. Der Sakralbau ist die älteste Scheune im Dorf. Vor der Ernte versammelt man sich darin, um zu bitten. Danach ist kein Platz mehr, und man bedankt sich draußen.
+
   hoehe_m: 1314
   text: |
     In Dreschplatz braucht man keinen Boden zu stampfen, er war schon da. Hier endet die nördlichste Bucht des Steinmeers, flach, schwarz und so glatt wie ein Teller, und gleich dahinter fangen die Kornfelder an. Zur Ernte fährt man die Garben einfach hinaus auf den Stein, treibt die Ochsen im Kreis darüber und wirft alles in die Luft. Den Rest macht der Wind. An solchen Tagen steht über der Bucht eine goldene Wolke, die man von den Segelwagen aus sieht, lange bevor man das Dorf sieht. In den Feldern hängen Falken in der Luft und warten auf die Vögel, die auf das Korn warten. Geschlafen wird im Stroh, auch von denen, die ein Bett hätten. Es gibt Fladenbrot, noch warm, mit Zwiebeln und viel zu viel Butter. {hoehe} Fuß hoch liegt der Ort und ist deshalb angenehm mild, auch wenn man das zur Dreschzeit niemandem erzählen darf. Der große Planet steht hoch im Süden, über der Bucht.
@@ -757,6 +825,9 @@
 
 20:
   name: Letzter Acker
+  sehenswert: |
+    Am Rand des Ackers steht ein Häuschen aus alten Wagenbrettern, und darin liegt die Pflugschar. Sie wird das ganze Jahr geputzt und an einem Tag benutzt. Es kommen Pilger hierher, und jeder bringt eine Handvoll Erde von zu Hause mit und streut sie aus. Mitnehmen darf man keine. In all den Jahren ist der Acker davon um drei Finger höher geworden.
+
   hoehe_m: 2044
   text: |
     Letzter Acker ist genau das, ein Acker, und danach kommt keiner mehr. Er liegt {hoehe} Fuß hoch am Ende einer schmalen Steinbucht im Kahlen Gebirge, zwischen einer Salzwüste und den Gletschern, ist zweihundert Schritte lang und achtzig breit und wird von dreißig Leuten so gepflegt wie anderswo ein Museum. Der Boden kommt aus dem Tal, das Wasser vom Eis, und was wächst, ist Roggen. Man kennt die Halme persönlich. Leben kann man davon natürlich nicht. Gelebt wird vom Salz, das man in der Wüste nebenan mit der Hacke bricht und auf Segelwagen lädt. Alles andere ist hier gebraucht. Fast jedes Tier wohnt im Panzer, im Bau oder im Knochen eines anderen, und auch die Häuser sind aus Wagen gebaut, die es nicht mehr zurückgeschafft haben. Nach der Ernte backt man ein einziges Brot, und jeder bekommt ein Stück, Gäste auch. Es ist tagsüber heiß, nachts kalt und immer trocken. Der große Planet steht im Norden über der Bucht.
@@ -769,6 +840,9 @@
 
 11:
   name: Hirtenlager
+  sehenswert: |
+    Der alte Grenzbaum steht genau zwischen den beiden Lagerplätzen, und acht Leute können ihn gerade so umfassen. In den Ästen hängen Bänder. Jedes steht für einen Streit, der beigelegt ist, und für neue wird der Platz knapp. Der Sakralbau ist ein Zelt und zieht mit um. Innen liegt das ganze Jahr derselbe Teppich, und wo auf ihm die Mitte ist, da ist sie auch für die Gemeinde, gleich auf welcher Seite des Baumes man gerade wohnt.
+
   hoehe_m: 1359
   text: |
     Hirtenlager liegt zwischen zwei Meeren, die beide keine sind. Im Norden endet eine schmale Bucht des Steinmeers, schwarz und trocken, im Süden beginnt der Große Kratersee, blau und eiskalt, und dazwischen ist gerade so viel Gras, dass sich ein paar tausend Schafe nicht auf die Füße treten. Am anderen Ufer sieht man eine weiße Wand. Dort hört das Wasser auf, und das Eis beginnt, und an stillen Abenden hört man es brechen, lange nachdem das Stück schon schwimmt. Die zweihundert Leute wohnen in Zelten, die sie zweimal im Jahr um eine Meile versetzen, aus Gewohnheit. Vereinzelt stehen uralte Bäume da, krumm und voller Kerben. In manche hat jemand etwas geschnitzt, aber das kann heute keiner mehr lesen. Auch ein großes Tier mit Hornplatten lebt hier, dem man sein Alter an den Narben ansieht. Man grüßt es. Getrunken wird Tee mit Butter und Salz, und dreimal abzulehnen gilt als Zusage. Der große Planet steht genau im Norden, wo die Segelwagen herkommen.
@@ -779,6 +853,9 @@
 
 12:
   name: Felsenkeller
+  sehenswert: |
+    Der älteste Keller liegt hinter neun Türen. Dort steht das Regal mit den Dingen, nach denen niemand mehr gefragt hat, ein Hochzeitskleid, ein Fass ohne Aufschrift und ein Brief. Einmal im Jahr liest man alle Zettel laut vor, falls jemand da ist, dem etwas davon gehört. In der Kammer daneben verwahrt man Heiligtümer aus Gemeinden, die gerade umbauen oder sich zerstritten haben. Dort brennen elf Lampen, und keine steht vor der anderen.
+
   hoehe_m: 1551
   text: |
     In Felsenkeller ist es immer gleich kühl, und das ist hier eine Sensation. Die Mulde davor ist eine Steinwüste, im Sommer neununddreißig Grad heiß, und rundherum stehen Gletscher, die in der Sonne glänzen und nicht das Geringste daran ändern. In der Wand des alten Kraters liegen die Kammern, in den Fels gehauen und tief genug, dass man eine Jacke braucht. Zweihundert Leute bewahren darin Dinge auf, die ihnen andere anvertrauen: Käse, der reifen soll, Wein, Saatgut, Briefe, die erst in zwanzig Jahren geöffnet werden dürfen. Am besten ist der Käse. Er liegt neun Jahre und wird jede Woche gewendet, und man sollte sich setzen, bevor man ihn probiert. In den kleineren Höhlen lebt ein Tier, das es ebenso macht. Es trägt den Sommer lang Vorräte ein und verschließt den Eingang dann mit dem eigenen gepanzerten Rücken. Wer etwas abholen will und die Quittung verloren hat, muss beschreiben, wie es riecht.
@@ -791,6 +868,9 @@
 
 15:
   name: Köhlerlichtung
+  sehenswert: |
+    Der Erste Meiler ist nie ausgegangen und inzwischen so hoch wie ein Haus. Wer an ihm horchen darf, ist Meister. Wo der Quellenfluss aus dem Fels kommt, hängt in einer ruhigen Bucht ein Netz. Darin sammelt sich, was die Pilger in Flussschwinde ins Wasser werfen. Man hebt es ein Jahr lang auf, falls jemand kommt. Dann legt man das Holz auf den Ersten Meiler und die Briefe ungelesen dazu.
+
   hoehe_m: 600
   text: |
     Köhlerlichtung sieht man erst, wenn man fast hineinfährt. Mitten im schwarzen Stein öffnet sich eine Spalte, und unten ist alles grün. Auf dem Grund liegt dichter Buschwald. Am nördlichen Ende kommen zwei Flüsse aus dem Fels, der Große Strom und der Quellenfluss, jeder aus seinem eigenen Loch. Wo sie sich treffen, hat der Stein irgendwann nachgegeben, und seither ist hier eine Spalte, dreihundert Fuß tief. Danach sind sie ein einziger Strom, der am südlichen Ende wieder verschwindet. Dazwischen ist er für ein paar Tagesreisen an der frischen Luft. Er ist tief, schnell und so laut, dass die Vögel hier anders singen, nämlich höher. Eine Brücke gibt es nicht. Gewohnt wird deshalb nur am einen Ufer, und vom anderen weiß man, dass es dort genauso aussieht. Unter den Bäumen stehen die Meiler, runde Haufen, aus denen es Tag und Nacht raucht, und an jedem sitzt jemand, der horcht. Ein guter Köhler hört, ob das Holz drinnen glüht oder brennt. Die Ameisen halten ihre Hügel genauso sorgfältig auf Wärme, und Echsen schmuggeln ihre Eier hinein. Überall wachsen Pilze. Man brät sie an der Glut und isst sie mit schwarzen Fingern, denn andere hat hier niemand. Der große Planet steht über dem Spalt wie ein Deckel, der nicht ganz passt.
@@ -801,6 +881,9 @@
 
 1:
   name: Gehöft
+  sehenswert: |
+    Der Hof ist im Kreis gebaut, fünf Häuser mit den Türen nach innen, und in der Mitte hängt der Kessel. Wer hier lebt, gehört zu einer Gemeinschaft, die nur drei Regeln hat: Keiner isst allein, keiner fragt nach dem Preis, und keiner zieht aus, ohne vorher das Dach auszubessern. Zweimal im Jahr kommen Pilger, denn nirgends sieht man die Finsternis so wie hier. Am Mittag, genau über einem, geht die Sonne hinter den großen Planeten, und um einen schwarzen Kreis steht ein roter Ring. Man legt sich dazu ins Gras, die Gäste auch. Danach gibt es Eintopf.
+
   hoehe_m: 670
   text: |
     In Gehöft braucht man keinen Kompass, man legt sich auf den Rücken. Der große Planet hängt fast senkrecht über einem, so breit wie eine Faust, und rührt sich nicht. Das liegt daran, dass man in der Mitte ist. In alle Richtungen sei es gleich weit bis zum Rand des Steinmeers, sagen die Leute hier und halten das für ihr Verdienst. Nachgemessen hat es noch keiner. Sie wohnen am Grund eines alten Kraters. Als die Lava kam, hielt der Wall sie draußen, und drinnen blieb ein Stück Savanne stehen, mit Schirmbäumen, hohem Gras und Herden. Es liegt noch so tief wie damals, hundert Fuß unter dem Stein, und durch die Tore geht es deshalb bergab. Vierzig Leute gehören zum Hof, und wie sie miteinander verwandt sind, erklären sie jedem Gast am ersten Abend. Am zweiten erklären sie es noch einmal. Unter den Bäumen stehen Lehmkuppeln, die aussehen wie Backöfen. Darin brüten Vögel, viele Familien unter einem Dach, und wer auszieht, muss vorher ausbessern. Es gibt Eintopf aus einem Kessel, der noch nie leer war, und Wasser aus dem Brunnen, so viel man will. Beides kostet nichts. Man wird nur gefragt, wie es draußen ist.
@@ -811,6 +894,9 @@
 
 34:
   name: Reisighütten
+  sehenswert: |
+    Die Erste Hütte steht noch, und ein paar von den früheren Besitzern sind zurückgekommen. Man betritt sie auf Knien. Sie ist zugleich der Sakralbau, und in der Mitte steckt ein Besenstiel im Boden, am unteren Ende verkohlt. Im Frühjahr hat er Blätter. Die Gemeinde ist nicht streng, außer in einem Punkt. Wer mit staubigen Schuhen hereinkommt, fegt den Hügel.
+
   hoehe_m: 730
   text: |
     Reisighütten liegt auf ein paar grünen Hügeln, um die die Lava herumgelaufen ist, und weil auf jedem Hügel nur Platz für wenige ist, hat das Dorf Lücken aus schwarzem Stein. Man besucht sich mit kleinen Wagen, die ein Bettlaken als Segel haben. Achtzig Leute leben hier, und sie leben von Gestrüpp. Es wächst so dicht, dass man es nicht betreten, sondern nur ernten kann, und daraus macht man Reisigbündel, Besen, Zäune und die Hütten selbst. Das Vorbild steht gleich daneben. Kleine Nager haben Haufen aufgetürmt, haushoch und ein paar hundert Jahre alt, mit Fluren, Kammern und Dutzenden von Untermietern. Man sagt, die erste Hütte sei einer gewesen, aus dem die Besitzer gerade verreist waren. Wasser gibt es nur nach dem Regen, dann gräbt jeder ein Loch und setzt sich daneben. Der Eintopf besteht aus Wurzeln und schmeckt nach Rauch, wie alles andere auch. Der große Planet steht hoch am Himmel. Gefegt wird jeden Tag, das ganze Dorf, auch der Stein.
@@ -823,6 +909,9 @@
 
 17:
   name: Aschegärten
+  sehenswert: |
+    Der älteste Garten zieht sich in Terrassen den Berg hinauf und gehört allen. Im obersten Beet steht ein einzelner Kohlkopf, und daneben liegt eine Decke. Noch etwas höher hat man ein rundes Haus ohne Dach gebaut, in dem um Regen gebeten wird. Das ist genau geregelt: drei Tage bitten, einen Tag schweigen und am fünften die Rinnen putzen. Oft regnet es am sechsten. Woran das liegt, darüber ist die Gemeinde geteilter Meinung.
+
   hoehe_m: 707
   text: |
     Aschegärten ist der einzige Ort auf dem Steinmeer, an dem man ein Salatblatt bekommt. Es liegt am Fuß eines erloschenen Vulkans, dessen Hänge aus feiner grauer Asche bestehen, und in dieser Asche wächst alles. Man steckt einen Stock hinein und muss ihn drei Wochen später zurückschneiden. Schwierig ist nur das Wasser. Es kommt als Wolke, stößt an den Berg und regnet, und dann laufen hundertfünfzig Leute los und machen Rinnen auf. In Zisternen hält es bis zum nächsten Mal. Weiter oben ist Savanne, die alle paar Jahre brennt. Das ist nicht so schlimm, wie es aussieht. Vor den Flammen her jagen die Vögel, hinter ihnen kommen Käfer, die den Rauch über viele Meilen riechen, und nach dem ersten Regen ist der Hang grün, weil manche Samen nur nach einem Feuer aufgehen. Verkauft wird auch Bimsstein, der so leicht ist, dass man die Säcke anbinden muss. Man isst Tomaten, warm von der Pflanze, mit Salz. Der große Planet steht hoch im Südwesten.

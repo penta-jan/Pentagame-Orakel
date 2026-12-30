@@ -5082,16 +5082,16 @@ namen:
     - -48.5
   - nr: W23
     name: Drudischer Wald
-    text: Tropenwald; 52.000 Quadratmeilen, 19° Süd
+    text: Tropenwald; 37.000 Quadratmeilen, 19° Süd
     ort:
     - 105.0
     - -24.1
   - nr: W24
     name: Drudischer Wald
-    text: Laubwald; mit 51, 57, 58 und 60; 290.000 Quadratmeilen, 28° Süd
+    text: Laubwald; endet im Norden am Kulturland des Klaren Flusses; 170.000 Quadratmeilen, 37° Süd
     ort:
-    - 84.5
-    - -10.0
+    - 81.0
+    - -37.0
   - nr: W25
     name: Ostwald
     text: Tropenwald und Trockenwald; 50.000 Quadratmeilen, 18° Nord

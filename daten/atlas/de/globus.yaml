@@ -697,7 +697,7 @@ orte:
     bild: Der Anker
     lage: Stadt auf Inseln im Mittellauf (Großer Strom)
     umgebung: viel Kulturland, dazu Nadelwald; ein See in der Nähe
-    wasser: 'Großer Strom, 27.000 m³/s, zehnmal der Rhein: zwei Drittel Meile breit, 50 Fuß tief. Beherrscht alles; man hört ihn, bevor man die Stadt sieht. Die Stadt liegt auf Inseln mitten darin; im Südfrühling Eisgang.'
+    wasser: 'Großer Strom, 27.000 m³/s, zehnmal der Rhein: mit den Inseln eine gute Meile breit, 40 Fuß tief. Beherrscht alles; man hört ihn, bevor man die Stadt sieht. Die Stadt liegt auf Inseln mitten darin; im Südfrühling Eisgang.'
     zone: 60° Süd, kalt
     planet: nie zu sehen
     pflanzen: Flechten, Zwergsträucher, Krüppelkiefern
@@ -1641,7 +1641,7 @@ orte:
     bild: Der Schacht
     lage: Brücke am Unterlauf (Großer Strom)
     umgebung: Nadelwald
-    wasser: 'Großer Strom, 31.000 m³/s, wie der Jangtse: drei Viertel Meile breit, 55 Fuß tief, langsam, zwischen Mooren. Die einzige Brücke ist eine Schiffbrücke.'
+    wasser: 'Großer Strom, 31.000 m³/s, wie der Jangtse: eine Meile breit, 40 Fuß tief, langsam, zwischen Mooren. Die einzige Brücke ist eine Schiffbrücke.'
     zone: 65° Süd, kalt
     planet: nie zu sehen
     pflanzen: Heide, Quellmoore

@@ -4956,7 +4956,7 @@ namen:
     - 74.1
   - nr: W2
     name: Moorwald
-    text: kühler Regenwald und Nadelwald; mit 4, 31 und 32; 59.000 Quadratmeilen, 61° Nord
+    text: kühler Regenwald und Nadelwald; bei 4, 31 und 32; 34.000 Quadratmeilen, 61° Nord
     ort:
     - 106.6
     - 62.6
@@ -4986,43 +4986,31 @@ namen:
     - 42.8
   - nr: W7
     name: Fichtenwald
-    text: Nadelwald; mit 37 und 38; 43.000 Quadratmeilen, 64° Nord
+    text: Nadelwald; mit 37 und 38; 74.000 Quadratmeilen, 64° Nord
     ort:
     - -82.6
     - 62.3
-  - nr: W8
-    name: Fichtenwald
-    text: Nadelwald; mit 6 und 39; 41.000 Quadratmeilen, 63° Nord
-    ort:
-    - -108.1
-    - 58.6
   - nr: W9
-    name: Westwald
-    text: Laubwald; mit 45; 110.000 Quadratmeilen, 41° Nord
+    name: Mauerwald
+    text: Laubwald; bei 45, durch Felder vom Ringwald getrennt; 93.000 Quadratmeilen, 41° Nord
     ort:
     - -92.7
     - 38.3
   - nr: W10
-    name: Westwald
-    text: Trockenwald; 43.000 Quadratmeilen, 22° Nord
+    name: Mauerwald
+    text: Trockenwald und Tropenwald; 55.000 Quadratmeilen, 22° Nord
     ort:
     - -97.3
     - 22.5
-  - nr: W11
-    name: Westwald
-    text: Laubwald; mit 41, 44 und 48; 98.000 Quadratmeilen, 6° Nord
-    ort:
-    - -99.0
-    - 10.0
   - nr: W12
-    name: Westwald
-    text: Trockenwald; mit 9 und 41; 60.000 Quadratmeilen, 10° Süd
+    name: Ringwald
+    text: Trockenwald und Laubwald; südlich des Trockenflusses; 65.000 Quadratmeilen, 10° Süd
     ort:
     - -100.2
     - -9.1
   - nr: W13
-    name: Westwald
-    text: Tropenwald; mit 3 und 16; 32.000 Quadratmeilen, 22° Süd
+    name: Ringwald
+    text: Tropenwald; Reste an der Küste bei 3 und 16; 13.000 Quadratmeilen, 22° Süd
     ort:
     - -99.7
     - -17.4
@@ -5076,10 +5064,10 @@ namen:
     - -57.7
   - nr: W22
     name: Frostwald
-    text: kühler Regenwald; zum großen Teil gerodet; 21.000 Quadratmeilen, 50° Süd
+    text: kühler Regenwald; der Rest einer großen Rodung; 7.400 Quadratmeilen, 48° Süd
     ort:
-    - 111.9
-    - -48.5
+    - 106.0
+    - -48.0
   - nr: W23
     name: Drudischer Wald
     text: Tropenwald; 37.000 Quadratmeilen, 19° Süd

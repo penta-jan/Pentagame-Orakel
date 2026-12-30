@@ -20,6 +20,10 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Großes Quellenland, Großer Kratersee → Meer des Vergessens, Kraterseefluss → Lethe,
   Kraterseewald → Wald des Vergessens, Steppenberge → Namenlose Einöde, Große Wüste → Sandwüste.
   Die Namenlose Einöde ist eine eigene Landschaft (vorher Westen von Drudien): die Steppe zu beiden Seiten der Schlucht des Klaren Flusses.
+- **Globus: Der Drudische Wald** endet im Norden am Kulturland des Klaren Flusses (Jan; vorher mit dem gerodeten Land bis Großstadt), sein Name steht weiter südlich.
+- **Globus: Alle Wälder** enden jetzt am Kulturland (Jan). Der Westwald ist durch die Rodungen am Trockenfluss in zwei Wälder zerfallen, Raunewald und Trockenwald.
+- **Atlas: Raunewald** (Jan): neue Stelle bei Bauplatz, zum ersten Mal etwas Unheimliches.
+- **Globus:** Teile mit demselben Namen zeigen den Namen statt der Nummer (Jan); W18 gehört zu W14, Stromwald.
 - **Atlas und Globus: Transwüstien gibt es nicht mehr** (Jan): Der Süden gehört zur Sandwüste, die jetzt bis Meteoritenschmiede reicht, der Norden zum Nördlichen
   Urwald. Zwei Nebenflüsse im Norden der Wüste sind weg, Meteoritenschmiede hat statt des Flusses einen Brunnen. Kartenbilder und Karten neu
   (`globus/gelaende/skripte/sandwueste.py`). Die Östliche Steppe gibt es nicht mehr, der Rest gehört zu Südien.

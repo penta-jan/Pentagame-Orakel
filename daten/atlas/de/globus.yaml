@@ -572,11 +572,11 @@ orte:
     ort:
     - -19.8
     - 16.6
-    schauplatz: 'Großer Markt zwischen Sumpf und Stein, wo der Große Strom unter dem Steinmeer verschwindet: Kautschuk, Harz und Früchte aus den Nördlichen Sümpfen; auf der einen Seite liegen Kanus, auf der anderen stehen Segelwagen'
+    schauplatz: 'Großer Markt zwischen Sumpf und Stein, wo der Große Strom unter dem Steinmeer verschwindet: Kautschuk, Harz und Früchte aus den Großen Sümpfen; auf der einen Seite liegen Kanus, auf der anderen stehen Segelwagen'
     siedlung: Kleinstadt, rund 10.000 Leute
     handel: Liefert Kautschuk, Harz, Früchte, Felle. Braucht Getreide, Tuch, Kupfer, Messer.
     bild: Der Acker
-    lage: Nordhafen des Steinmeers für Segelwagen und Anlegestelle für Kanus; Umschlagplatz für alles, was aus den Nördlichen Sümpfen kommt
+    lage: Nordhafen des Steinmeers für Segelwagen und Anlegestelle für Kanus; Umschlagplatz für alles, was aus den Großen Sümpfen kommt
     umgebung: Sümpfe und Savanne, dahinter das Steinmeer
     wasser: Großer Strom, 6.900 m³/s, größer als die Donau. Er kommt aus den Sümpfen, fällt in einer kurzen Schlucht rund 150 Fuß und verschwindet unter dem Steinmeer, dreimal der Niagara. Ringsum flaches, langsames Sumpfwasser meilenweit, auf dem man mit dem Kanu fährt; in der Schlucht fährt niemand. Man kann um das Ende des Flusses herumgehen.
     zone: 17° Nord, warm, mit Trockenzeit
@@ -1563,7 +1563,7 @@ orte:
     - 33.3
     schauplatz: Neue Siedlung auf frischer Lava, im Norden der langen Insel, jenseits der Berge
     siedlung: Kleinstadt, rund 20.000 Leute
-    handel: Liefert Umschlag zwischen dem Norden und Westien. Braucht fast alles, denn auf frischer Lava wächst noch nicht viel.
+    handel: Liefert Umschlag zwischen dem Norden und Aridien. Braucht fast alles, denn auf frischer Lava wächst noch nicht viel.
     bild: Das Land
     lage: Inselhafen
     umgebung: etwas Kulturland, sonst kühler Regenwald und Lavagestein
@@ -1742,7 +1742,7 @@ orte:
       - Pferd
       - zu Fuß mit Packpferd
     - ziel: 27
-      text: Du gehst durch die Wälder nach Norden und fährst mit dem Schlitten über den zugefrorenen Kratersee nach Osten
+      text: Du gehst durch die Wälder nach Norden und fährst mit dem Schlitten über das zugefrorene Meer des Vergessens nach Osten
       meilen: 800
       dauer: 10 Wochen
       mittel:
@@ -1813,7 +1813,7 @@ orte:
       - zu Fuß mit Packpferd
       - zu Fuß mit Eseln
     - ziel: 26
-      text: Du gehst nach Westen durch die Wälder, fährst mit dem Schlitten über den zugefrorenen Kratersee und steigst hinab nach Süden
+      text: Du gehst nach Westen durch die Wälder, fährst mit dem Schlitten über das zugefrorene Meer des Vergessens und steigst hinab nach Süden
       meilen: 800
       dauer: 9 Wochen
       mittel:
@@ -3541,7 +3541,7 @@ orte:
     - -40.9
     schauplatz: Hafenstadt aus Holz an der Meerenge, zwischen heißen Quellen, unter einem tätigen Vulkan; dahinter Rübenfelder und Nebelwald
     siedlung: Kleinstadt, rund 15.000 Leute
-    handel: Liefert Rüben, Pilze, Trinkwasser und Vorräte für Schiffe; Umschlag zwischen Südostien und Westien. Braucht Bauholz, Getreide, Tuch.
+    handel: Liefert Rüben, Pilze, Trinkwasser und Vorräte für Schiffe; Umschlag zwischen Frostien und Aridien. Braucht Bauholz, Getreide, Tuch.
     bild: Der Neubeginn
     lage: Inselhafen
     umgebung: etwas Kulturland, sonst kühler Regenwald und Lavagestein
@@ -3984,7 +3984,7 @@ handel:
   meilen: 1000
   hin: 2 Wochen
   zurueck: 2 Wochen
-  waren: Große Linie. Der Norden und Westien treffen sich auf halbem Weg in Neue Siedlung.
+  waren: Große Linie. Der Norden und Aridien treffen sich auf halbem Weg in Neue Siedlung.
 - von: 14
   nach: 24
   meilen: 500
@@ -4014,7 +4014,7 @@ handel:
   meilen: 1100
   hin: 3 Wochen
   zurueck: 3 Wochen
-  waren: Die Verbindung zwischen Ost und West. Alles, was Drudien und Westien einander verkaufen, fährt hier entlang und macht an beiden Enden Halt.
+  waren: Die Verbindung zwischen Ost und West. Alles, was Drudien und Aridien einander verkaufen, fährt hier entlang und macht an beiden Enden Halt.
 - von: 49
   nach: 60
   meilen: 650
@@ -4102,7 +4102,7 @@ namen:
     - 66.0
     - 1.1
   - nr: G9
-    name: Steppenberge
+    name: Namenlose Einöde
     text: eigener Höhenzug; rund 190 Meilen lang
     ort:
     - 40.6
@@ -4206,7 +4206,7 @@ namen:
     - -1.4
   - nr: P7
     name: Einsamer Reiter
-    text: höchster Gipfel der Steppenberge; einsam, nahe 12; rund 10.600 Fuß
+    text: höchster Gipfel der Namenlosen Einöde; einsam, nahe 12; rund 10.600 Fuß
     ort:
     - 41.0
     - -26.2
@@ -4555,7 +4555,7 @@ namen:
     - 30.8
     - -42.7
   - nr: F30
-    name: Kraterseefluss
+    name: Lethe
     text: verschwindet unter dem Eis; durch die Schlucht C5; rund 450 Meilen
     ort:
     - 32.7
@@ -4700,7 +4700,7 @@ namen:
     - -9.1
     - -61.9
   - nr: S15
-    name: Großer Kratersee
+    name: Meer des Vergessens
     text: Kratersee; nahe 11; 41.000 Quadratmeilen, 50° Süd
     ort:
     - -2.5
@@ -4736,13 +4736,13 @@ namen:
     - 85.3
     - 22.4
   - nr: S21
-    name: Nördliche Sümpfe
+    name: Große Sümpfe
     text: Sumpf; 17.000 Quadratmeilen, 27° Nord
     ort:
     - -4.1
     - 26.7
   - nr: S22
-    name: Nördliche Sümpfe
+    name: Große Sümpfe
     text: Sumpf; 8.800 Quadratmeilen, 20° Nord
     ort:
     - -16.9
@@ -4767,7 +4767,7 @@ namen:
     - 123.7
     - 48.6
   - nr: M4
-    name: Golf von Nordostien
+    name: Golf von Mooria
     text: Bucht oder Meerenge; 20.000 Quadratmeilen, 50° Nord
     ort:
     - 96.3
@@ -4785,7 +4785,7 @@ namen:
     - 95.5
     - -4.3
   - nr: M7
-    name: Bucht von Südostien
+    name: Bucht von Frostien
     text: Bucht oder Meerenge; mit 50; 14.000 Quadratmeilen, 55° Süd
     ort:
     - 127.1
@@ -4961,19 +4961,19 @@ namen:
     - 4.8
   waelder:
   - nr: W1
-    name: Nordostwald
+    name: Moorwald
     text: Nadelwald; mit 22; 26.000 Quadratmeilen, 73° Nord
     ort:
     - 130.8
     - 74.1
   - nr: W2
-    name: Nordostwald
+    name: Moorwald
     text: kühler Regenwald und Nadelwald; mit 4, 31 und 32; 59.000 Quadratmeilen, 61° Nord
     ort:
     - 106.6
     - 62.6
   - nr: W3
-    name: Nordostwald
+    name: Moorwald
     text: Nadelwald; mit 23; 110.000 Quadratmeilen, 62° Nord
     ort:
     - 58.8
@@ -4997,13 +4997,13 @@ namen:
     - -56.4
     - 42.8
   - nr: W7
-    name: Nordwestwald
+    name: Fichtenwald
     text: Nadelwald; mit 37 und 38; 43.000 Quadratmeilen, 64° Nord
     ort:
     - -82.6
     - 62.3
   - nr: W8
-    name: Nordwestwald
+    name: Fichtenwald
     text: Nadelwald; mit 6 und 39; 41.000 Quadratmeilen, 63° Nord
     ort:
     - -108.1
@@ -5039,7 +5039,7 @@ namen:
     - -99.7
     - -17.4
   - nr: W14
-    name: Südwald
+    name: Stromwald
     text: Laubwald; 180.000 Quadratmeilen, 40° Süd
     ort:
     - -85.1
@@ -5063,7 +5063,7 @@ namen:
     - -57.1
     - -58.0
   - nr: W18
-    name: Südwald
+    name: Stromwald
     text: Laubwald; 77.000 Quadratmeilen, 45° Süd
     ort:
     - -47.2
@@ -5075,19 +5075,19 @@ namen:
     - -29.2
     - -66.0
   - nr: W20
-    name: Kraterseewald
+    name: Wald des Vergessens
     text: Nadelwald; 43.000 Quadratmeilen, 47° Süd
     ort:
     - 26.4
     - -54.6
   - nr: W21
-    name: Südostwald
+    name: Frostwald
     text: Nadelwald; mit 52, 53 und 54; 87.000 Quadratmeilen, 60° Süd
     ort:
     - 75.5
     - -57.7
   - nr: W22
-    name: Südostwald
+    name: Frostwald
     text: kühler Regenwald; zum großen Teil gerodet; 21.000 Quadratmeilen, 50° Süd
     ort:
     - 111.9
@@ -5166,13 +5166,13 @@ namen:
     - 56.2
     - 19.9
   - nr: T4
-    name: Östliche Steppe
+    name: Namenlose Einöde
     text: Steppe; 120.000 Quadratmeilen, 17° Süd
     ort:
     - 56.7
     - -18.1
   - nr: T5
-    name: Östliche Steppe
+    name: Südliche Steppe
     text: Steppe; Rest am Rand des Steinmeers, 23° Süd
     ort:
     - 33.8
@@ -5190,25 +5190,25 @@ namen:
     - -56.7
     - 17.0
   - nr: T9
-    name: Westliche Steppe
+    name: Langweilige Steppe
     text: Steppe; mit 46; 56.000 Quadratmeilen, 9° Nord
     ort:
     - -69.0
     - 2.3
   - nr: T10
-    name: Westliche Steppe
+    name: Langweilige Steppe
     text: Steppe; mit 47; 46.000 Quadratmeilen, 7° Süd
     ort:
     - -61.2
     - -6.2
   - nr: T11
-    name: Westliche Steppe
+    name: Langweilige Steppe
     text: Steppe; 110.000 Quadratmeilen, 24° Süd
     ort:
     - -56.0
     - -19.3
   - nr: T12
-    name: Westliche Steppe
+    name: Langweilige Steppe
     text: Steppe; 52.000 Quadratmeilen, 14° Süd
     ort:
     - -80.7
@@ -5240,7 +5240,7 @@ namen:
     - 19.0
   - nr: X5
     name: ''
-    text: 'Kraterseefluss: vier große Fälle hintereinander, zusammen rund 900 Fuß, 3.300 m³/s. Niemand wohnt dort'
+    text: 'Lethe: vier große Fälle hintereinander, zusammen rund 900 Fuß, 3.300 m³/s. Niemand wohnt dort'
     ort:
     - 30.0
     - -59.0

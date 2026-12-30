@@ -16,7 +16,15 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Atlas und Geschichten stehen während der Entwicklung zusammen und sind für zwei Bücher vorbereitet (Schalter `\ohnegeschichten`
   und `\nurgeschichten` in `main-atlas.tex`). `daten/atlas/de/` ist ab jetzt die maßgebliche Fassung der Texte.
   Die bestehenden Bücher ändern sich nicht.
-- **Atlas und Globus: Südwestien heißt Stromland** (Jan), dazu Bucht von Stromland und Stromwald (vorher Südwestwald). Der Große Strom ist jetzt
+- **Atlas und Globus: weitere Namen** (Jan): Nördliche Sümpfe → Große Sümpfe, Westliche Steppe → Langweilige Steppe, Westliches Quellenland →
+  Großes Quellenland, Großer Kratersee → Meer des Vergessens, Kraterseefluss → Lethe,
+  Kraterseewald → Wald des Vergessens, Steppenberge → Namenlose Einöde. Die Östliche Steppe gibt es nicht mehr, der Rest gehört zu Südien.
+- **Atlas und Globus: Nordwestien heißt Remozien, Südostien heißt Frostien** (Jan); dazu Bucht von Frostien, Frostwald (vorher Südostwald)
+  und Fichtenwald (vorher Nordwestwald). Neuer Satz zu Remozien in Kapitel 2.
+- **Atlas und Globus: Westien heißt Aridien** (Jan), und der Westienbarock Aridischer Barock. Neuer Satz zur Herkunft des Namens in Kapitel 2.
+- **Globus: Namen auf der Karte** weichen den Kreisen der Orte aus (Jan).
+- **Atlas und Globus: Nordostien heißt Mooria** (Jan), nach dem Moorfluss; dazu Golf von Mooria und Moorwald (vorher Nordostwald).
+- **Atlas und Globus: Südwestien heißt Stromland** (Jan), dazu Bucht von Stromland und Stromwald (vorher Südwestwald und Südwald). Der Große Strom ist jetzt
   der breiteste Fluss des Mondes, bei Strombrück und Torfstich rund eine Meile (vorher zwei Drittel und drei Viertel, so breit wie der Kalte Fluss).
 - **Atlas: Strombrück ist eine Stadt auf Inseln** (Jan): keine Brücke mehr über den Großen Strom, denn er ist dort zu breit und auf dem anderen Ufer ist nichts.
   Einundsechzig feste und schwimmende Inseln mit kleinen Brücken dazwischen. Alle Texte zu 10, die Sage, Wasser, Handel, Tafel der Jahreszeiten und

@@ -1,5 +1,5 @@
 # Handelsrouten über das Meer (Jan, 28.12.2026, 22:00 und 22:04). Nur für Schiffe und Waren, keine Lesewege: Sie gehören nicht zu den 132 Wegen in wege.yaml,
-# haben kein Orakelpaar und kommen in keiner Rundreise vor. Format wie wege.yaml. linie: große Linie. Weiteste Strecke ohne Halt: jeder macht irgendwo Pause (Jan, 22:09), darum gibt es keine direkten Linien von Drudien nach Westien.
+# haben kein Orakelpaar und kommen in keiner Rundreise vor. Format wie wege.yaml. linie: große Linie. Weiteste Strecke ohne Halt: jeder macht irgendwo Pause (Jan, 22:09), darum gibt es keine direkten Linien von Drudien nach Aridien.
 handel:
   3-16: {art: ueberfahrt, km: 860, abschnitte: [[860, ueberfahrt, schiff]], wind: [[0.44, 0.72, 0.61], [0.65, 0.86, 0.78]], linie: nein, notiz: "Küstenfahrt. Obst, Vieh und Getreide gegen edles Holz."}
   5-22: {art: ueberfahrt, km: 1040, abschnitte: [[1040, ueberfahrt, schiff]], wind: [[1.17, 0.59, 0.94], [0.78, 0.64, 0.62]], linie: nein, notiz: "Küstenfahrt am Eis entlang, nur im Sommerhalbjahr. Felle nach Süden, Mehl und Öl nach Norden."}
@@ -8,12 +8,12 @@ handel:
   16-30: {art: ueberfahrt, km: 1570, abschnitte: [[1570, ueberfahrt, schiff]], wind: [[0.59, 1.07, 0.97], [0.78, 0.83, 0.88]], linie: nein, notiz: "Getreide, Schnaps und Gäste zur Ringinsel, Butter, Käse und dieselben Gäste zurück, nur ohne Geld."}
   22-33: {art: ueberfahrt, km: 1830, abschnitte: [[1830, ueberfahrt, schiff]], wind: [[1.07, 0.63, 0.96], [0.65, 0.5, 0.63]], linie: nein, notiz: "Nur im Sommerhalbjahr. Was der Kalte Fluss herunterbringt, gegen Salz und Töpferware."}
   56-59: {art: ueberfahrt, km: 1920, abschnitte: [[1920, ueberfahrt, schiff]], wind: [[0.37, 0.6, 0.45], [0.49, 0.45, 0.44]], linie: nein, notiz: "Getreide zur Insel, Lehmziegel und Kakao zurück."}
-  24-31: {art: see, km: 3240, abschnitte: [[3240, see, schiff]], wind: [[0.86, 0.69, 0.86], [0.87, 0.57, 0.84]], linie: ja, notiz: "Große Linie. Der Norden und Westien treffen sich auf halbem Weg in Neue Siedlung."}
+  24-31: {art: see, km: 3240, abschnitte: [[3240, see, schiff]], wind: [[0.86, 0.69, 0.86], [0.87, 0.57, 0.84]], linie: ja, notiz: "Große Linie. Der Norden und Aridien treffen sich auf halbem Weg in Neue Siedlung."}
   14-24: {art: ueberfahrt, km: 1610, abschnitte: [[1610, ueberfahrt, schiff]], wind: [[0.39, 0.35, 0.38], [0.71, 0.59, 0.69]], linie: nein, notiz: "Um die Schlangeninsel herum. Über die Berge geht niemand, also fährt man."}
   33-59: {art: ueberfahrt, km: 2200, abschnitte: [[2200, ueberfahrt, schiff]], wind: [[0.85, 0.69, 0.83], [0.51, 0.41, 0.49]], linie: nein, notiz: "Von Insel zu Insel. Salz und Töpferware gegen Kakao und Ziegel."}
   55-59: {art: ueberfahrt, km: 2100, abschnitte: [[2100, ueberfahrt, schiff]], wind: [[0.54, 0.72, 0.66], [0.44, 0.4, 0.44]], linie: nein, notiz: "Von Insel zu Insel. Rüben und Pilze gegen Ziegel, die in Neuenstein niemand lange behält."}
   14-30: {art: ueberfahrt, km: 2260, abschnitte: [[2260, ueberfahrt, schiff]], wind: [[0.37, 0.4, 0.41], [0.57, 0.76, 0.72]], linie: nein, notiz: "Von Insel zu Insel. Heu für die Kühe gegen Butter und Käse."}
-  14-59: {art: see, km: 3540, abschnitte: [[3540, see, schiff]], wind: [[0.45, 0.56, 0.53], [0.44, 0.5, 0.49]], linie: ja, notiz: "Die Verbindung zwischen Ost und West. Alles, was Drudien und Westien einander verkaufen, fährt hier entlang und macht an beiden Enden Halt."}
+  14-59: {art: see, km: 3540, abschnitte: [[3540, see, schiff]], wind: [[0.45, 0.56, 0.53], [0.44, 0.5, 0.49]], linie: ja, notiz: "Die Verbindung zwischen Ost und West. Alles, was Drudien und Aridien einander verkaufen, fährt hier entlang und macht an beiden Enden Halt."}
   49-60: {art: ueberfahrt, km: 2100, abschnitte: [[2100, ueberfahrt, schiff]], wind: [[0.54, 0.73, 0.61], [0.53, 0.54, 0.43]], linie: ja, notiz: "Große Linie. Obst, Honig und Öl für die Großstadt, Tuch und Metallwaren zurück."}
   50-60: {art: see, km: 3230, abschnitte: [[3230, see, schiff]], wind: [[0.62, 0.81, 0.69], [0.57, 0.54, 0.47]], linie: ja, notiz: "Große Linie. Hafer und Bauholz nach Norden, Getreide, Tuch und Auswanderer nach Süden."}
   31-60: {art: see, km: 3400, abschnitte: [[3400, see, schiff]], wind: [[0.88, 0.52, 0.68], [0.46, 0.49, 0.43]], linie: ja, notiz: "Große Linie. Getreide und Tuch gegen Fisch, Stein und Holz aus dem Norden."}

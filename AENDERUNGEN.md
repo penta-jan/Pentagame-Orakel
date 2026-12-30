@@ -16,6 +16,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Atlas und Geschichten stehen während der Entwicklung zusammen und sind für zwei Bücher vorbereitet (Schalter `\ohnegeschichten`
   und `\nurgeschichten` in `main-atlas.tex`). `daten/atlas/de/` ist ab jetzt die maßgebliche Fassung der Texte.
   Die bestehenden Bücher ändern sich nicht.
+- **Atlas und Globus: Nordwestien heißt Remozien, Südostien heißt Frostien** (Jan); dazu Bucht von Frostien, Frostwald (vorher Südostwald)
+  und Fichtenwald (vorher Nordwestwald). Neuer Satz zu Remozien in Kapitel 2.
 - **Atlas und Globus: Westien heißt Aridien** (Jan), und der Westienbarock Aridischer Barock. Neuer Satz zur Herkunft des Namens in Kapitel 2.
 - **Globus: Namen auf der Karte** weichen den Kreisen der Orte aus (Jan).
 - **Atlas und Globus: Nordostien heißt Mooria** (Jan), nach dem Moorfluss; dazu Golf von Mooria und Moorwald (vorher Nordostwald).

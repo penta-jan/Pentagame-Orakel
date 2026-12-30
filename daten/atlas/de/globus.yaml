@@ -693,11 +693,11 @@ orte:
     - -60.0
     schauplatz: Strombrück am Riesenstrom, Felder am Wasser, dahinter der Wald
     siedlung: Kleinstadt, rund 15.000 Leute
-    handel: Liefert Getreide, Brückenzoll. Braucht Holz, Tuch.
+    handel: Liefert Getreide, Liegeplätze. Braucht Holz, Tuch.
     bild: Der Anker
-    lage: Brücke am Mittellauf (Großer Strom)
+    lage: Stadt auf Inseln im Mittellauf (Großer Strom)
     umgebung: viel Kulturland, dazu Nadelwald; ein See in der Nähe
-    wasser: 'Großer Strom, 27.000 m³/s, zehnmal der Rhein: zwei Drittel Meile breit, 50 Fuß tief. Beherrscht alles; man hört ihn, bevor man die Stadt sieht. Die Brücke ist das größte Bauwerk weit und breit, im Winter mit Eisgang.'
+    wasser: 'Großer Strom, 27.000 m³/s, zehnmal der Rhein: zwei Drittel Meile breit, 50 Fuß tief. Beherrscht alles; man hört ihn, bevor man die Stadt sieht. Die Stadt liegt auf Inseln mitten darin; im Südfrühling Eisgang.'
     zone: 60° Süd, kalt
     planet: nie zu sehen
     pflanzen: Flechten, Zwergsträucher, Krüppelkiefern
@@ -1635,13 +1635,13 @@ orte:
     ort:
     - -100.3
     - -65.2
-    schauplatz: Torfstecherort in der Heide, bei der letzten Brücke
+    schauplatz: Torfstecherort in der Heide, bei der Schiffbrücke
     siedlung: Kleinstadt, rund 8.000 Leute
     handel: Liefert Torf; Umschlag vom Flussboot aufs Meer. Braucht Getreide, Holz.
     bild: Der Schacht
     lage: Brücke am Unterlauf (Großer Strom)
     umgebung: Nadelwald
-    wasser: 'Großer Strom, 31.000 m³/s, wie der Jangtse: drei Viertel Meile breit, 55 Fuß tief, langsam, zwischen Mooren. Die letzte Brücke muss eine Schiffbrücke oder ein Riesenbau sein.'
+    wasser: 'Großer Strom, 31.000 m³/s, wie der Jangtse: drei Viertel Meile breit, 55 Fuß tief, langsam, zwischen Mooren. Die einzige Brücke ist eine Schiffbrücke.'
     zone: 65° Süd, kalt
     planet: nie zu sehen
     pflanzen: Heide, Quellmoore

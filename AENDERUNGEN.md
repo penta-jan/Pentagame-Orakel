@@ -16,6 +16,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Atlas und Geschichten stehen während der Entwicklung zusammen und sind für zwei Bücher vorbereitet (Schalter `\ohnegeschichten`
   und `\nurgeschichten` in `main-atlas.tex`). `daten/atlas/de/` ist ab jetzt die maßgebliche Fassung der Texte.
   Die bestehenden Bücher ändern sich nicht.
+- **Atlas: Strombrück ist eine Stadt auf Inseln** (Jan): keine Brücke mehr über den Großen Strom, denn er ist dort zu breit und auf dem anderen Ufer ist nichts.
+  Einundsechzig feste und schwimmende Inseln mit kleinen Brücken dazwischen. Alle Texte zu 10, die Sage, Wasser, Handel, Tafel der Jahreszeiten und
+  Kapitel 2 angepasst. Bei Torfstich ist die Schiffbrücke jetzt die einzige Brücke weit und breit.
 - **Atlas und Globus: neue Namen für 14 Orte und 8 Flüsse** (Jan; zu viele auf -hafen, -haven und -stadt): 3 Westhaven → Rabenhagen, 6 Weidenhafen →
   Weidenau, 9 Deichstadt → Trockenmünde, 10 Brückenstadt → Strombrück, 16 Holzhafen → Ringhall, 30 Palmenhafen → Palmoa, 31 Lagunenstadt → Kohlmarkt,
   41 Mühlenstadt → Mühlheim, 44 Werftstadt → Lindenweiler, 49 Drudhaven → Floria, 50 Auswandererhafen → Fernsund, 55 Neustadt → Neuenstein,

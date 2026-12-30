@@ -135,7 +135,7 @@ Bauwerke und Baustile:
   Alter Turm: Alten Turm
   Bienenhaus:
   Blauer Turm: Blaue Turm
-  Brücken: '(?:einzige feste Brücke|letzten Brücke|letzte Brücke|besteht aus einer Brücke|hohe Brücke|großen Brücke|auf der Brücke steht ein Tisch|Brücken, unter denen)'
+  Brücken: '(?:einzige Brücke weit und breit|kleine Brücken hin und her|letzten Brücke|letzte Brücke|besteht aus einer Brücke|hohe Brücke|großen Brücke|auf der Brücke steht ein Tisch|Brücken, unter denen)'
   Brückenburg:
   Burgen: Burg\b|Burgen\b|Schlosskapelle|Seeschloss|Jagdschloss|Seekastell|Kastell
   Drehhaus:

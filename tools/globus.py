@@ -66,6 +66,8 @@ SB = {}  # Bootsreise 42-15 entfaellt: 42 liegt seit 28.12. selbst am Schluckloc
 for (a, b), tx in SB.items():
     km, t, T = R.stromab(a, b); D['e'][a - 1].append([b, tx, 1, R.rund(km / R.M['meile_km']), zeit(t), [], ['Boot', 'Segelwagen']])
     k = f'{min(a, b)}-{max(a, b)}'; D['n'][k][2] = f'Von {a} nach {b} geht es auch mit dem Boot, den Fluss hinab bis vor den Wasserfall, dann mit dem Segelwagen: {z_(R.rund(km / R.M["meile_km"]))} Meilen, {zeit(t)}. Zurück geht das nicht, die Strömung ist zu stark.'
+PA = json.load(lies('grundlage/paesse.json'))  # Schnee auf den Paessen, gerechnet mit globus/gelaende/jahreszeiten.py
+D['pa'] = [[p, z_(h), z, k] for k, l in PA.items() for p, h, z in l]
 import yaml, math
 WA = yaml.safe_load(lies('wasser.yaml')); MK = yaml.safe_load(lies('markt.yaml')); SG = yaml.safe_load(lies('sagen.yaml')) or {}
 N['X'] = [[[round(math.cos(math.radians(b)) * math.cos(math.radians(l)), 4), round(math.cos(math.radians(b)) * math.sin(math.radians(l)), 4), round(math.sin(math.radians(b)), 4)], t, ''] for _, b, l, _, _, t in WA['faelle']]

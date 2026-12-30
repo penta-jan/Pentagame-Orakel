@@ -16,6 +16,10 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Atlas und Geschichten stehen während der Entwicklung zusammen und sind für zwei Bücher vorbereitet (Schalter `\ohnegeschichten`
   und `\nurgeschichten` in `main-atlas.tex`). `daten/atlas/de/` ist ab jetzt die maßgebliche Fassung der Texte.
   Die bestehenden Bücher ändern sich nicht.
+- **Atlas und Globus: Schnee, Temperatur, Pässe** (Jan): Auf dem Globus gibt es die Karte „Temperatur“, die Schalter „Schnee und Packeis“
+  und „Pässe“ und einen Schieber für den Monat. Gerechnet mit `globus/gelaende/jahreszeiten.py`, angeglichen an die Steckbriefe. Fast alle Pässe sind das
+  ganze Jahr offen; zu sind zeitweise 38–43, 38–40, 34–43 und 26–27. Neu in Kapitel 1: Absatz über Schnee und Eis, Tafel „Wege, die zuschneien“;
+  je ein Satz bei 26, 34, 38, 40 und 43.
 - **Atlas: Regen, Sonnenwenden, Eis** (Jan): Der Regen auf dem Steinmeer verdunstet zu zwei Dritteln, der Rest fließt durch Fugen und Risse in
   die Ströme darunter. Sonnenwendfeste in Winterhafen, Brückendorf, Badehaus, Torfstich und Kräuterhaus. Beim Eisbruch schaut man nur
   noch von festem Boden aus zu; in Brückenstadt heiratet man erst nach dem Eisgang.

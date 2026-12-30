@@ -4992,28 +4992,16 @@ namen:
     - 62.3
   - nr: W9
     name: Mauerwald
-    text: Laubwald; bei 45, durch Felder vom Ringwald getrennt; 93.000 Quadratmeilen, 41° Nord
+    text: Laubwald, an der Küste Tropenwald, im Süden Trockenwald; bei 45; 170.000 Quadratmeilen, 33° Nord
     ort:
-    - -92.7
-    - 38.3
-  - nr: W10
-    name: Mauerwald
-    text: Trockenwald und Tropenwald; 55.000 Quadratmeilen, 22° Nord
-    ort:
-    - -97.3
-    - 22.5
+    - -96.0
+    - 31.0
   - nr: W12
     name: Ringwald
-    text: Trockenwald und Laubwald; südlich des Trockenflusses; 65.000 Quadratmeilen, 10° Süd
+    text: Trockenwald, Laubwald und Tropenwald; südlich des Trockenflusses, Reste bei 3 und 16; 78.000 Quadratmeilen, 9° Süd
     ort:
-    - -100.2
-    - -9.1
-  - nr: W13
-    name: Ringwald
-    text: Tropenwald; Reste an der Küste bei 3 und 16; 13.000 Quadratmeilen, 22° Süd
-    ort:
-    - -99.7
-    - -17.4
+    - -90.0
+    - -8.5
   - nr: W14
     name: Stromwald
     text: Laubwald; 180.000 Quadratmeilen, 40° Süd

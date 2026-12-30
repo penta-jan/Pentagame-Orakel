@@ -16,8 +16,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Atlas und Geschichten stehen während der Entwicklung zusammen und sind für zwei Bücher vorbereitet (Schalter `\ohnegeschichten`
   und `\nurgeschichten` in `main-atlas.tex`). `daten/atlas/de/` ist ab jetzt die maßgebliche Fassung der Texte.
   Die bestehenden Bücher ändern sich nicht.
-- **Atlas und Globus: weitere Namen** (Jan): Nördliche Sümpfe → Große Sümpfe, Westliche Steppe → Langweilige Steppe, Westliches Quellenland →
-  Großes Quellenland, Großer Kratersee → Meer des Vergessens, Kraterseefluss → Lethe,
+- **Atlas und Globus: weitere Namen** (Jan): Nördliche Sümpfe → Sumpfland, Westliche Steppe → Langweilige Steppe, Westliches Quellenland →
+  Quellenland, Großer Kratersee → Meer des Vergessens, Kraterseefluss → Lethe,
   Kraterseewald → Wald des Vergessens, Steppenberge → Namenlose Einöde, Große Wüste → Sandwüste.
   Die Namenlose Einöde ist eine eigene Landschaft (vorher Westen von Drudien): die Steppe zu beiden Seiten der Schlucht des Klaren Flusses.
 - **Globus: Der Drudische Wald** endet im Norden am Kulturland des Klaren Flusses (Jan; vorher mit dem gerodeten Land bis Großstadt), sein Name steht weiter südlich.

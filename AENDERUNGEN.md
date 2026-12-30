@@ -16,6 +16,11 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Atlas und Geschichten stehen während der Entwicklung zusammen und sind für zwei Bücher vorbereitet (Schalter `\ohnegeschichten`
   und `\nurgeschichten` in `main-atlas.tex`). `daten/atlas/de/` ist ab jetzt die maßgebliche Fassung der Texte.
   Die bestehenden Bücher ändern sich nicht.
+- **Atlas und Globus: neue Namen für 14 Orte und 8 Flüsse** (Jan; zu viele auf -hafen, -haven und -stadt): 3 Westhaven → Rabenhagen, 6 Weidenhafen →
+  Weidenau, 9 Deichstadt → Trockenmünde, 10 Brückenstadt → Strombrück, 16 Holzhafen → Ringhall, 30 Palmenhafen → Palmoa, 31 Lagunenstadt → Kohlmarkt,
+  41 Mühlenstadt → Mühlheim, 44 Werftstadt → Lindenweiler, 49 Drudhaven → Floria, 50 Auswandererhafen → Fernsund, 55 Neustadt → Neuenstein,
+  56 Siedlerhafen → Kolonia, 59 Ziegelstadt → Ziegelhausen. Flüsse: Nordfluss → Fichtenstrom, Ostfluss → Schneller Fluss, Nördlicher / Mittlerer / Südlicher Westfluss →
+  Laubfluss / Dornfluss / Heckenfluss, Südwaldfluss → Stiller Fluss, Nördlicher / Südlicher Küstenfluss → Kakaofluss / Honigfluss. Karten neu gezeichnet.
 - **Atlas und Globus: Schnee, Temperatur, Pässe** (Jan): Auf dem Globus gibt es die Karte „Temperatur“, die Schalter „Schnee und Packeis“
   und „Pässe“ und einen Schieber für den Monat. Gerechnet mit `globus/gelaende/jahreszeiten.py`, angeglichen an die Steckbriefe. Fast alle Pässe sind das
   ganze Jahr offen; zu sind zeitweise 38–43, 38–40, 34–43 und 26–27. Neu in Kapitel 1: Absatz über Schnee und Eis, Tafel „Wege, die zuschneien“;

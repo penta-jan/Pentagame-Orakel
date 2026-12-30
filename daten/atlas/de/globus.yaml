@@ -234,7 +234,7 @@ orte:
       - 9 Tage
       - 2 Wochen
   3:
-    name: Westhaven
+    name: Rabenhagen
     ort:
     - -106.5
     - -18.7
@@ -244,7 +244,7 @@ orte:
     bild: Das Nest
     lage: Hafen an einer Flussmündung
     umgebung: fast nur Kulturland; ursprünglich Tropenwald
-    wasser: Südlicher Westfluss, großer Fluss, 2.100 m³/s, fast wie der Rhein, an der Mündung 1.000 Fuß breit und 18 Fuß tief. Seeschiffe kommen hinein, eine Brücke wäre ein Großbau.
+    wasser: Heckenfluss, großer Fluss, 2.100 m³/s, fast wie der Rhein, an der Mündung 1.000 Fuß breit und 18 Fuß tief. Seeschiffe kommen hinein, eine Brücke wäre ein Großbau.
     zone: 19° Süd, warm und feucht
     planet: nie zu sehen
     pflanzen: Hecken und lichter Laubwald um Seen
@@ -444,17 +444,17 @@ orte:
       - 4 Wochen
       - 4 Wochen
   6:
-    name: Weidenhafen
+    name: Weidenau
     ort:
     - -120.6
     - 64.1
     schauplatz: Hafen an der Strommündung, Weidengärten und Auwald
     siedlung: Kleinstadt, rund 12.000 Leute
-    handel: Liefert Weidenkörbe, Holz vom Nordfluss. Braucht Getreide, Salz.
+    handel: Liefert Weidenkörbe, Holz vom Fichtenstrom. Braucht Getreide, Salz.
     bild: Das Ufer
-    lage: Hafen an der Mündung (Nordfluss); im Nordwinter rund 3 Monate wegen Eis geschlossen
+    lage: Hafen an der Mündung (Fichtenstrom); im Nordwinter rund 3 Monate wegen Eis geschlossen
     umgebung: viel Kulturland, dazu Nadelwald und Marsch
-    wasser: 'Nordfluss an der Mündung, 16.000 m³/s, ein majestätischer Strom wie der Mississippi: eine halbe Meile breit, 40 Fuß tief, im Nordsommer das Dreifache und weit über die Auen. Hier ist die Mündung, nicht das Meer, was man zuerst sieht.'
+    wasser: 'Fichtenstrom an der Mündung, 16.000 m³/s, ein majestätischer Strom wie der Mississippi: eine halbe Meile breit, 40 Fuß tief, im Nordsommer das Dreifache und weit über die Auen. Hier ist die Mündung, nicht das Meer, was man zuerst sieht.'
     zone: 64° Nord, kühl
     planet: nie zu sehen
     pflanzen: Weiden, Schilf, Auwald
@@ -468,7 +468,7 @@ orte:
     wetter: Winter −3°, Sommer 22°, 3.800 mm Regen im Jahr
     wege:
     - ziel: 39
-      text: Du fährst mit dem Boot den Nordfluss hinauf
+      text: Du fährst mit dem Boot den Fichtenstrom hinauf
       meilen: 90
       dauer: 7 Tage
       mittel:
@@ -619,7 +619,7 @@ orte:
       - 3 Wochen
       - 4 Wochen
   9:
-    name: Deichstadt
+    name: Trockenmünde
     ort:
     - -107.5
     - -2.9
@@ -687,11 +687,11 @@ orte:
       - 3 Wochen
       - 3 Wochen
   10:
-    name: Brückenstadt
+    name: Strombrück
     ort:
     - -83.4
     - -60.0
-    schauplatz: Brückenstadt am Riesenstrom, Felder am Wasser, dahinter der Wald
+    schauplatz: Strombrück am Riesenstrom, Felder am Wasser, dahinter der Wald
     siedlung: Kleinstadt, rund 15.000 Leute
     handel: Liefert Getreide, Brückenzoll. Braucht Holz, Tuch.
     bild: Der Anker
@@ -1029,11 +1029,11 @@ orte:
       - 3 Wochen
       - 3 Wochen
   16:
-    name: Holzhafen
+    name: Ringhall
     ort:
     - -107.0
     - -28.4
-    schauplatz: Holzhafen unter uralten Bäumen, dahinter weites Ackerland
+    schauplatz: Ringhall unter uralten Bäumen, dahinter weites Ackerland
     siedlung: Kleinstadt, rund 18.000 Leute
     handel: Liefert edles Holz, Getreide. Braucht Metallwaren, Tuch.
     bild: Die Jahresringe
@@ -1591,7 +1591,7 @@ orte:
       - 2 Wochen
       - 2 Wochen
     - ziel: 39
-      text: Du setzt mit dem Boot über und fährst in die Mündung des Nordflusses ein
+      text: Du setzt mit dem Boot über und fährst in die Mündung des Fichtenstroms ein
       meilen: 600
       dauer: 2 Wochen
       mittel:
@@ -1954,7 +1954,7 @@ orte:
       - 7 Wochen
       - 7 Wochen
   30:
-    name: Palmenhafen
+    name: Palmoa
     ort:
     - -145.4
     - -44.6
@@ -2028,7 +2028,7 @@ orte:
       - 2 Wochen
       - 2 Wochen
   31:
-    name: Lagunenstadt
+    name: Kohlmarkt
     ort:
     - 128.0
     - 62.2
@@ -2381,7 +2381,7 @@ orte:
     bild: Der Behelf
     lage: Talausgang
     umgebung: Laubwald
-    wasser: Ostfluss am Oberlauf, 200 m³/s wie der Main, klar und schnell, das ganze Jahr Wasser. Ein Steg genügt.
+    wasser: Schneller Fluss am Oberlauf, 200 m³/s wie der Main, klar und schnell, das ganze Jahr Wasser. Ein Steg genügt.
     zone: 33° Nord, warm, mit Trockenzeit
     planet: 57° hoch im Süden
     pflanzen: Zähes Buschland
@@ -2449,9 +2449,9 @@ orte:
     siedlung: Dorf, rund 1.200 Leute
     handel: Liefert Gerste, Vorräte für die Notjahre. Braucht Salz, Säcke.
     bild: Der Speicher
-    lage: Brücke am Mittellauf (Nordfluss)
+    lage: Brücke am Mittellauf (Fichtenstrom)
     umgebung: Nadelwald; ein See in der Nähe
-    wasser: 'Nordfluss, 2.300 m³/s, ein Rhein: 1.000 Fuß breit, 18 Fuß tief. Im Nordsommer dreimal so viel, im Winter fast nichts unter dem Eis. Lange Brücke auf hohen Pfeilern.'
+    wasser: 'Fichtenstrom, 2.300 m³/s, ein Rhein: 1.000 Fuß breit, 18 Fuß tief. Im Nordsommer dreimal so viel, im Winter fast nichts unter dem Eis. Lange Brücke auf hohen Pfeilern.'
     zone: 64° Nord, kalt
     planet: nie zu sehen
     pflanzen: Nadelwald mit seltenen Samenjahren
@@ -2465,7 +2465,7 @@ orte:
     wetter: Winter −3°, Sommer 9°, 3.150 mm Regen im Jahr
     wege:
     - ziel: 38
-      text: Du fährst mit dem Boot den Nordfluss hinauf
+      text: Du fährst mit dem Boot den Fichtenstrom hinauf
       meilen: 120
       dauer: 9 Tage
       mittel:
@@ -2475,7 +2475,7 @@ orte:
       - 9 Tage mit dem Boot
       - 9 Tage
     - ziel: 39
-      text: Du fährst mit dem Boot den Nordfluss hinab
+      text: Du fährst mit dem Boot den Fichtenstrom hinab
       meilen: 250
       dauer: 8 Tage
       mittel:
@@ -2500,9 +2500,9 @@ orte:
     siedlung: Dorf, rund 600 Leute
     handel: Liefert gehärteter Stahl. Braucht Roheisen, Holzkohle.
     bild: Das Härten
-    lage: Furt am Oberlauf (Nordfluss)
+    lage: Furt am Oberlauf (Fichtenstrom)
     umgebung: Nadelwald
-    wasser: Nordfluss am Oberlauf, 950 m³/s, wie die Elbe, im Sommer dreimal so viel. Die Furt geht nur im Herbst (90 m³/s, knietief und eiskalt), sonst Boot oder Eis. 14 Meilen flussauf stürzt er 450 Fuß ab, weiter oben noch einmal tausend.
+    wasser: Fichtenstrom am Oberlauf, 950 m³/s, wie die Elbe, im Sommer dreimal so viel. Die Furt geht nur im Herbst (90 m³/s, knietief und eiskalt), sonst Boot oder Eis. 14 Meilen flussauf stürzt er 450 Fuß ab, weiter oben noch einmal tausend.
     zone: 64° Nord, kalt
     planet: nie zu sehen
     pflanzen: Algen, Moos, kaum Bäume
@@ -2516,7 +2516,7 @@ orte:
     wetter: Winter −11°, Sommer 14°, 3.350 mm Regen im Jahr
     wege:
     - ziel: 37
-      text: Du fährst mit dem Boot den Nordfluss hinab
+      text: Du fährst mit dem Boot den Fichtenstrom hinab
       meilen: 120
       dauer: 4 Tage
       mittel:
@@ -2526,7 +2526,7 @@ orte:
       - 4 Tage mit dem Boot
       - 4 Tage
     - ziel: 43
-      text: Du folgst dem Nordfluss hinauf bis zur Quelle
+      text: Du folgst dem Fichtenstrom hinauf bis zur Quelle
       meilen: 300
       dauer: 4 Wochen
       mittel:
@@ -2534,7 +2534,7 @@ orte:
       - Esel
       - Schlitten
     - ziel: 39
-      text: Du fährst mit dem Boot den Nordfluss hinab
+      text: Du fährst mit dem Boot den Fichtenstrom hinab
       meilen: 350
       dauer: 11 Tage
       mittel:
@@ -2569,9 +2569,9 @@ orte:
     siedlung: Kleinstadt, rund 8.000 Leute
     handel: Liefert Flöße, Käse. Braucht Getreide, Seile.
     bild: Der Strom
-    lage: Brücke am Unterlauf (Nordfluss)
+    lage: Brücke am Unterlauf (Fichtenstrom)
     umgebung: viel Kulturland, dazu Nadelwald
-    wasser: 'Nordfluss, 15.000 m³/s, zweimal die Donau: eine halbe Meile breit, 40 Fuß tief. Im Frühsommer kommt das Hochwasser mit Eis und Holz. Flöße so groß wie ein Dorfplatz sind hier normal.'
+    wasser: 'Fichtenstrom, 15.000 m³/s, zweimal die Donau: eine halbe Meile breit, 40 Fuß tief. Im Frühsommer kommt das Hochwasser mit Eis und Holz. Flöße so groß wie ein Dorfplatz sind hier normal.'
     zone: 61° Nord, kalt
     planet: nie zu sehen
     pflanzen: Bergwiesen, Flussmoose
@@ -2585,7 +2585,7 @@ orte:
     wetter: Winter −8°, Sommer 15°, 3.800 mm Regen im Jahr
     wege:
     - ziel: 6
-      text: Du fährst mit dem Boot den Nordfluss hinab bis zur Mündung
+      text: Du fährst mit dem Boot den Fichtenstrom hinab bis zur Mündung
       meilen: 90
       dauer: 3 Tage
       mittel:
@@ -2595,7 +2595,7 @@ orte:
       - 3 Tage mit dem Boot
       - 3 Tage
     - ziel: 37
-      text: Du fährst mit dem Boot den Nordfluss hinauf
+      text: Du fährst mit dem Boot den Fichtenstrom hinauf
       meilen: 250
       dauer: 3 Wochen
       mittel:
@@ -2605,7 +2605,7 @@ orte:
       - 3 Wochen mit dem Boot
       - 3 Wochen
     - ziel: 38
-      text: Du fährst mit dem Boot den Nordfluss hinauf
+      text: Du fährst mit dem Boot den Fichtenstrom hinauf
       meilen: 350
       dauer: 4 Wochen
       mittel:
@@ -2687,11 +2687,11 @@ orte:
       - zu Fuß mit Eseln
       - Kanu
   41:
-    name: Mühlenstadt
+    name: Mühlheim
     ort:
     - -100.7
     - 1.9
-    schauplatz: Mühlenstadt an der Brücke, Weizen bis zum Horizont
+    schauplatz: Mühlheim an der Brücke, Weizen bis zum Horizont
     siedlung: Stadt, rund 50.000 Leute
     handel: Liefert Mehl, Weizen. Braucht Mühlsteine, Holz.
     bild: Die Mühle
@@ -2822,7 +2822,7 @@ orte:
       - zu Fuß mit Packpferd
       - Kutsche
     - ziel: 38
-      text: Du folgst dem Nordfluss von der Quelle hinab
+      text: Du folgst dem Fichtenstrom von der Quelle hinab
       meilen: 300
       dauer: 3 Wochen
       mittel:
@@ -2853,11 +2853,11 @@ orte:
       - 3½ Monate
       - 3½ Monate
   44:
-    name: Werftstadt
+    name: Lindenweiler
     ort:
     - -97.2
     - 7.5
-    schauplatz: Werftstadt in der Lindenschlucht, unter der Brücke
+    schauplatz: Lindenweiler in der Lindenschlucht, unter der Brücke
     siedlung: Stadt, rund 30.000 Leute
     handel: Liefert Flussboote, Lindenholz. Braucht Teer, Hanf, Kupfernägel.
     bild: Das Boot
@@ -3161,7 +3161,7 @@ orte:
       - zu Fuß
       - zu Fuß mit Packpferd
   49:
-    name: Drudhaven
+    name: Floria
     ort:
     - 111.1
     - -31.4
@@ -3171,7 +3171,7 @@ orte:
     bild: Die Blüte
     lage: Hafen an einer Flussmündung
     umgebung: fast nur Kulturland; ursprünglich Tropenwald und kühler Regenwald
-    wasser: Südlicher Küstenfluss an der Mündung, 2.500 m³/s, ein Rhein. Große Schiffe laufen ein.
+    wasser: Honigfluss an der Mündung, 2.500 m³/s, ein Rhein. Große Schiffe laufen ein.
     zone: 31° Süd, warm und feucht
     planet: 53° hoch im Nordwesten
     pflanzen: Sehr üppige Blumenwiesen, Obst
@@ -3240,11 +3240,11 @@ orte:
       - 4 Wochen
       - 4 Wochen
   50:
-    name: Auswandererhafen
+    name: Fernsund
     ort:
     - 116.7
     - -52.0
-    schauplatz: Auswandererhafen am Auwald, Treibholz am Strand
+    schauplatz: Fernsund am Auwald, Treibholz am Strand
     siedlung: Stadt, rund 55.000 Leute
     handel: Liefert Hafer, Bauholz, Schiffsplätze für Auswanderer. Braucht Getreide, Tuch, Werkzeug.
     bild: Der Aufbruch
@@ -3535,7 +3535,7 @@ orte:
       - Schlitten
       - zu Fuß mit Eseln
   55:
-    name: Neustadt
+    name: Neuenstein
     ort:
     - 135.7
     - -40.9
@@ -3609,17 +3609,17 @@ orte:
       - 4 Wochen
       - 4 Wochen
   56:
-    name: Siedlerhafen
+    name: Kolonia
     ort:
     - 102.6
     - -10.6
-    schauplatz: Siedlerhafen, am Waldrand frisch gerodete Felder
+    schauplatz: Kolonia, am Waldrand frisch gerodete Felder
     siedlung: Stadt, rund 35.000 Leute
     handel: Liefert Kakao, Getreide von neuen Feldern, Holz. Braucht Werkzeug, Zugtiere, Siedler.
     bild: Die Rodung
     lage: Hafen an einer Flussmündung
     umgebung: viel Kulturland, dazu Tropenwald
-    wasser: Nördlicher Küstenfluss an der Mündung, 1.500 m³/s, wie der Po, 800 Fuß breit.
+    wasser: Kakaofluss an der Mündung, 1.500 m³/s, wie der Po, 800 Fuß breit.
     zone: 11° Süd, warm und feucht
     planet: 74° hoch im Nordwesten
     pflanzen: Schnell wucherndes Röhricht
@@ -3796,7 +3796,7 @@ orte:
       - 3 Wochen
       - 3 Wochen
   59:
-    name: Ziegelstadt
+    name: Ziegelhausen
     ort:
     - 142.2
     - 4.0
@@ -4002,7 +4002,7 @@ handel:
   meilen: 650
   hin: 2 Wochen
   zurueck: 3 Wochen
-  waren: Von Insel zu Insel. Rüben und Pilze gegen Ziegel, die in Neustadt niemand lange behält.
+  waren: Von Insel zu Insel. Rüben und Pilze gegen Ziegel, die in Neuenstein niemand lange behält.
 - von: 14
   nach: 30
   meilen: 700
@@ -4399,7 +4399,7 @@ namen:
     - 87.5
     - 59.4
   - nr: F4
-    name: Ostfluss
+    name: Schneller Fluss
     text: mündet ins Meer; an 36; rund 160 Meilen
     ort:
     - 90.6
@@ -4489,19 +4489,19 @@ namen:
     - -5.1
     - 66.6
   - nr: F19
-    name: Nordfluss
+    name: Fichtenstrom
     text: mündet ins Meer; an 38, 37 und 39; rund 600 Meilen
     ort:
     - -87.6
     - 64.6
   - nr: F20
-    name: Nördlicher Westfluss
+    name: Laubfluss
     text: mündet ins Meer; rund 300 Meilen
     ort:
     - -94.6
     - 48.5
   - nr: F21
-    name: Mittlerer Westfluss
+    name: Dornfluss
     text: mündet ins Meer; rund 400 Meilen
     ort:
     - -91.3
@@ -4513,13 +4513,13 @@ namen:
     - -97.3
     - 7.2
   - nr: F23
-    name: Südlicher Westfluss
+    name: Heckenfluss
     text: mündet ins Meer; an 3; rund 600 Meilen
     ort:
     - -91.4
     - -21.5
   - nr: F24
-    name: Südwaldfluss
+    name: Stiller Fluss
     text: mündet in F25; rund 400 Meilen
     ort:
     - -74.8
@@ -4603,13 +4603,13 @@ namen:
     - 89.6
     - -17.2
   - nr: F38
-    name: Nördlicher Küstenfluss
+    name: Kakaofluss
     text: mündet ins Meer; an 56; rund 190 Meilen
     ort:
     - 101.1
     - -15.2
   - nr: F39
-    name: Südlicher Küstenfluss
+    name: Honigfluss
     text: mündet ins Meer; an 49; rund 300 Meilen
     ort:
     - 103.6
@@ -5252,13 +5252,13 @@ namen:
     - -66.0
   - nr: X7
     name: ''
-    text: 'Nordfluss, 14 Meilen oberhalb von 38: rund 450 Fuß, 870 m³/s. Dicht am Weg 38–43'
+    text: 'Fichtenstrom, 14 Meilen oberhalb von 38: rund 450 Fuß, 870 m³/s. Dicht am Weg 38–43'
     ort:
     - -68.0
     - 64.0
   - nr: X8
     name: ''
-    text: 'Nordfluss, 70 Meilen von 38: fast 1.000 Fuß, 400 m³/s, der höchste große Fall'
+    text: 'Fichtenstrom, 70 Meilen von 38: fast 1.000 Fuß, 400 m³/s, der höchste große Fall'
     ort:
     - -61.0
     - 61.0

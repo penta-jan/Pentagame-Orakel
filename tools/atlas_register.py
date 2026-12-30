@@ -8,7 +8,7 @@ Darum braucht es zwischen den Läufen kein weiteres Programm, und das Register s
 import re, unicodedata
 
 ENDUNG = {'er': '(?:er|en|em|e|es)', 'es': '(?:es|en|em|e)', 'e': '(?:e|en|er)'}
-# „Der Bauplatz wird bereits bewacht“ in Siedlerhafen ist nicht die Kulisse 45
+# „Der Bauplatz wird bereits bewacht“ in Kolonia ist nicht die Kulisse 45
 NICHT = {(56, 45)}
 # Stellen, die unberührt bleiben: Befehle mit Argumenten, einzelne Befehle, Tabellenköpfe
 SCHUTZ = re.compile(r'(\\(?:akapitel|abschnitt|karte|tafeltitel|raum|begin|end|input|needspace|ort|initiale|textbf|stichwort|href|hyperlink)(?:\{[^{}]*\})+|^%.*$|^\\toprule.*$|\\begin\{xltabular\}.*$)', re.M)

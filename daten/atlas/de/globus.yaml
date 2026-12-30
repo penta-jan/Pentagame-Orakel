@@ -4803,7 +4803,7 @@ namen:
     - -152.0
     - -45.0
   - nr: M10
-    name: Bucht von Südwestien
+    name: Bucht von Stromland
     text: Bucht oder Meerenge; 4.900 Quadratmeilen, 53° Süd
     ort:
     - -130.7
@@ -5045,19 +5045,19 @@ namen:
     - -85.1
     - -29.7
   - nr: W15
-    name: Südwestwald
+    name: Stromwald
     text: kühler Regenwald; 40.000 Quadratmeilen, 54° Süd
     ort:
     - -113.4
     - -53.8
   - nr: W16
-    name: Südwestwald
+    name: Stromwald
     text: Nadelwald; mit 10, 25 und 35; 67.000 Quadratmeilen, 66° Süd
     ort:
     - -77.8
     - -66.7
   - nr: W17
-    name: Südwestwald
+    name: Stromwald
     text: Laubwald; mit 19; 39.000 Quadratmeilen, 59° Süd
     ort:
     - -57.1

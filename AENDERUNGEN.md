@@ -16,6 +16,13 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Atlas und Geschichten stehen während der Entwicklung zusammen und sind für zwei Bücher vorbereitet (Schalter `\ohnegeschichten`
   und `\nurgeschichten` in `main-atlas.tex`). `daten/atlas/de/` ist ab jetzt die maßgebliche Fassung der Texte.
   Die bestehenden Bücher ändern sich nicht.
+- **Atlas: Regen, Sonnenwenden, Eis** (Jan): Der Regen auf dem Steinmeer verdunstet zu zwei Dritteln, der Rest fließt durch Fugen und Risse in
+  die Ströme darunter. Sonnenwendfeste in Winterhafen, Brückendorf, Badehaus, Torfstich und Kräuterhaus. Beim Eisbruch schaut man nur
+  noch von festem Boden aus zu; in Brückenstadt heiratet man erst nach dem Eisgang.
+- **Atlas: Feste nach der Jahreszeit** (Jan): zweite Tafel in „Kulte und Kalender“ (Eisbruch, Schmelzwasser, Regen, Eisgang, Blüte, Hochwasser),
+  Zeiten aus dem Klima- und Flussmodell (`globus/gelaende/skripte/pegel2.py`). Wasserstände von Kautschukmarkt, Flussschwinde,
+  Köhlerlichtung und Wassersturz im Jahreslauf ergänzt.
+- **Atlas: Tabellenköpfe** (Jan): Bei der Tafel der Waren stand der Kopf zweimal auf der Seite; behoben für alle Tafeln.
 - **Atlas: Sehenswert bei allen Orten** (Jan): Auch die 29 kleinen Kulissen haben jetzt einen Absatz „Sehenswert“, meist über das, wonach der
   Ort heißt (Große Sternwarte, Jagdhaus, vier Wirtshäuser, die sich für das erste halten, Reste der ersten Härterei).
 - **Atlas: Sakralbauten** (Jan): neue Stelle in Kapitel 1 über verschiedene Religionen, Pilger, Orden und Klöster; zwei freche Stellen

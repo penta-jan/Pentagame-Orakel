@@ -16,6 +16,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Atlas und Geschichten stehen während der Entwicklung zusammen und sind für zwei Bücher vorbereitet (Schalter `\ohnegeschichten`
   und `\nurgeschichten` in `main-atlas.tex`). `daten/atlas/de/` ist ab jetzt die maßgebliche Fassung der Texte.
   Die bestehenden Bücher ändern sich nicht.
+- **Atlas und Globus: Inseln** (Jan): Schlangeninsel → Drachenrücken, Südostinseln → Frostinseln (Nördliche und Südliche Frostinsel), Große Ringinsel →
+  Pentanesien, Kleine Ringinsel → Urlaubsinsel, Nordinseln → Streuselinseln. Dazu Natternkopf → Drachenkopf, Schlangenwald → Drachenwald; die Sage von
+  Neue Siedlung erzählt jetzt von einem Drachen.
 - **Atlas und Globus: weitere Namen** (Jan): Nördliche Sümpfe → Sumpfland, Westliche Steppe → Langweilige Steppe, Westliches Quellenland →
   Quellenland, Großer Kratersee → Meer des Vergessens, Kraterseefluss → Lethe,
   Kraterseewald → Wald des Vergessens, Steppenberge → Namenlose Einöde, Große Wüste → Sandwüste.

@@ -1563,7 +1563,7 @@ orte:
     - 33.3
     schauplatz: Neue Siedlung auf frischer Lava, im Norden der langen Insel, jenseits der Berge
     siedlung: Kleinstadt, rund 20.000 Leute
-    handel: Liefert Umschlag zwischen dem Norden und Westien. Braucht fast alles, denn auf frischer Lava wächst noch nicht viel.
+    handel: Liefert Umschlag zwischen dem Norden und Aridien. Braucht fast alles, denn auf frischer Lava wächst noch nicht viel.
     bild: Das Land
     lage: Inselhafen
     umgebung: etwas Kulturland, sonst kühler Regenwald und Lavagestein
@@ -3541,7 +3541,7 @@ orte:
     - -40.9
     schauplatz: Hafenstadt aus Holz an der Meerenge, zwischen heißen Quellen, unter einem tätigen Vulkan; dahinter Rübenfelder und Nebelwald
     siedlung: Kleinstadt, rund 15.000 Leute
-    handel: Liefert Rüben, Pilze, Trinkwasser und Vorräte für Schiffe; Umschlag zwischen Südostien und Westien. Braucht Bauholz, Getreide, Tuch.
+    handel: Liefert Rüben, Pilze, Trinkwasser und Vorräte für Schiffe; Umschlag zwischen Südostien und Aridien. Braucht Bauholz, Getreide, Tuch.
     bild: Der Neubeginn
     lage: Inselhafen
     umgebung: etwas Kulturland, sonst kühler Regenwald und Lavagestein
@@ -3984,7 +3984,7 @@ handel:
   meilen: 1000
   hin: 2 Wochen
   zurueck: 2 Wochen
-  waren: Große Linie. Der Norden und Westien treffen sich auf halbem Weg in Neue Siedlung.
+  waren: Große Linie. Der Norden und Aridien treffen sich auf halbem Weg in Neue Siedlung.
 - von: 14
   nach: 24
   meilen: 500
@@ -4014,7 +4014,7 @@ handel:
   meilen: 1100
   hin: 3 Wochen
   zurueck: 3 Wochen
-  waren: Die Verbindung zwischen Ost und West. Alles, was Drudien und Westien einander verkaufen, fährt hier entlang und macht an beiden Enden Halt.
+  waren: Die Verbindung zwischen Ost und West. Alles, was Drudien und Aridien einander verkaufen, fährt hier entlang und macht an beiden Enden Halt.
 - von: 49
   nach: 60
   meilen: 650

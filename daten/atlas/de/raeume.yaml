@@ -33,7 +33,7 @@ laender:
   Drudien: {mio: 12.7, orte: [49, 51, 56, 57, 58, 60]}
   Westien: {mio: 9.5, orte: [3, 9, 16, 41, 44, 45, 46, 48]}
   Steinmeer: {mio: 5.0, orte: [1, 2, 7, 8, 15, 17, 21, 28, 34, 42, 47]}
-  Nordostien: {mio: 3.4, orte: [4, 22, 23, 31, 32]}
+  Mooria: {mio: 3.4, orte: [4, 22, 23, 31, 32]}
   Südostien: {mio: 3.0, orte: [50, 52, 53, 54]}
   Stromland: {mio: 2.4, orte: [10, 19, 25, 35]}
   Nordwestien: {mio: 1.7, orte: [5, 6, 37, 38, 39]}

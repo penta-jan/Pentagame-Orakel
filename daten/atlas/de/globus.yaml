@@ -4767,7 +4767,7 @@ namen:
     - 123.7
     - 48.6
   - nr: M4
-    name: Golf von Nordostien
+    name: Golf von Mooria
     text: Bucht oder Meerenge; 20.000 Quadratmeilen, 50° Nord
     ort:
     - 96.3
@@ -4961,19 +4961,19 @@ namen:
     - 4.8
   waelder:
   - nr: W1
-    name: Nordostwald
+    name: Moorwald
     text: Nadelwald; mit 22; 26.000 Quadratmeilen, 73° Nord
     ort:
     - 130.8
     - 74.1
   - nr: W2
-    name: Nordostwald
+    name: Moorwald
     text: kühler Regenwald und Nadelwald; mit 4, 31 und 32; 59.000 Quadratmeilen, 61° Nord
     ort:
     - 106.6
     - 62.6
   - nr: W3
-    name: Nordostwald
+    name: Moorwald
     text: Nadelwald; mit 23; 110.000 Quadratmeilen, 62° Nord
     ort:
     - 58.8

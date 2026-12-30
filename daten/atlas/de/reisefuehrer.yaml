@@ -72,7 +72,7 @@
 
   hoehe_m: 0
   text: |
-    Fährhaus liegt in Nordostien an der Mündung des Kalten Flusses, und weiter nördlich hat sich noch niemand ein Haus gebaut, der es nicht bereut hätte. Das Land ist flach, voller kleiner Seen und mit Nadelwald bewachsen. An einigen Stellen kommt heißes Wasser aus dem Boden, und dort bleiben sogar die Farne den ganzen Winter grün. Im Sommer geht die Sonne wochenlang nicht unter, und man vergisst zu schlafen. Im Winter geht sie wochenlang nicht auf, und man vergisst aufzustehen. Es wird aber nicht so kalt, wie man denkt, meistens nur ein paar Grad unter null. Der große Planet liegt tief im Südwesten über dem Wasser. Im Winter leuchtet er die ganze Nacht, nur am Nachmittag ist er neu, und dann ist es wirklich dunkel.
+    Fährhaus liegt in Mooria an der Mündung des Kalten Flusses, und weiter nördlich hat sich noch niemand ein Haus gebaut, der es nicht bereut hätte. Das Land ist flach, voller kleiner Seen und mit Nadelwald bewachsen. An einigen Stellen kommt heißes Wasser aus dem Boden, und dort bleiben sogar die Farne den ganzen Winter grün. Im Sommer geht die Sonne wochenlang nicht unter, und man vergisst zu schlafen. Im Winter geht sie wochenlang nicht auf, und man vergisst aufzustehen. Es wird aber nicht so kalt, wie man denkt, meistens nur ein paar Grad unter null. Der große Planet liegt tief im Südwesten über dem Wasser. Im Winter leuchtet er die ganze Nacht, nur am Nachmittag ist er neu, und dann ist es wirklich dunkel.
 
     Der Hafen ist der letzte vor dem Eis und fünf Monate im Jahr geschlossen. Wer sich verrechnet hat, bleibt bis zum Frühjahr. In der offenen Zeit fahren von hier die großen Schiffe, {meilen 49} Meilen über den Östlichen Ozean nach Floria und ebenso weit über den Westlichen nach Rabenhagen. In beiden Fällen ist man {dauer 3} unterwegs. Näher liegt Neue Siedlung auf der Schlangeninsel, {meilen 24} Meilen im Osten. Dorthin sind es {dauer 24}.
 
@@ -568,7 +568,7 @@
 
     Zu Lande geht es nach Südosten bis Weidenau, {meilen 6} Meilen, erst durch Tundra und dann durch immer höheren Wald. Man rechnet {dauer 6}. Härterei im Osten ist {meilen 38} Meilen entfernt. Dorthin reitet man auf Dämmen durch den Sumpf und auf Pfaden durch den Wald, {dauer 38} lang.
 
-    Nach Brückendorf in Nordostien gibt es ebenfalls einen Landweg. Er macht einen Umweg um das halbe Eis, {meilen 4} Meilen, und dauert {dauer 4}. Man geht ihn, wenn man das letzte Schiff verpasst hat und das nächste nicht abwarten will. Das nächste ist trotzdem früher da.
+    Nach Brückendorf in Mooria gibt es ebenfalls einen Landweg. Er macht einen Umweg um das halbe Eis, {meilen 4} Meilen, und dauert {dauer 4}. Man geht ihn, wenn man das letzte Schiff verpasst hat und das nächste nicht abwarten will. Das nächste ist trotzdem früher da.
 
 6:
   name: Weidenau

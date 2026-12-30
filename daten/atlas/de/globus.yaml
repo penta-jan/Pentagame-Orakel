@@ -2241,13 +2241,13 @@ orte:
     ort:
     - 19.7
     - -3.1
-    schauplatz: Reisigsammlerhütten im Gestrüpp, verstreut über ein paar Hügel
-    siedlung: Weiler, rund 80 Leute
-    handel: Liefert Reisig, Besen. Braucht Getreide, Wasser.
+    schauplatz: Pilgerhütten aus Reisig, verstreut über ein paar Hügel
+    siedlung: Dorf, rund 300 Leute
+    handel: Liefert Reisig, Besen, Unterkunft für Pilger. Braucht Getreide, Wasser, Brennholz.
     bild: Das Reisig
     lage: 'Oase im Steinmeer: eine Gruppe von Hügeln, um die die Lava herumgeflossen ist'
     umgebung: grüne Hügel wie Inseln im schwarzen Lavastein; darauf Gestrüpp
-    wasser: Kein Fluss. Rinnsale nach dem Regen, dazwischen gegrabene Löcher.
+    wasser: Kein Fluss und kein Brunnen. Zisternen für das Regenwasser vom Stein; dazu das Wasser, das die Pilger mitbringen.
     zone: 3° Süd, warm, mit Trockenzeit
     planet: 20° hoch im Osten
     pflanzen: Verfilztes Gestrüpp

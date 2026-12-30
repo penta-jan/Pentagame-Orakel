@@ -16,7 +16,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Atlas und Geschichten stehen während der Entwicklung zusammen und sind für zwei Bücher vorbereitet (Schalter `\ohnegeschichten`
   und `\nurgeschichten` in `main-atlas.tex`). `daten/atlas/de/` ist ab jetzt die maßgebliche Fassung der Texte.
   Die bestehenden Bücher ändern sich nicht.
-- **Atlas und Globus: Südwestien heißt Stromland** (Jan), dazu Bucht von Stromland und Stromwald (vorher Südwestwald). Der Große Strom ist jetzt
+- **Atlas und Globus: Südwestien heißt Stromland** (Jan), dazu Bucht von Stromland und Stromwald (vorher Südwestwald und Südwald). Der Große Strom ist jetzt
   der breiteste Fluss des Mondes, bei Strombrück und Torfstich rund eine Meile (vorher zwei Drittel und drei Viertel, so breit wie der Kalte Fluss).
 - **Atlas: Strombrück ist eine Stadt auf Inseln** (Jan): keine Brücke mehr über den Großen Strom, denn er ist dort zu breit und auf dem anderen Ufer ist nichts.
   Einundsechzig feste und schwimmende Inseln mit kleinen Brücken dazwischen. Alle Texte zu 10, die Sage, Wasser, Handel, Tafel der Jahreszeiten und

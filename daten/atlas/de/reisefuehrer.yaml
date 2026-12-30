@@ -380,7 +380,7 @@
 
     Flussab braucht man {dauer 25} bis Torfstich, {meilen 25} Meilen im Südwesten. Nach Badehaus geht es flussauf, {meilen 19} Meilen nach Südosten und {dauer 19} gegen die Strömung. Wenn der Strom gefroren ist, im Nordsommer, fährt man beides mit dem Schlitten. Bergauf und bergab dauern dann gleich lang, was die Schiffer für einen Fehler halten.
 
-    Nach Norden führt die Handelsstraße nach Rabenhagen, {meilen 3} Meilen weit. Das Wort Straße gilt für die erste und die letzte Woche. Dazwischen geht man fünfhundert Meilen auf einem Pfad durch den Südwald, führt das Packpferd und trifft höchstens Leute, die in die andere Richtung wollen. Nach {dauer 3} riecht es nach Obst und nach Meer.
+    Nach Norden führt die Handelsstraße nach Rabenhagen, {meilen 3} Meilen weit. Das Wort Straße gilt für die erste und die letzte Woche. Dazwischen geht man fünfhundert Meilen auf einem Pfad durch den Stromwald, führt das Packpferd und trifft höchstens Leute, die in die andere Richtung wollen. Nach {dauer 3} riecht es nach Obst und nach Meer.
 
 19:
   name: Badehaus
@@ -399,7 +399,7 @@
 
     Wer nach Norden will, steigt auf den Esel um. Der Weg nach Wassersturz folgt der Schlucht, {meilen 21} Meilen durch Wald und Steppe, meistens mit etwas Abstand zur Kante, und endet mit vierzig Kehren. Man rechnet {dauer 21}. Nach Nordosten geht es nach Letzter Acker, {meilen 20} Meilen weit, über einen Pass von {pass 20} Fuß und ein Stück Gletscher. Nach {dauer 20} ist man dort und hat wieder schmutzige Füße.
 
-    Nach Westen gibt es noch einen Weg zur Küste, {meilen 16} Meilen bis Ringhall. Das meiste davon ist ein Pfad durch den Südwald. Man braucht {dauer 16} und kommt mit neuen Knieschmerzen an, die man dann allerdings nicht mehr hier behandeln lassen kann.
+    Nach Westen gibt es noch einen Weg zur Küste, {meilen 16} Meilen bis Ringhall. Das meiste davon ist ein Pfad durch den Stromwald. Man braucht {dauer 16} und kommt mit neuen Knieschmerzen an, die man dann allerdings nicht mehr hier behandeln lassen kann.
 
 26:
   name: Kräuterhaus
@@ -632,7 +632,7 @@
 
     Die Straße nach Norden ist gut und führt über {meilen 44} Meilen bis Lindenweiler, durch Felder und zweimal durch Tropenwald. Darauf fährt man {dauer 44}. Nach Süden kommt man nach Pfahlbauten, {meilen 35} Meilen, aber hinter den letzten Feldern verschwindet der Weg für hundert Meilen ganz. Man geht zu Fuß und braucht {dauer 35}.
 
-    Nach Badehaus im Südosten sind es {meilen 19} Meilen durch den Südwald, davon fünfhundert auf einem Pfad. Nach {dauer 19} riecht man nach Harz, und dann gibt es ja die Becken.
+    Nach Badehaus im Südosten sind es {meilen 19} Meilen durch den Stromwald, davon fünfhundert auf einem Pfad. Nach {dauer 19} riecht man nach Harz, und dann gibt es ja die Becken.
 
 35:
   name: Pfahlbauten

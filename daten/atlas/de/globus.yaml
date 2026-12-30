@@ -5039,7 +5039,7 @@ namen:
     - -99.7
     - -17.4
   - nr: W14
-    name: Südwald
+    name: Stromwald
     text: Laubwald; 180.000 Quadratmeilen, 40° Süd
     ort:
     - -85.1
@@ -5063,7 +5063,7 @@ namen:
     - -57.1
     - -58.0
   - nr: W18
-    name: Südwald
+    name: Stromwald
     text: Laubwald; 77.000 Quadratmeilen, 45° Süd
     ort:
     - -47.2

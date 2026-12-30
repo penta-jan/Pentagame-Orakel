@@ -527,7 +527,7 @@ orte:
     bild: Der Eckstein
     lage: Ort am See, größter Hafen am Steinmeer
     umgebung: fast nur Kulturland; ursprünglich Savanne und Laubwald; ein See in der Nähe
-    wasser: Großer See. Der Oasenfluss bringt 2.000 m³/s, knapp ein Rhein, und fließt unter dem Steinmeer weiter; ein sichtbarer Abfluss fehlt.
+    wasser: Großer See. Der Oasenfluss bringt 1.700 m³/s, etwas mehr als der Po, und fließt unter dem Steinmeer weiter; ein sichtbarer Abfluss fehlt.
     zone: 16° Nord, warm, mit Trockenzeit
     planet: 40° hoch im Osten
     pflanzen: Kiefern in Felsspalten, Trockenrasen
@@ -1169,9 +1169,9 @@ orte:
     siedlung: Dorf, rund 1.000 Leute
     handel: Liefert Klingen aus Meteoreisen. Braucht Holzkohle, Getreide.
     bild: Der Amboss
-    lage: Talausgang am Fluss
+    lage: am Nordrand der Sandwüste
     umgebung: etwas Kulturland, sonst Steinwüste
-    wasser: Nebenfluss des Oasenflusses, 260 m³/s, etwas mehr als der Main, zur Schmelze doppelt, im Winter ein Bach unter Eis.
+    wasser: Kein Fluss. Ein Brunnen in einem runden Loch im Fels, 90 Fuß tief; der Oasenfluss ist gut eine Woche entfernt.
     zone: 36° Nord, heiß und trocken
     planet: 43° hoch im Südosten
     pflanzen: Eisenharte Dornbäume
@@ -4102,8 +4102,8 @@ namen:
     - 66.0
     - 1.1
   - nr: G9
-    name: Namenlose Einöde
-    text: eigener Höhenzug; rund 190 Meilen lang
+    name: ''
+    text: eigener Höhenzug in der Namenlosen Einöde; rund 190 Meilen lang
     ort:
     - 40.6
     - -25.9
@@ -4404,24 +4404,12 @@ namen:
     ort:
     - 90.6
     - 31.5
-  - nr: F5
-    name: ''
-    text: mündet in F6; rund 350 Meilen
-    ort:
-    - 71.2
-    - 26.2
   - nr: F6
     name: Wüstenfluss
     text: versiegt in der Salzpfanne; rund 500 Meilen
     ort:
     - 65.0
     - 20.3
-  - nr: F7
-    name: ''
-    text: mündet in F8; an 18; rund 350 Meilen
-    ort:
-    - 56.9
-    - 30.0
   - nr: F8
     name: Oasenfluss
     text: mündet in einen See; rund 350 Meilen
@@ -5123,7 +5111,7 @@ namen:
     - 87.5
     - 37.8
   - nr: W28
-    name: Transwüstischer Wald
+    name: Nördlicher Urwald
     text: Laubwald; 75.000 Quadratmeilen, 39° Nord
     ort:
     - 53.4
@@ -5154,13 +5142,13 @@ namen:
     - 13.9
   steppen:
   - nr: T1
-    name: Nördliche Wüstensteppe
+    name: Sandwüste
     text: Steppe; mit 18; 49.000 Quadratmeilen, 30° Nord
     ort:
     - 58.7
     - 31.6
   - nr: T2
-    name: Große Wüste
+    name: Sandwüste
     text: Sandwüste; mit 7 und 29; 190.000 Quadratmeilen, 10° Nord
     ort:
     - 56.2
@@ -5172,7 +5160,7 @@ namen:
     - 56.7
     - -18.1
   - nr: T5
-    name: Südliche Steppe
+    name: Namenlose Einöde
     text: Steppe; Rest am Rand des Steinmeers, 23° Süd
     ort:
     - 33.8

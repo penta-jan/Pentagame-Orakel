@@ -40,7 +40,8 @@ laender:
   Inseln: {mio: 1.6, orte: [14, 24, 30, 33, 55, 59]}
   Südien: {mio: 1.6, orte: [11, 12, 20, 26, 27]}
   Norderwald: {mio: 1.4, orte: [40, 43]}
-  Transwüstien: {mio: 1.1, orte: [13, 18]}
+  Nördlicher Urwald: {mio: 0.9, orte: [13]}
+  Sandwüste: {mio: 0.2, orte: [18]}
   Ostien: {mio: 0.6, orte: [29, 36]}
 
 # Karten (tools/atlas_karten.py): mitte [Länge, Breite], radius in Grad = halbe Breite, hoehe = Höhe zu Breite

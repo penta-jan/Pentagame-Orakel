@@ -18,7 +18,11 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Die bestehenden Bücher ändern sich nicht.
 - **Atlas und Globus: weitere Namen** (Jan): Nördliche Sümpfe → Große Sümpfe, Westliche Steppe → Langweilige Steppe, Westliches Quellenland →
   Großes Quellenland, Großer Kratersee → Meer des Vergessens, Kraterseefluss → Lethe,
-  Kraterseewald → Wald des Vergessens, Steppenberge → Namenlose Einöde. Die Östliche Steppe gibt es nicht mehr, der Rest gehört zu Südien.
+  Kraterseewald → Wald des Vergessens, Steppenberge → Namenlose Einöde, Große Wüste → Sandwüste.
+  Die Namenlose Einöde ist eine eigene Landschaft (vorher Westen von Drudien): die Steppe zu beiden Seiten der Schlucht des Klaren Flusses.
+- **Atlas und Globus: Transwüstien gibt es nicht mehr** (Jan): Der Süden gehört zur Sandwüste, die jetzt bis Meteoritenschmiede reicht, der Norden zum Nördlichen
+  Urwald. Zwei Nebenflüsse im Norden der Wüste sind weg, Meteoritenschmiede hat statt des Flusses einen Brunnen. Kartenbilder und Karten neu
+  (`globus/gelaende/skripte/sandwueste.py`). Die Östliche Steppe gibt es nicht mehr, der Rest gehört zu Südien.
 - **Atlas und Globus: Nordwestien heißt Remozien, Südostien heißt Frostien** (Jan); dazu Bucht von Frostien, Frostwald (vorher Südostwald)
   und Fichtenwald (vorher Nordwestwald). Neuer Satz zu Remozien in Kapitel 2.
 - **Atlas und Globus: Westien heißt Aridien** (Jan), und der Westienbarock Aridischer Barock. Neuer Satz zur Herkunft des Namens in Kapitel 2.

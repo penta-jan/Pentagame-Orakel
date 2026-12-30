@@ -24,6 +24,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 - **Atlas und Globus: Reisighütten (34) ist der größte Wallfahrtsort auf dem Steinmeer** (Jan), wegen Sonne und Vollplanet über dem nassen Stein:
   300 Einwohner (vorher 80), zweimal im Jahr 10.000 Pilger, Hütten auf Zeit, Zisternen und mitgebrachtes Wasser,
   dazu das neue Feuer am Morgen der längsten Finsternis (Jan; nach „Das Reisig“ im Orakel). Beschreibung und „Sehenswert“ neu.
+- **Atlas und Globus: Reisighütten (34) und Aschegärten (17) liegen weiter westlich** (Jan), 34 mitten in der Zwielicht-Zone (Planet 12° statt 20° hoch), 17 bei 20°;
+  Segelwege, Meilen und Fahrzeiten neu, weniger Kreuzungen (21 statt 25). Skript `globus/gelaende/skripte/zwielicht_oasen.py`.
 - **Atlas: Aussehen des großen Planeten** (Jan): ein Gasriese mit Streifen in fünf Farben und vielen Wirbeln; in Großstadt schaut man besser nicht hin.
 - **Atlas und Globus: Inseln** (Jan): Schlangeninsel → Drachenrücken, Südostinseln → Frostinseln (Nördliche und Südliche Frostinsel), Große Ringinsel →
   Pentanesien, Kleine Ringinsel → Urlaubsinsel, Nordinseln → Streuselinseln. Dazu Natternkopf → Drachenkopf, Schlangenwald → Drachenwald; die Sage von

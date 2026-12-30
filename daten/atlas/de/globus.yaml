@@ -226,7 +226,7 @@ orte:
     - ziel: 1
       text: Du fährst mit dem Segelwagen über das Steinmeer zur Oase
       meilen: 750
-      dauer: 11 Tage
+      dauer: 12 Tage
       mittel:
       - Segelwagen
       jahreszeiten:
@@ -539,14 +539,14 @@ orte:
     wege:
     - ziel: 13
       text: Du fährst mit dem Segelwagen über das Steinmeer bis ans Ende der nördlichsten Bucht
-      meilen: 700
-      dauer: 2 Wochen
+      meilen: 600
+      dauer: 11 Tage
       mittel:
       - Segelwagen
       jahreszeiten:
-      - 10 Tage
+      - 8 Tage
       - 2 Wochen
-      - 2 Wochen
+      - 12 Tage
     - ziel: 2
       text: Du fährst mit dem Segelwagen an der Ostküste des Steinmeers entlang nach Süden
       meilen: 350
@@ -559,13 +559,13 @@ orte:
       - 11 Tage
     - ziel: 8
       text: Du fährst mit dem Segelwagen über das Steinmeer nach Westen bis an den Rand der Sümpfe
-      meilen: 900
-      dauer: 13 Tage
+      meilen: 850
+      dauer: 2 Wochen
       mittel:
       - Segelwagen
       jahreszeiten:
       - 9 Tage
-      - 2 Wochen
+      - 3 Wochen
       - 2 Wochen
   8:
     name: Kautschukmarkt
@@ -593,12 +593,12 @@ orte:
     wege:
     - ziel: 7
       text: Du fährst mit dem Segelwagen über das Steinmeer nach Steinhafen
-      meilen: 900
-      dauer: 13 Tage
+      meilen: 850
+      dauer: 2 Wochen
       mittel:
       - Segelwagen
       jahreszeiten:
-      - 11 Tage
+      - 12 Tage
       - 2 Wochen
       - 3 Wochen
     - ziel: 40
@@ -864,14 +864,14 @@ orte:
     wege:
     - ziel: 7
       text: Du fährst mit dem Segelwagen aus der Bucht hinaus und an der Küste entlang nach Steinhafen
-      meilen: 700
-      dauer: 2 Wochen
+      meilen: 600
+      dauer: 11 Tage
       mittel:
       - Segelwagen
       jahreszeiten:
-      - 9 Tage
-      - 3 Wochen
+      - 7 Tage
       - 2 Wochen
+      - 11 Tage
     - ziel: 18
       text: Du wanderst nach Osten durch den Wald, über den Oasenfluss und durch die Steppe
       meilen: 450
@@ -1108,7 +1108,7 @@ orte:
   17:
     name: Aschegärten
     ort:
-    - 23.7
+    - 20.0
     - 10.9
     schauplatz: Gärten in der Asche am Fuß eines erloschenen Vulkans
     siedlung: Weiler, rund 150 Leute
@@ -1118,7 +1118,7 @@ orte:
     umgebung: erloschener Vulkan mitten im schwarzen Lavastein; an den Hängen Savanne, oben Asche
     wasser: Kein Fluss. Regenwasser, das sich am Berg staut, in Rinnen und Zisternen.
     zone: 11° Nord, heiß und trocken
-    planet: 23° hoch im Osten
+    planet: 20° hoch im Osten
     pflanzen: Savanne, die regelmäßig brennt; Keimung nach dem Feuer
     tiere: Käfer riechen Rauch über weite Strecken und legen ihre Eier in warmes Holz. Vögel jagen vor der Flammenfront.
     art: Oase
@@ -1134,11 +1134,11 @@ orte:
       - Segelwagen
       jahreszeiten:
       - 3 Wochen
-      - 2 Wochen
+      - 3 Wochen
       - 3 Wochen
     - ziel: 18
       text: Du fährst mit dem Segelwagen über das Steinmeer und Steinhafen zum Sonnengebirge
-      meilen: 600
+      meilen: 650
       dauer: 4 Wochen
       mittel:
       - Segelwagen
@@ -1147,7 +1147,7 @@ orte:
       jahreszeiten:
       - 4 Wochen
       - 4 Wochen
-      - 4 Wochen
+      - 5 Wochen
     - ziel: 45
       text: Du fährst mit dem Segelwagen über das Steinmeer zu den Nordbergen
       meilen: 1500
@@ -1159,7 +1159,7 @@ orte:
       jahreszeiten:
       - 7 Wochen
       - 8 Wochen
-      - 8 Wochen
+      - 7 Wochen
   18:
     name: Meteoritenschmiede
     ort:
@@ -1207,7 +1207,7 @@ orte:
       - zu Fuß mit Packpferd
     - ziel: 17
       text: Du fährst mit dem Segelwagen über das Steinmeer und Steinhafen zur Oase
-      meilen: 600
+      meilen: 650
       dauer: 4 Wochen
       mittel:
       - zu Fuß mit Eseln
@@ -1215,8 +1215,8 @@ orte:
       - Segelwagen
       jahreszeiten:
       - 4 Wochen
-      - 4 Wochen
-      - 4 Wochen
+      - 5 Wochen
+      - 5 Wochen
   19:
     name: Badehaus
     ort:
@@ -1825,7 +1825,7 @@ orte:
       - Pferd
     - ziel: 34
       text: Du fährst mit dem Segelwagen über das Steinmeer zur Oase
-      meilen: 1100
+      meilen: 1200
       dauer: 10 Wochen
       mittel:
       - Esel
@@ -1836,7 +1836,7 @@ orte:
       jahreszeiten:
       - 10 Wochen
       - 10 Wochen
-      - 10 Wochen
+      - 2½ Monate
   28:
     name: Sternwarte
     ort:
@@ -2239,7 +2239,7 @@ orte:
   34:
     name: Reisighütten
     ort:
-    - 19.7
+    - 12.5
     - -3.1
     schauplatz: Pilgerhütten aus Reisig, verstreut über ein paar Hügel
     siedlung: Dorf, rund 300 Leute
@@ -2249,7 +2249,7 @@ orte:
     umgebung: grüne Hügel wie Inseln im schwarzen Lavastein; darauf Gestrüpp
     wasser: Kein Fluss und kein Brunnen. Zisternen für das Regenwasser vom Stein; dazu das Wasser, das die Pilger mitbringen.
     zone: 3° Süd, warm, mit Trockenzeit
-    planet: 20° hoch im Osten
+    planet: 12° hoch im Osten
     pflanzen: Verfilztes Gestrüpp
     tiere: Nager türmen Reisighaufen auf, haushoch und jahrhundertealt, mit Dutzenden Untermietern.
     art: Oase
@@ -2259,7 +2259,7 @@ orte:
     wege:
     - ziel: 27
       text: Du fährst mit dem Segelwagen über das Steinmeer zum Kahlen Gebirge
-      meilen: 1100
+      meilen: 1200
       dauer: 10 Wochen
       mittel:
       - Segelwagen
@@ -2270,10 +2270,10 @@ orte:
       jahreszeiten:
       - 10 Wochen
       - 10 Wochen
-      - 11 Wochen
+      - 2½ Monate
     - ziel: 36
       text: Du fährst mit dem Segelwagen über das Steinmeer und Steinhafen zum Sonnengebirge
-      meilen: 950
+      meilen: 1000
       dauer: 7 Wochen
       mittel:
       - Segelwagen
@@ -2286,7 +2286,7 @@ orte:
       - 8 Wochen
     - ziel: 43
       text: Du fährst mit dem Segelwagen nach Kautschukmarkt und wanderst dann am Rand der Steinbucht entlang nach Norden zu den Nordbergen
-      meilen: 1600
+      meilen: 1500
       dauer: 3½ Monate
       mittel:
       - Segelwagen
@@ -2429,7 +2429,7 @@ orte:
       - Kutsche
     - ziel: 34
       text: Du fährst mit dem Segelwagen über das Steinmeer und Steinhafen zur Oase
-      meilen: 950
+      meilen: 1000
       dauer: 7 Wochen
       mittel:
       - zu Fuß mit Eseln
@@ -2840,7 +2840,7 @@ orte:
       - Kutsche
     - ziel: 34
       text: Du wanderst hinab durch die Wälder und am Rand der Steinbucht entlang nach Kautschukmarkt und fährst dann mit dem Segelwagen zur Oase
-      meilen: 1600
+      meilen: 1500
       dauer: 3½ Monate
       mittel:
       - zu Fuß mit Eseln

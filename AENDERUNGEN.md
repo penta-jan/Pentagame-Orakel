@@ -29,7 +29,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
 - **Atlas: Abschnitt „Geschichte“ in Kapitel 1** (Idee Jan, Entwurf): das Land unter dem Steinmeer, versunkene Reiche, der sagenhafte Krieg zwischen Licht und Schatten,
   fünf Äonen, die Zeit der Fürsten, früher mehr Einwohner als heute; Spuren in 2, 15, 30 und 47.
 - **Atlas und Globus: Artefakte** (Jan) aus dem Ersten Äon: die Fünf (29), Große Mauer (45), Pyramiden (40), Königsgräber (12), Aquädukt (47), Stehende Steine (11), Haus ohne Tür (37).
-- **Atlas: Zeitrechnung** (Jan): mehrere Kalender in „Kulte und Kalender“; Burgen mit Äon oder Dynastie in 9, 19, 21, 41, 49, 50, 51, 54.
+- **Atlas: Zeitrechnung** (Jan): mehrere Kalender in „Kulte und Kalender“; Sagen von 11, 12, 29, 37, 40, 45 und 47 erzählen jetzt vom Ursprung der Artefakte; Burgen mit Äon oder Dynastie in 9, 19, 21, 41, 49, 50, 51, 54.
 - **Atlas und Globus: Westlicher Ozean heißt Dunkler Ozean, Östlicher Ozean heißt Heller Ozean** (Jan). Globus: Schalter „Lichtseite“ und „Schattenseite“, dazu beide Hälften als Ansicht.
 - **Atlas: vier Sorten Vulkane** (Kapitel 1): die Drachen flach und dünnflüssig, die Inselvulkane oft und klein, Raucher und Grantler steil und gefährlich,
   dazu ein Ring, dessen Berg nicht mehr da ist. In Palmoa (30) wird das Wasser wärmer.

@@ -28,7 +28,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   Segelwege, Meilen und Fahrzeiten neu, weniger Kreuzungen (21 statt 25). Skript `globus/gelaende/skripte/zwielicht_oasen.py`.
 - **Atlas: Abschnitt „Geschichte“ in Kapitel 1** (Idee Jan, Entwurf): das Land unter dem Steinmeer, versunkene Reiche, der sagenhafte Krieg zwischen Licht und Schatten,
   die Zeit der Fürsten, früher mehr Einwohner als heute; Spuren in 2, 15, 30 und 47.
-- **Atlas und Globus: Westlicher Ozean heißt Dunkler Ozean, Östlicher Ozean heißt Heller Ozean** (Jan). Globus: Schalter „Lichtseite“ und „Schattenseite“.
+- **Atlas und Globus: Westlicher Ozean heißt Dunkler Ozean, Östlicher Ozean heißt Heller Ozean** (Jan). Globus: Schalter „Lichtseite“ und „Schattenseite“, dazu beide Hälften als Ansicht.
 - **Atlas: vier Sorten Vulkane** (Kapitel 1): die Drachen flach und dünnflüssig, die Inselvulkane oft und klein, Raucher und Grantler steil und gefährlich,
   dazu ein Ring, dessen Berg nicht mehr da ist. In Palmoa (30) wird das Wasser wärmer.
 - **Atlas und Globus: Kleine Ziegeninsel gestrichen** (Jan), samt ihrem Flachwasser; die Große Ziegeninsel heißt nur noch Ziegeninsel.

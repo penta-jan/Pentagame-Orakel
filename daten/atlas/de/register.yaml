@@ -213,6 +213,11 @@ Leute, Bräuche und Merkwürdiges:
   Krieg, sagenhafter: Leuten des Lichts @kap
   Karawanen: Karawanen?\b
   Köhler: Köhler\b
+  Dämmerland: Dämmerland @kap
+  Leute vom Meer: Leute vom Meer @kap,59,3
+  Seereich: Das Seereich|Meer einem einzigen Reich @kap
+  Stadt, versunkene: versunkene Stadt @33
+  Welle, große: Die Welle|Baut nicht unterhalb @kap,49
   Königsgräber: Königsgräber\b @kap,12
   Meilensteine, alte: Meilenstein\w* @kap
   Münzen, falsche: '(?:falschen Münzen|falsche Zoll|Jede Münze)'

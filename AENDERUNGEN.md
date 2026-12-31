@@ -26,6 +26,8 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   dazu das neue Feuer am Morgen der längsten Finsternis (Jan; nach „Das Reisig“ im Orakel). Beschreibung und „Sehenswert“ neu.
 - **Atlas und Globus: Reisighütten (34) und Aschegärten (17) liegen weiter westlich** (Jan), 34 mitten in der Zwielicht-Zone (Planet 12° statt 20° hoch), 17 bei 20°;
   Segelwege, Meilen und Fahrzeiten neu, weniger Kreuzungen (21 statt 25). Skript `globus/gelaende/skripte/zwielicht_oasen.py`.
+- **Atlas und Globus: Geschichte der Wasserseite** (Jan): die versunkene Insel Dämmerland, der Krieg zwischen Licht und Schatten als Seekrieg, das Seereich im Dritten Äon,
+  die Leute vom Meer, die Welle; Spuren in 3, 14, 16, 33, 49 und 59, Sage von 33 mit Glocken.
 - **Atlas: Abschnitt „Geschichte“ in Kapitel 1** (Idee Jan, Entwurf): das Land unter dem Steinmeer, versunkene Reiche, der sagenhafte Krieg zwischen Licht und Schatten,
   fünf Äonen, die Zeit der Fürsten, früher mehr Einwohner als heute; Spuren in 2, 15, 30 und 47.
 - **Atlas und Globus: Artefakte** (Jan) aus dem Ersten Äon: die Fünf (29), Große Mauer (45), Pyramiden (40), Königsgräber (12), Aquädukt (47), Stehende Steine (11), Haus ohne Tür (37).

@@ -4750,7 +4750,7 @@ namen:
     - 57.9
   - nr: M3
     name: Heller Ozean
-    text: offenes Meer; mit 33, 49, 55, 56 und 59; 1,1 Mio. Quadratmeilen, 6° Nord
+    text: offenes Meer; mit 33, 49, 55, 56 und 59; 870.000 Quadratmeilen, 6° Nord
     ort:
     - 123.7
     - 48.6
@@ -4803,14 +4803,14 @@ namen:
     - -115.9
     - -65.4
   - nr: M12
-    name: Meer der Mitte
-    text: offenes Meer; 150.000 Quadratmeilen, 4° Nord
+    name: Kreiselmeer
+    text: offenes Meer; 420.000 Quadratmeilen, 4° Nord
     ort:
-    - -167.4
-    - 11.3
+    - 173.0
+    - -4.0
   - nr: M13
     name: Dunkler Ozean
-    text: offenes Meer; mit 3, 6, 9, 14, 16, 24 und 30; 980.000 Quadratmeilen, 4° Süd
+    text: offenes Meer; mit 3, 6, 9, 14, 16, 24 und 30; 930.000 Quadratmeilen, 4° Süd
     ort:
     - -126.0
     - 45.7
@@ -4835,22 +4835,22 @@ namen:
     - 61.5
   - nr: I3
     name: Pentaden
-    text: unbewohnt; 780 Quadratmeilen, 42° Nord
+    text: unbewohnt; 1.500 Quadratmeilen, 25° Nord
     ort:
-    - 158.5
-    - 41.7
+    - 162.0
+    - 24.6
   - nr: I4
     name: Pentaden
-    text: unbewohnt; 1.700 Quadratmeilen, 36° Nord
+    text: unbewohnt; 2.100 Quadratmeilen, 25° Nord
     ort:
-    - 166.7
-    - 35.9
+    - 167.1
+    - 25.3
   - nr: I5
     name: Pentaden
-    text: unbewohnt; 590 Quadratmeilen, 28° Nord
+    text: unbewohnt; 980 Quadratmeilen, 26° Nord
     ort:
-    - 171.5
-    - 27.8
+    - 172.0
+    - 25.5
   - nr: I6
     name: Urlaubsinsel
     text: unbewohnt; 5.900 Quadratmeilen, 21° Nord
@@ -4859,10 +4859,10 @@ namen:
     - 21.1
   - nr: I7
     name: Drachenrücken
-    text: mit 14 und 24; 58.000 Quadratmeilen, 18° Nord
+    text: mit 14 und 24; 58.000 Quadratmeilen, 20° Nord
     ort:
-    - -149.7
-    - 34.8
+    - -155.5
+    - 20.2
   - nr: I8
     name: Janistan
     text: mit 33; 11.000 Quadratmeilen, 47° Nord
@@ -4883,22 +4883,22 @@ namen:
     - 40.0
   - nr: I11
     name: Ziegeninsel
-    text: mit 59; 29.000 Quadratmeilen, 10° Nord
+    text: mit 59; 19.000 Quadratmeilen, 11° Nord
     ort:
-    - 151.5
-    - 11.9
+    - 147.1
+    - 10.8
   - nr: I13
     name: Pentanesien
-    text: unbewohnt; 1.800 Quadratmeilen, 19° Süd
+    text: unbewohnt; 5.500 Quadratmeilen, 24° Süd
     ort:
-    - 176.4
-    - -19.3
+    - -178.2
+    - -23.9
   - nr: I14
     name: Pentanesien
-    text: unbewohnt; 1.700 Quadratmeilen, 23° Süd
+    text: unbewohnt; 2.700 Quadratmeilen, 20° Süd
     ort:
-    - -178.9
-    - -23.2
+    - -170.5
+    - -19.8
   - nr: I15
     name: Pentanesien
     text: mit 30; zwei Inseln um die Lagune; 20.000 Quadratmeilen, 48° Süd
@@ -4941,6 +4941,36 @@ namen:
     ort:
     - 140.7
     - 4.8
+  - nr: I22
+    name: Pentaden
+    text: unbewohnt; 780 Quadratmeilen, 25° Nord
+    ort:
+    - 176.5
+    - 25.1
+  - nr: I23
+    name: Pentaden
+    text: unbewohnt; 490 Quadratmeilen, 26° Nord
+    ort:
+    - -179.2
+    - 25.9
+  - nr: I24
+    name: Pentanesien
+    text: unbewohnt; 2.100 Quadratmeilen, 16° Süd
+    ort:
+    - 152.8
+    - -16.1
+  - nr: I25
+    name: Pentanesien
+    text: unbewohnt; 2.100 Quadratmeilen, 22° Süd
+    ort:
+    - 160.0
+    - -21.7
+  - nr: I26
+    name: Pentanesien
+    text: unbewohnt; 1.700 Quadratmeilen, 25° Süd
+    ort:
+    - 173.6
+    - -25.2
   waelder:
   - nr: W1
     name: Moorwald
@@ -5096,14 +5126,14 @@ namen:
     name: Drachenwald
     text: Tropenwald und kühler Regenwald; mit 14 und 24; 53.000 Quadratmeilen, 17° Nord
     ort:
-    - -157.2
-    - 18.4
+    - -156.5
+    - 18.0
   - nr: W32
     name: Inselwald
-    text: Tropenwald; mit 59; 27.000 Quadratmeilen, 11° Nord
+    text: Tropenwald; mit 59; 17.000 Quadratmeilen, 11° Nord
     ort:
-    - 151.4
-    - 13.9
+    - 147.6
+    - 12.0
   steppen:
   - nr: T1
     name: Sandwüste

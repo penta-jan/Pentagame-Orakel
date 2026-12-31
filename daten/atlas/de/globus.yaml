@@ -303,7 +303,7 @@ orte:
       - 5 Wochen
       - 4 Wochen
     - ziel: 49
-      text: Du schiffst dich ein, weit hinüber in den Östlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Hellen Ozean
       meilen: 1900
       dauer: 3 Wochen
       mittel:
@@ -424,7 +424,7 @@ orte:
       - 3 Wochen
       - 11 Tage
     - ziel: 56
-      text: Du schiffst dich ein, weit hinüber in den Östlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Hellen Ozean
       meilen: 1700
       dauer: 4 Wochen
       mittel:
@@ -434,7 +434,7 @@ orte:
       - 4 Wochen
       - 3 Wochen
     - ziel: 16
-      text: Du schiffst dich ein, weit hinüber in den Westlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Dunklen Ozean
       meilen: 1600
       dauer: 4 Wochen
       mittel:
@@ -497,7 +497,7 @@ orte:
       - 9 Tage
       - 7 Tage
     - ziel: 60
-      text: Du schiffst dich ein, weit hinüber in den Östlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Hellen Ozean
       meilen: 1900
       dauer: 5 Wochen
       mittel:
@@ -507,7 +507,7 @@ orte:
       - 5 Wochen
       - 4 Wochen
     - ziel: 35
-      text: Du schiffst dich ein, weit über den Westlichen Ozean
+      text: Du schiffst dich ein, weit über den Dunklen Ozean
       meilen: 2000
       dauer: 5 Wochen
       mittel:
@@ -667,7 +667,7 @@ orte:
       - 2 Wochen
       - 3 Wochen
     - ziel: 31
-      text: Du schiffst dich ein, weit hinüber in den Östlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Hellen Ozean
       meilen: 1700
       dauer: 4 Wochen
       mittel:
@@ -677,7 +677,7 @@ orte:
       - 4 Wochen
       - 3 Wochen
     - ziel: 50
-      text: Du schiffst dich ein, weit hinüber in den Östlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Hellen Ozean
       meilen: 1700
       dauer: 4 Wochen
       mittel:
@@ -952,7 +952,7 @@ orte:
       - 4 Wochen
       - 4 Wochen
     - ziel: 33
-      text: Du schiffst dich ein, weit hinüber in den Östlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Hellen Ozean
       meilen: 1400
       dauer: 4 Wochen
       mittel:
@@ -962,7 +962,7 @@ orte:
       - 4 Wochen
       - 4 Wochen
     - ziel: 55
-      text: Du schiffst dich ein, weit hinüber in den Östlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Hellen Ozean
       meilen: 1200
       dauer: 3 Wochen
       mittel:
@@ -1096,7 +1096,7 @@ orte:
       - 5 Wochen
       - 4 Wochen
     - ziel: 56
-      text: Du schiffst dich ein, weit hinüber in den Östlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Hellen Ozean
       meilen: 2000
       dauer: 3 Wochen
       mittel:
@@ -1468,7 +1468,7 @@ orte:
       - 3 Wochen
       - 2 Wochen
     - ziel: 49
-      text: Du schiffst dich ein, weit hinüber in den Östlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Hellen Ozean
       meilen: 1700
       dauer: 4 Wochen
       mittel:
@@ -1478,7 +1478,7 @@ orte:
       - 4 Wochen
       - 4 Wochen
     - ziel: 3
-      text: Du schiffst dich ein, weit hinüber in den Westlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Dunklen Ozean
       meilen: 1700
       dauer: 4 Wochen
       mittel:
@@ -1611,7 +1611,7 @@ orte:
       - 3 Wochen
       - 2 Wochen
     - ziel: 59
-      text: Du schiffst dich ein, weit hinüber in den Östlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Hellen Ozean
       meilen: 1300
       dauer: 3 Wochen
       mittel:
@@ -1621,7 +1621,7 @@ orte:
       - 3 Wochen
       - 2 Wochen
     - ziel: 30
-      text: Du schiffst dich ein, weit über den Westlichen Ozean
+      text: Du schiffst dich ein, weit über den Dunklen Ozean
       meilen: 1200
       dauer: 3 Wochen
       mittel:
@@ -2008,7 +2008,7 @@ orte:
       - 10 Tage
       - 10 Tage
     - ziel: 24
-      text: Du schiffst dich ein, weit über den Westlichen Ozean
+      text: Du schiffst dich ein, weit über den Dunklen Ozean
       meilen: 1200
       dauer: 3 Wochen
       mittel:
@@ -2018,7 +2018,7 @@ orte:
       - 3 Wochen
       - 3 Wochen
     - ziel: 59
-      text: Du schiffst dich ein, weit hinüber in den Östlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Hellen Ozean
       meilen: 1200
       dauer: 3 Wochen
       mittel:
@@ -2075,7 +2075,7 @@ orte:
       - 8 Tage
       - 4 Tage
     - ziel: 9
-      text: Du schiffst dich ein, weit hinüber in den Westlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Dunklen Ozean
       meilen: 1700
       dauer: 4 Wochen
       mittel:
@@ -2085,7 +2085,7 @@ orte:
       - 4 Wochen
       - 3 Wochen
     - ziel: 50
-      text: Du schiffst dich ein, weit über den Östlichen Ozean
+      text: Du schiffst dich ein, weit über den Hellen Ozean
       meilen: 1700
       dauer: 4 Wochen
       mittel:
@@ -2217,7 +2217,7 @@ orte:
       - 3 Wochen
       - 3 Wochen
     - ziel: 14
-      text: Du schiffst dich ein, weit hinüber in den Westlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Dunklen Ozean
       meilen: 1400
       dauer: 4 Wochen
       mittel:
@@ -2227,7 +2227,7 @@ orte:
       - 4 Wochen
       - 4 Wochen
     - ziel: 55
-      text: Du schiffst dich ein, weit über den Östlichen Ozean
+      text: Du schiffst dich ein, weit über den Hellen Ozean
       meilen: 1300
       dauer: 4 Wochen
       mittel:
@@ -2351,7 +2351,7 @@ orte:
       - zu Fuß
       - Kutsche
     - ziel: 60
-      text: Du schiffst dich ein, weit hinüber in den Östlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Hellen Ozean
       meilen: 1800
       dauer: 4 Wochen
       mittel:
@@ -2361,7 +2361,7 @@ orte:
       - wegen Eis geschlossen
       - 3 Wochen
     - ziel: 6
-      text: Du schiffst dich ein, weit über den Westlichen Ozean
+      text: Du schiffst dich ein, weit über den Dunklen Ozean
       meilen: 2000
       dauer: 5 Wochen
       mittel:
@@ -3230,7 +3230,7 @@ orte:
       - 5 Wochen
       - 5 Wochen
     - ziel: 3
-      text: Du schiffst dich ein, weit hinüber in den Westlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Dunklen Ozean
       meilen: 1900
       dauer: 4 Wochen
       mittel:
@@ -3288,7 +3288,7 @@ orte:
       - zu Fuß mit Packpferd
       - zu Fuß
     - ziel: 9
-      text: Du schiffst dich ein, weit hinüber in den Westlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Dunklen Ozean
       meilen: 1700
       dauer: 3 Wochen
       mittel:
@@ -3298,7 +3298,7 @@ orte:
       - 3 Wochen
       - 3 Wochen
     - ziel: 31
-      text: Du schiffst dich ein, weit über den Östlichen Ozean
+      text: Du schiffst dich ein, weit über den Hellen Ozean
       meilen: 1700
       dauer: 5 Wochen
       mittel:
@@ -3589,7 +3589,7 @@ orte:
       - 9 Tage
       - 11 Tage
     - ziel: 14
-      text: Du schiffst dich ein, weit hinüber in den Westlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Dunklen Ozean
       meilen: 1200
       dauer: 3 Wochen
       mittel:
@@ -3599,7 +3599,7 @@ orte:
       - 2 Wochen
       - 2 Wochen
     - ziel: 33
-      text: Du schiffst dich ein, weit über den Östlichen Ozean
+      text: Du schiffst dich ein, weit über den Hellen Ozean
       meilen: 1300
       dauer: 4 Wochen
       mittel:
@@ -3675,7 +3675,7 @@ orte:
       - 6 Wochen
       - 5 Wochen
     - ziel: 16
-      text: Du schiffst dich ein, weit hinüber in den Westlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Dunklen Ozean
       meilen: 2000
       dauer: 5 Wochen
       mittel:
@@ -3850,7 +3850,7 @@ orte:
       - 4 Wochen
       - 4 Wochen
     - ziel: 24
-      text: Du schiffst dich ein, weit hinüber in den Westlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Dunklen Ozean
       meilen: 1300
       dauer: 4 Wochen
       mittel:
@@ -3860,7 +3860,7 @@ orte:
       - 4 Wochen
       - 4 Wochen
     - ziel: 30
-      text: Du schiffst dich ein, weit hinüber in den Westlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Dunklen Ozean
       meilen: 1200
       dauer: 4 Wochen
       mittel:
@@ -3917,7 +3917,7 @@ orte:
       - 3 Wochen
       - 3 Wochen
     - ziel: 35
-      text: Du schiffst dich ein, weit hinüber in den Westlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Dunklen Ozean
       meilen: 1800
       dauer: 4 Wochen
       mittel:
@@ -3927,7 +3927,7 @@ orte:
       - wegen Eis geschlossen
       - 5 Wochen
     - ziel: 6
-      text: Du schiffst dich ein, weit hinüber in den Westlichen Ozean
+      text: Du schiffst dich ein, weit hinüber in den Dunklen Ozean
       meilen: 1900
       dauer: 6 Wochen
       mittel:
@@ -4749,7 +4749,7 @@ namen:
     - 129.4
     - 57.9
   - nr: M3
-    name: Östlicher Ozean
+    name: Heller Ozean
     text: offenes Meer; mit 33, 49, 55, 56 und 59; 1,1 Mio. Quadratmeilen, 6° Nord
     ort:
     - 123.7
@@ -4809,7 +4809,7 @@ namen:
     - -167.4
     - 11.3
   - nr: M13
-    name: Westlicher Ozean
+    name: Dunkler Ozean
     text: offenes Meer; mit 3, 6, 9, 14, 16, 24 und 30; 980.000 Quadratmeilen, 4° Süd
     ort:
     - -126.0

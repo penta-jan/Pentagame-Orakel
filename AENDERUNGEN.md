@@ -26,6 +26,9 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   dazu das neue Feuer am Morgen der längsten Finsternis (Jan; nach „Das Reisig“ im Orakel). Beschreibung und „Sehenswert“ neu.
 - **Atlas und Globus: Reisighütten (34) und Aschegärten (17) liegen weiter westlich** (Jan), 34 mitten in der Zwielicht-Zone (Planet 12° statt 20° hoch), 17 bei 20°;
   Segelwege, Meilen und Fahrzeiten neu, weniger Kreuzungen (21 statt 25). Skript `globus/gelaende/skripte/zwielicht_oasen.py`.
+- **Atlas: Abschnitt „Geschichte“ in Kapitel 1** (Idee Jan, Entwurf): das Land unter dem Steinmeer, versunkene Reiche, der sagenhafte Krieg zwischen Licht und Schatten,
+  die Zeit der Fürsten, früher mehr Einwohner als heute; Spuren in 2, 15, 30 und 47.
+- **Atlas und Globus: Westlicher Ozean heißt Dunkler Ozean, Östlicher Ozean heißt Heller Ozean** (Jan). Globus: Schalter „Lichtseite“ und „Schattenseite“.
 - **Atlas: vier Sorten Vulkane** (Kapitel 1): die Drachen flach und dünnflüssig, die Inselvulkane oft und klein, Raucher und Grantler steil und gefährlich,
   dazu ein Ring, dessen Berg nicht mehr da ist. In Palmoa (30) wird das Wasser wärmer.
 - **Atlas und Globus: Kleine Ziegeninsel gestrichen** (Jan), samt ihrem Flachwasser; die Große Ziegeninsel heißt nur noch Ziegeninsel.

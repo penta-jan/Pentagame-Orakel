@@ -62,6 +62,13 @@ for k, v in D.pop('hv').items():
     a, b = map(int, k.split('-')); w = R.WEGE[k]; D['v']['h' + k] = v
     z = lambda p, q: [zeit(R.tage(p, q))] + [('wegen Eis geschlossen' if R.zu(p, q, i) else zeit(R.tage(p, q, None, i))) for i in (0, 1, 2)]
     D['hr']['h' + k] = [a, b, R.meilen(a, b), 1 if w['linie'] in (True, 'ja') else 0, z(a, b), z(b, a), w['notiz']]
+def bogen(P):  # Strömung: glatte Linie durch die Stützpunkte, auf der Kugel
+    P = [[math.cos(math.radians(b)) * math.cos(math.radians(l)), math.cos(math.radians(b)) * math.sin(math.radians(l)), math.sin(math.radians(b))] for l, b in P]; P = [P[0]] + P + [P[-1]]; o = []
+    for a, b, c, d in zip(P, P[1:], P[2:], P[3:]):
+        for i in range(8): t = i / 8; o.append([.5 * (2 * q + (r - p) * t + (2 * p - 5 * q + 4 * r - s) * t * t + (3 * q - p - 3 * r + s) * t ** 3) for p, q, r, s in zip(a, b, c, d)])
+    return [[round(x / math.hypot(*p), 4) for x in p] for p in o + [P[-1]]]
+SM = yaml.safe_load(lies('stroemungen.yaml')); D['mg'] = [bogen([p, p])[0] for p in SM.pop('mahlgaenge')]
+D['st'] = [[a, bogen(l)] for a, L in enumerate(SM.values()) for l in L]  # 0 Kreisel, 1 warm, 2 kalt, 3 übrige
 SB = {}  # Bootsreise 42-15 entfaellt: 42 liegt seit 28.12. selbst am Schluckloch
 for (a, b), tx in SB.items():
     km, t, T = R.stromab(a, b); D['e'][a - 1].append([b, tx, 1, R.rund(km / R.M['meile_km']), zeit(t), [], ['Boot', 'Segelwagen']])

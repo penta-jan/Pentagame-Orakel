@@ -183,7 +183,7 @@
 
     Nach Rabenhagen fährt man {meilen 3} Meilen nach Nordosten und {dauer 3}. Auf dieser Strecke werden die meisten Briefe geschrieben, in denen steht, dass man das Geld auf See verloren hat.
 
-    Zwei Reisen gehen über den offenen Ozean, beide {meilen 59} Meilen weit. Nach Norden kommt man nach Neue Siedlung auf dem Drachenrücken und braucht {dauer 24}. Nach Westen liegt Ziegelhausen auf der Ziegeninsel, dorthin sind es {dauer 59}. Unterwegs kann es vorkommen, dass man Leuten begegnet, die man aus Palmoa kennt. Sie sind dann im Dienst.
+    Zwei Reisen gehen über den offenen Ozean. Nach Norden kommt man nach Neue Siedlung auf dem Drachenrücken, {meilen 24} Meilen weit, und braucht {dauer 24}. Nach Westen liegt Ziegelhausen auf der Ziegeninsel, {meilen 59} Meilen und {dauer 59}, immer in gutem Abstand zum Kreiselmeer. Unterwegs kann es vorkommen, dass man Leuten begegnet, die man aus Palmoa kennt. Sie sind dann im Dienst.
 
 14:
   name: Speicherstadt
@@ -197,7 +197,7 @@
 
     Nach Aridien fährt man nach Osten, und fast immer hat man den Wind dabei von vorn. Bis Trockenmünde sind es {meilen 9} Meilen und {dauer 9}, zurück nur {rueck 9}. Wer den Trockenfluss gleich weiter hinaufwill, bleibt an Bord bis Mühlheim, {meilen 41} Meilen und {dauer 41}. Nach Ringhall im Südosten sind es {meilen 16} Meilen. Dafür braucht man {dauer 16}, für den Rückweg {rueck 16}.
 
-    Die beiden weiten Reisen gehen über den offenen Ozean nach Westen. Neuenstein liegt im Südwesten, {meilen 55} Meilen entfernt. Man rechnet {dauer 55} und sollte dort Rüben essen. Nach Töpferei auf Janistan sind es {meilen 33} Meilen nach Nordwesten, das dauert {dauer 33}. In beiden Fällen empfiehlt es sich, eine Liste seiner Sachen mitzunehmen, am besten in doppelter Ausfertigung.
+    Die weite Reise geht über den offenen Ozean nach Südwesten, außen um Pentanesien herum bis Neuenstein. Das sind {meilen 55} Meilen. Man rechnet {dauer 55} und sollte dort Rüben essen. Nach Töpferei auf Janistan fährt niemand geradeaus, denn dazwischen liegt das Kreiselmeer. Man nimmt den Umweg über Ziegelhausen oder über Neue Siedlung und kommt dafür an. In jedem Fall empfiehlt es sich, eine Liste seiner Sachen mitzunehmen, am besten in doppelter Ausfertigung.
 
 36:
   name: Wirtshaus
@@ -778,7 +778,7 @@
 
     Vom Festland sind es {meilen 31} Meilen bis Kohlmarkt und {dauer 31}. Nach Fischerdorf fährt man {meilen 32} Meilen, {dauer 32} lang, mit Salz an Bord und mit Fässern voll Fisch zurück. Nach Winterhafen sind es {meilen 5} Meilen durch das Nordmeer, das geht nur, solange dort kein Eis liegt, und dauert {dauer 5}.
 
-    Zwei Routen führen über den offenen Ozean. Nach Süden geht es an der Ziegeninsel vorbei bis Neuenstein, {meilen 55} Meilen und {dauer 55}. Speicherstadt liegt {meilen 14} Meilen im Südosten, dazwischen kommen nur noch die Pentaden, auf denen niemand wohnt. Man braucht {dauer 14}. Zerbrechliches wird in Seegras gepackt, und die Reisenden machen es sich am besten daneben bequem.
+    Über den offenen Ozean geht es nach Süden, an der Ziegeninsel vorbei bis Neuenstein, {meilen 55} Meilen und {dauer 55}. Speicherstadt läge im Südosten, wenn man geradeaus fahren könnte. Dazwischen kommen aber die Pentaden mit ihren Mahlgängen und dahinter das Kreiselmeer. Man fährt darum über Ziegelhausen oder über Neue Siedlung. Zerbrechliches wird in Seegras gepackt, und die Reisenden machen es sich am besten daneben bequem.
 
 # ---- Steinmeer (29.12.2026) ----
 8:

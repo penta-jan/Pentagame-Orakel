@@ -951,19 +951,9 @@ orte:
       - 4 Wochen
       - 4 Wochen
       - 4 Wochen
-    - ziel: 33
-      text: Du schiffst dich ein, weit hinüber in den Hellen Ozean
-      meilen: 1400
-      dauer: 4 Wochen
-      mittel:
-      - Segelschiff
-      jahreszeiten:
-      - 4 Wochen
-      - 4 Wochen
-      - 4 Wochen
     - ziel: 55
       text: Du schiffst dich ein, weit hinüber in den Hellen Ozean
-      meilen: 1200
+      meilen: 1400
       dauer: 3 Wochen
       mittel:
       - Segelschiff
@@ -2019,7 +2009,7 @@ orte:
       - 3 Wochen
     - ziel: 59
       text: Du schiffst dich ein, weit hinüber in den Hellen Ozean
-      meilen: 1200
+      meilen: 1300
       dauer: 3 Wochen
       mittel:
       - Segelschiff
@@ -2216,16 +2206,6 @@ orte:
       - wegen Eis geschlossen
       - 3 Wochen
       - 3 Wochen
-    - ziel: 14
-      text: Du schiffst dich ein, weit hinüber in den Dunklen Ozean
-      meilen: 1400
-      dauer: 4 Wochen
-      mittel:
-      - Segelschiff
-      jahreszeiten:
-      - 4 Wochen
-      - 4 Wochen
-      - 4 Wochen
     - ziel: 55
       text: Du schiffst dich ein, weit über den Hellen Ozean
       meilen: 1300
@@ -3590,14 +3570,14 @@ orte:
       - 11 Tage
     - ziel: 14
       text: Du schiffst dich ein, weit hinüber in den Dunklen Ozean
-      meilen: 1200
+      meilen: 1400
       dauer: 3 Wochen
       mittel:
       - Segelschiff
       jahreszeiten:
       - 3 Wochen
-      - 2 Wochen
-      - 2 Wochen
+      - 3 Wochen
+      - 3 Wochen
     - ziel: 33
       text: Du schiffst dich ein, weit über den Hellen Ozean
       meilen: 1300
@@ -3861,7 +3841,7 @@ orte:
       - 4 Wochen
     - ziel: 30
       text: Du schiffst dich ein, weit hinüber in den Dunklen Ozean
-      meilen: 1200
+      meilen: 1300
       dauer: 4 Wochen
       mittel:
       - Segelschiff
@@ -4039,12 +4019,6 @@ handel:
   hin: 2 Wochen
   zurueck: 2 Wochen
   waren: Große Linie. Reis, Mehl und Flussboote vom Trockenfluss nach Norden, Fisch, Stein und Holz zurück.
-- von: 14
-  nach: 33
-  meilen: 1400
-  hin: 4 Wochen
-  zurueck: 4 Wochen
-  waren: Aus dem Norden zum Drachenrücken. Fisch, Salz und Töpferware gegen Salzfleisch und alles, was in den Lagerhäusern liegt.
 - von: 24
   nach: 59
   meilen: 1300

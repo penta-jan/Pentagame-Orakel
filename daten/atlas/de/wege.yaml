@@ -1,4 +1,4 @@
-# Alle 132 Wege auf dem Mond, jeder genau einmal. Beide Orte holen sich daraus ihre Angaben (reise.py).
+# Alle 131 Wege auf dem Mond, jeder genau einmal. Beide Orte holen sich daraus ihre Angaben (reise.py).
 # Schlüssel: kleinere Nummer zuerst. Die Abschnitte stehen in dieser Richtung: [km, Gelände, Weg].
 # auf/ab: Höhenmeter in dieser Richtung (zurück umgekehrt). paesse: [bei km, Höhe in Metern]. notiz: was am Weg auffällt.
 # wind: Faktor auf das Tempo von Segelwagen und Segelschiffen, [[hin: Nordwinter, Nordsommer, Übergang], [zurück: ebenso]].
@@ -86,9 +86,8 @@ wege:
   13-18: {art: land, km: 1380, abschnitte: [[150, wald, schotter], [710, wald, pfad], [380, steppe, pfad], [140, steppe, schotter]], auf: 1700, ab: 1800, notiz: "Durch den Oasenfluss führt eine Furt."}
   13-23: {art: land, km: 2000, abschnitte: [[150, wald, schotter], [1500, wald, pfad], [350, wald, schotter]], auf: 1600, ab: 2900}
   14-16: {art: ueberfahrt, km: 2700, abschnitte: [[2700, ueberfahrt, schiff]], wind: [[0.39, 0.41, 0.4], [0.56, 0.72, 0.67]]}
-  14-33: {art: see, km: 4600, abschnitte: [[4600, see, schiff]], wind: [[0.52, 0.52, 0.54], [0.55, 0.54, 0.57]]}
   14-41: {art: ueberfahrt, km: 2800, abschnitte: [[2800, ueberfahrt, schiff]], wind: [[0.35, 0.47, 0.4], [0.47, 0.54, 0.5]]}
-  14-55: {art: see, km: 3900, abschnitte: [[3900, see, schiff]], wind: [[0.6, 0.64, 0.65], [0.58, 0.74, 0.71]]}
+  14-55: {art: see, km: 4400, abschnitte: [[4400, see, schiff]], wind: [[0.6, 0.64, 0.65], [0.58, 0.74, 0.71]]}
   15-21: {art: land, km: 1540, abschnitte: [[110, steppe, schotter], [1430, steinmeer, segelwagen]], auf: 100, ab: 300, wind: [[0.55, 0.78, 0.57], [0.43, 1.21, 0.73]], notiz: "Der Große Strom fließt unter dem Stein denselben Weg."}
   15-42: {art: land, km: 1280, abschnitte: [[140, steppe, schotter], [1140, steinmeer, segelwagen]], auf: 300, ab: 100, wind: [[1.0, 0.75, 0.65], [1.21, 0.64, 0.66]], notiz: "Der Quellenfluss fließt unter dem Stein denselben Weg."}
   16-19: {art: land, km: 2800, abschnitte: [[230, kultur, strasse], [200, urwald, schotter], [1600, wald, pfad], [590, wald, schotter], [180, kultur, landstrasse]], auf: 2000, ab: 1900}
@@ -127,7 +126,7 @@ wege:
   29-36: {art: land, km: 1900, abschnitte: [[110, gebirge, schotter], [450, steppe, pfad], [240, wald, pfad], [230, wald, weglos], [330, wald, pfad], [170, gebirge, pfad], [220, wald, pfad], [150, wald, schotter]], auf: 3200, ab: 3100, paesse: [[100, 1700], [1040, 1800], [1410, 2000]]}
   29-57: {art: land, km: 1400, abschnitte: [[150, steppe, schotter], [350, wald, schotter], [200, steppe, pfad], [350, wald, pfad], [110, wald, schotter], [240, kultur, strasse]], auf: 1700, ab: 2100, paesse: [[110, 1500]]}
   30-35: {art: ueberfahrt, km: 1400, abschnitte: [[1400, ueberfahrt, schiff]], wind: [[0.51, 0.59, 0.56], [0.78, 1.04, 0.97]]}
-  30-59: {art: see, km: 4000, abschnitte: [[4000, see, schiff]], wind: [[0.61, 0.79, 0.75], [0.42, 0.44, 0.46]]}
+  30-59: {art: see, km: 4200, abschnitte: [[4200, see, schiff]], wind: [[0.61, 0.79, 0.75], [0.42, 0.44, 0.46]]}
   31-32: {art: fluss, km: 500, abschnitte: [[500, fluss, hinauf]]}
   31-33: {art: ueberfahrt, km: 900, abschnitte: [[900, ueberfahrt, schiff]], wind: [[0.99, 0.5, 0.86], [0.66, 0.59, 0.64]]}
   31-50: {art: see, km: 5500, abschnitte: [[5500, see, schiff]], wind: [[0.71, 0.53, 0.62], [0.51, 0.55, 0.56]]}

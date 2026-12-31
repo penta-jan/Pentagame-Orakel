@@ -1,4 +1,4 @@
-# Handelsrouten über das Meer (Jan, 28.12.2026, 22:00 und 22:04). Nur für Schiffe und Waren, keine Lesewege: Sie gehören nicht zu den 132 Wegen in wege.yaml,
+# Handelsrouten über das Meer (Jan, 28.12.2026, 22:00 und 22:04). Nur für Schiffe und Waren, keine Lesewege: Sie gehören nicht zu den 131 Wegen in wege.yaml,
 # haben kein Orakelpaar und kommen in keiner Rundreise vor. Format wie wege.yaml. linie: große Linie. Weiteste Strecke ohne Halt: jeder macht irgendwo Pause (Jan, 22:09), darum gibt es keine direkten Linien von Drudien nach Aridien.
 handel:
   3-16: {art: ueberfahrt, km: 860, abschnitte: [[860, ueberfahrt, schiff]], wind: [[0.44, 0.72, 0.61], [0.65, 0.86, 0.78]], linie: nein, notiz: "Küstenfahrt. Obst, Vieh und Getreide gegen edles Holz."}
@@ -18,5 +18,4 @@ handel:
   50-60: {art: see, km: 3230, abschnitte: [[3230, see, schiff]], wind: [[0.62, 0.81, 0.69], [0.57, 0.54, 0.47]], linie: ja, notiz: "Große Linie. Hafer und Bauholz nach Norden, Getreide, Tuch und Auswanderer nach Süden."}
   31-60: {art: see, km: 3400, abschnitte: [[3400, see, schiff]], wind: [[0.88, 0.52, 0.68], [0.46, 0.49, 0.43]], linie: ja, notiz: "Große Linie. Getreide und Tuch gegen Fisch, Stein und Holz aus dem Norden."}
   9-24: {art: ueberfahrt, km: 2380, abschnitte: [[2380, ueberfahrt, schiff]], wind: [[0.65, 0.51, 0.56], [0.75, 0.58, 0.64]], linie: ja, notiz: "Große Linie. Reis, Mehl und Flussboote vom Trockenfluss nach Norden, Fisch, Stein und Holz zurück."}
-  14-33: {art: see, km: 4600, abschnitte: [[4600, see, schiff]], wind: [[0.52, 0.52, 0.55], [0.55, 0.54, 0.58]], linie: nein, notiz: "Aus dem Norden zum Drachenrücken. Fisch, Salz und Töpferware gegen Salzfleisch und alles, was in den Lagerhäusern liegt."}
   24-59: {art: see, km: 4160, abschnitte: [[4160, see, schiff]], wind: [[0.8, 0.69, 0.8], [0.49, 0.43, 0.5]], linie: nein, notiz: "Quer über den Ozean. Holz und Stein aus dem Norden gegen Ziegel und Kakao."}

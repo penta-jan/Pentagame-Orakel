@@ -213,6 +213,7 @@ Leute, Bräuche und Merkwürdiges:
   Krieg, sagenhafter: Leuten des Lichts @kap
   Karawanen: Karawanen?\b
   Köhler: Köhler\b
+  Königsgräber: Königsgräber\b @kap,12
   Meilensteine, alte: Meilenstein\w* @kap
   Münzen, falsche: '(?:falschen Münzen|falsche Zoll|Jede Münze)'
   Neugeborenes Land: Boden, der jünger ist
@@ -225,6 +226,13 @@ Leute, Bräuche und Merkwürdiges:
   Religionen: Religionen\b
   Quittungen: Quittung\w*|Zollquittung
   Räuber: Räuber
+  Kolosse, sitzende: Kolosse @kap,29
+  Äonen: Die Äonen|fünf Äonen @kap
+  Aquädukt: Aquädukt @kap,47
+  Artefakte: Die Artefakte|großen Artefakte @kap
+  Mauer, Große: Große Mauer @kap,45
+  Pyramiden: Pyramiden?\b @kap,40
+  Kalender, verschiedene: Verkünders @kap
   Ruinen: Mauern frei|Stufen unter den Wurzeln|Stufen aus Marmor @kap
   Schlitten: Schlitten\b @kap
   Segelwagen: Segelwagen @kap,7,8,1

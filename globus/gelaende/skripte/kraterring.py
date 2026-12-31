@@ -1,4 +1,4 @@
-"""Formt die Inseln um das Meer der Mitte zu einem Kraterrand um (Jan, 31.12.2026, 10:52): Ziegeninsel und Drachenrücken als Sicheln, Pentaden im Norden,
+"""Formt die Inseln um das Kreiselmeer zu einem Kraterrand um (Jan, 31.12.2026, 10:52): Ziegeninsel und Drachenrücken als Sicheln, Pentaden im Norden,
 Pentanesien im Süden, innen steil und tief, außen flach. Kulissen und Seewege bleiben. Zeichnet nur diesen Teil der Bilder neu, mit den Formeln aus bild.py, veg.py,
 zonenbild.py, barr.py und ../jahreszeiten.py; gelaende.npz bleibt, wie es ist.   python3 globus/gelaende/skripte/kraterring.py [--schreiben]"""
 import os, sys, json, math, numpy as np, cv2
@@ -91,7 +91,7 @@ T = np.where(L2.ravel(), JZ.klima(Q2.reshape(-1, 3), hm.ravel())[0], JZ.roh(Q2.r
 hg = gaussian_filter(hm, 1); licht = np.clip(1 - (np.gradient(hg, axis=1) / np.maximum(np.cos(LA[::2, ::2]), .15) + np.gradient(hg, axis=0)) / 900, .72, 1.18); ufer = (L2 != np.roll(L2, 1, 0)) | (L2 != np.roll(L2, 1, 1))
 for n_, t in [('j', T.mean(0))] + [(str(q_), T[q_]) for q_ in range(12)]:
     b_ = JZ.FARBEN[np.digitize(gaussian_filter(t, 1.2), JZ.STUFEN)] * licht[..., None]; b_[ufer] = (40, 44, 52); im = np.array(Image.open(f'{G}/jahr/t_{n_}.jpg').convert('RGB')); y = slice(y0 // 2, y0 // 2 + H2.shape[0]); s_ = im[y][:, sp2]; s_[ml] = np.clip(b_[ml], 0, 255); im[y, sp2] = s_; Image.fromarray(im).save(f'{ziel}/jahr/t_{n_}.jpg', quality=78)
-# Namensebenen, Bilder mit Palette: Meere (0 Land, 1 Nord- und Südmeer, 2 Heller, 3 Dunkler Ozean, 4 Meer der Mitte, 6 Grenzlinie) und Wälder (1 Fläche, 5 Rand)
+# Namensebenen, Bilder mit Palette: Meere (0 Land, 1 Nord- und Südmeer, 2 Heller, 3 Dunkler Ozean, 4 Kreiselmeer, 6 Grenzlinie) und Wälder (1 Fläche, 5 Rand)
 from scipy.ndimage import binary_erosion
 for c in 'MW':
     im = Image.open(f'{G}/g_{c}.png'); im.load(); tp = im.info['transparency']; a = np.array(im); assert a.shape == (N, B)

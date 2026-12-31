@@ -26,6 +26,7 @@ Neue Einträge oben. Seitenzahlen nach der Vorabfassung.
   dazu das neue Feuer am Morgen der längsten Finsternis (Jan; nach „Das Reisig“ im Orakel). Beschreibung und „Sehenswert“ neu.
 - **Atlas und Globus: Reisighütten (34) und Aschegärten (17) liegen weiter westlich** (Jan), 34 mitten in der Zwielicht-Zone (Planet 12° statt 20° hoch), 17 bei 20°;
   Segelwege, Meilen und Fahrzeiten neu, weniger Kreuzungen (21 statt 25). Skript `globus/gelaende/skripte/zwielicht_oasen.py`.
+- **Atlas und Globus: Lotsen in Stromland** (Jan): Kapitel Westen sowie 10 und 35 (Entwurf), Registereintrag.
 - **Atlas und Globus: Strömungen im Kreiselmeer** (Jan): neue Absätze „Strömungen“ und „Mahlgänge“ (Entwurf), Schalter „Strömungen“ im Globus (`daten/atlas/de/stroemungen.yaml`).
   Seeweg und Handelsroute 14–33 gestrichen (jetzt 131 Wege, 18 Handelsrouten), 14–55 und 30–59 fahren außen um Pentanesien. Skript `globus/gelaende/skripte/kreiselmeer_wege.py`.
 - **Globus und Atlas: Die Inseln stehen als Kraterrand um das Kreiselmeer** (Jan; vorher Meer der Mitte): Ziegeninsel und Drachenrücken als Sicheln, je fünf Pentaden und Inseln Pentanesiens;
